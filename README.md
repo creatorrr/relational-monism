@@ -6,6 +6,7 @@ Studying the structure of relationships between physical systems as a novel onto
 
 - [Manuscript catalog](docs/manuscripts/index.md) and [paper catalog](docs/papers/index.md)
 - [Manuscript template](templates/manuscript/), [paper template](templates/paper.qmd), and [overview template](templates/overview.md)
+- [Research and editorial notes](notes/)
 
 See the [writing guide](guides/writing.md) to start a work, add a chapter, or write its companion overview.
 
