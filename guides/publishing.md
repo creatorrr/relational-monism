@@ -8,6 +8,8 @@ Pull requests build the site for review. Updates to `main` deploy once the repos
 
 ## Share an edition
 
+For *The Structure of Relationships*, use the [automated release workflow](../manuscripts/the-structure-of-relationships/README.md#local-renders-and-versioned-releases) to build PDFs and EPUBs for both editions from one source tag.
+
 1. Identify the reviewed source commit and render the PDF from that commit. Check the title, authors, chapter order, references, and rights notice.
 2. Before sharing a previously published paper, check that the publishing agreement allows the version, posting location, timing, and license. Confirm coauthor permissions and keep paper and figure rights notices intact. Credit third-party material under its own terms. Link to the version of record if you cannot share the PDF.
 3. Draft a release with a tag targeting the reviewed commit. Use `manuscript-<slug>-v1.0.0` or `paper-<slug>-v1.0.0` for a first edition. With the GitHub CLI, run `gh release create TAG --target COMMIT_SHA --draft --title "Work title, first edition"`. [GitHub CLI reference](https://cli.github.com/manual/gh_release_create).

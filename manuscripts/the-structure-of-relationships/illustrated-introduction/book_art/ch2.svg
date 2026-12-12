@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="844" viewBox="0 0 640 422" role="img" aria-labelledby="title description">
+  <title id="title">Two routes to the stiffness of the spring assembly</title>
+  <desc id="description">Two springs of three newtons per millimeter each are joined end to end. A pull of one and a half newtons extends the assembly by one millimeter. Either the recorded connection or the force and extension measurements give a stiffness of one and a half newtons per millimeter.</desc>
+  <rect id="paper" width="640" height="422" fill="#ffffff" />
+  <g id="drawing" fill="none">
+    <text id="label-3-n-mm" x="158" y="46.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c2b2f" xml:space="preserve">3 N/mm</text>
+    <text id="label-3-n-mm-2" x="348" y="46.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c2b2f" xml:space="preserve">3 N/mm</text>
+    <polyline points="47,70 59,58" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="47,83 59,71" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="47,96 59,84" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="47,109 59,97" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="47,122 59,110" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="60,57 60,132" fill="none" stroke="#1c2b2f" stroke-width="5" stroke-linejoin="round" />
+    <polyline points="60,94 94,94" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" />
+    <g id="spring">
+      <polyline points="82,94 100,94" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" />
+      <polyline points="100,94 104.143,76 112.429,112 120.714,76 129,112 137.286,76 145.571,112 153.857,76 162.143,112 170.429,76 178.714,112 187,76 195.286,112 203.571,76 211.857,112 216,94 234,94" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" />
+    </g>
+    <g id="spring-2">
+      <polyline points="270,94 288,94" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" />
+      <polyline points="288,94 292.143,76 300.429,112 308.714,76 317,112 325.286,76 333.571,112 341.857,76 350.143,112 358.429,76 366.714,112 375,76 383.286,112 391.571,76 399.857,112 404,94 422,94" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" />
+    </g>
+    <ellipse cx="240.5" cy="94.5" rx="7" ry="7" fill="#ffffff" stroke="#1c2b2f" stroke-width="3" />
+    <polyline points="248,94 276,94" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" />
+    <polyline points="422,94 460,94" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" />
+    <rect x="458" y="78" width="8" height="32" rx="0" fill="#1c2b2f" stroke="none" stroke-width="2" />
+    <polyline points="470,94 565,94" fill="none" stroke="#1c4e55" stroke-width="4" stroke-linejoin="round" />
+    <polygon points="578,94 562,87 562,101" fill="#1c4e55" />
+    <text id="label-1-5-n" x="523" y="71.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="700" fill="#1c4e55" xml:space="preserve">1.5 N</text>
+    <polyline points="239,109 224,132 214,132" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <text id="label-joint" x="204" y="140.667" text-anchor="end" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="23" font-weight="400" fill="#476066" xml:space="preserve">Joint</text>
+    <text id="label-end-to-end-extension-1-mm" x="320" y="187.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">End-to-end extension   1 mm</text>
+    <polyline points="33,214 607,214" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="320,233 320,339" fill="none" stroke="#779195" stroke-width="1.5" stroke-linejoin="round" />
+    <text id="label-assembly-record" x="160" y="257.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="700" fill="#1c2b2f" xml:space="preserve">Assembly record</text>
+    <text id="label-end-to-end" x="160" y="296.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">End to end</text>
+    <text id="label-3-n-mm-each" x="160" y="325.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">3 N/mm each</text>
+    <text id="label-bench-readings" x="480" y="257.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="700" fill="#1c2b2f" xml:space="preserve">Bench readings</text>
+    <text id="label-1-5-n-at" x="480" y="296.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">1.5 N at</text>
+    <text id="label-1-mm-extension" x="480" y="325.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">1 mm extension</text>
+    <rect x="33" y="359" width="574" height="63" rx="0" fill="#edf3f1" stroke="none" stroke-width="2" />
+    <text id="label-assembly-stiffness-1-5-n-mm" x="320" y="399.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="28" font-weight="700" fill="#1c4e55" xml:space="preserve">Assembly stiffness   1.5 N/mm</text>
+  </g>
+</svg>

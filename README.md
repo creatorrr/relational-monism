@@ -9,7 +9,7 @@ Studying the structure of relationships between physical systems as a novel onto
 
 See the [writing guide](guides/writing.md) to start a work, add a chapter, or write its companion overview.
 
-Install [Quarto 1.11.9](https://github.com/quarto-dev/quarto-cli/releases/tag/v1.11.9). For LaTeX PDF export, install TinyTeX once with `quarto install tinytex`, or use an existing TeX installation.
+Run `mise install` from the repository root to install the pinned tools, including [Quarto 1.11.9](https://github.com/quarto-dev/quarto-cli/releases/tag/v1.11.9). The commands below assume mise is active in your shell. For LaTeX PDF export, install TinyTeX once with `quarto install tinytex`, or use an existing TeX installation.
 
 ```sh
 quarto preview docs

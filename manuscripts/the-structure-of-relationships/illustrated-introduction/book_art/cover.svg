@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1536" viewBox="0 0 1024 1536">
+  <title>The Structure of Relationships — Diwank Tomer</title>
+  <image id="painting" xlink:href="../plates/originals/cover.png" x="0" y="0" width="1024" height="1536"/>
+  <g id="title" fill="#201e19" font-family="Cormorant Garamond, Georgia, serif" font-size="134">
+    <text x="64" y="184">The Structure</text>
+    <text x="64" y="305">of Relationships</text>
+  </g>
+  <text id="author" x="70" y="443" fill="#201e19" font-family="DM Sans, sans-serif" font-size="39" letter-spacing="1.5">Diwank Tomer</text>
+</svg>

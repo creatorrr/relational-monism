@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch020.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-part-records-whole" class="level2">
+<h2>15. What can a part record about its whole?</h2>
+<p>Suppose someone has ticked a small box in the margin of your notebook to tell you that there is a mark overleaf. You can learn one fact about the next page without turning it. The tick gives no description of the mark. It can do its job perfectly while leaving almost the entire page a mystery.</p>
+<p>We used a window in <a href="ch018.xhtml#ch-forget-or-reader">Chapter 13</a> to read a part of the field from outside. Now we have occasion to watch the field write its own version of that tick. The place that receives it is a notch between two corners of the tray. How much of what happened elsewhere could anyone learn by looking only there?</p>
+<section id="reading-a-peak-nobody-wrote" class="level3">
+<h3>Reading a peak nobody wrote</h3>
+<p>Leave the notch unwritten. Give its left corner a pulse and wait 300 time units. The corner can retain its write, yet the notch remains empty. Try again with a pulse at each corner. This time there is a peak at the notch. <a href="ch020.xhtml#fig-notch">Figure 33</a> puts the four initial corner patterns beside their outcomes.</p>
+<p><span id="fig-notch"/></p>
+<figure>
+<img src="../media/file32.png" alt="Figure 33. Four starting patterns at the two corners of an unwritten notch. The notch ends with a peak only in the last, when both corners were written."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 33.</span> Four starting patterns at the two corners of an unwritten notch. The notch ends with a peak only in the last, when both corners were written.</figcaption>
+</figure>
+<section id="what-would-a-peak-entitle-you-to-infer" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">What would a peak entitle you to infer?</h4>
+<table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Left corner: initial write</th>
+<th style="text-align: right;">Right corner: initial write</th>
+<th style="text-align: right;">Notch: final reading</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p>The first two columns record initial writes. The last records a settled peak. If the notch started unwritten, a 1 in that last column picks out one row. Both corners were pulsed. A 0 admits three rows, in each of which at least one corner was left alone. The notch cannot identify the missing pulse. Now let the person doing the writing reach the notch as well. A settled peak could be the trace of that direct write. To infer both corner pulses from a peak, tomorrow’s reader needs grounds for treating the notch as unwritten. The write record in the experimenter’s notebook can supply that piece of history.</p>
+</section>
+<p>Across all six notch positions and all twelve-site patterns, the study checked 12,288 instances of a notch that received no write. The AND rule held in every one. We could build this rule out of switches requiring two conditions before they turned on. Here, peaks in a field encouraged a new peak to form between them. Testing this dependence establishes this rule for these preparations. A proposed second rule would need a further test.</p>
+<p>Give the corner writes A and B independent fair values and call the final unwritten-notch reading C. The three-variable connected term is 1/16 in the 0,1 convention. Recoding the signs as −1 and +1, with +1 for a write or peak, gives 1/2. Each corner alone also correlates with the notch, unlike the single coins in our parity preparation. And for another requested fact the little record is useless. Of the 32 six-corner patterns of even parity, it fills on eight. Of the 32 with odd parity it also fills on eight. Its certainty about the parity of all six corners is zero.</p>
+</section>
+<section id="could-we-have-discovered-the-neighbors" class="level3">
+<h3>Could we have discovered the neighbors?</h3>
+<p>The full twelve-site rule gives us a rare chance to test the proposal in <a href="ch010.xhtml#ch-shape-of-relationship">Chapter 7</a>. We know which sites interact. Hide those locations from the analyst, give them only the records, and see whether their calculation reconstructs the ring.</p>
+<p>A corner keeps its initial write. A notch fills if it receives a write of its own or if both neighboring corners receive writes. This rule reproduces the measured final peak pattern for all 4,096 input words, giving 2,041 distinct settled layouts. Start the analysis by giving each input word an equal vote. Then find the connected terms among the final site values.</p>
+<p>Twelve pairs have magnitude 0.25. Place a line between the members of each and you recover precisely the twelve corner–notch neighbors. The next largest pair has magnitude 0.0625. Six triples also reach 0.25. Each consists of a notch and its two corners. Every other triple is at most 0.0625. There are remarkably few nonzero entries in the lists we calculated. They number 18 of 66 pairs, 24 of 220 triples and 24 of 495 fourth-order terms, whose largest magnitude is 0.0625. The calculation ended at order four.</p>
+<p><span id="fig-patch-cumulants"/></p>
+<figure>
+<img src="../media/file33.png" alt="Figure 34. The connected terms recover the ring. The strongest pairs join neighboring sites and the strongest triples join each notch to its two corners. The third panel uses a different weighting of the same layouts."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 34.</span> The connected terms recover the ring. The strongest pairs join neighboring sites and the strongest triples join each notch to its two corners. The third panel uses a different weighting of the same layouts.</figcaption>
+</figure>
+<p>We can recover the neighbors here without knowing where the marks on the slips came from. There is a choice hidden in the success of our tally, though. We gave one vote to each <em>write</em>. How many should we give to a <em>layout</em> that can be written in several ways?</p>
+<section id="a-way-to-draw-the-same-tray-twice" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">A way to draw the same tray twice</h4>
+<p>Make two input pages with marks at both corners. Give one of them a mark at the intervening notch. Leave the notch blank on the other and keep all the remaining entries identical. Both pages give the same tray number. A draw from the pile of write pages can reach that tray by either route. In a pile with one page for each distinct final tray, its number appears once.</p>
+</section>
+<p>Under uniform layout weights, the six adjacent corner pairs have negative terms of magnitude about 0.1485. The strongest corner–notch terms now reach 0.1321. A corner pattern with many occupied neighbors forces many of the notches to fill. It leaves fewer free notch choices, and so has fewer distinct trays to contribute to the pile. Neighboring occupied corners occur less often in this pile than when we draw from the write pages. Using the threshold 10<sup>−9</sup>, <em>all</em> 66 pairs, 220 triples and 495 fourth-order terms now count as nonzero.</p>
+<p><span id="fig-ensemble-sparsity"/></p>
+<figure>
+<img src="../media/file34.png" alt="Figure 35. One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 35.</span> One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero.</figcaption>
+</figure>
+<p>The two maps came from the same register. An analyst can give every saved layout equal weight without touching a tray. An apparatus that performs twelve independent fair writes samples according to the multiplicities supplied by the preparation itself. Either set of weights can be meaningful. To use one of the maps as evidence about the physical arrangement we have to know how the weights arose. We will need this distinction in <a href="ch039.xhtml#ch-quality">Chapter 30</a>.</p>
+</section>
+<section id="spring-ch-register" class="level3">
+<h3>What the notch can rule out</h3>
+<p>Walk round the ring counting sites instead of votes. If you ever passed a filled corner, an empty notch, then a filled corner, you could conclude the three observations did not belong together in a settled layout of this model. Either set of weights gives that little sequence zero chance. This is a restriction on which words can exist within the description.</p>
+<p><span id="fig-spring-ring"/></p>
+<figure>
+<img src="../media/file35.png" alt="Figure 36. The six corners and six notches alternate around the ring. A notch with two occupied corner neighbors must end up occupied."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 36.</span> The six corners and six notches alternate around the ring. A notch with two occupied corner neighbors must end up occupied.</figcaption>
+</figure>
+<p>There are six places where the forbidden sequence 1,0,1 could occur. Those six exclusions suffice. To check this, pick any twelve-bit word that passes all six tests and use it as the input. The corners keep their bits. Every notch that the corner writes could force is filled already. The word thus settles to itself. Of the 4,096 candidate words, 2,041 occur. This argument is exact for the twelve-site reduction and the settling rule checked at time 300. When the subject is the chemical field itself, we need independent grounds for the resolution and reduction before assigning it that count.</p>
+<p>A pair turns out to be too small to rule anything out. Every assignment to any one or two sites occurs in some settled layout. Nevertheless one corner reading can change what we expect of a neighboring notch. Under independent fair writes, an empty left corner leaves the notch entirely to its own fair write. The notch is occupied with probability 1/2. With an occupied left corner, an empty notch requires <em>both</em> a zero at the opposite corner and a zero in its own write. The chance of occupation is now 3/4. We have learned something while all four possible pairs are still on the list.</p>
+<p>Pick one final layout <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Count its pairs of occupied neighboring corners, including the pair across the place on the ring where we started, and call the count <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A(x)</annotation></semantics></math>. At each forced notch either original write would give the observed result. Each of the other notches kept its own write. Exactly <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msup><mn>2</mn><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msup><annotation encoding="application/x-tex">2^{A(x)}</annotation></semantics></math> input pages lead to this layout. Its probability under uniform writes is therefore <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msup><mn>2</mn><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msup><mi>/</mi><mn>4096</mn></mrow><annotation encoding="application/x-tex">2^{A(x)}/4096</annotation></semantics></math>. Uniform layouts give each probability <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2041</mn></mrow><annotation encoding="application/x-tex">1/2041</annotation></semantics></math>.</p>
+<p>The three-site probability tables are enough to reconstruct the maximum-entropy law for either preparation. Each of the six forbidden corner–notch–corner patterns must have probability zero in every compatible distribution. For uniform layouts the actual distribution already maximizes entropy on the permitted list. For uniform writes, the log probability on that list is an affine function of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>. The triple tables fix the pair probabilities and therefore the expected number of occupied neighboring corner pairs. Any compatible law has the same mean of the target law’s log probability. The relative entropy from a compatible law to the target is therefore the difference between their entropies. Relative entropy is nonnegative, so the target has the larger entropy, or they tie. Under either preparation, the maximum-entropy law with the triple tables supplied is the full law.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Weighting</th>
+<th style="text-align: right;">Pairs (bits)</th>
+<th style="text-align: right;">Triples (bits)</th>
+<th style="text-align: right;">All higher orders (bits)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Equal writes</td>
+<td style="text-align: right;">0.607767</td>
+<td style="text-align: right;">0.618837</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Equal layouts</td>
+<td style="text-align: right;">0.306831</td>
+<td style="text-align: right;">0.391957</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><span id="fig-register-two-hierarchies"/></p>
+<figure>
+<img src="../media/file36.png" alt="Figure 37. The two hierarchies for the twelve-site register. Reweighting makes the connected terms dense, but under either weighting the maximum-entropy hierarchy terminates at triples."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 37.</span> The two hierarchies for the twelve-site register. Reweighting makes the connected terms dense, but under either weighting the maximum-entropy hierarchy terminates at triples.</figcaption>
+</figure>
+<p>The drops in the table were obtained in the numerical reconstruction in <a href="ch057.xhtml#note-l">Note L</a>. The argument above explains the zeros at higher orders. Counting newly excluded rows measures something else. All 4,096 candidate words get through the pair tests. Only 2,041 get through the triple tests. The log-count loss at order three is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msub><mo>log</mo><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>4096</mn><mi>/</mi><mn>2041</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\log_2(4096/2041)</annotation></semantics></math>, about 1.00494 bits, for both preparations. <a href="ch058.xhtml#spring-support">Note M relates this count to the entropy drops and gives the parity example and two independent enumerations of the ring.</a></p>
+<p>What of the fourth-order connected terms that all appeared with uniform layout weights? We already saw in <a href="ch006.xhtml#ch-orders">Chapter 4</a> how four fair copies, with their entire distribution fixed by the pair constraints, can have fourth cumulant minus two. Here all 495 terms at fourth order can be nonzero while the triples already specify the distribution. Before asking where an order first matters, decide what the reader lacks. Is an entire word still possible? How probable is it? What part of this statistic remains after the contributions of smaller groups have been subtracted? The three computations can disagree about the very same marks.</p>
+</section>
+<section id="what-inputs-produced-the-settled-peak" class="level3">
+<h3>What inputs produced the settled peak?</h3>
+<p>Lay each input page beside its output page again. Let <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math> be the notch write, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> the corner writes. The rule we have learned can be carried out with an additive score and a threshold. Set <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>N</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">N=1</annotation></semantics></math> when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>2</mn><mi>W</mi><mo>+</mo><mi>L</mi><mo>+</mo><mi>R</mi><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2W+L+R\geq2</annotation></semantics></math>, and zero otherwise. An exact polynomial giving the same value on those binary inputs is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>W</mi><mo>+</mo><mi>L</mi><mi>R</mi><mo>−</mo><mi>W</mi><mi>L</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">W+LR-WLR</annotation></semantics></math>. In that representation a cubic term is necessary. The threshold representation performed the same operation with a weighted sum. Its degree depends on what we permit the readout to do. <a href="ch057.xhtml#note-l">Note L</a> works out both versions.</p>
+<p>Under the randomized writes a final corner has a pair term of norm one with its initial write. All other terms connecting that output to up to three initial bits vanish. A final notch has a term of norm 0.75 with its own write and 0.25 with each neighboring corner’s. Three terms join it to two writes at a time, and one joins it to all three. Each has norm 0.25. The remaining terms from second to fourth order are zero.</p>
+<p><span id="fig-input-output"/></p>
+<figure>
+<img src="../media/file37.png" alt="Figure 38. Every non-zero connected term that includes a final reading. A corner records only its own write. A notch records its own write, each corner’s, and their combinations."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 38.</span> Every non-zero connected term that includes a final reading. A corner records only its own write. A notch records its own write, each corner’s, and their combinations.</figcaption>
+</figure>
+<p>These are relationships between separately recorded classical input and output bits from a known randomized preparation. In the quantum case a sequence of events cannot simply be treated as a set of independent sites in a state. The slots and interventions of <a href="ch014.xhtml#ch-processes">Chapter 10</a> matter there.</p>
+<p>Could a search discover which inputs count for a notch? Keep its own write at zero. From the other eleven inputs rank every candidate pair by the term connecting both inputs to the final notch. The true pair of corners gives norm 0.5. All rivals give zero. Choose the pair on the first half of the recorded pages and use its bits to predict the outputs on the second half. The search selected the correct corners at all six notches and predicted all 6,227 applicable held-out cases correctly.</p>
+<p>Here the two strongest single-bit correlations would also have located the two corners, although the best single bit predicted the output only 74.3% of the time. The three-way term exposes the joint dependence. On parity data the pair search would have had no clue. Our held-out pages came from the same recorded run. A fresh field experiment with different pulse shapes, amplitudes or disturbances would put the rule to a further test.</p>
+</section>
+<section id="how-much-fits-on-the-part-of-the-page-we-can-read" class="level3">
+<h3>How much fits on the part of the page we can read?</h3>
+<p>The notch knows whether both its neighbors were written, under the stated conditions. Asking it which <em>entire tray</em> was written would be a different assignment. An elementary counting argument tells us just how extravagant such a request can become.</p>
+<section id="four-pages-one-bit" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">Four pages, one bit</h4>
+<p>Give each page two boxes. A is blank, B has the left box marked, C the right, D both. Draw a page with equal odds and uncover only its right box. Guess A for a blank and C for a mark. You will get A and C right. B goes into the same pile as A, and D into the pile with C. Guessing B in the blank pile merely trades the page you identify correctly. Two successes out of four are possible, even though you can report the right box’s contents without a single error.</p>
+</section>
+<p>In a family of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> equally likely alternatives, a record with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> distinct states can name at most one alternative per state. Its success is at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>r</mi><mi>/</mi><mi>M</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min(1,r/M)</annotation></semantics></math>. Noise cannot loosen that bound. For each reported result the best guess selects the alternative with the largest likelihood of giving it. Add those largest likelihoods, each at most one, and divide by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.</p>
+<p>For a single readout of a quantum register of dimension <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>, the bound is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>d</mi><mi>/</mi><mi>M</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min(1,d/M)</annotation></semantics></math>. One way to see even the imperfect-discrimination bound is to write the effect for guessing label <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> as <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>E</mi><mi>i</mi></msub><annotation encoding="application/x-tex">E_i</annotation></semantics></math>. Its probability on the corresponding normalized state is at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo>Tr</mo><msub><mi>E</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\operatorname{Tr} E_i</annotation></semantics></math>. The effects sum to the identity, whose trace is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>. Perfect discrimination also needs mutually orthogonal supports, of which at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> can fit. A continuous family of nonorthogonal quantum states offers no escape on one trial. Repeated trials with storage elsewhere would enlarge the reader.</p>
+<p>Breuer proved a limit on a proper part’s complete measurement of its own system [<a href="ch061.xhtml#ref-breuer1995">22</a>]. Wolpert studied wider limits of physical inference devices [<a href="ch061.xhtml#ref-wolpert2008">23</a>]. These results bound the assignment. Within the bound we still need to examine what relationships the part can actually acquire and which its dynamics will preserve.</p>
+</section>
+<section id="what-a-person-can-report-from-a-disappearing-page" class="level3">
+<h3>What a person can report from a disappearing page</h3>
+<p>Consider a test where it matters enormously <em>which</em> assignment we give the reader. In George Sperling’s 1960 experiments a card carrying twelve letters in three rows could be flashed for fifty milliseconds. Asked afterward for a whole report, observers gave a little over four symbols on average. In another condition, a tone sounded after the card disappeared and specified one of the three rows. The observer could not know which row to attend to beforehand. In the twelve-symbol displays, 76% of the requested symbols were reported correctly [<a href="ch061.xhtml#ref-sperling1960">24</a>]. With a delayed cue, the benefit diminished as the rich short-lived record faded toward the capacity of immediate report.</p>
+<p><span id="fig-partial-report"/></p>
+<figure>
+<img src="../media/file38.png" alt="Figure 39. A schematic partial-report trial. A twelve-letter array is flashed and removed; a tone subsequently selects one row. The whole report and the partial report ask for different records. The letters are illustrative, not the original experimental stimulus."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 39.</span> A schematic partial-report trial. A twelve-letter array is flashed and removed; a tone subsequently selects one row. The whole report and the partial report ask for different records. The letters are illustrative, not the original experimental stimulus.</figcaption>
+</figure>
+<p>The tone selected one row on a given trial. Adding the three possible partial reports as if one person had made all three on that trial would give a fictitious whole report. What we can conclude is that the family of immediate partial-report tests reached more distinctions than the whole-report count by itself suggested. Changing access changed what the reporting process could recover.</p>
+<p>This performance difference leaves a philosophical question open. Did the cue select an already experienced portion of the scene, or did the selection help form the experience later reported? The data alone do not measure the capacity of every internal reader or show that all twelve symbols were consciously experienced at once. An account on which experience can exceed report and an account on which access helps constitute experience must both explain the performance. We return to them in <a href="ch040.xhtml#ch-red-replacement-witness">Chapter 31</a>.</p>
+</section>
+<section id="when-the-reader-itself-is-inside" class="level3">
+<h3>When the reader itself is inside</h3>
+<p>Let P be the part of a system that reads and Q the rest. Two global states with the same marginal on P give identical probabilities for every immediate measurement of P alone. We know how to construct examples. Split a higher-order cumulant into its positive and negative parts and rescale them. <a href="ch006.xhtml#ch-orders">Chapter 4</a> showed how this gives two perfectly distinguishable whole states with identical marginals on every proper subset. We call two <em>allowed</em> arrangements with identical records for their internal reader <strong><a href="ch059.xhtml#g-self-metamer" class="term">self-metamers</a></strong>. Our look-alikes from <a href="ch017.xhtml#ch-look-alikes">Chapter 12</a> now have a reader inside the object being read.</p>
+<p>The word <em>allowed</em> earns its place. If the parity of three coins is fixed and known, two readings determine the third. Change the candidate family and you change what the reader can infer. On the uniformly weighted bench of 2,041 settled layouts, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> binary peak values give at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msup><mn>2</mn><mi>k</mi></msup><annotation encoding="application/x-tex">2^k</annotation></semantics></math> distinct records. Six peak values offer at most 64. Even an optimal guess can name the whole tray on at most about 3.14% of trials, with at least <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msub><mo>log</mo><mn>2</mn></msub><mn>2041</mn><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\log_2 2041-6</annotation></semantics></math> bits, nearly five, still unknown.</p>
+<p><span id="fig-self-metamers"/></p>
+<figure>
+<img src="../media/file39.png" alt="Figure 40. The number of distinct records available from subsets of the twelve sites, against the ceiling set by counting."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 40.</span> The number of distinct records available from subsets of the twelve sites, against the ceiling set by counting.</figcaption>
+</figure>
+<p>An eleven-site reader comes much closer. Omit a corner and there are 1,268 possible records. Of them 495 specify one layout and 773 fit two. Optimal guesses succeed 62.1% of the time. The residual uncertainty is 0.757 bits. Omit a notch instead and success falls to 55.3%, leaving 0.894 bits. Eleven bits’ worth of sites have been exposed both times. Which site disappeared makes a measurable difference.</p>
+<p>Classically, for a complete word <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>X</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo>,</mo><mi>Q</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">X=(P,Q)</annotation></semantics></math> and an exact record of P, the conditional entropy<span id="xloc-conditional-entropy"/><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a> gives <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="prefix">|</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Q</mi><mo stretchy="false" form="prefix">|</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">H(X|P)=H(Q|P)</annotation></semantics></math>. It measures average uncertainty after a reading. Quantum conditional entropy can be negative, and taking a quantum marginal does not constitute a classical reading. Specify the labels, probabilities, measurement channel and scoring rule before making that comparison. The Holevo bound allows at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msub><mo>log</mo><mn>2</mn></msub><mi>d</mi></mrow><annotation encoding="application/x-tex">\log_2 d</annotation></semantics></math> bits of classical information from a measurement of a <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>-dimensional register [<a href="ch061.xhtml#ref-watrous2018">25</a>]. Exact naming of one among many alternatives has the counting bound above. For a named pair at a specified reader we use the certainty of <a href="ch018.xhtml#ch-forget-or-reader">Chapter 13</a>. Three assignments call for three different numbers.</p>
+</section>
+<section id="a-promise-about-which-messages" class="level3">
+<h3>A promise about which messages?</h3>
+<p>One bit can be hidden locally in a Bell pair. It is tempting to put any spin state into the same two carriers. Test the promise on paper. Let the encoder take <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mn>0</mn><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">|0\rangle</annotation></semantics></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msup><mi>Φ</mi><mo>+</mo></msup><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">|\Phi^+\rangle</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mn>1</mn><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">|1\rangle</annotation></semantics></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><msup><mi>Φ</mi><mo>−</mo></msup><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">|\Phi^-\rangle</annotation></semantics></math>. For those two messages either carrier alone has the same state. Now send the two X-basis messages <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>+</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">|+\rangle</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>−</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">|-\rangle</annotation></semantics></math>. Linearity sends them to the normalized sum and difference of the Bell vectors, giving <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mn>00</mn><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">|00\rangle</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mn>11</mn><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">|11\rangle</annotation></semantics></math>. Either carrier can tell those messages apart with certainty.</p>
+<p><span id="fig-bell-masking"/></p>
+<figure>
+<img src="../media/file40.png" alt="Figure 41. One encoder, two families of inputs. A classical sign is hidden locally in the Bell pair, but the plus and minus superpositions give definite, different readings at each spin."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 41.</span> One encoder, two families of inputs. A classical sign is hidden locally in the Bell pair, but the plus and minus superpositions give definite, different readings at each spin.</figcaption>
+</figure>
+<p>A claim about where a message is hidden needs its family of permitted inputs. No isometric encoding can hide an arbitrary unknown quantum state from <em>both</em> of two individual outputs [<a href="ch061.xhtml#ref-modi2018">26</a>]. Give the input a maximally entangled reference <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> and encode it into outputs P and Q. The three systems are jointly pure. Their entropies obey</p>
+<div id="eq-reference-budget" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>:</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>:</mo><mi>Q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">I(R:P)+I(R:Q)=2S(R).</annotation></semantics></math> <span class="eqno">(36)</span></p>
+</div>
+<p>If <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">S(R)</annotation></semantics></math> is positive, the two shares of mutual information cannot both be zero. The result leaves room for large cumulants, for a masked classical sign, and for restricted families of quantum messages. The five-qubit error-correcting code illustrates what changes with more carriers. Any two give no information about a maximally entangled logical reference, and any three suffice to recover the logical state [<a href="ch061.xhtml#ref-laflamme1996">27</a>]. <a href="ch057.xhtml#note-l">Note L</a> gives the proof and checks the reference calculations.</p>
+<h4 class="unnumbered unlisted" id="toric-sector-scene">One square and a winding row</h4><p>In the five-qubit code we could count the carriers the reader held. With three, any choice would do. Change the arrangement and <em>which</em> carriers the reader holds begins to matter. Picture a page ruled into eight rows and eight columns of squares, with a quantum spin on each edge. A pencil line that runs off the right margin comes back at the left. Top and bottom join in the same way. This is one way of drawing the torus in Kitaev’s <em>toric code</em> <a href="ch061.xhtml#ref-kitaev">[87]</a>.</p>
+<p>A reader with access to one square can learn something certain. On a freshly prepared ground state, read its four edges along the Z axis and multiply the signs. The product is always plus. Each individual sign is still as likely to be minus as plus. Suppose you hold two edges of that square and I hold the other two. Your product predicts mine perfectly. We have found a relationship across the line between us. We would find it whichever ground state the preparer chose.</p>
+<p>Now the preparer writes one of two labels in the notebook. The two chosen ground states differ in the parity of a horizontal loop that winds once around the page. Give me any seven spins, wherever I ask to put my probes. Even a joint measurement of those seven gives the very same odds for every result under either label. Give me the eight edges along one complete horizontal row, and I can read the label on a single preparation. I take the Z reading from each edge and multiply the eight signs. The two preparations give opposite answers. Eight edges gathered around a little patch would do me no such good. <a href="ch057.xhtml#toric-sector-derivation">Note L works through what the missing edge conceals.</a></p>
+<p>What a particular part can read depends on its physical couplings. Many spins could report one magnet’s majority. One notch told us something about two corners. A circuit could collect a parity inaccessible to its proper subsets and store it at one site. For noncommuting quantum states the no-broadcasting theorem also limits the production of multiple exact copies [<a href="ch061.xhtml#ref-barnum1996">28</a>]. And while a larger reader able to perform every test of a smaller one can always do as well, a well-placed small record can beat a large instrument with the wrong access.</p>
+<p>A person reporting on themselves is making a physical record too. Another internal reader could register a distinction the reporting process missed. If their records reach a common reader in time, that reader can sometimes answer a question neither could answer alone. How much else it can report depends on what survives the meeting and on the size of its own record. This is a limit on <em>specified alternatives under specified access</em>. A two-position switch can report its own position perfectly. The gap that matters for the rest of the book is between being in a physical state and possessing a record adequate to identify that state among all the alternatives in question.</p>
+<p>We have asked how much the notebook can keep on one page. The mark on that page can last through a night with no visitor. Beside it the flame persists by a quite different means, taking in fresh material while the old goes on its way. Could a record help sustain a pattern whose material is always passing through it?</p>
+<section id="in-the-notebook-14" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+In 12,288 checked cases an unwritten notch recorded the AND of its corner writes. A 1 identifies both writes. A 0 leaves which corner was empty open.
+</dd>
+<dd>
+<p>The recorded patterns let a connected-term search find the neighboring sites and their joint dependence. Pair scores would also have located the two corners of each notch in this register.</p>
+</dd>
+<dd>
+<p>Changing how layouts are weighted changes statistical connections, including their signs. Uniform-layout weighting filled every zero through fourth order. The six forbidden triples still exclude exactly the same words under either law.</p>
+</dd>
+<dd>
+<p>A classical record with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> outcomes achieves at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>r</mi><mi>/</mi><mi>M</mi></mrow><annotation encoding="application/x-tex">r/M</annotation></semantics></math> success on <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> equally likely labels, even with noise. Self-metamers are permitted whole states giving identical records to a specified internal reader.</p>
+</dd>
+<dd>
+<p>A system can be in a state while its records of itself leave some of its distinctions unresolved.</p>
+</dd>
+<dt>Crossed out</dt>
+<dd>
+<em>What a system holds, for a reader, is what that reader can tell apart.</em> As a statement about access this earns its keep. It gave us certainty, look-alikes, self-metamers and the counting limit. As an account of everything physically present it failed at the patch, where the peak reader and the fine-field reader both answered correctly about their differing records.
+</dd>
+<dt>Open</dt>
+<dd>
+Which physical relationships belong to the register across changes in an analyst’s weighting?
+</dd>
+<dd>
+<p>Can any of the organizations we study put its own record to use? What keeps a recognizable pattern going while its material passes through?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-self-metamer">self-metamer</a>.
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr/>
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>Conditional entropy.</em> The vertical bar is read “given”. H(X|P) is the uncertainty about X that remains, on average, after P has been read. If P determines X it is zero, and if P says nothing about X it equals the whole uncertainty of X.</p>
+</aside>
+</section>
+</body>
+</html>

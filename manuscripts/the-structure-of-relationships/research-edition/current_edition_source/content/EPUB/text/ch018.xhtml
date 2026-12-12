@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch018.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-forget-or-reader" class="level2">
+<h2>13. Did the system forget, or did the reader?</h2>
+<p>There is a peak on the tray and we would like to know who put it there. That sounds like an easy piece of history to recover. We have the notebook in which the experimenter marked every pulse. But the tray offers two routes to the same peak. Someone could have pulsed the notch itself, or pulsed the two corners on either side and let them raise the notch between them. How much of that history can a reader recover from the tray alone?</p>
+<p>Prepare two copies of the seven-peak patch and pulse the same two corners on both. On one copy give an extra pulse at the intervening notch. Label that preparation 1 in the notebook and its partner 0. Repeat at each of the six notches. There are now six pairs to test, and two quite different apparatuses with which to test them. One marks the positions of peaks. The other reads the field value in every cell.</p>
+<p>At time 50 the two maps of peak positions coincide for every pair. Yet at <em>each of those same notches</em>, the reader of the full field can identify the extra-pulse preparation with at least 90% accuracy. At time 100 both statements still hold. Follow notches 3 and 11 farther. By time 2,400 the fine reading at notch 3 no longer meets 90%. At notch 11 it does, as it does at three of the other four. The map of peaks still gives the same marks for both preparations at every notch.</p>
+<p><span id="fig-history-count"/></p>
+<figure>
+<img src="../media/file28.png" alt="Figure 29. How many of the six pairs each reader can still tell apart. The peak reader has lost all six by time 50. The fine-field reader holds all six to beyond time 100 and four of them at time 2,400."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 29.</span> How many of the six pairs each reader can still tell apart. The peak reader has lost all six by time 50. The fine-field reader holds all six to beyond time 100 and four of them at time 2,400.</figcaption>
+</figure>
+<p>The peak reader did what the compression in <a href="ch009.xhtml#ch-relationship-becomes-property">Chapter 6</a> did. It kept where a peak sat while leaving out how high it stood and what lay between peaks. Its map could have forgotten the pulse while the field still bore a perfectly readable trace. With a closed quantum system, information can similarly survive in degrees of freedom a particular measurement cannot reach. An open system can pass a distinction into its surroundings. To make a claim about forgetting we need to say which system, which description, and which reader we have actually tested.</p>
+<section id="how-often-can-a-reader-name-the-right-history" class="level3">
+<h3>How often can a reader name the right history?</h3>
+<p>The numbers above are success rates for an assignment with two alternatives. There is a direct connection with the pair residual we learned to calculate in <a href="ch005.xhtml#ch-two-spins">Chapter 3</a>.</p>
+<section id="a-record-with-two-possible-readings" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">A record with two possible readings</h4>
+<p>Choose a history by a fair toss. Write its label on the back of the card and put the detector’s record on the front.</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">History</th>
+<th style="text-align: right;">Probability of reading 0</th>
+<th style="text-align: right;">Probability of reading 1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0</td>
+<td style="text-align: right;">0.9</td>
+<td style="text-align: right;">0.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">0.1</td>
+<td style="text-align: right;">0.9</td>
+</tr>
+</tbody>
+</table>
+<p>A reading of 1 occurs on nine trials in ten under history 1, and only one in ten under history 0. With equally likely histories, name the one that supplies that reading more often. Apply the same rule when the front says 0. It succeeds on 90% of trials under either history. Subtract the probabilities column by column. Each difference has magnitude 0.8. Half the sum of the magnitudes is also 0.8.</p>
+</section>
+<p>We call the label a <strong><a href="ch059.xhtml#g-history" class="term">history</a></strong> and denote its register by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>. The experimenter can keep that register safely away from the system. Whether any part of the system knows the label is the question to be investigated. Write <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>ρ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\rho_0</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>ρ</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\rho_1</annotation></semantics></math> for the two conditional states of the system <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> at the time of measurement. With equal prior chances, label and system together have state</p>
+<div id="eq-history-state" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>ρ</mi><mrow><mi>H</mi><mi>S</mi></mrow></msub><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">|</mo><mn>0</mn><mo stretchy="false" form="postfix">⟩</mo><mo stretchy="false" form="prefix">⟨</mo><mn>0</mn><mo stretchy="true" form="postfix">|</mo></mrow><mo>⊗</mo><msub><mi>ρ</mi><mn>0</mn></msub><mo>+</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">|</mo><mn>1</mn><mo stretchy="false" form="postfix">⟩</mo><mo stretchy="false" form="prefix">⟨</mo><mn>1</mn><mo stretchy="true" form="postfix">|</mo></mrow><mo>⊗</mo><msub><mi>ρ</mi><mn>1</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\rho_{HS}=\tfrac12|0\rangle\langle0|\otimes\rho_0
++\tfrac12|1\rangle\langle1|\otimes\rho_1.</annotation></semantics></math> <span class="eqno">(31)</span></p>
+</div>
+<p>The first term accounts for the trials with 0 on the back, the second for those with 1. A description in which the label and system were independent would pair either label with the <em>same average</em> system state. Subtract that product of marginals from the joint state. The residual has two opposite blocks, both made from the difference of the conditional states.</p>
+<div id="eq-history-norm" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable><mtr><mtd columnalign="center" style="text-align: center"><msub><mi>K</mi><mrow><mi>H</mi><mo>:</mo><mi>S</mi></mrow></msub><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>4</mn></mfrac><msub><mi>Z</mi><mi>H</mi></msub><mo>⊗</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ρ</mi><mn>0</mn></msub><mo>−</mo><msub><mi>ρ</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><menclose notation="box"><mrow><mo stretchy="false" form="postfix">∥</mo><msub><mi>K</mi><mrow><mi>H</mi><mo>:</mo><mi>S</mi></mrow></msub><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo stretchy="false" form="postfix">∥</mo><msub><mi>ρ</mi><mn>0</mn></msub><mo>−</mo><msub><mi>ρ</mi><mn>1</mn></msub><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mi>.</mi></mrow></menclose></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{gathered}K_{H:S}=\tfrac14 Z_H\otimes(\rho_0-\rho_1),\\\boxed{\|K_{H:S}\|_1=\tfrac12\|\rho_0-\rho_1\|_1.}\end{gathered}</annotation></semantics></math> <span class="eqno">(32)</span></p>
+</div>
+<p>Here is the promised connection. The trace norm of the grouped residual between <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> equals the trace distance between the two conditional system states. To do the calculation for a physical reader, use the two conditional <em>records</em> it makes. Their distance is the reader’s <strong><a href="ch059.xhtml#g-certainty" class="term">certainty</a></strong> about this pair of histories. In the original studies you will find it under the name grouped history norm.</p>
+<p>With equal odds, the Helstrom limit on the probability of a correct guess gives</p>
+<div id="eq-success" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mi>+</mi><mo stretchy="false" form="postfix">∥</mo><msub><mi>K</mi><mrow><mi>H</mi><mo>:</mo><mi>S</mi></mrow></msub><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub></mrow><mn>2</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">P_{\mathrm{success}}=\frac{1+\|K_{H:S}\|_1}{2}.</annotation></semantics></math> <span class="eqno">(33)</span></p>
+</div>
+<p>Identical records give zero certainty and leave us with even odds. Perfectly distinguishable records give certainty one. Our example, and the threshold used for the patch tests, has certainty 0.8 and 90% success. That 90% is an average over fresh trials with the two histories equally likely. It tells us how the best guessing rule fares before the card is turned over. Once a particular card is face up, we need the chances of <em>that reading</em> under each history to say what it tells us.</p>
+<p>With unequal priors the norm of the history residual is rescaled by a known factor (<a href="ch051.xhtml#note-f">Note F</a>). Its value no longer directly gives the guessing advantage. Two readers can have the same conditional trace distance, hence the same rescaled norm under any prior, and still have different optimal success rates when the prior changes. The notch experiment in <a href="ch035.xhtml#ch-same-knowledge">Chapter 27</a> will show this happening. With more than two possible histories we need a record law for each. As we learned from the tray bench, good performance on each pair need not make identification from an entire list easy.</p>
+</section>
+<section id="two-readers-one-field-two-clocks-of-forgetting" class="level3">
+<h3>Two readers, one field, two clocks of forgetting</h3>
+<p>With independent Gaussian noise of standard deviation <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math> in each detector, the Euclidean distance <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> between the two mean records gives certainty <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">f</mi></mrow><mrow><mo stretchy="true" form="prefix">[</mo><mi>d</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><msqrt><mn>2</mn></msqrt><mspace width="0.167em"/><mi>σ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\mathrm{erf}[d/(2\sqrt{2}\,\sigma)]</annotation></semantics></math>. The error function<span id="xloc-erf"/><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a> increases from zero toward one as the distance becomes large relative to the noise.</p>
+<p>At time 100 the full-field certainties range from 0.810 to almost one. At time 2,400 the six in site order are about 0.768, 0.767, 1.000, 0.999, 0.999 and 1.000. The second number belongs to notch 3, the last to notch 11. For the peak reader, every one of the corresponding values is zero at both times.</p>
+<p><span id="fig-history-norm"/></p>
+<figure>
+<img src="../media/file29.png" alt="Figure 30. The range of certainty across the six notches for each reader. The band for the fine-field reader lies wholly above the threshold at time 100 and straddles it at time 2,400. The peak reader is at zero from time 50."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 30.</span> The range of certainty across the six notches for each reader. The band for the fine-field reader lies wholly above the threshold at time 100 and straddles it at time 2,400. The peak reader is at zero from time 50.</figcaption>
+</figure>
+<p>The last point on the plot is the last reading taken. It gives no lifetime for the four distinctions that remained detectable there. There is a question we <em>can</em> pursue with the measurements at hand. If a distinction survives, which variables must a reader reach to find it?</p>
+</section>
+<section id="hunting-for-the-record" class="level3">
+<h3>Hunting for the record</h3>
+<p>Start with the label in the experimenter’s notebook. We can test its relationship with one system variable, then with two together, then with a larger group.</p>
+<div id="eq-history-terms" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>K</mi><mrow><mi>H</mi><mo>,</mo><mi>A</mi></mrow></msub><mo>,</mo><mspace width="1.0em"/><msub><mi>K</mi><mrow><mi>H</mi><mo>,</mo><mi>A</mi><mi>B</mi></mrow></msub><mo>,</mo><mspace width="1.0em"/><msub><mi>K</mi><mrow><mi>H</mi><mo>,</mo><mi>A</mi><mi>B</mi><mi>C</mi></mrow></msub><mo>,</mo><mspace width="1.0em"/><mi>…</mi></mrow><annotation encoding="application/x-tex">K_{H,A},\quad K_{H,AB},\quad K_{H,ABC},\quad\ldots</annotation></semantics></math> <span class="eqno">(34)</span></p>
+</div>
+<p>A term joining <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> to A and B subtracts contributions assigned to smaller groups by the partition rule. It can be substantial even when the separate links from <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> to A and to B are tiny. Reading the product may then reveal what happened. The agreement bit in <a href="ch015.xhtml#ch-two-fading-memories">Chapter 11</a> was just such a record.</p>
+<p>Suppose a receiver can reach all the variables in <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>. There is exactly one block containing <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> in each partition, since we have only one history label. Collect the terms according to which members of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math> are in that block. Reassembling the contributions gives the full grouped residual for the receiver.</p>
+<div id="eq-receiver-sum" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>K</mi><mrow><mi>H</mi><mo>:</mo><mi>U</mi></mrow></msub></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><munder><mo>∑</mo><mrow><mi>⌀</mi><mo>≠</mo><mi>S</mi><mo>⊆</mo><mi>U</mi></mrow></munder><msub><mi>K</mi><mrow><mo stretchy="false" form="prefix">{</mo><mi>H</mi><mo stretchy="false" form="postfix">}</mo><mo>∪</mo><mi>S</mi></mrow></msub><mo>⊗</mo><msub><mi>ρ</mi><mrow><mi>U</mi><mo>\</mo><mi>S</mi></mrow></msub><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+K_{H:U}&amp;=\sum_{\varnothing\ne S\subseteq U}
+K_{\{H\}\cup S}\otimes\rho_{U\setminus S}.
+\end{aligned}</annotation></semantics></math> <span class="eqno">(35)</span></p>
+</div>
+<p>Each nonempty subset <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> supplies its connected term with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>. The state of the remaining variables pads it out to the receiver’s space. Sum these contributions with their signs and then take the norm. If we took the sizes first and added those, we would charge for contributions that cancel. The resulting norm of the sum is the receiver’s certainty.</p>
+<p>A larger receiver that can reproduce all the measurements of a smaller one can always ignore its additional access. Its best certainty therefore cannot go down. There is no such monotonicity for each individual connected term. Nor must we calculate a hierarchy to score a receiver whose measurements we already know. The hierarchy’s particular service is to suggest where a receiver ought to look.</p>
+<p>For a sharp example let <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> choose between even and odd parity of three signs. Toss the first two fairly and fix the third to obtain the required parity. Every single reading and every pair has the same distribution for either history. A reader of one or two coins has certainty zero. All three together have certainty one. The only nonzero history term joins the label to three physical signs, at order four. Now give a small circuit access to all three. It multiplies the signs and writes the product to a fresh bit. Someone with access to just that bit can name the history. The whole acquired no new information. The circuit changed where an existing distinction could be read.</p>
+<h4 class="unnumbered unlisted" id="thermal-readings-and-history">Two histories and an equilibrium state</h4><p>We can ask a further question of the same two histories. Imagine hiding the history label in a long, isolated chain of spins. Give one reader a single spin and another the whole chain. Both have to guess which preparation we used. A common reversible evolution preserves the trace distance between the two whole-chain states. At one spin the two preparations may eventually give indistinguishable readings. That could mean both give “up” half the time. It could equally mean both give “up” every time.</p>
+<p>Which result, if either, would tell us that the spin had <em>thermalised</em>? Suppose both preparations occupy the same narrow range of energy per spin and agree on the other relevant conserved quantities. Use the chain’s Hamiltonian to calculate the probability of “up” in an equilibrium ensemble with those constraints. At several specified late times, estimate the up frequency for <em>each preparation</em> on fresh trials. Compare each frequency with the thermal value. The two preparations can agree with each other every time and both miss it.</p>
+<p>In many large, interacting systems the <em>eigenstate thermalisation hypothesis</em> offers a reason to expect agreement with equilibrium. For an observable such as a single spin reading, individual energy eigenstates in the same narrow energy window and symmetry sector can give nearly the same thermal average. As contributions from different energies lose their phase alignment, the observable can stay near that value for most late times. Whether this happens depends on the model and the observable. An integrable chain can conserve enough additional quantities to require a different equilibrium ensemble. <a href="ch061.xhtml#ref-eth">[86]</a></p>
+<p><a href="ch012.xhtml#a-sum-the-exchange-preserves">The three-spin exchange</a> gave us a useful check. The sum of squared Pauli moments stayed fixed while weight shifted between pairs and triples. The sum of the sizes of their connected terms changed. Neither sum tells us whether the late up frequency matches its equilibrium value.</p>
+</section>
+<section id="the-reach-of-a-five-cell-window" class="level3">
+<h3>The reach of a five-cell window</h3>
+<p>We can test reach on the tray directly. Cover the field except for a five-by-five-cell window at one outer site. At another site prepare the patch with and without a write. With twelve choices of site and a distinct site for the window, there are 132 ordered comparisons. For nearest neighbors, about nine cells apart, the certainties run from 0.972 to 0.998. At all other tested distances they reach at most 0.445. Drawing an arrow wherever certainty exceeds 0.8 gives exactly the 24 directed nearest-neighbor links.</p>
+<p><span id="fig-reader-reach"/></p>
+<figure>
+<img src="../media/file30.png" alt="Figure 31. Certainty about a write at one site, for a small window at another. Only nearest neighbors exceed the threshold."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 31.</span> Certainty about a write at one site, for a small window at another. Only nearest neighbors exceed the threshold.</figcaption>
+</figure>
+<p>About the uniformly weighted bench of 2,041 layouts, a corner window gets roughly 3.8 bits and a notch window about 3.5. A window on the central seven peaks gives only about 1.9. The central peak is present in every tray, far from the writes whose outcomes vary. In this patch, placing a window near the edge can tell us more than looking at the middle.</p>
+<p>Several windows together might recover something none could report alone, the question for <a href="ch020.xhtml#ch-part-records-whole">Chapter 15</a>. First we will take up the opposite case. Many little windows in the magnet can give a good reading of the same direction. Does a place where you can find the memory also keep it there? And when a reader loses the ability to name the past, has it regained the ability to register whatever comes next? <a href="ch031.xhtml#ch-recovered-or-gone">Chapter 24</a> gives three tests for the latter distinction.</p>
+<section id="in-the-notebook-12" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+The maps of peaks gave identical records by time 50. At time 2,400 the full-field reader still met 90% at four of the six notches. A claim of loss needs a system, a description and a reader.
+</dd>
+<dd>
+<p>For equally likely binary histories the grouped history norm equals the conditional trace distance. The best possible guess succeeds with probability (1 + certainty)/2.</p>
+</dd>
+<dd>
+<p>History terms help locate a record held across several variables. A process can compute a collective quantity and write it where one local reader can see it.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+If a single spin reports the magnet’s past, what else helped the magnet keep that past readable?
+</dd>
+<dd>
+<p>How much of the whole can a part of a system record?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-history">history</a>, <a href="ch059.xhtml#g-certainty">certainty</a>.
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr/>
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>The error function.</em> The error function, erf, converts a separation measured in units of the noise into a number between zero and one. It comes from the area under the bell curve. A separation of zero gives zero, because the two cases cannot be told apart, and large separations give values close to one.</p>
+</aside>
+</section>
+</body>
+</html>

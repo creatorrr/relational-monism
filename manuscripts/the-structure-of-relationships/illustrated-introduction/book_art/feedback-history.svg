@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="310" viewBox="0 0 720 310" role="img" aria-labelledby="title desc">
+  <title id="title">Feedback drawn as a loop and as successive encounters</title>
+  <desc id="desc">A reader and a record form a loop. In time a look leaves a trace, which affects a later look, which leaves another trace.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#527078"/></marker></defs>
+  <rect width="720" height="310" fill="white"/>
+  <line x1="257" y1="17" x2="257" y2="294" stroke="#c8d1d3" stroke-width="1.5"/>
+  <g font-family="DejaVu Sans,sans-serif" font-weight="600" font-size="20" text-anchor="middle" fill="#263b43">
+    <text x="128" y="39">Wiring</text><text x="487" y="39">Events in order</text>
+  </g>
+  <g stroke-width="1.8">
+    <rect x="46" y="65" width="164" height="56" rx="8" fill="#e7f0ee" stroke="#216e69"/>
+    <rect x="46" y="184" width="164" height="56" rx="8" fill="#e8eef5" stroke="#305d8a"/>
+    <rect x="282" y="70" width="88" height="54" rx="7" fill="#e7f0ee" stroke="#216e69"/>
+    <rect x="390" y="171" width="88" height="54" rx="7" fill="#e8eef5" stroke="#305d8a"/>
+    <rect x="498" y="70" width="88" height="54" rx="7" fill="#e7f0ee" stroke="#216e69"/>
+    <rect x="606" y="171" width="88" height="54" rx="7" fill="#e8eef5" stroke="#305d8a"/>
+  </g>
+  <g fill="none" stroke="#527078" stroke-width="2.4" marker-end="url(#arrow)">
+    <path d="M81 121 Q63 153 81 182"/><path d="M175 184 Q193 153 175 123"/>
+    <path d="M326 124 V147 Q326 154 334 154 H426 Q434 154 434 169"/>
+    <path d="M478 197 H486 Q491 197 491 189 V106 Q491 98 496 98"/>
+    <path d="M542 124 V147 Q542 154 550 154 H642 Q650 154 650 169"/>
+    <path d="M284 261 H693"/>
+  </g>
+  <g font-family="DejaVu Sans,sans-serif" font-size="18" text-anchor="middle">
+    <text x="128" y="99" fill="#216e69">Reader</text><text x="128" y="218" fill="#305d8a">Record</text>
+    <text x="326" y="103" fill="#216e69">Look</text><text x="434" y="204" fill="#305d8a">Trace</text><text x="542" y="103" fill="#216e69">Look</text><text x="650" y="204" fill="#305d8a">Trace</text>
+    <text x="488" y="290" fill="#527078" font-size="17">Later encounters</text>
+  </g>
+</svg>

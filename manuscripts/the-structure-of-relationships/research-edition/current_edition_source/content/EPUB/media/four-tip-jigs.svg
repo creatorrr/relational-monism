@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="318" viewBox="0 0 720 318" role="img" aria-labelledby="title desc">
+  <title id="title">The four marked tips of a jig and its mirror image</title>
+  <desc id="desc">The triangle ABC has the same position in both views. D stands above the triangle on the first jig and the same distance below it on the mirror jig.</desc>
+  <rect width="720" height="318" fill="white" />
+  <g transform="translate(0 0)" font-family="sans-serif" fill="#24343e">
+    <text x="180" y="28" font-size="21" text-anchor="middle">First jig</text>
+    <polygon points="53,186 284,197 221,128" stroke="#314c63" stroke-width="3" stroke-linejoin="round" fill="#e7edf1" fill-opacity=".87" />
+    <line x1="186.00" y1="66.33" x2="53" y2="186" stroke="#976027" stroke-width="3" stroke-linecap="round" />
+    <line x1="186.00" y1="66.33" x2="284" y2="197" stroke="#976027" stroke-width="3" stroke-linecap="round" />
+    <line x1="186.00" y1="66.33" x2="221" y2="128" stroke="#976027" stroke-width="3" stroke-linecap="round" />
+    <circle cx="53" cy="186" r="5" fill="#314c63" />
+    <text x="36" y="194" text-anchor="middle" font-size="20">A</text>
+    <circle cx="284" cy="197" r="5" fill="#314c63" />
+    <text x="301" y="205" text-anchor="middle" font-size="20">B</text>
+    <circle cx="221" cy="128" r="5" fill="#314c63" />
+    <text x="236" y="120" text-anchor="middle" font-size="20">C</text>
+    <circle cx="186.00" cy="66.33" r="6" fill="#976027" />
+    <text x="202.00" y="72.33" font-size="20" fill="#71461c">D</text>
+  </g>
+  <g transform="translate(360 0)" font-family="sans-serif" fill="#24343e">
+    <text x="180" y="28" font-size="21" text-anchor="middle">Mirror jig</text>
+    <line x1="186.00" y1="274.33" x2="221" y2="128" stroke="#976027" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5" />
+    <polygon points="53,186 284,197 221,128" stroke="#314c63" stroke-width="3" stroke-linejoin="round" fill="#e7edf1" fill-opacity=".87" />
+    <line x1="186.00" y1="274.33" x2="53" y2="186" stroke="#976027" stroke-width="3" stroke-linecap="round" />
+    <line x1="186.00" y1="274.33" x2="284" y2="197" stroke="#976027" stroke-width="3" stroke-linecap="round" />
+    <circle cx="53" cy="186" r="5" fill="#314c63" />
+    <text x="36" y="194" text-anchor="middle" font-size="20">A</text>
+    <circle cx="284" cy="197" r="5" fill="#314c63" />
+    <text x="301" y="205" text-anchor="middle" font-size="20">B</text>
+    <circle cx="221" cy="128" r="5" fill="#314c63" />
+    <text x="236" y="120" text-anchor="middle" font-size="20">C</text>
+    <circle cx="186.00" cy="274.33" r="6" fill="#976027" />
+    <text x="202.00" y="280.33" font-size="20" fill="#71461c">D</text>
+  </g>
+</svg>

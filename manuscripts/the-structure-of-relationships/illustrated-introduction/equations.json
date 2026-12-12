@@ -1,0 +1,34 @@
+[
+  {
+    "tex": "F_{\\mathrm{hold}}=kx,\\qquad F_{\\mathrm{spring}}=-kx",
+    "alt": "The holding force is k times x. The restoring force of the spring is minus k times x."
+  },
+  {
+    "tex": "\\frac{1}{k_{\\mathrm{series}}}=\\frac{1}{k_1}+\\frac{1}{k_2}",
+    "alt": "For springs in series, one divided by the combined stiffness equals one divided by k one plus one divided by k two."
+  },
+  {
+    "tex": "k_{\\mathrm{parallel}}=k_1+k_2",
+    "alt": "For springs in parallel, the combined stiffness equals k one plus k two."
+  },
+  {
+    "tex": "k=\\frac{F_{\\mathrm{hold}}}{x}=\\frac{6\\,\\mathrm{N}}{1\\,\\mathrm{mm}}=6\\,\\mathrm{N/mm}",
+    "alt": "Stiffness equals holding force divided by extension. Six newtons divided by one millimeter gives six newtons per millimeter."
+  },
+  {
+    "tex": "q_i=\\int n(\\lambda)\\,s_i(\\lambda)\\,d\\lambda",
+    "alt": "The mean catch per second for cone class i is the integral over wavelength of the incident photon rate per unit wavelength times the effective sensitivity of that cone."
+  },
+  {
+    "tex": "\\Delta\\mathbf{q}=A\\,\\Delta\\mathbf{p}=\\mathbf{0}",
+    "alt": "The change in the three readings equals A times the change in the four lamp powers. For a match, all three changes are zero."
+  },
+  {
+    "tex": "u=ab,\\qquad v=bc",
+    "alt": "The first lamp reads u equals a times b. The second reads v equals b times c. A positive product means that lamp is lit."
+  },
+  {
+    "tex": "D=B\\oplus W",
+    "alt": "Direction equals B exclusive OR W. Broad keeps the original side, and narrow switches it."
+  }
+]

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch026.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-own-observations" class="level2">
+<h2>20. Can an organization need its own observations?</h2>
+<p>Imagine feeding good information to a controller until it keeps every bit entrusted to it, then finding that the sensor itself is wearing out. Protecting the bit and keeping the sensor capable of a fresh reading are two separate achievements. The last chapter established the first. What would it take to establish the second? We will look for the beginnings of an answer among fed spots, where one spot can acquire a mark in relation to another.</p>
+<section id="reading-seven-places-on-the-sheet" class="level3">
+<h3>Reading seven places on the sheet</h3>
+<p>Arrange the marks as a center with six sites around it. A write can start a spot or leave a site empty. Start a spot at the center and two on the ring, for example. Record the choice at all seven marks. This is one word in a register with 128 possible words. At time 4,000 we will look again. The word is recovered only if all seven readings match. Because the reader looks in fixed windows, moving out of a window can give the same zero as disappearing.</p>
+<p>At a spacing of 18 grid cells or greater, all 128 words were read correctly. Reduce the spacing to 16 and recovery falls to 92 words, then to 46 at 14 cells and 19 at 12. When the supply to the entire sheet was interrupted, each of the four widely spaced words tested was erased.</p>
+<p><span id="fig-fed-words"/></p>
+<figure>
+<img src="../media/file48.png" alt="Figure 49. Exact recovery of seven-site words at each spacing, and the certainty of a reader of the center alone about whether the center was written."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 49.</span> Exact recovery of seven-site words at each spacing, and the certainty of a reader of the center alone about whether the center was written.</figcaption>
+</figure>
+<p>One reader sees only the center. Give each word equal prior probability and call the center write <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>. The certainty of that reader is the difference between the probability of a later occupied reading given a write and the probability given an empty start. It is one at 18 cells and beyond, 0.4375 at 16, 0.109375 at 14 and 0.015625 at 12. A final reading on the tightly packed sheet tells us very little about what was originally written there.</p>
+<p>The next comparison asks where that loss came from. Keep only the words whose center was written. Now the ring sites are the choices that vary, and the later center reading is the outcome. The restriction is essential. It gives us a test of continued readability at a written site, and removes all the trials in which a spot could have formed at an initially empty center. To establish physical survival we must follow the individual spot, wherever it goes.</p>
+</section>
+<section id="neighbors-at-the-moment-of-writing" class="level3">
+<h3>Neighbors at the moment of writing</h3>
+<p>At a spacing of 16 cells every case with one or two written neighbors left a written site readable. With three neighbors it was readable in 54 of 68 cases. With four or more it was never readable. At 14 cells, only 84 of 159 sites with two written neighbors remained readable. Three or more left none.</p>
+<p>Connected terms expose a feature of the same result. Among trials with the center written, at 16 cells each single neighbor has term <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mn>0.3125</mn></mrow><annotation encoding="application/x-tex">-0.3125</annotation></semantics></math> with the later center reading. The pair terms range from <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mn>0.125</mn></mrow><annotation encoding="application/x-tex">-0.125</annotation></semantics></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>+</mi><mn>0.125</mn></mrow><annotation encoding="application/x-tex">+0.125</annotation></semantics></math>. At 18 cells those terms vanish because every center is still readable. At 14 cells the single-neighbor terms are <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mn>0.15625</mn></mrow><annotation encoding="application/x-tex">-0.15625</annotation></semantics></math> and the two-neighbor terms <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>+</mi><mn>0.09375</mn></mrow><annotation encoding="application/x-tex">+0.09375</annotation></semantics></math>. Almost every center then reads zero. A small term may mean there was very little variation left to record.</p>
+<p><span id="fig-crowding"/></p>
+<figure>
+<img src="../media/file49.png" alt="Figure 50. Top: the chance that a written site still reads as occupied, against the number of its written nearest neighbors, at four spacings. Bottom: the connected terms for one and two neighbors."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 50.</span> Top: the chance that a written site still reads as occupied, against the number of its written nearest neighbors, at four spacings. Bottom: the connected terms for one and two neighbors.</figcaption>
+</figure>
+<p>On the patch, writing two corners can fill an empty notch. On this sheet, written neighbors tend to remove the later reading of a written site when all the pulses arrive together. The pair terms tell us that two neighbors’ effects need not add like two independent single-neighbor effects. Even counting neighbors is a description of a group. <a href="ch028.xhtml#ch-freedom">Chapter 22</a> will take apart the particularly revealing case of three neighbors. The same count sometimes spares the center and sometimes costs it.</p>
+</section>
+<section id="what-an-established-neighbor-can-do" class="level3">
+<h3>What an established neighbor can do</h3>
+<p>We have been studying a contest at the moment of formation. An established neighbor can sometimes help. At <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.067</mn></mrow><annotation encoding="application/x-tex">k=0.067</annotation></semantics></math> a solitary spot in a pilot survived a side cut with dose 0.713 of the sum of squared product concentrations. With a neighbor roughly 19 to 21 cells away it survived doses from 0.73 to 0.755. At 28 cells or more the difference was much smaller. The distance drifted over time. Over the range tested, interrupting the whole sheet’s supply affected the pair much as it did a single spot. The pilot measured the effect of separation on survival of a local cut. It had no history of an earlier injury built into the comparison.</p>
+<p>Suppose we now give the pair such a history. Cut the left spot on the side toward its neighbor or on the side facing away. As it heals it shifts relative to the other spot, as in <a href="ch024.xhtml#ch-scar">Chapter 18</a>. The separation might retain a readable distinction between those cuts. Each spot supplies a reference for the other, so the gap can be measured without a mark on the sheet. If this changed gap also alters how the pair survives a second cut, the first incident would have left a record with a consequence for the pair’s own future. We suspect it will. The displacement and the pilot motivate the bet. The experiment below has yet to be run.</p>
+</section>
+<section id="partv-gap-design" class="level3">
+<h3>Reassigning the distance</h3>
+<p>Prepare two pairs at the same initial separation. Cut them differently and record the histories, the local fields and the new gaps. In one set of trials let each gap stay as it is. In matched trials give each pair the gap left by the other pair’s first cut. A comparison of the unaltered pairs alone would have carried forward every difference their first cuts produced. The reassignment gives us a chance to make distance and history disagree.</p>
+<p>The proposed second cut is identical in every trial. The supply, delay and preparation relative to the grid must be controlled. If survival now follows the reassigned gap, changing the record changed the response. If the outcome follows the earlier cut across the exchange, a different trace of that cut deserves investigation. The third possibility is a gap that reports an injury well but makes no difference to survival. <a href="ch052.xhtml#partv-gap-controls">The experimental controls and comparison of prospective readouts are in the numerical notes.</a></p>
+<p><span id="fig-shuffled-gap"/></p>
+<figure>
+<img src="../media/file50.png" alt="Figure 51. The exchange test. A first cut changes the gap. Gaps are then exchanged between pairs with different histories, and a second cut tests whether survival goes with the gap or with the history."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 51.</span> The exchange test. A first cut changes the gap. Gaps are then exchanged between pairs with different histories, and a second cut tests whether survival goes with the gap or with the history.</figcaption>
+</figure>
+</section>
+<section id="preserving-the-capacity-for-a-new-reading" class="level3">
+<h3>Preserving the capacity for a new reading</h3>
+<p>Even a successful exchange would answer only part of our question. It could establish that a record influences survival. To establish that a reading helps maintain a <em>reader</em>, we have to ask what that reader can do on fresh inputs after a disturbance.</p>
+<p>A proposed device has a gate taking input from one of two registers. A stored address selects the register. A wrong output might come from a changed source, a damaged gate, a damaged address or a bad sensor. Correcting the wrong component can leave the fault intact. Damage a component and give the system time to respond. Provide a temporary external repair, remove it again, then supply previously unseen inputs. Check independently whether the reader both acquires their values and puts the new readings to use. A spare gate held ready could allow the device to pass. A correct answer on the next trial leaves open whether the repair restored the first gate or the spare took over. To learn which gate actually carried that instruction, we would need a record from its route. Repeating the last good output will be exposed as soon as a new input requires a different answer. This stored-address experiment has not been run on a field.</p>
+<p id="stakes-reader-gate">What could the gate itself stand to lose? Give the proposed device two contacts, one under each register. Either contact can work loose. While it is failing it still passes some calibration pulses, and the device writes the address of the failing side. Inside the case are two coils. Sending a pulse through one coil seats the contact on that side. The device has enough charge to do this once before it has to use both registers again.</p>
+<p>We can work out an ideal case. Let either side be equally likely to fail. Assume the calibration identifies it correctly and the repair works. If left loose, the contact soon reads zero for every input. Give the device one repair pulse, then send fresh instructions through both registers in an unpredictable order, including a zero and a one on each side. Check what the device reads and which commands it carries out. With its own address it can repair the right contact every time. Give it the address recorded on an independent trial and it still spends one pulse, but repairs the right contact only half the time. The failure shows up the next time a one has to pass through the loose contact. Those fractions follow from the assumptions. We have yet to measure them in a device.</p>
+<p>This is one sense in which a reading can have <em>stakes</em>. By acting on it, the reader can preserve a capacity on which its own next round of reading and acting depends. The comparison has a budget of one pulse and a deadline at the next set of instructions. An equally well timed replay that preserves the capacity just as often would count against the proposed role of the live address under those conditions. A strip of wax pressed by the loose contact could also register which side failed. Left in the case without any connection to the coils, it contributes nothing to the repair. We have given <em>better for this reader</em> a meaning we can check. Whether anything feels bad to the reader is a further question, one that will matter when we come to <a href="ch042.xhtml#stakes-pain-readers">a person reporting on pain</a>.</p>
+<p><span id="fig-loop"/></p>
+<figure>
+<img src="../media/file51.png" alt="Figure 52. The loop we are looking for. A distinction is acquired and retained as a record, the record changes an action, and the action helps to maintain the capacity to acquire the next distinction. The proposed interventions test each arrow."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 52.</span> The loop we are looking for. A distinction is acquired and retained as a record, the record changes an action, and the action helps to maintain the capacity to acquire the next distinction. The proposed interventions test each arrow.</figcaption>
+</figure>
+<p>We can now specify the result we are seeking. The system must acquire a record and take an action that depends on it. The continued capacity of its reader must in turn depend on that action. A matched intervention on the record should degrade the reader’s capacity to make and use a new reading. The supply test established what keeps a spot present. Replay established use of an observation by a controller. The crowded register established a collective influence on formation. The pilot adds evidence for a neighbor’s effect on tolerance of a cut. The proposed maintenance loop in <a href="ch026.xhtml#fig-loop">Figure 52</a> still awaits an instance.</p>
+<section id="in-the-notebook-19" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+The seven-site register recovered every word at spacings of at least 18 cells. Simultaneous neighboring writes made a written site harder to read at shorter spacings. Three neighbors had outcomes that depended on the rest of the arrangement.
+</dd>
+<dd>
+<p>In the pilot, an established neighbor about 19 to 21 cells away increased the dose a spot could survive.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+Would survival of a second cut follow an exchanged gap? We expect it might. Would a system with a stored address keep its own reader able to make and use new records? Both tests are proposals.
+</dd>
+<dd>
+<p>A matched record intervention has yet to establish that any organization examined here needs its own observations. We still have to explain why three forming neighbors have such different effects.</p>
+</dd>
+</dl>
+</section>
+</section>
+</section>
+</body>
+</html>

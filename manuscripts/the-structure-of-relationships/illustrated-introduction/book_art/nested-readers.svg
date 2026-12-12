@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" role="img" aria-labelledby="title desc">
+  <title id="title">Three extents of the same encounter</title>
+  <desc id="desc">Three nested outlines enclose the same look, memory and report; outer extents add physical relationships.</desc>
+  <rect width="720" height="390" fill="white"/>
+  <g fill="none" stroke-width="2.6">
+    <ellipse cx="360" cy="170" rx="309" ry="149" stroke="#80929a"/>
+    <ellipse cx="360" cy="170" rx="255" ry="120" stroke="#305d8a"/>
+    <ellipse cx="360" cy="170" rx="203" ry="90" stroke="#216e69" stroke-dasharray="8 5"/>
+  </g>
+  <g fill="none" stroke="#a0aeb3" stroke-width="2.2" stroke-linecap="round">
+    <path d="M130 90 L231 182 L165 255 M278 45 L315 123 M510 65 L489 167 L604 231 M345 300 L365 221 M548 249 L489 167"/>
+    <path d="M231 182 L315 123 L489 167 L365 221 L231 182 M315 123 L365 221" stroke="#5a6e76" stroke-width="2.8"/>
+  </g>
+  <g fill="#8e9fa5">
+    <circle cx="130" cy="90" r="8"/><circle cx="165" cy="255" r="8"/><circle cx="278" cy="45" r="8"/><circle cx="510" cy="65" r="8"/><circle cx="604" cy="231" r="8"/><circle cx="345" cy="300" r="8"/><circle cx="548" cy="249" r="8"/>
+  </g>
+  <circle cx="231" cy="182" r="10" fill="#216e69"/>
+  <circle cx="315" cy="123" r="10" fill="#305d8a"/>
+  <circle cx="489" cy="167" r="10" fill="#ba3b2a"/>
+  <circle cx="365" cy="221" r="8" fill="#bd8b25"/>
+  <g font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600" text-anchor="middle">
+    <text x="231" y="212" fill="#216e69">Look</text>
+    <text x="315" y="105" fill="#305d8a">Memory</text>
+    <text x="489" y="145" fill="#ba3b2a">Report</text>
+  </g>
+  <g font-family="DejaVu Sans,sans-serif" font-size="17" fill="#263b43">
+    <path d="M54 353 H91" fill="none" stroke="#216e69" stroke-width="3" stroke-dasharray="8 5"/><text x="101" y="359">Inner outline</text>
+    <path d="M271 353 H308" fill="none" stroke="#305d8a" stroke-width="3"/><text x="318" y="359">Middle outline</text>
+    <path d="M500 353 H537" fill="none" stroke="#80929a" stroke-width="3"/><text x="547" y="359">Outer outline</text>
+  </g>
+</svg>

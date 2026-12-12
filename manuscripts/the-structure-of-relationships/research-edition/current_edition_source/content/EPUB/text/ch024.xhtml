@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <title>ch024.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css" />
+</head>
+<body epub:type="bodymatter">
+<section id="ch-scar" class="level2">
+<h2>18. A scar that needs an external reference</h2>
+<p>Suppose you photograph the candle twice and lay the pictures on the notebook page. The outline looks much the same. To find out whether someone moved the candle between photographs you need one more thing in the frame, perhaps the edge of the table. If you slide the pictures until the candles coincide, you can compare their shapes beautifully. You have also set aside the easiest evidence of the move.</p>
+<p>Now return to a spot at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.067</mn></mrow><annotation encoding="application/x-tex">k=0.067</annotation></semantics></math>. Mark its center on the grid. In one trial remove product at its side, in another remove it at the center, then let each spot settle. Both can recover a similar outline and nearly the same mass. Cover the old center marks and the spots seem much alike. Uncover them and you can see how far each moved. We call a measurable trace left by an injury a <strong><a href="ch059.xhtml#g-scar" class="term">scar</a></strong>. We shall try to locate this one by successively changing what the observer gets to see.</p>
+<section id="with-the-starting-position-in-view" class="level3">
+<h3>With the starting position in view</h3>
+<p>A spot cut on the right can shift to the left as it settles. The arrow from its original center to its new center points away from the cut. Earlier trials recovered the direction of the cut from the displacement, typically to within about four degrees.</p>
+<p>In a balanced classification test, 60 trials had center cuts and 60 had side cuts. A reader given the original fields sorted all 120 correctly. A reader given only the displacement did equally well. Perhaps the movement accounted for everything one could learn. To find out, we removed the displacement from the pictures.</p>
+</section>
+<section id="moving-a-picture-after-the-event" class="level3">
+<h3>Moving a picture after the event</h3>
+<p>Slide each saved concentration profile until every center occupies the same position. We can now compare shapes from their centers outward, or weigh the total product. The original displacement is hidden. Yet a reader comparing each aligned profile with its nearest reference example classified 83.3% of the cuts correctly. A more sensitive reader got 93.3%. Product mass by itself gave the correct class in every trial.</p>
+<p>It would be reasonable to look for an internal scar on the strength of those results. One complication is easy to overlook. Every picture was calculated on a grid before we moved it. A round profile centered on a cell and the same profile centered halfway between cells give the nearest cells different values. Translating a saved image does nothing to change where the simulation ran or what its total was at that place. What we need is an uncut spot that actually <em>lived</em> where the cut spot ended up.</p>
+</section>
+<section id="starting-a-control-at-the-final-position" class="level3">
+<h3>Starting a control at the final position</h3>
+<p>For every settled side-cut spot an uncut spot was prepared at exactly its position on the grid. That gave us equal positions and different histories. Let both evolve for another 2,000 units, then compare their two concentration fields cell by cell. The distances ranged from 0.000028 to 0.00039. The stated detectors need a distance of 0.0361 for a 90% chance of telling a pair apart. Even the largest measured difference would require about ninety times less noise.</p>
+<p>There are two ways to report a reader’s performance in this experiment. The earlier percentages came from classifying 120 trials. The following table asks the ideal binary question of <a href="ch018.xhtml#ch-forget-or-reader">Chapter 13</a>. A reader receives one of two specified records with equal prior probability. Its detector has Gaussian noise, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>0.0141</mn></mrow><annotation encoding="application/x-tex">\sigma=0.0141</annotation></semantics></math>. How reliably can it identify that pair’s history?</p>
+<table>
+<thead>
+<tr class="header">
+<th>Comparison</th>
+<th>Certainty</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Original positions</td>
+<td>1, to the precision shown</td>
+</tr>
+<tr class="even">
+<td>Saved images slid into alignment</td>
+<td>about 0.258 to 0.916</td>
+</tr>
+<tr class="odd">
+<td>Spots evolved at the same position</td>
+<td>about 0.0008 to 0.0110</td>
+</tr>
+</tbody>
+</table>
+<p>At the top of the position-matched range the ideal guess is right about 50.6% of the time. This is the success probability for one pair. The 120-trial classifier answered a different question.</p>
+<p><span id="fig-scar"></span></p>
+<figure>
+<img src="../media/file45.png" alt="Figure 46. Three ways of comparing a cut spot with an uncut one. With original positions the cut is obvious. With saved images aligned, something of it remains. With spots that evolved at the same position, almost nothing does." />
+<figcaption aria-hidden="true"><span class="figno">Figure 46.</span> Three ways of comparing a cut spot with an uncut one. With original positions the cut is obvious. With saved images aligned, something of it remains. With spots that evolved at the same position, almost nothing does.</figcaption>
+</figure>
+<p>Fine details in an aligned image can carry the imprint of where on the grid the field evolved. That was enough to make the first aligned comparison look like evidence for a lasting internal mark. When the controls evolved at the same position, the specified reader could barely distinguish the cut and uncut fields. We have evidence for an enduring displacement relative to the sheet. That relation requires an external <strong><a href="ch059.xhtml#g-reference" class="term">reference</a></strong>. The uncertainty on the final comparison leaves room for unequal fields and for another detector that could distinguish them. Additional positions should be tested under the same noise and other conditions.</p>
+<p>One proposed extension would estimate the connected terms joining the history label to a cell or group of cells. Select readouts from the largest terms, then test them on fresh cuts under the same position control. A term might suggest a good readout to an outside observer even if the undisturbed spot has no mechanism of internal memory. That test has yet to be run.</p>
+<p>We can now see the cost of a choice that once seemed harmless. If our description treats the same shape at two positions as one thing, it discards the displacement. A description that retains the position against a reference keeps the record. Naming the two possible cuts tells us which histories we want to distinguish. It gives us no mark for where the spot began. A pencil mark on the grid can. A wave’s phase likewise needs a clock, and a spin direction a field or detector axis. In each case the reader has to reach the reference as well as the thing being read. A visitor arriving after the spot had healed could use a mark made at its old center. If all the visitor had was the final picture, a spot grown at that very place would still be a candidate for what happened. We have found what the spot allows an observer to learn about the cut. To establish that the spot acts on the trace would take a change in what the spot goes on to do.</p>
+<section id="in-the-notebook-17" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+Displacement identified the type of cut in all 120 balanced trials. The spot moved away from a side injury.
+</dd>
+<dd>
+<p>Sliding old pictures together left measurable differences. Growing controls at the actual final positions lowered the certainty of a pairwise reading from about 0.26–0.92 to at most 0.011.</p>
+</dd>
+<dd>
+<p>The recoverable scar is a displacement against the sheet. A reader needs that reference to read it.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+Can a different detector recover an internal trace on fresh, position-matched trials? The history-term proposal is untested.
+</dd>
+<dd>
+<p>Does yesterday’s scar alter a response to tomorrow’s injury? What would show that a system used a record of its own?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-scar">scar</a>; revised: <a href="ch059.xhtml#g-reference">reference</a> (sense 2).
+</dd>
+</dl>
+</section>
+</section>
+</section>
+</body>
+</html>

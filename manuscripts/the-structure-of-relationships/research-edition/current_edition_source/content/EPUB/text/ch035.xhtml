@@ -1,0 +1,287 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch035.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-same-knowledge" class="level2">
+<h2>27. When do two readers know the same thing?</h2>
+<p>There are two little displays on the worktable. Each shows a plus sign. If all we meant to keep until tomorrow was that sign, we could copy either one into the notebook and go home. But suppose these were our only two witnesses to something that happened yesterday. Would we be equally well off asking either of them?</p>
+<p>We can arrange for the two to agree every time we write a message. Give the left display a single spin and set it to the sign we want to keep, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>. Give the right display two spins. Toss a fair coin to pick the first sign, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, and set the second to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>a</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">ah</annotation></semantics></math>. This display reads their product. Since <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a^2=1</annotation></semantics></math>, it always shows <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>. For a plus message, a toss of minus leaves us looking at a single plus on the left and two minuses on the right.</p>
+<p>A disturbance will tell us something the displays didn’t. Reverse every spin on the table. The left display now shows minus. The two minuses on the right have both turned into pluses, so their product still reads plus. The records agreed before the disturbance. The material arrangements that supported them responded differently, just as we saw in <a href="ch019.xhtml#ch-where-is-memory">Chapter 14</a>. We could go on to compare the extent of their correlations or trace how their displays are used. For the moment let’s grant both readers an intact record and ask a more modest question. Can either supply everything the other knows about how that record was made? By the end of the chapter we’ll have a test for that, even when the two are equally often right.</p>
+<p><span id="fig-memory-congruence"/></p>
+<figure>
+<img src="../media/file76.png" alt="Figure 77. Two encodings of one sign. Reversing the spin changes the single-spin record. Reversing both spins of the pair leaves their product alone."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 77.</span> Two encodings of one sign. Reversing the spin changes the single-spin record. Reversing both spins of the pair leaves their product alone.</figcaption>
+</figure>
+<section id="the-difference-between-a-good-guess-and-a-reliable-witness" class="level3">
+<h3>The difference between a good guess and a reliable witness</h3>
+<p>Our notch in the patch offers an unusually fair trial. We have the writing instructions in a closed notebook and the settled patch on the table. Give reader A one window on the notch. Reader B gets the same window and two more, one on each neighboring corner. We want to know whether the notch was written directly. There’s a catch we know from <a href="ch020.xhtml#ch-part-records-whole">Chapter 15</a>. Even an unwritten notch fills in when both its corners were written.</p>
+<p>We toss fair coins independently for the left and right corner writes, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>. We decide separately whether to write the notch, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>. A one denotes a write in the instructions, or a peak in a window. With <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> for the final notch reading, the rule is</p>
+<div id="eq-notch-rule" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>N</mi><mo>=</mo><mi>H</mi><mo>∨</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>L</mi><mo>∧</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">N=H\lor(L\land R).</annotation></semantics></math> <span class="eqno">(50)</span></p>
+</div>
+<p>A peak with two empty corners settles the question in this register. Only a direct write could have put it there. A peak with both corners occupied leaves the write an open question. Reader B can see which situation it is in. Reader A sees the same peak in both. To put a value on those extra windows we need to say how often the notch is written<span id="xloc-prior"/><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a> and what the reader gets for its answer.</p>
+<p>Start with even odds and give a point for a correct guess. There are eight equally likely combinations of writes. Four direct writes give four peaks. The other four trials supply one extra peak when both corners fill in the notch. Reader A guesses “written” at a peak and “unwritten” at an empty window. Seven answers out of eight are right. Reader B knows six answers for certain. In the two trials with both corners occupied it makes the same guess twice. That makes seven correct for B, too. After all that trouble cutting two extra windows, the scoreboard shows a tie.</p>
+<p>Make a write rarer, once in five trials. Now count twenty combinations in their proper proportions. Four direct writes give peaks, and four of the sixteen unwritten notches fill in as well. A can do as well as possible by saying “unwritten” every time, for sixteen successes. B sees both corners occupied five times. It guesses “unwritten” on these five, correctly four times. On the remaining fifteen its answer is certain. Changing the odds has turned a tie into a difference of fifteen percentage points.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Probability of a write</th>
+<th>Notch alone</th>
+<th>Notch and corners</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>50%</td>
+<td>87.5%</td>
+<td>87.5%</td>
+</tr>
+<tr class="even">
+<td>20%</td>
+<td>80%</td>
+<td>95%</td>
+</tr>
+</tbody>
+</table>
+<p><span id="fig-notch-priors"/></p>
+<figure>
+<img src="../media/file77.png" alt="Figure 78. Success of the two readers as the probability of a write is varied. They agree at 50% and differ by 15 points at 20%. The lower curve, the certainty rescaled for the prior, is the same for both readers at every probability."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 78.</span> Success of the two readers as the probability of a write is varied. They agree at 50% and differ by 15 points at 20%. The lower curve, the certainty rescaled for the prior, is the same for both readers at every probability.</figcaption>
+</figure>
+<section id="suppose-a-witness-may-decline-to-answer" class="level4 unnumbered unlisted inset predict">
+<h4 class="unnumbered unlisted">Suppose a witness may decline to answer</h4>
+<p>Go back to the eight equally likely combinations. Imagine a repair depends on the answer and we can afford to wait if the evidence is ambiguous. When could each reader sign its name to an answer?</p>
+<p>A can sign on the three empty notches, or 37.5% of trials. B can sign on all six trials with at least one clear corner, or 75%. A second signal telling a device that its dial window is blocked serves much the same purpose. It lets the device wait or take another measurement. Our first scoring rule required a guess every time. It gave neither reader any credit for knowing when to wait.</p>
+</section>
+<p>If passing is allowed and a right answer earns one point, the two still tie while a wrong answer costs at most one point. Charge more than one point for an error and B pulls ahead. Its advantage can be <a href="ch057.xhtml#notch-scoring-proof">worked out for every price of an error</a>. Meanwhile the conditional trace distance between the histories is 0.75 for <em>both</em> readers. Their certainties rescaled for unequal odds are both <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>3</mn><mi>p</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">3p(1-p)</annotation></semantics></math> at every write probability <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>. The scale from <a href="ch018.xhtml#ch-forget-or-reader">Chapter 13</a> has faithfully measured one aspect of each record. Something we care about has slipped through.</p>
+</section>
+<section id="notch-translation-main" class="level3">
+<h3>Can one witness supply the other’s record?</h3>
+<p>Think of someone at the far end of the bench with room to keep just one card per trial. B can write “definite 0,” “definite 1” or “unknown.” The last card occurs a quarter of the time under either history. The three cards keep all of B’s evidence about <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>. We could even regenerate the original three-window record by choosing at random among the corner patterns consistent with the card.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+<col style="width: 16%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Original write</th>
+<th>A: empty</th>
+<th>A: occupied</th>
+<th>B: definite 0</th>
+<th>B: definite 1</th>
+<th>B: unknown</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0</td>
+<td>0.75</td>
+<td>0.25</td>
+<td>0.75</td>
+<td>0</td>
+<td>0.25</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0.75</td>
+<td>0.25</td>
+</tr>
+</tbody>
+</table>
+<p>B can make an exact copy of what A sees. “Definite 0” corresponds to an empty notch, the other two cards to an occupied one. Try going back the other way. A has kept the word “occupied” for trials on which B could certify a write <em>and</em> for trials on which B would have to decline. There is a difference between being handed the entries from a door log and being told only that the door stood open at noon. The latter tells you little about who opened it or how the entry was obtained.</p>
+<p>Could a translator with a coin do better? We need it to reproduce the probabilities of B’s cards under each history, even if it can’t say which card B actually held on a particular trial. The best rule turns each “empty” into “definite 0.” For “occupied,” draw from a bag containing six “definite 1” cards and four “unknown” cards, then replace the card drawn. Under either history the copied distribution falls short by 0.15 in total-variation distance<span id="xloc-total-variation"/><a href="#fn2" class="footnote-ref" id="fnref2" epub:type="noteref">2</a>, half the sum of the absolute probability differences. <a href="ch057.xhtml#notch-scoring-proof">The two distributions and the proof that no better bag exists are in Note L.</a></p>
+<p><span id="fig-notch-translator"/></p>
+<figure>
+<img src="../media/file78.png" alt="Figure 79. The best translator from the notch-only record to the three-outcome record. It is exact in the reverse direction and has a worst-case error of 0.15 in this one."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 79.</span> The best translator from the notch-only record to the three-outcome record. It is exact in the reverse direction and has a worst-case error of 0.15 in this one.</figcaption>
+</figure>
+<p>We’ve already seen where the shortfall shows up in practice. At one write in five, B beat A by 0.15. If A could reproduce B’s records more closely than that, it could use B’s guessing rule on the copies and beat its own best score.</p>
+<p>The name for the least unavoidable loss in this direction is the <strong><a href="ch059.xhtml#g-deficiency" class="term">deficiency</a></strong> of A with respect to B. Choose a translator that gets only A’s record. Try it under every history and keep the worst error. Then give the translator every permitted opportunity to improve that worst case. In symbols, with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msubsup><mi>σ</mi><mi>h</mi><mi>A</mi></msubsup><annotation encoding="application/x-tex">\sigma_h^A</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msubsup><mi>σ</mi><mi>h</mi><mi>B</mi></msubsup><annotation encoding="application/x-tex">\sigma_h^B</annotation></semantics></math> the two record laws under history <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>h</mi><annotation encoding="application/x-tex">h</annotation></semantics></math>, the prescription is</p>
+<div id="eq-deficiency" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>ε</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>→</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><munder><mo>inf</mo><mi>𝒯</mi></munder><munder><mo>sup</mo><mi>h</mi></munder><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo stretchy="false" form="postfix">∥</mo><mi>𝒯</mi><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>σ</mi><mi>h</mi><mi>A</mi></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msubsup><mi>σ</mi><mi>h</mi><mi>B</mi></msubsup><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\varepsilon(A\to B)=\inf_{\mathcal T}\sup_h
+\tfrac12\|\mathcal T(\sigma_h^A)-\sigma_h^B\|_1.</annotation></semantics></math> <span class="eqno">(51)</span></p>
+</div>
+<p>Read the half-norm as the error of a translated record, the supremum as the choice of the hardest history, and the infimum<span id="xloc-infimum"/><a href="#fn3" class="footnote-ref" id="fnref3" epub:type="noteref">3</a> as the best bound any permitted translator can achieve. One rule serves for all the histories. A translator allowed to open the notebook could win a very different game.</p>
+<p>Suppose B uses its card to decide whether to sign off on a write. A can run that same test on a translated card. If the translator keeps each record law within 0.15 of B’s in total variation, the chance of affirming an unwritten notch can increase by at most 0.15. For a real write the chance of missing it can likewise rise by at most 0.15. A has to finish both the translation and the test before its answer is due. <a href="ch053.xhtml#graded-record-tests">Note H works out how these error bounds carry through a relay.</a></p>
+<p>For finite classical records this is Le Cam’s deficiency in the total-variation convention. Its zero case gives Blackwell’s ordering of statistical experiments<span id="xloc-statistical-experiment"/><a href="#fn4" class="footnote-ref" id="fnref4" epub:type="noteref">4</a> [<a href="ch061.xhtml#ref-blackwell1953">42</a>]. In finite dimensions with unrestricted channels, zero means an exact translator exists. Zero in both directions means the two families of records tell us the same thing about the specified alternatives. At the notch we have zero from B to A and 0.15 from A to B. For quantum records the permitted translators are quantum channels, and comparison of complete processes can require a reference system [<a href="ch061.xhtml#ref-buscemi2012">43</a>]. The tools allowed on the bench are part of the question.</p>
+<p>For exactly two classical histories with finite records and unrestricted stochastic translators, the biggest positive gap in optimal guessing scores over all priors gives the deficiency itself. The one-in-five wager happened to find the largest gap at the notch. Here <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>P</mi><mi>A</mi></msub><annotation encoding="application/x-tex">P_A</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>P</mi><mi>B</mi></msub><annotation encoding="application/x-tex">P_B</annotation></semantics></math> are the best success probabilities and the plus subscript sets a negative gap to zero.</p>
+<div id="eq-binary-curve" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>ε</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>→</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><munder><mo>max</mo><mrow><mn>0</mn><mo>≤</mo><mi>p</mi><mo>≤</mo><mn>1</mn></mrow></munder><msub><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>P</mi><mi>B</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msub><mi>P</mi><mi>A</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\varepsilon(A\to B)=\max_{0\leq p\leq1}[P_B(p)-P_A(p)]_+.</annotation></semantics></math> <span class="eqno">(52)</span></p>
+</div>
+<p>This comparison theorem for dichotomies is classical [<a href="ch061.xhtml#ref-blackwell1953">42</a>]. There is a cousin of it for the exact conversion of pairs of qubit states. The full family of discrimination inequalities is then necessary and sufficient [<a href="ch061.xhtml#ref-alberti1980">44</a>]. Higher-dimensional quantum records need their own tests. The qubit result gives us no general quantitative deficiency formula for channels. <a href="ch057.xhtml#note-l">Note L</a> lays out the conventions.</p>
+<h4 class="unnumbered unlisted" id="reading-deadline">The reader with a deadline</h4><p>Suppose someone needs our answer before a bell rings. There are a hundred cards face down on the table. Each bears a plus or a minus, chosen by a separate fair toss. The person who dealt them wants to know whether the number of minus signs is even or odd. Yesterday she made up a different set of cards and left the answer on a slip beside them. We could have finished yesterday’s job with a single glance. Today there is no slip.</p>
+<p>The cards pass under a little window that can uncover one chosen face per tick. We get ninety-nine ticks. We can start wherever we like, keep every sign we see and let each new choice depend on everything we have learned. At the bell there is still a card we have never seen. Change just that card from plus to minus, or from minus to plus. Every decision we made would have taken us past the very same faces. Yet the answer we owe would now be the opposite one. The two ways that card could lie are equally likely. The best reader gets half its answers right.</p>
+<p>Give the reader one more tick. It can start with “even” in memory and switch between even and odd whenever it sees a minus. After a hundred distinct faces it answers correctly every time. Together the hundred faces determined the answer before either bell rang. What changed between the two trials was the chance to finish a reading. This is the <a href="ch017.xhtml#reader-physical-budget">time restriction we left open beside the tray detectors</a>.</p>
+<p>There is a second way to be late. Give every card its own wire, so that all hundred signs arrive at once. At each tick a little box may multiply two signs. Place enough boxes side by side and the first tick gives fifty pair products. A second tick joins pairs of those products. After six ticks a single output can depend on at most sixty-four of the original signs. Flip any of the remaining signs. The correct answer reverses and the output stays as it was. Since the signs were dealt by independent fair tosses, the best six-tick circuit gets half the deals right. On the seventh tick a tree of such boxes can give the parity of all hundred, on every deal. Both circuits received exactly the same evidence on their wires at the start.</p>
+<p>Yesterday’s slip makes better sense now. Someone inspected yesterday’s cards, worked out the answer and put it where a later reader could find it in time. If we want to credit a device with doing the <em>whole</em> job within a deadline, we ought to ask who had the cards before its clock started. <a href="ch057.xhtml#reading-budget-note">Note L shows how to compare readers on the same budget and what changes if one receives a key or an earlier record.</a></p>
+</section>
+<section id="which-windows-are-worth-cutting" class="level3">
+<h3>Which windows are worth cutting?</h3>
+<p>With even odds, A’s probability for a direct write after a reading is either zero or four fifths. B’s is zero, one, or one half. The extra windows let B recognize the occasions when the notch is a perfectly good witness. Over all trials A keeps about 0.549 bits of mutual information with the write and B keeps 0.750, despite the tied score.</p>
+<p>Could we have found those windows on a patch whose pattern we didn’t know in advance? Leave the notch window fixed and test each of the eleven candidates <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>. The pair term <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>K</mi><mrow><mi>H</mi><mo>,</mo><mi>X</mi></mrow></msub><annotation encoding="application/x-tex">K_{H,X}</annotation></semantics></math> is zero for every candidate. A corner in isolation tells us nothing about a direct write. The triple term <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>K</mi><mrow><mi>H</mi><mo>,</mo><mi>N</mi><mo>,</mo><mi>X</mi></mrow></msub><annotation encoding="application/x-tex">K_{H,N,X}</annotation></semantics></math> asks about the corner <em>in the company of the notch</em>. Its two largest magnitudes, both 0.25, pick the adjacent corners. Think of what a clear corner contributes when a peak is already visible. It rules out the one way the peak could have filled in without a direct write. We can put the answer in the notebook even if the far corner is covered. A <a href="ch037.xhtml#one-sided-gauge">lamp on a spring housing</a> will let us ask the same question when the hidden part is a fault in the instrument.</p>
+<p>The register from the field simulation lets us check that conclusion against every choice. There are 55 possible pairs of extra sites at each of six notches, 330 readers in all. Every reader gets 87.5% at even odds. Only the six with both true neighbors copy the three-outcome reader exactly, keep 0.750 bits and score 95% at one write in five. Among the other 324 the most information kept is about 0.660 bits, the best second-round score is 90%, and the smallest deficiency is 0.0625.</p>
+<p><span id="fig-context-selection"/></p>
+<figure>
+<img src="../media/file79.png" alt="Figure 80. All 330 three-site readers have the same accuracy at even odds. The six that include both true neighbors stand apart in mutual information and have zero deficiency."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 80.</span> All 330 three-site readers have the same accuracy at even odds. The six that include both true neighbors stand apart in mutual information and have zero deficiency.</figcaption>
+</figure>
+<p>Here the ranking by triples picked all six exact readers on a field-derived register whose design didn’t impose a parity rule. The result follows exactly from the measured binary register’s conditional laws. An exhaustive search with the right scoring rule could also have found the six, and a plain graph of output <em>pairs</em> already identifies neighboring sites. What the triples supplied was a reason to suspect those neighbors mattered to this particular question. More generally, to reconstruct both conditional states for a binary history we need the full operator joining history and record, together with the record’s marginal. Certainty keeps only the operator’s norm. <a href="ch051.xhtml#note-f">Note F</a> shows what that leaves out.</p>
+</section>
+<section id="spring-ch-reading" class="level3">
+<h3>What one reading can establish</h3>
+<p>At the notch we knew in advance exactly what might have caused a peak. Real instruments seldom come with such a generous account of the world. Suppose we’re offered a small case containing two marked ends and a gauge. At their resting separation the gauge registers zero force. Could we enter “connected” in the notebook on the strength of that reading?</p>
+<p>A spring at its natural length would give zero. So would a gap. A list containing only springs would let us answer before we had even glanced at the gauge. Suppose the workshop has checked the possible force paths. The case can contain a gap or an elastic link. A technician calibrated the gauge before our shift, and her entry gives us the error range we need. We pull the ends a known distance apart. The gauge now repeatedly reads a force outside the error range for the gap. Every remaining explanation contains a link. If a mechanical stop could also have carried the load, the narrower conclusion would be that force reached the gauge. To identify the part that transmitted it we’d need a different reading.</p>
+<p id="single-mark">All alternatives consistent with a given attainable reading make up its <em>fiber</em>. That reading settles a question if every member of its fiber gives the same answer. A decoder that promises to settle the question <em>every time</em> has to pass this test on every attainable fiber. At the notch, B’s card marked “definite 1” settles a write on this trial. On the next trial the same instrument can hand us a card marked “unknown.” The certainty of 0.75 describes the reader across trials. It cannot tell us which card we are holding. <a href="ch058.xhtml#spring-reading">Note M gives both tests.</a></p>
+<section id="how-far-apart-do-the-predicted-readings-have-to-be" class="level4 unnumbered unlisted inset mathbox">
+<h4 class="unnumbered unlisted">How far apart do the predicted readings have to be?</h4>
+<p>If we already know there is a spring, the question might be which of two stiffnesses it has. At an exactly known extension <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>x</mi><mn>0</mn></msub><annotation encoding="application/x-tex">x_0</annotation></semantics></math> in the linear range the restoring force is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mi>k</mi><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">-kx_0</annotation></semantics></math>. For stiffnesses <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>k</mi><mn>1</mn></msub><annotation encoding="application/x-tex">k_1</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>k</mi><mn>2</mn></msub><annotation encoding="application/x-tex">k_2</annotation></semantics></math> the predicted forces are <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>x</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">|</mo></mrow><mspace width="0.167em"/><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>k</mi><mn>1</mn></msub><mo>−</mo><msub><mi>k</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">|</mo></mrow></mrow><annotation encoding="application/x-tex">|x_0|\,|k_1-k_2|</annotation></semantics></math> apart. At rest the separation is zero.</p>
+<p>A gauge with error bounded by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> in either direction gives each prediction an interval of radius <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>. When <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>x</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">|</mo></mrow><mspace width="0.167em"/><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>k</mi><mn>1</mn></msub><mo>−</mo><msub><mi>k</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">|</mo></mrow><mo>&gt;</mo><mn>2</mn><mi>ε</mi></mrow><annotation encoding="application/x-tex">|x_0|\,|k_1-k_2|&gt;2\varepsilon</annotation></semantics></math> the intervals come apart. If the specified extension and the bound can be trusted, every attainable reading then identifies the stiffness. Even when the intervals overlap, a reading out near one end can belong to only one of them. To say how often we might get such a reading would take a law for the gauge noise. A bound alone gives us the range.</p>
+</section>
+</section>
+<section id="how-much-of-the-bench-disappears-through-a-narrow-window" class="level3">
+<h3>How much of the bench disappears through a narrow window?</h3>
+<p>With noise, the same reading can remain possible for two trays even when it strongly favors one. Go back to the seven-peak and thirteen-peak trays in <a href="ch017.xhtml#ch-look-alikes">Chapter 12</a>. Along the central row the average records are only 0.116 apart. Noise of 0.05 leaves a certainty of about 0.754. At a single detector off that row the averages are 1.08 apart. Adding its reading brings certainty almost to one. We can throw the extra reading away. Could someone working from the row alone put it back?</p>
+<p>Even without finding the best translator we can put a lower bound on its error. A channel cannot enlarge trace distance. If our translation misses by at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> for each history, it can miss the distance between two histories by at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>2</mn><mi>ε</mi></mrow><annotation encoding="application/x-tex">2\varepsilon</annotation></semantics></math>, by the triangle inequality<span id="xloc-triangle-inequality"/><a href="#fn5" class="footnote-ref" id="fnref5" epub:type="noteref">5</a>. Writing <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>d</mi><mi>A</mi></msub><annotation encoding="application/x-tex">d_A</annotation></semantics></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>d</mi><mi>B</mi></msub><annotation encoding="application/x-tex">d_B</annotation></semantics></math> for the distances each reader sees, we have</p>
+<div id="eq-deficiency-bound" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>d</mi><mi>B</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>,</mo><mi>h</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><msub><mi>d</mi><mi>A</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>,</mo><mi>h</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>2</mn><mi>ε</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">d_B(h,h')\leq d_A(h,h')+2\varepsilon.</annotation></semantics></math> <span class="eqno">(53)</span></p>
+</div>
+<p>For these trays the bound is approximately <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>0.754</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>=</mo><mn>0.123</mn></mrow><annotation encoding="application/x-tex">(1-0.754)/2=0.123</annotation></semantics></math>. The reverse translation simply discards the off-row reading and has zero deficiency. Any translator serving all 2,041 trays must at least serve these two. Its exact deficiency may be larger. We’ll use the same argument in <a href="ch040.xhtml#ch-red-replacement-witness">Chapter 31</a>, where one of the things to be compared is a collective physical form and the other is a reader’s record of it. <a href="ch057.xhtml#note-l">Note L</a> varies the tolerance for a distinction the reader misses.</p>
+<p><span id="fig-tray-deficiency"/></p>
+<figure>
+<img src="../media/file80.png" alt="Figure 81. The two trays with and without the extra detector. Translating the row’s record into the augmented record costs at least 0.123. The reverse costs nothing."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 81.</span> The two trays with and without the extra detector. Translating the row’s record into the augmented record costs at least 0.123. The reverse costs nothing.</figcaption>
+</figure>
+<p>A translation can fail badly for one pair of trays, or fail a little for a great many. Among eight bench readers, nearly every pair of readers where neither contained the other gave lower bounds between 0.44 and 0.50 in both directions. Each could separate some trays its partner scarcely distinguished. No single pair of histories can give a bound above 0.5 by this argument. A whole family can have deficiency above 0.5.</p>
+<p>To see how often a loss matters we can keep the positive distance gap for <em>each</em> pair of trays. The resulting profile is</p>
+<div id="eq-loss-profile" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"/><mtd columnalign="left" style="text-align: left"><msub><mo>ℓ</mo><mrow><mi>A</mi><mo>→</mo><mi>B</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>,</mo><mi>h</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"/><mtd columnalign="left" style="text-align: left"><mspace width="1.0em"/><mo>=</mo><msub><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>d</mi><mi>B</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>,</mo><mi>h</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msub><mi>d</mi><mi>A</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>h</mi><mo>,</mo><mi>h</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>+</mo></msub><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}&amp;\ell_{A\to B}(h,h')\\&amp;\quad=[d_B(h,h')-d_A(h,h')]_+.\end{aligned}</annotation></semantics></math> <span class="eqno">(54)</span></p>
+</div>
+<p>Here a negative difference contributes zero. Half the largest entry gives the bound above. The whole profile lets us count the pairs B separates beyond a chosen threshold and A misses, or weight those pairs by how often they occur. The direction matters, as the center and corner windows show.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Source reader → target reader</th>
+<th>Fraction lost</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Center window → corner window</td>
+<td>45%</td>
+</tr>
+<tr class="even">
+<td>Corner window → center window</td>
+<td>9%</td>
+</tr>
+<tr class="odd">
+<td>Peak counter → row</td>
+<td>15%</td>
+</tr>
+<tr class="even">
+<td>Row → peak counter</td>
+<td>4%</td>
+</tr>
+<tr class="odd">
+<td>Row → column</td>
+<td>4.7%</td>
+</tr>
+<tr class="even">
+<td>Column → row</td>
+<td>2.4%</td>
+</tr>
+</tbody>
+</table>
+<p><span id="fig-loss-profiles"/></p>
+<figure>
+<img src="../media/file81.png" alt="Figure 82. The fraction of the target reader’s distinguishable pairs that are lost in translating from the source reader, in each direction."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 82.</span> The fraction of the target reader’s distinguishable pairs that are lost in translating from the source reader, in each direction.</figcaption>
+</figure>
+<p>These six fractions come from an earlier review. The underlying arrays and program were unavailable for this book, so the numbers remain reported values. They describe how widely a loss spreads. To compute an <em>average translation error</em> we would instead choose one translator for all histories and average its errors under a stated prior. Even a complete profile of pairwise gaps would miss the difference at the notch, where every gap was zero.</p>
+<p>There is a comparison we’d like to make with fresh tray pairs. Set some pairs aside during calibration. From the rest, choose detectors using history terms, pair terms, position, or direct discrimination. Give each method the same numbers of trials and detectors and compare them on the reserved pairs. Joint signals and correlated noise are places where we’d expect the hierarchy to help. The experiment remains to be run.</p>
+</section>
+<section id="a-meter-that-sees-what-its-neighbor-misses" class="level3">
+<h3>A meter that sees what its neighbor misses</h3>
+<p>Of the two meters attached to the sheet, one reads the sum of the edge displacements and the other their difference. Move both edges equally in the same direction and the difference meter loses the motion. Move them equally in opposite directions and the sum meter loses it. Neither can furnish the full family of the other’s records. We can see precisely why when the source displacements range over all real values and the Gaussian noise has fixed, known covariance.</p>
+<p>The sum meter’s information matrix is proportional to the outer product of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,1)</annotation></semantics></math> with itself, the difference meter’s to that of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,-1)</annotation></semantics></math>. Along one diagonal the first sees more, along the other the second does. In general, with a common free vector of parameters, A can reproduce the whole family of B’s records through a channel exactly when A sees at least as much in <em>every</em> direction. Hansen and Torgersen’s Gaussian comparison theorem [<a href="ch061.xhtml#ref-hansen1974">45</a>] writes this condition as</p>
+<div id="eq-loewner" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>g</mi><mi>A</mi></msub><mo>−</mo><msub><mi>g</mi><mi>B</mi></msub><mo>≽</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">g_A-g_B\succeq0.</annotation></semantics></math> <span class="eqno">(55)</span></p>
+</div>
+<p>The matrix difference is positive semidefinite<span id="xloc-psd"/><a href="#fn6" class="footnote-ref" id="fnref6" epub:type="noteref">6</a>. <a href="ch055.xhtml#note-j">Note J</a> constructs the translator, including what it does with the noise. For a finite list of on-and-off sources the condition still suffices but may be stronger than necessary. With a nonlinear reader the calibrated matrix describes a local neighborhood.</p>
+<p>Put the two independent records side by side and their information matrices add. With equal gains and equal noise variances in our two meters, the sum is a multiple of the identity. The resulting archive can supply either original record by dropping the other column. What if the two archives never meet? Having the records somewhere in the room doesn’t give either meter a common history with its neighbor. We’ll return to that in <a href="ch041.xhtml#ch-horizons">Chapter 32</a>.</p>
+<p>The spot of <a href="ch030.xhtml#ch-reader-recovers">Chapter 23</a> gives us a final reason to be precise. Just after the pulse it knows less about load and more about direction. Neither snapshot contains the other. Later, even while all the leading weights fall, a few tiny positive eigenvalues survive in the difference between successive matrices in the order tested. To say exactly which distinctions have faded we must name the directions, the alternatives and the tolerance. In practice there may be a simple way to keep what both readers saw. It involves a pair of cables. Where we plug them in is the subject of the next chapter.</p>
+<section id="in-the-notebook-26" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+Two readers can have the same rescaled history-cumulant norm at every prior and still differ in optimal decisions. At the notch both score 87.5% at even odds, and at one-in-five odds they score 80% and 95%.
+</dd>
+<dd>
+<p>Reader A knows at least what reader B knows if B’s records can be produced from A’s by a translator with no other access. The least achievable worst-case error is the deficiency. At the notch it is 0 one way and 0.15 the other.</p>
+</dd>
+<dd>
+<p>What the corners add is knowledge of when the notch can be trusted. Pair terms with the history are zero for every extra site, and the triple terms pick out the right ones in all six cases. We will meet the same question at the spring bench, where <a href="ch037.xhtml#spring-latch-odds">a mark on a selector tells us how much to trust two green lamps</a>.</p>
+</dd>
+<dd>
+<p>A force reading can establish a connection if every credible account of that reading contains one. A decoder that promises an answer for every reading has to meet the same test on every trial.</p>
+</dd>
+<dd>
+<p>For Gaussian readers of a free vector source, one perspective contains another exactly when the difference of their information matrices is positive semidefinite. The two meters contain each other in neither direction.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+The loss fractions among bench readers are reported and not recomputed. The held-out comparison of detector-selection methods has not been run.
+</dd>
+<dd>
+<p>Equal records do not make two devices interchangeable. What does?</p>
+</dd>
+<dd>
+<p>What happens to what readers know when they are joined in series or side by side?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-translation">translation</a>, <a href="ch059.xhtml#g-deficiency">deficiency</a>; revised: <a href="ch059.xhtml#g-certainty">certainty</a> (sense 2), <a href="ch059.xhtml#g-perspective">perspective</a> (sense 2).
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr/>
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>Prior probability.</em> A prior is the probability assigned to something before the evidence comes in, such as the chance that the notch was written before anyone has looked at it. “Even odds” is a prior of one half. The same evidence can justify different guesses under different priors, which is why a comparison of readers has to say which prior it assumed.</p>
+</aside>
+<aside epub:type="footnote" id="fn2">
+<p><a href="#fnref2" class="footnote-back" role="doc-backlink">2</a>. <em>Total-variation distance.</em> This is the classical counterpart of trace distance. For two probability tables over the same outcomes, take the difference outcome by outcome, add up the sizes of the differences, and halve the sum. The result is the largest amount by which the two tables can disagree about the probability of any event.</p>
+</aside>
+<aside epub:type="footnote" id="fn3">
+<p><a href="#fnref3" class="footnote-back" role="doc-backlink">3</a>. <em>Infimum.</em> The infimum, written inf, is the mirror image of the supremum: the greatest lower bound, which for our purposes is the smallest value. “The infimum over translators of the supremum over histories” therefore reads: for each translator find its worst history, then choose the translator whose worst is least bad.</p>
+</aside>
+<aside epub:type="footnote" id="fn4">
+<p><a href="#fnref4" class="footnote-back" role="doc-backlink">4</a>. <em>A statistical experiment.</em> In statistics an “experiment” is a rule that says, for each possible state of the world, how likely each observation is. A reader in this book is an experiment in that sense. Blackwell showed in 1953 that one experiment is at least as useful as another for every possible decision exactly when the second can be imitated by scrambling the results of the first.</p>
+</aside>
+<aside epub:type="footnote" id="fn5">
+<p><a href="#fnref5" class="footnote-back" role="doc-backlink">5</a>. <em>The triangle inequality.</em> Going from one point to another by way of a third is never shorter than going directly. Every sensible measure of distance obeys this rule, trace distance included. It lets us bound a distance we cannot compute by two that we can.</p>
+</aside>
+<aside epub:type="footnote" id="fn6">
+<p><a href="#fnref6" class="footnote-back" role="doc-backlink">6</a>. <em>Positive semidefinite.</em> A matrix is positive semidefinite if it never gives a negative number when it is used to measure the size of a direction. For the difference of two information matrices, this means there is no direction along which the second reader beats the first. If the difference is positive along some directions and negative along others, neither reader contains the other.</p>
+</aside>
+</section>
+</body>
+</html>

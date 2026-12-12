@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="706" viewBox="0 0 640 353" role="img" aria-labelledby="title description">
+  <title id="title">Predicted tilt cues for two observers</title>
+  <desc id="description">For Pair A, Observer 1 sees a match and Observer 2 has a tilt cue. For Pair B the predictions reverse. Gray fields depict the availability of a cue. They do not show the colors experienced.</desc>
+  <rect id="paper" width="640" height="353" fill="#ffffff" />
+  <g id="drawing" fill="none">
+    <text id="label-observer-1" x="270" y="33.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="27" font-weight="700" fill="#1c2b2f" xml:space="preserve">Observer 1</text>
+    <text id="label-observer-2" x="505" y="33.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="27" font-weight="700" fill="#1c2b2f" xml:space="preserve">Observer 2</text>
+    <polyline points="26,55 614,55" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="26,207 614,207" fill="none" stroke="#779195" stroke-width="1.5" stroke-linejoin="round" />
+    <text id="label-pair-a" x="37" y="130.667" text-anchor="start" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="28" font-weight="700" fill="#1c4e55" xml:space="preserve">Pair A</text>
+    <g id="tilted-field">
+      <rect x="204" y="74" width="132" height="76" rx="0" fill="#c5ccc9" stroke="#687a79" stroke-width="2" />
+    </g>
+    <text id="label-match" x="270" y="185.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">Match</text>
+    <g id="tilted-field-2">
+      <rect x="439" y="74" width="132" height="76" rx="0" fill="#c5ccc9" stroke="#687a79" stroke-width="2" />
+      <polygon points="478.506,132.568 522.558,83.422 531.494,91.432 487.442,140.578" fill="#344748" />
+    </g>
+    <text id="label-tilt-cue" x="505" y="185.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">Tilt cue</text>
+    <text id="label-pair-b" x="37" y="283.667" text-anchor="start" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="28" font-weight="700" fill="#1c4e55" xml:space="preserve">Pair B</text>
+    <g id="tilted-field-3">
+      <rect x="204" y="227" width="132" height="76" rx="0" fill="#c5ccc9" stroke="#687a79" stroke-width="2" />
+      <polygon points="252.442,236.422 296.494,285.568 287.558,293.578 243.506,244.432" fill="#344748" />
+    </g>
+    <text id="label-tilt-cue-2" x="270" y="338.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">Tilt cue</text>
+    <g id="tilted-field-4">
+      <rect x="439" y="227" width="132" height="76" rx="0" fill="#c5ccc9" stroke="#687a79" stroke-width="2" />
+    </g>
+    <text id="label-match-2" x="505" y="338.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">Match</text>
+  </g>
+</svg>

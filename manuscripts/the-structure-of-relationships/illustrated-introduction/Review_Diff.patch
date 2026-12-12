@@ -1,0 +1,122 @@
+--- prior/manuscript.md
++++ revised/manuscript.md
+@@ -155,6 +155,8 @@
+ When I began with the problem of seeing red, one of the words I kept coming back to was *emergent*. At this bench I can say what I mean by it. The assembled pair has a stiffness neither spring has alone. I can work out how that stiffness arises and put a finger on the joint I’d have to change to get a different value. I wanted to be able to do as much for seeing.
+ 
+ At rest our first two springs gave us the same reading, zero. A small stretch brought out the difference in their slopes. With our second pair even the slopes of the individual springs agreed. What made the two assemblies pull differently was the joint. My conjecture is that wherever there is a physical difference, some physical relationship or constraint also differs. It can be there long before anyone finds it, even if its effects lie beyond the reach of any instrument we possess.
++
++Imagine we built a third pair of springs, matching the second pair in every physical relationship and constraint, at the extent and over the interval we have decided to compare. We would need more than the agreement of our two gauges to establish such a match. If my conjecture about physical differences is right, there could be no difference left in their physical constitution. And since I take the character of a thing to be physical, there could be no difference left in that character either. I can say as much before I settle on what it is about the springs that constitutes their character.
+ 
+ There’s a further claim I want to make about the hour the assembled springs lie untouched in the drawer. We could trace what gave the pair its elastic character all the way through the wire and the fittings. All along the way there were physical requirements on what could move, what it would take to make it move, and how far a change at one end would reach. My proposal is that the elastic character of this pair consists in those relationships. I think that holds for the character of a physical event too, right up to the moment when you open your eyes and see the red of an apple. The spring gives me a small case in which I know what I mean by that claim.
+ 
+@@ -378,7 +380,17 @@
+ 
+ An image in a nervous system can do real work. The order of the points matters if you’re going to move your thumb the right way. The trouble starts when I put somebody in a position to admire the result. However well I’ve accounted for the points, I still have to explain what happens when that person takes a look. If I can do that, I can give the same kind of account for the person at the kitchen table. That person is here already.
+ 
+-The quality of the look is physical. I mean that it is identical to some aspect of the physical encounter, not a second thing that arrives along with the light and the activity of the cells. I have a proposal for what that something is: *quality is physical relational organization*. By organization I mean the structure of the physical relationships, including the constraints they exhibit. On that proposal, the relationships at work in this look, at whatever extent we have specified, are its character. They are there in the quiet moment before you turn the apple or begin to speak. We might find a better physical answer one day and I would have to give up my proposal. I would not have to give up the conviction I began with.
++The quality of the look is physical. I mean that it is identical to some aspect of the physical encounter, not a second thing that arrives along with the light and the activity of the cells.
++
++When you tell me the apple is red, something about your look has made a difference to what you say. Suppose the redness belonged to something additional to the physical encounter. If that something helped you speak, we would have to account for its reach into the movements of your lips. If it did nothing at all, we would still have to explain why your words tell me about it. There might be a theory that accounts for those agreements. I see no reason to divide the look in two and then have to account for the connection between the halves.
++
++Remember the third pair of springs we imagined building. If every physical difference involves a difference in the relationships or their constraints, and the quality of the look is physical, a complete match in those relationships must be a match in quality too. That much follows if the two claims I’ve already made are right. But there is still a question about what the quality consists in.
++
++I have a proposal: *quality is physical relational organization*. By organization I mean the structure of the physical relationships, including the constraints they exhibit. At whatever extent we have specified, a genuine difference in the complete organization is a difference in its character. Those relationships are the character of the look, there in the quiet moment before you turn the apple or begin to speak.
++
++Someone might tell me that the relationships always come with a further physical property, something that the cells possess in themselves, and that this is where the red lies. If that property could change while every relationship and constraint remained the same, my earlier conjecture about physical differences would be wrong. If it could never do so, and all the tests we could make gave the same answers on both accounts, those tests would not settle which of us was right about what constitutes the red.
++
++There is another possibility closer to the kind of work we did with the springs. A particular quality might consist in a certain pattern of activity, or a feature of the pattern that survives changes to other parts of the brain. We can put that idea to a test if we can say what the pattern is and what follows when it changes. If we found that only such a part of the organization constituted the complete character of a look, rather than one of the features of it, I would have to revise my proposal. I would not have to give up the conviction that the look is physical.
+ 
+ Take the scrap of paper at my elbow. I can draw three triangles on it and use the same word for all three. One is so small I have trouble keeping the pencil lines apart. Another takes up most of the page. The word “triangle” lets us talk about what the three have in common without having to keep their sizes in mind. Thinking of a triangle while leaving its size aside is something your brain can do. The activity in your brain has a size of its own, happens at a particular time, and makes a difference to what you draw next.
+ 
+@@ -422,7 +434,7 @@
+ 
+ You give the eye a trial. You call every sample on the color chart by the same name you gave before. We put the apple back on the table. You find the streak, follow it as it thins, and point out the small strip of yellow at its broad end. I take care to check the places where it was hard to make anything out. With either eye the streak goes out of view at the same place in the shade. By the end of the trial we have a notebook full of agreements.
+ 
+-One part of the replacement is made of a different material. We could find all sorts of ways to tell the two materials apart. To know which of those differences ought to matter to you, I’d want to know what the old material did as you looked. Did it take part in one of the relationships that gave the red its character? If so, could the new material take its place there? We can get a feel for that second question with two lamps on the bench, where the wiring is ours to inspect.
++One part of the replacement is made of a different material. We could find all sorts of ways to tell the two materials apart. To understand the agreements in the notebook, I’d want to know what the old material did as you looked, and what the new material does in its place. Which relationships have the two in common, and which differences can our tests bring into view? We can get a feel for this question with two lamps on the bench, where the wiring is ours to inspect.
+ 
+ > **At the bench · Two lamps and three switches**
+ >
+@@ -440,13 +452,25 @@
+ 
+ There is something else we could find out at the switch bench. Put a cover over the two right-hand switches and lift it just enough to see the one on the left. Imagine I have set the three switches to up, up, up, or to up, down, up. At the opening in the cover you see up either way. Suppose the next operation is to exchange the left and middle settings. Now you cannot tell me in advance which way the switch at the opening will point. If I let you see the middle switch as well, you can. Had the operation been to turn every switch the other way, you could have predicted the next reading without seeing the middle one at all.
+ 
+-A distinction that a reader can do without in one experiment may be just what it needs for another. We can decide what operation to perform, and which switch to let the reader see, before we test the prediction. That is a useful way of finding out which relationships to look for inside the replacement eye.
++A distinction that a reader can do without in one experiment may be just what it needs for another. With the springs we learned to predict a new reading from a change at the grips. Here we can ask whether the reading we have in hand is enough to predict the next one. When every setting is reversed, the reading at the left window is enough. When the settings are exchanged, it isn’t. We can decide what operation to perform, and which switch to let the reader see, before we test the prediction. That is a useful way of finding out which relationships to look for inside the replacement eye.
+ 
+ Before you decide whether to keep the eye, you might ask the people who made it why the streak still looks the same. “Everybody who’s tried it says it does” gives you the experience of the people who wore it before you. Imagine they could also tell you what the old material did, show you how the new one does it, and describe a change in the look of the streak you’d be able to see if they’d got that wrong. You’d have an explanation you could try out for yourself.
+ 
+-Before we compare the two looks, let's decide which organization we're talking about. Take the whole visual cortex, for instance, over the few seconds you spend following the streak. A minute change in that activity is a difference in the full physical form we have chosen to compare. On my relational account its character has changed, even if you can still name all the colors exactly as before. I wouldn't expect your ability to call the apple red to tell me everything about the difference. It is one of the things we can test.
+-
+-Nor do I need to suppose that the extent we've chosen is the only place where the look is real. A smaller part of it can have a character of its own, and so can an organization that includes it. The full physical form at a specified extent, if the conjecture is right, is what a replacement would have to preserve for the full character to be preserved there. A change might leave you able to name every color as before, yet shift the place where red gives way to yellow as your eye follows the streak. I’d like to predict that change, put my finger on the relationship responsible, and tell you how to put it right. At the spring bench I could point straight to the joint. I want that same confidence about the look of the apple.
++Before we compare the two looks, let’s decide which organization we’re talking about. Take the whole visual cortex, for instance, over the few seconds you spend following the streak. We could choose a smaller region, but let’s make the choice before we see the results. If a minute change in the activity makes a genuine difference in the complete organization at that extent, then on the relational account its character has changed. We need not suppose that the extent we’ve chosen is the only place where the look is real. A smaller part of it has a character of its own, and so does an organization that includes it.
++
++### The same red
++
++You put the apple down for a while. When you pick it up again, a little less of the red is in the shade of your fingers. You look at the broad end of the streak. Is it the same red you saw before? You may have no trouble answering me. Yet a great deal has changed between the two looks, even at the extent we’ve just chosen. You can see a little more of the peel. Your eye takes a different course over it. On my account the complete character of the encounter is exceedingly particular. To say that the two looks had exactly the same character would be to say that their complete physical organizations matched. We need not mean anything so sweeping when we say that the red was the same.
++
++I pull the scrap of paper toward us again. Take the small triangle and the large one. Each has three corners. They had that much in common while the paper lay face down on the table, before either of us counted. The small one is still the small one. Neither the fact that they share a form nor the ease with which we can name it makes the drawings identical.
++
++There are three different comparisons we could make. We could lay one drawing over the other and ask whether their entire forms match, down to every distinction we’ve undertaken to compare. Or we could ask whether they have a particular physical feature in common, such as the arrangement of their sides. Or I could make two more triangles of the same size, with raised edges, and let you feel them with your eyes closed. In the last case it matters what your fingers can register. The edges might feel the same even if one triangle is red and the other is black.
++
++The same care is needed with the apple. Two looks may have some physical form in common that is important for hue. That form does not come into existence when you compare the colors. Your answer to my question is another physical occurrence. It tells me something about the two looks, through the activity that enables you to compare them. It does not establish that everything about their character was the same, or even that it has preserved every distinction in the hue.
++
++Imagine someone puts a small colored patch beside the streak and asks you which looks more orange. Two patches you had called the same red might prove distinguishable beside that patch. Or we could let your eyes adjust to a different light before asking again. If two preparations give the same reading now and a different one after an agreed change, the first reading was not enough to predict the next. We have been able to work that out exactly for the switches under the cover. I would like to work it out for particular physical readers in the visual pathway. We could specify the preparations, the change and what the reader can register before carrying out the experiment.
++
++I want to find the physical feature that makes two looks alike in the respect we call hue, and find out under what conditions that likeness lasts. I don’t yet know which feature will turn out to do that work. The next step at the bench is to put a proposed answer to the test, not to make the two looks identical by calling them both red.
+ 
+ Back at the table, the broad end of the streak is still on your side of the fruit. I’ve watched you study it, pause, and go back for another look. You’ve had time to see exactly where the streak runs out.
+ 
+@@ -507,7 +531,7 @@
+ 
+ ### How much of an afternoon belongs to you?
+ 
+-A subject is the organization of a continuing history. By *subject* I mean the someone in the sentence “I saw it.” If you and I were actually sitting here I’d have no trouble picking you out. You’d be the one opposite me with an apple at your elbow. What I want to understand is how you go on being the person who looked at the streak when, a little later, it’s time to put your finger down.
++I propose that what makes us subjects is the organization of our continuing histories. By *subject* I mean the someone in the sentence “I saw it.” If you and I were actually sitting here I’d have no trouble picking you out. You’d be the one opposite me with an apple at your elbow. What I want to understand is how you go on being the person who looked at the streak when, a little later, it’s time to put your finger down.
+ 
+ The streak already had its two ends before you saw it. Close your eyes and you lose sight of them both. Even so, where the broad end was a few seconds ago can still settle which way your hand goes when I say “broad.” Open your eyes again. Your finger is lying beside the fruit, and you can see at once if you’ve got muddled. You can move it. One of the things in front of your eyes now is there because of something you saw earlier.
+ 
+@@ -529,9 +553,9 @@
+ 
+ I put a piece of tracing paper over the drawing and go round a group of cells that includes all three. On a second sheet I make the line a little wider, taking in a few more cells. On a third I draw it just inside the first. The sound of your voice has come from the same afternoon. There aren't three memories in your brain where a moment ago there was one. I haven't done anything to your brain at all. The parts common to the three drawings have the very same history in each. There may be further relationships in the larger drawing that the others leave out.
+ 
+-![Three offset concentric outlines enclose the same colored points and paths for the look, memory and speech. A few further cells lie in the spaces between the outlines.](book_art/nested-readers.png)
+-
+-*Figure 8. Three ways of following the same encounter. The paths the outlines have in common are the very same physical events, not three copies.*
++![Three nested outlines enclose the same colored points and paths for the look, memory and report. The wider outlines also take in further points and connections.](book_art/nested-readers.png)
++
++*Figure 8. The inner, middle and outer outlines follow the same encounter at three extents. The paths they have in common are the very same physical events, not three copies.*
+ 
+ Which drawing have I got you in? I could spend a long time moving the pencil line back and forth a hair's breadth. Nothing we have done requires one of the outlines to contain the real person and the others to contain lesser imitations. The look, and the things it can reach in your history, are there. I can give a physical account of each organization the drawings pick out.
+ 
+@@ -545,9 +569,9 @@
+ 
+ Suppose somebody drew me at the table and drew an arrow from my hand to the paper, then another arrow from the paper back to me. On the page the two arrows would go round in a circle. In the afternoon itself my hand made a mark, the mark came into view, and what I saw changed the next movement of my hand. I can draw the afternoon as a row of events instead.
+ 
+-![On the left, two boxes labeled reader and record are linked by arrows in both directions. On the right, the same arrows unfold across successive encounters, from a reader to its record to the next reader.](book_art/feedback-history.png)
+-
+-*Figure 9. A circle in the drawing of a device can be a succession of encounters in its history. The record of one reading reaches the next.*
++![On the left, a reader and a record are linked by arrows in both directions. On the right, a look leaves a trace, the trace influences the next look, and the sequence continues.](book_art/feedback-history.png)
++
++*Figure 9. The loop on the left unfolds into a succession of encounters on the right. The trace of one look can influence the next.*
+ 
+ Something similar can happen while you sit quietly looking at the apple. You see red. A moment later you notice that you've been looking at the red, and then you may wonder how you noticed it. Each occurrence gives something to the next. The character of the first look was there before any of the later looks came along. You don't have to wait for a final observer to make it real. And when you go back to the apple, you may see something you missed before because of what you've just done. The reader has a history of its own.
+ 
+@@ -577,7 +601,7 @@
+ 
+ ### The workbench
+ 
+-The spring measurements come from Chapter 6 of the research edition of *The Structure of Relationships*, especially “What the gauges show at rest” and “What one junction changes.” Chapter 29 follows the technician’s entry into the hands of the morning shift. Technical Note M distinguishes how a spring responds to a pull from what a gauge reading lets us infer about it. Chapters 1 and 30 set out the wider conjectures about physical difference and character.
++The spring measurements come from Chapter 6 of the research edition of *The Structure of Relationships*, especially “What the gauges show at rest” and “What one junction changes.” Chapter 29 follows the technician’s entry into the hands of the morning shift. Technical Note M distinguishes how a spring responds to a pull from what a gauge reading lets us infer about it. Chapters 1 and 30 set out the commitment to physical identity and the two conjectures about physical difference (exhaustiveness) and the constitution of character (relational identity). Chapter 30 shows what the first commitment and exhaustiveness imply together, without assuming relational identity.
+ 
+ ### The two observers
+ 
+@@ -589,7 +613,7 @@
+ 
+ ### The look of red
+ 
+-Chapters 1 and 30 distinguish physical identity (the author’s position that quality is identical to some physical aspect of reality) from the conjecture that this aspect is relational organization. Chapter 31 brings the distinction to the apple, the replacement eye and the witness. The two-lamp box shows how something can change while a given reading stays the same. Chapter 28 and Technical Note H work out the chain of two boxes, the shared switch and the conditions under which a physical transformation can be predicted from a record. The switch examples are proposed apparatuses, not reports of completed trials.
++Chapters 1 and 30 distinguish physical identity (the author’s position that quality is identical to some physical aspect of reality) from the conjecture that this aspect is relational organization. Chapter 31 brings the distinction to the apple, the replacement eye and the witness, and separates complete character, shared physical form and the equivalence of particular readings. The two-lamp box shows how something can change while a given reading stays the same. Chapter 28 and Technical Note H work out the chain of two boxes, the shared switch and the conditions under which a physical transformation can be predicted from a record. The transformation test is an instance of closure, introduced in Chapter 11 and revisited through predictive states in Chapters 25 and 26. A form underlying familiar hue comparisons remains a candidate for investigation, not an established neural result. The switch examples are proposed apparatuses, not reports of completed trials.
+ 
+ Frank Jackson introduced Mary and her black-and-white room in 1982. The physicalist interpretation of Mary’s first look is mine. [“Epiphenomenal Qualia,” *The Philosophical Quarterly*, 1982.](https://doi.org/10.2307/2960077)
+ 

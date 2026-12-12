@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch028.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-freedom" class="level2">
+<h2>22. The freedom to remain oneself</h2>
+<p>There are twenty ways to put three neighbors around the center of our six-site ring. Each neighbor is sixteen cells from the center. The pulse written at the center is the same in every trial. Yet only six of the twenty leave a center the reader can still find at time 4,000. The distinction tempting us here is an ordinary one. There is sometimes room to get away from a crowd.</p>
+<p>Let us first be precise about what “still find” means. We return to the archived register in <a href="ch026.xhtml#ch-own-observations">Chapter 20</a>, take only trials in which the center was written, and give all the chosen pulses simultaneously. The six ring sites now have 64 possible arrangements. A center is read as present if a detected spot’s center lies within four cells of the original mark.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Ring sites written</th>
+<th>Center reading present</th>
+<th>Trials</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>15</td>
+<td>15</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>6</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td>0</td>
+<td>15</td>
+</tr>
+<tr class="even">
+<td>5</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr class="odd">
+<td>6</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>Of the twenty three-neighbor arrangements, six put all three next to one another. Every one of those gives a positive reading. Of the fourteen remaining arrangements, none does. With one or two neighbors the center is always readable, and with four or more it is never readable.</p>
+<p><span id="fig-three-neighbors"/></p>
+<figure>
+<img src="../media/file53.png" alt="Figure 54. Three ways of placing three neighbors. Only when the three are consecutive does the center still read as occupied at time 4,000."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 54.</span> Three ways of placing three neighbors. Only when the three are consecutive does the center still read as occupied at time 4,000.</figcaption>
+</figure>
+<section id="the-difference-a-delay-makes" class="level3">
+<h3>The difference a delay makes</h3>
+<p>Suppose we let the center establish itself before writing the six neighbors. Now try letting all six neighbors establish themselves before writing the center. At the same spacing, all seven spots coexist in either order. The seven pulses failed to establish together when delivered simultaneously. To understand the archived table we have to account for a contest during formation. The drop from eighteen to sixteen cells establishes neither an interaction range for settled spots nor a radius of fuel supply. Every write in the notebook needs its time as well as its place.</p>
+</section>
+<section id="a-way-to-describe-the-crowd" class="level3">
+<h3>A way to describe the crowd</h3>
+<p>Draw six possible arrows from the center, one unit long and pointing toward each ring site. Keep the ones corresponding to written sites. The number you kept tells you the size of the crowd. Now add the arrows head to tail, without rotating them. The final arrow points toward the crowded side. Three consecutive arrows give a resultant of length two pointing at the middle one. Two adjacent arrows with the third on the other side give length one in the middle arrangement of <a href="ch028.xhtml#fig-three-neighbors">Figure 54</a>. Three evenly spaced arrows cancel.</p>
+<p>Let <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>x</mi><mi>i</mi></msub><annotation encoding="application/x-tex">x_i</annotation></semantics></math> indicate whether site <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> was written and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>θ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\theta_i</annotation></semantics></math> its direction. The two readings are</p>
+<div id="eq-count-imbalance" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi>n</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mi>𝐦</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>x</mi><mi>i</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mo>cos</mo><msub><mi>θ</mi><mi>i</mi></msub><mo>,</mo><mo>sin</mo><msub><mi>θ</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+n&amp;=\sum_i x_i,\\
+\mathbf m&amp;=\sum_i x_i(\cos\theta_i,\sin\theta_i).
+\end{aligned}</annotation></semantics></math> <span class="eqno">(40)</span></p>
+</div>
+<p>The first counts neighbors. The second, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>𝐦</mi><annotation encoding="application/x-tex">\mathbf m</annotation></semantics></math>, retains the size and direction of their imbalance. Subtract half its length from the count and keep the center when the score is at most 2.25. At three neighbors the three arrangements give 2, 2.5 and 3, respectively. Below three neighbors the score never exceeds 2. At four or more it is at least 3. This one threshold accounts for all 64 entries. We chose it after seeing the outcomes, and its success on these particular pulses and spacing leaves its performance on other preparations open.</p>
+<p>Earlier in the book, in <a href="ch006.xhtml#ch-orders">Chapter 4</a>, we had hoped that enumerating effects by order might always be the best way to describe an organization. Here is a reason to reconsider. About an empty ring, one write cannot change the center outcome. Neither can two. Fourteen of the twenty ways of adding a third do change it, and an expansion in separate write bits needs terms at every higher order as well. Count the outcome as a variable and the first nonconstant connected terms about that baseline join four variables. A count and a measure of imbalance summarize the same table more economically.</p>
+<p><span id="partv-crowd-fits"/>There is even a threshold on a score built only from counts of sites and pairs that reproduces the register. It matters whether “order” refers to the response measured on the far side of a threshold or to the score that passes through it. <a href="ch057.xhtml#note-l">Note L</a> gives <a href="ch057.xhtml#partv-pair-rule">the pair rule and the reason a linear threshold on individual writes fails</a>. Neither fit tells us yet why the spot moves.</p>
+</section>
+<section id="what-changes-when-one-write-is-added" class="level3">
+<h3>What changes when one write is added?</h3>
+<p>In the table we began with an empty ring. Ask instead what an extra neighbor does on average when each of the other five sites is independently written with probability <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>. The change in the center reading when the chosen site is written is</p>
+<div id="eq-crowding-effect" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>Δ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><msup><mi>p</mi><mn>2</mn></msup><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>7</mn><mo>−</mo><mn>4</mn><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta(p)=-p^2(1-p)^2(7-4p).</annotation></semantics></math> <span class="eqno">(41)</span></p>
+</div>
+<p>For <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p=0</annotation></semantics></math> one extra neighbor is harmless. At <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>p</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p=1</annotation></semantics></math> the center is already lost with or without it. Both ends of the curve give zero. Between these limits the effect is negative. At <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>p</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">p=1/2</annotation></semantics></math> it is −0.3125, the single-neighbor result from <a href="ch026.xhtml#ch-own-observations">Chapter 20</a>. We used the same 64-entry response table for every value of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>. What changed was the distribution of the background writes.</p>
+<p><span id="fig-crowding-prior"/></p>
+<figure>
+<img src="../media/file54.png" alt="Figure 55. The average effect of one extra write on the center, as a function of how likely the other five sites are to be written. The response table does not change along the curve."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 55.</span> The average effect of one extra write on the center, as a function of how likely the other five sites are to be written. The response table does not change along the curve.</figcaption>
+</figure>
+<p>An arrow in a diagram of influences is often such an average. Its size can change while the underlying system stays the same. <a href="ch054.xhtml#note-i">Note I</a> derives this curve and the relation between signed connected terms and averaged effects of independently randomized writes. Taking the norm of a term removes the sign that distinguishes help from harm.</p>
+</section>
+<section id="interfering-with-the-motion" class="level3">
+<h3>Interfering with the motion</h3>
+<p>There are two things special about three consecutive neighbors. They all stand to one side of the center, and they also stand close to one another. Perhaps the center can retreat. Perhaps the neighbors impede each other’s growth. Our score contains both possibilities. A follow-up simulation at sixteen cells changed the center’s freedom of movement while applying all pulses together as before.</p>
+<p>Left free, a center facing three consecutive neighbors moved away from them. By the reading time it had retreated about 3.5 cells and was still moving. That placed it just inside the window. Pin its product field to the original mark, leaving the fuel field free, and the center is lost. Conversely, the center facing two neighbors together and one apart ordinarily died. Carry it one cell away from the crowd and it survived. A pinned center with just one or two neighbors survived, too.</p>
+<p><span id="fig-mobility-tests"/></p>
+<figure>
+<img src="../media/file55.png" alt="Figure 56. Interventions on the position of the center. With three consecutive neighbors, a free center survives and a pinned one is lost. With two and one, an untouched center is lost and one moved a single cell away is rescued."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 56.</span> Interventions on the position of the center. With three consecutive neighbors, a free center survives and a pinned one is lost. With two and one, an untouched center is lost and one moved a single cell away is rescued.</figcaption>
+</figure>
+<p>The controls give a physical role to position in these runs. A pin acts on a physical field and can also disturb reaction and transport around it. A stronger test would prescribe several matched trajectories during pinning. We have not made that test. The spot follows the equations of the medium. It can retreat because the medium can support it a little farther over. A wall, lattice or defect could remove that possibility.</p>
+</section>
+<section id="a-change-that-relaxes-and-a-change-that-lasts" class="level3">
+<h3>A change that relaxes and a change that lasts</h3>
+<p>Draw a round spot on a uniform, ideal sheet, and draw a second copy displaced a little to the left. If one is a steady solution, every translated copy is a steady solution. A small translation is a neutral mode<span id="xloc-neutral-mode"/><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a> there. The spot can sit at the new position without being pulled back or pushed farther away. On the grid this freedom is only approximate.</p>
+<p>A distortion of a stable outline behaves differently. It relaxes. A single disturbance can therefore leave a shift after the visible injury has healed. In a small illustrative model, let <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>b</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">b(t)</annotation></semantics></math> be a disturbance of limited duration, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> a displacement and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> a deformation. The equations are</p>
+<div id="eq-neutral-restoring" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mover><mi>X</mi><mo accent="true">̇</mo></mover></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>α</mi><mi>b</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><mover><mi>a</mi><mo accent="true">̇</mo></mover></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><mi>−</mi><mi>λ</mi><mi>a</mi><mo>+</mo><mi>β</mi><mi>b</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+\dot X&amp;=\alpha b(t),\\
+\dot a&amp;=-\lambda a+\beta b(t).
+\end{aligned}</annotation></semantics></math> <span class="eqno">(42)</span></p>
+</div>
+<p>While the disturbance acts it accumulates in <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>. Once it ends, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> stays put. The other coordinate relaxes to zero at rate <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>. Even a weak restoring rate for <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> would eventually erode its record. Under continual random forcing a perfectly neutral coordinate wanders and ceases to give a clean account of any one incident.</p>
+<p id="noisy-spot-question">Two directions in which a spot can move are two coordinates a reader might use. Counting coordinates will not tell us how many distinguishable positions one picture can resolve. Even a bead in a double well can keep a bit for a while. A small displacement from the bottom of either well draws the bead back, yet the choice of well can survive until the next reading.</p>
+<p>Think of a reader who returns to the healed spot after a long absence and finds its center to the left. A single shove to the left could have put it there. So could a succession of small shoves while the reader was away. The spot may stay round through every one of them. To find out how long its position tells us about the first shove, we need to repeat the visit at different delays. <a href="ch032.xhtml#spot-retention-trial">Chapter 25 takes up that experiment</a>.</p>
+<p><span id="fig-neutral-record"/></p>
+<figure>
+<img src="../media/file56.png" alt="Figure 57. The same temporary disturbance acting on a neutral coordinate, a weakly restored one and a strongly restored one. These are exact solutions of the illustrative linear model and are not fitted to the spot."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 57.</span> The same temporary disturbance acting on a neutral coordinate, a weakly restored one and a strongly restored one. These are exact solutions of the illustrative linear model and are not fitted to the spot.</figcaption>
+</figure>
+<p>In the formation runs, across arrangements with the same neighbor count the central mass at time 100 agreed to within 1%. The displacement at that time was away from the crowd, 0.13 to 0.14 cells per unit length of its imbalance vector. Around a round pattern in a uniform medium, a disturbance equal in every direction can alter mass but cannot choose a direction of motion. An opposite-side difference can couple to translation, and a disturbance varying twice around the circle can excite elongation. Symmetry restricts possible small responses. Their amplitudes and the survival of a forming spot still require calculation or measurement. <a href="ch054.xhtml#note-i">Note I</a> gives the response-function approach. The 0.13 to 0.14 coefficient for crowding was measured. Its forward calculation for competing strong writes remains open. The later weak-shade calculation in <a href="ch030.xhtml#ch-reader-recovers">Chapter 23</a> concerns a distinct intervention.</p>
+</section>
+<section id="what-someone-at-the-center-could-learn" class="level3">
+<h3>What someone at the center could learn</h3>
+<p>Suppose a reader cannot see the ring. Give it the count and the imbalance as exactly as possible, as if the mass and position of the center could report them without noise. Choose the 64 arrangements uniformly. Several arrangements can yield one collective record, so distinct records need not be equally probable. Their frequencies determine the information averaged over trials. A reader looking at one particular record can ask a simpler question. Which of the 64 rings could have left this count and this imbalance? A fact true of every ring on the list follows from this trial’s record. Whether the reader can find it in time is another matter.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Ideal record</th>
+<th>Distinct values</th>
+<th>Information about the six writes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Count alone</td>
+<td>7</td>
+<td>2.33 bits</td>
+</tr>
+<tr class="even">
+<td>Imbalance magnitude and count</td>
+<td>13</td>
+<td>3.45 bits</td>
+</tr>
+<tr class="odd">
+<td>Imbalance vector alone</td>
+<td>19</td>
+<td>3.84 bits</td>
+</tr>
+<tr class="even">
+<td>Imbalance vector and count</td>
+<td>53</td>
+<td>5.63 bits</td>
+</tr>
+<tr class="odd">
+<td>Six separate write bits</td>
+<td>64</td>
+<td>6 bits</td>
+</tr>
+</tbody>
+</table>
+<p>Nineteen vectors and 53 vector-and-count records are counts for ideal coordinates. A noisy field reading at time 100 can distinguish fewer arrangements. The early dependence of mass on neighbor count may fade as the spot settles. To test lasting memory, we would remove the crowd under matched conditions, wait for recovery, and read displacement against the old center. That test remains to be done. The displacement after a cut in <a href="ch024.xhtml#ch-scar">Chapter 18</a> demonstrates that such a record is possible under another history.</p>
+<p>A fixed reader could lose the spot entirely when it crossed four cells. A tracking reader might continue to see it and forget where it was written. A reader with both the new center and the original mark could see the shift and compare the outlines after alignment. The center 3.5 cells away at the reading time was still moving. A subsequent crossing of the window is possible, but it was not measured. The eighteen extra detections in <a href="ch027.xhtml#ch-three-circles">Chapter 21</a> are a practical reason to be careful with any count of lost lives based on fixed sites.</p>
+<p><span id="fig-survival-memory-readout"/></p>
+<figure>
+<img src="../media/file57.png" alt="Figure 58. One displacement with three consequences. It lets the spot persist, it encodes the disturbance in relation to a reference, and it can carry the spot out of a fixed reader’s window. The last panel illustrates a possible later crossing and is not a measured trajectory."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 58.</span> One displacement with three consequences. It lets the spot persist, it encodes the disturbance in relation to a reference, and it can carry the spot out of a fixed reader’s window. The last panel illustrates a possible later crossing and is not a measured trajectory.</figcaption>
+</figure>
+</section>
+<section id="what-has-survived-the-change" class="level3">
+<h3>What has survived the change?</h3>
+<p>A cut can leave an outline that returns toward its earlier form. We call this <strong><a href="ch059.xhtml#g-restoration" class="term">restoration</a></strong>. The rescued central spot persisted by taking up another configuration. We call that <strong><a href="ch059.xhtml#g-accommodation" class="term">accommodation</a></strong>. In the uniform medium translating an already steady spot preserves its shape. During formation in a crowd, a small translation could change whether there would be a spot at all.</p>
+<p>Ashby’s essential variables specify conditions an organization must keep within [<a href="ch061.xhtml#ref-ashby1960">32</a>]. In <strong><a href="ch059.xhtml#g-viability" class="term">Viability</a></strong> theory one chooses the set of acceptable states and asks which starting states have a trajectory that remains there [<a href="ch061.xhtml#ref-aubin1991">33</a>]. Beer applied related ideas to the perturbations and transformations a Game of Life glider can survive [<a href="ch061.xhtml#ref-beer2004">34</a>]. We add two readings to the survival test. What can an observer still detect after the change? What can the observer learn about the past? Connected terms can compare the dependencies of those three outcomes.</p>
+<p>On a given sheet a passive spot takes the trajectory of its equations. Change the medium and we need a new experiment. A controller with several available actions opens other trajectories and may choose among them on the basis of a current observation. Time and resources matter. A retreat too slow to clear a growing disturbance will fail. A pulse becoming a spot, an established spot remaining intact, and an injured spot recovering a specified shape are three different viability tests. Each requires a measurement schedule suited to it. We have no complete map of the three for these fields.</p>
+<p>This also revises our interpretation of boundaries from <a href="ch008.xhtml#ch-where-object-ends">Chapter 5</a>. A large unsigned connected term can signal strong inhibition as readily as strong support. Ranking sites on the crowded sheet by unsigned crossing terms put the outcomes in the wrong order. Counting neighbors did much better, as <a href="ch054.xhtml#note-i">Note I</a> reports. Support calls for the signed effect of an intervention on a specified property. Even a positive joint effect can arise from a ceiling or floor on the property, so its mechanism needs a physical test.</p>
+<p>The earlier circles measured visibility, supply and enclosure. The limit we have reached today lies in the range of possible changes. It depends on the medium, the disturbance, the available modes and whether a spot is still forming. A memory bit also has more than one way to come through a change. During the SWAP in <a href="ch012.xhtml#ch-outlives-parts">Chapter 8</a>, moving the record to another carrier preserved the message. A detector aimed at the old carrier lost it. A reader has to keep or renew its relation to what it observes through such a transformation.</p>
+<p>A flame that bends can keep burning, and the bend can tell us something about the draft. A flame that goes out cannot be relit by retrieving a picture of its former shape. Likewise one change in the spot can allow it to persist, record a disturbance, and move it beyond the reach of the observer who first read it. Whether the organization might use such a trace to maintain its own reader is still the proposal in <a href="ch026.xhtml#ch-own-observations">Chapter 20</a>. Next we ask which features a recovering reader retains and which earlier distinctions it can no longer register.</p>
+<section id="in-the-notebook-21" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+At sixteen-cell spacing the six consecutive arrangements of three written neighbors left the center within its window. The count and imbalance threshold fitted all 64 cases. The individual-write expansion had terms from order three upward.
+</dd>
+<dd>
+<p>Pinning the center cost it survival in a configuration it otherwise survived. Moving another center one cell rescued it. Translation is neutral on the ideal sheet and nearly neutral on the grid, while distortion can relax rapidly.</p>
+</dd>
+<dd>
+<p>The effect of a single write varied from zero through −0.3125 and back to zero as the background changed. Restoration and accommodation are different ways an organization can persist through a disturbance.</p>
+</dd>
+<dt>Crossed out</dt>
+<dd>
+<em>Tightly connected means well supported.</em> The backwards ranking of crowded sites led us to measure signed intervention effects on stated properties.
+</dd>
+<dt>Open</dt>
+<dd>
+The threshold needs tests at other spacings and pulse shapes. Pinning along matched trajectories and retention of a crowd record after crowd removal await experiments. How far does the weak-shade calculation extend to strong competing writes?
+</dd>
+<dd>
+<p>What differences can a recovered spot still read?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-restoration">restoration</a>, <a href="ch059.xhtml#g-accommodation">accommodation</a>, <a href="ch059.xhtml#g-viability">viability</a>; revised: <a href="ch059.xhtml#g-boundary">boundary</a> (sense 3).
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr/>
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>Neutral mode.</em> Push a ball in a bowl and it rolls back. Push a ball on a level table and it stays where it stops. A neutral mode is a change of the second kind. For a spot on a uniform sheet, being moved sideways is neutral, because every position is as good as every other.</p>
+</aside>
+</section>
+</body>
+</html>

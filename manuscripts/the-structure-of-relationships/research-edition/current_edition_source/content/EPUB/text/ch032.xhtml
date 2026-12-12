@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch032.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-state-carries" class="level2">
+<h2>25. Find the state that carries the reading</h2>
+<p>Suppose we put two people in charge of the notebook when the spot meets a pattern of shade. One records exactly which disks came on. The other waits for the shape to settle and records where the center ended up. Each has information the other lacks. Whose page would you want if your job were to say where the spot would be much later?</p>
+<p>There is something at stake in the choice. We saw that adding the individual source responses accounts for almost all the variation in the field. But the small remainder is decisive for the pairs on which the sum nearly cancels. Our working answer has been to add corrections for pairs and then triples of sources.</p>
+<p>The other page in the notebook takes its cue from the spot itself. Its shape soon returns and its position scarcely does (<a href="ch028.xhtml#ch-freedom">Chapter 22</a>). If the position carries the part of the record the late reader gets to see, two coordinates might give a better prediction than a long account of everything that pushed it.</p>
+<section id="position-accounts-for-the-late-record" class="level3">
+<h3>Position accounts for the late record</h3>
+<p>The follow-up test uses the same settled spot, the same twelve sources and a lowering of 0.1 during the first 100 time units at every active source. Choose two patterns that have no source in common, with at most four active in each. Require equal first angular moments on the ideal ring. To first order they push in the same direction by the same amount. Treat a rotation, reflection or exchange of the pair as the same comparison. There are forty-one pairs left. In fifteen, the symmetries allow the two displacements to differ.</p>
+<p>At time 2,000 measure the two centers of each of those fifteen pairs. Moving the resting profile one grid cell changes the field by about 0.6015 in Euclidean norm. Multiply that factor by the distance between the centers, then use the Gaussian formula to predict the certainty between the fields. The largest discrepancy from a reading of the complete fields was 0.0122.</p>
+<p>For these fifteen comparisons the shift in position accounts for the late difference to about one part in a hundred of certainty. A different detector, looking for something else, might find a difference the test missed. For the reader we actually used, the result gives us an economical target for a prediction.</p>
+</section>
+<section id="two-ways-to-predict-the-late-center" class="level3">
+<h3>Two ways to predict the late center</h3>
+<p>Let the two notebook keepers both predict the center at 2,000. The one who knows the source pattern begins with the undisturbed ring. How far did each source move the center on its own? What extra correction was needed whenever two appeared? Once both have been counted, how much was still missing when three appeared together?</p>
+<p>Fitting these corrections exposes a curious difficulty. At time 300 a typical three-source correction is 0.0014 cells. By time 2,000 it has grown to 0.0176 cells, more than twelvefold. Over the same interval the actual center gaps larger than 0.005 cells change only by factors between 0.82 and 1.43. The bookkeeping is developing large corrections for a small physical change. We have reason to try a different set of coordinates.</p>
+<p>The second predictor begins at time 300, with the measured center after shape recovery. Fit a smooth map to take its two coordinates forward to time 2,000, using a polynomial in those coordinates. Train on the 299 patterns with zero, one, two or three sources. Keep sixty randomly chosen four-source patterns out of this fit<span id="xloc-held-out"/><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a>. These are the trials on which the prediction will count.</p>
+<p>On the sixty unseen patterns, the predictor given the early center misses the late one by 0.0008 cells on average, at most 0.0041. The predictor given the sources and every correction through triples misses by 0.0125 cells on average, at most 0.0467. The numbers are small, but so is the gap that matters. About 0.021 cells gives certainty 0.1, our threshold for a blind pair. The typical error of the source expansion is more than half that gap. The predictor with the center misses by about a twenty-fifth.</p>
+<p><span id="fig-state-or-orders"/></p>
+<figure>
+<img src="../media/file70.png" alt="Figure 71. Three results on the state that carries the reading. The certainty computed from the gap between centers matches the certainty from the full fields. On sixty unseen four-source patterns, carrying the measured early center forward beats a third-order expansion. And on the forty-one equal-moment pairs the same idea classifies best."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 71.</span> Three results on the state that carries the reading. The certainty computed from the gap between centers matches the certainty from the full fields. On sixty unseen four-source patterns, carrying the measured early center forward beats a third-order expansion. And on the forty-one equal-moment pairs the same idea classifies best.</figcaption>
+</figure>
+<p>There is a fair objection. Our second observer watched the new trial long enough to measure its center. Can we start both predictions from the sources? Estimate the early center using only calibrated singles and pairs and propagate it through the position map. Give the direct prediction of the <em>late</em> center the same order of source terms. Include the weak field calibration of <a href="ch030.xhtml#ch-reader-recovers">Chapter 23</a> for comparison. On each of the forty-one equal-moment pairs, predict whether certainty will be below 0.1 at time 2,000.</p>
+<table>
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Predictor</th>
+<th>All pairs right</th>
+<th>Asymmetric pairs right</th>
+<th>Mean certainty error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Weak linear field model</td>
+<td>31/41</td>
+<td>5/15</td>
+<td>0.051</td>
+</tr>
+<tr class="even">
+<td>Direct late center, singles and pairs</td>
+<td>33/41</td>
+<td>8/15</td>
+<td>0.028</td>
+</tr>
+<tr class="odd">
+<td>Early center, singles and pairs, then position map</td>
+<td>40/41</td>
+<td>14/15</td>
+<td>0.008</td>
+</tr>
+</tbody>
+</table>
+<p>The predictor that went by way of the early position put forty pairs on the right side of the line. In the one it missed, it forecast 0.124 and the measured certainty was 0.099. The line separating its answers was at 0.1.</p>
+<p>How independent were the tests? We trained the propagation map with <em>every</em> pattern in any of the forty-one test pairs omitted. The singles and pairs used in source calibration can themselves occur as constituents of a test pattern. The propagation fit also draws on more data than the 79 calibration runs. We have tested generalization of the propagation map and the combination of calibrated responses. The sixty unseen four-source runs furnish the clean held-out test for the map. <a href="ch056.xhtml#note-k">Note K</a> gives the protocol needed to compare the budgets.</p>
+</section>
+<section id="why-the-map-works" class="level3">
+<h3>Why the map works</h3>
+<p>A polynomial can predict the motion and leave its cause obscure. Imagine first an ideal uniform sheet with no preferred position. Suppose <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>, the center after recovery, is all the information needed for deterministic unforced motion over the chosen interval. Translating a preparation by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> must translate the answer by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> too. The map <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> must obey <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">F(x+a)=F(x)+a</annotation></semantics></math>. Starting from the origin gives <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>x</mi><mo>+</mo><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(x)=x+F(0)</annotation></semantics></math>. Every preparation acquires the same displacement. With inversion symmetry even that common displacement vanishes. In either case the gap between two centers cannot shrink. In our simulated sheet it did.</p>
+<p>The calculation was performed on a square lattice. A center displaced a fraction of a cell feels a weak pull toward the nearest cell center. The calculations below let us test whether that small pull accounts for the loss in the gap.</p>
+<section id="the-pull-toward-a-grid-cell" class="level4 unnumbered unlisted inset mathbox">
+<h4 class="unnumbered unlisted">The pull toward a grid cell</h4>
+<p>Linearizing the discretized equations about a spot centered on a cell gives a translation eigenvalue of about <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mn>9.788</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>5</mn></mrow></msup></mrow><annotation encoding="application/x-tex">-9.788\times10^{-5}</annotation></semantics></math>. Displace the center a little and it drifts back. A leading sinusoid with the calculated local slope approximates the restoring force. Along one coordinate, relative to the nearest cell center and measured in cells, the resulting flow is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mover><mi>X</mi><mo accent="true">̇</mo></mover><mo>=</mo><msub><mi>λ</mi><mn>1</mn></msub><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>π</mi><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\dot X=\lambda_1\sin(2\pi X)/(2\pi)</annotation></semantics></math>. From an early time <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>t</mi><mn>0</mn></msub><annotation encoding="application/x-tex">t_0</annotation></semantics></math> its solution is</p>
+<div id="eq-pinning-flow" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>tan</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>π</mi><msub><mi>X</mi><mi>t</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>tan</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>π</mi><msub><mi>X</mi><msub><mi>t</mi><mn>0</mn></msub></msub><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>e</mi><mrow><msub><mi>λ</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">\tan(\pi X_t)=\tan(\pi X_{t_0})e^{\lambda_1(t-t_0)}.</annotation></semantics></math> <span class="eqno">(49)</span></p>
+</div>
+<p>The exponential slowly reduces the displacement within a cell. The slope came from an eigenvalue calculation. Assuming a sinusoidal shape away from the center is a further approximation. Refer the solution to the appropriate cell center before using it.</p>
+</section>
+<table>
+<thead>
+<tr class="header">
+<th>Prediction method</th>
+<th style="text-align: right;">Mean error (cells)</th>
+<th style="text-align: right;">Largest error</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Early center, unchanged</td>
+<td style="text-align: right;">0.0242</td>
+<td style="text-align: right;">0.0357</td>
+</tr>
+<tr class="even">
+<td>Direct source subsets through order three</td>
+<td style="text-align: right;">0.0125</td>
+<td style="text-align: right;">0.0467</td>
+</tr>
+<tr class="odd">
+<td>Early center, one-eigenvalue pinning law</td>
+<td style="text-align: right;">0.0013</td>
+<td style="text-align: right;">0.0038</td>
+</tr>
+<tr class="even">
+<td>Early center, measured pure-translation flow</td>
+<td style="text-align: right;">0.0009</td>
+<td style="text-align: right;">0.0028</td>
+</tr>
+<tr class="odd">
+<td>Early center, fitted polynomial</td>
+<td style="text-align: right;">0.0008</td>
+<td style="text-align: right;">0.0041</td>
+</tr>
+</tbody>
+</table>
+<p><span id="fig-lattice-and-memory"/></p>
+<figure>
+<img src="../media/file71.png" alt="Figure 72. The map of the center is the slow flow of the lattice. A one-eigenvalue approximation is almost as accurate as the polynomial. The position record continues to fade on a much longer clock than the shape."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 72.</span> The map of the center is the slow flow of the lattice. A one-eigenvalue approximation is almost as accurate as the polynomial. The position record continues to fade on a much longer clock than the shape.</figcaption>
+</figure>
+<p>The table compares the sinusoidal law with a flow measured by translating the resting spot itself, and with the polynomial fitted earlier. All three flow methods receive the measured early position. The direct subset expansion receives a source pattern. To compare predictions made from source information alone use the preceding table, bearing in mind the different calibration budgets even there.</p>
+<p>The flow lets us revisit the growing three-source corrections. Their root-mean-square sizes in the full simulation rose from 0.0017 to 0.0207 cells. Take the <em>early</em> centers through the lattice flow and compute the late subset coefficients again. Their root-mean-square size comes out at 0.0207 cells, with root-mean-square error of 0.0014 against the late coefficients. Nonlinear motion of a position accounts for the apparent growth to that accuracy. We have no need to invoke a fresh interaction among three sources long after the shade was removed.</p>
+<p>Other motions leave signatures in the spectrum. The elongation decays on a roughly 260-unit clock at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.067</mn></mrow><annotation encoding="application/x-tex">k=0.067</annotation></semantics></math> and a roughly 600-unit clock at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.0665</mn></mrow><annotation encoding="application/x-tex">k=0.0665</annotation></semantics></math>. The reported eigenvalues cross zero near <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.0661</mn></mrow><annotation encoding="application/x-tex">k=0.0661</annotation></semantics></math>. The load mode rings. Those rates and the reported crossing belong to the original grid.</p>
+<p id="gs-refinement-main">Now imagine drawing the same sheet on finer graph paper. The sheet is still 96 units across. The patch of shade covers the same area, in the same place, for the same length of time. All we have changed in this comparison is how finely we divide the sheet for the calculation. If the spot needs the original squares in order to find its way back, making the squares smaller should weaken that pull.</p>
+<p>An independent reconstruction tried this at a single setting. The shade came from the right. By time 600, the center had moved left by about 0.24 of an original grid cell on all three meshes. Watch what happened next. On the original grid, the displacement had fallen to about 0.22 by time 2,000. With squares half as wide, it stayed near 0.241. With squares a quarter as wide, it stayed near 0.239. On either fine grid the change over that interval was less than a millionth of an original cell.</p>
+<p>The shove survived the change of graph paper. The slow return depended strongly on its spacing. That matters if we intend to use the spot as a memory. The coarse calculation gave us a good reason for expecting its position record to fade on <em>that grid</em>. It gave us a poor clock for how long the same record would last on a uniform sheet. The finer calculations followed it to time 2,000. What happens over much longer intervals, or near the setting where a round spot loses stability, still calls for a test. <a href="ch057.xhtml#gs-refinement-note">The mesh sizes, decay rates and position measurements are in Note L.</a></p>
+<p id="spot-retention-trial">Suppose the supply keeps fluctuating after the spot has moved. How long could someone arriving late still tell which way it was moved? We propose writing one of two messages by placing the recovered spot a short distance to the left or right of a fixed mark. Each reader gets a single picture at an appointed time. The mark is visible. The earlier pictures and the fluctuations in the supply are hidden. On fresh trials with either message equally likely, we could count the correct guesses at each delay. Before we start, we would choose how well the reader has to do for the message to count as retained. A long retention time would mean that the same left–right distinction stayed above that threshold throughout the wait. A reader tested only at the end could miss a stretch during which the message had been unreadable.</p>
+<p>A wider spot might average out some small disturbances to its supply. What we want to know is whether that buys its reader more time. We would give a narrow spot and a wider one the same starting displacement and use the same camera and the same strength and scale of fluctuations in physical units. Making a wider stable spot may require changing how its chemicals spread. Any gain would belong to the family actually tested. We have yet to run the noisy trials. <a href="ch057.xhtml#noisy-spot-protocol">Note L gives the controls and the rule for scoring a late reading</a>.</p>
+</section>
+<section id="what-the-spot-keeps" class="level3">
+<h3>What the spot keeps</h3>
+<p>In <a href="ch030.xhtml#ch-reader-recovers">Chapter 23</a> we saw the directional mode acquire its record while the shade was still present. A centroid reading gradually exposed it as the faster deformations decayed. We have now followed that coordinate into the later readings. Its weak drift across a cell accounts for distinctions that became unwieldy to write in terms of the sources.</p>
+<p>For a given reader and a given family of possible future encounters, a <strong><a href="ch059.xhtml#g-state" class="term">state</a></strong> is what we have to carry forward to predict what happens in those encounters. Evidence that position predicts a late center is a start. We can do better by producing the same center in different ways and exposing the results to a new disturbance.</p>
+<p>For a previous edition we ventured that the center would suffice for weak encounters after recovery. We have since tried it. Give one spot a pulse from a single disk on the left. Make another by translating a settled spot 0.35077 cells without a pulse. Give a third two disks sixty degrees to either side, at a lowering of 0.10221. Adjust the preparations until at 2,000 all three centers read +0.325508 cells. The product-field certainties against the first history are then at most 0.0005.</p>
+<p>Now try a fresh disk above, a ring or a disk at thirty degrees. Read the product field a hundred, three hundred and a thousand units after each new pulse begins. The largest certainty reported between the matched histories is 0.0003. A comparison with an unmoved control, using the same tests, yields about 0.83 to 0.96. The probes were quite capable of revealing a difference in position when one was there.</p>
+<p>The center relative to this grid came close to sufficing for those three preparations, after that interval of recovery, for those probes and at that resolution. Stronger pulses, different histories, another medium or another output would earn their own test. A larger organization could keep a record the product field misses. In particular the analogous matched-position experiment proposed for the fly compass has yet to return an answer.</p>
+<p id="gs-refinement-pair">With the same reader watching a more finely resolved sheet, can we now tell which route the spot took to its final position? The reconstruction tried one pair of histories on the half-width grid. One spot had been shaded from the left. The other began as a shifted copy of the resting spot. Their centers were matched at time 2,000. Three fresh probes gave the product-field reader scarcely any evidence for choosing between them. Yet the same reader readily distinguished the shaded spot from one that had stayed home. This extends one of the chapter’s comparisons to a finer mesh. The third preparation and the sixty-pattern prediction contest have yet to make that trip. <a href="ch057.xhtml#gs-refinement-note">The matched pair, control and read times are in Note L.</a></p>
+</section>
+<section id="where-the-forgotten-reading-goes" class="level3">
+<h3>Where the forgotten reading goes</h3>
+<p>So far we have asked how much of a disturbance the spot carries forward. We have left out the reservoir that fed it and the material it released. Can the evidence have traveled farther than the edge at which our reader stops?</p>
+<p>Compare a ring pulse with no pulse. From the product field, certainty is close to one at 100 to 150, then 0.330 at 300 and 0.018 at 600. At 1,200 it is zero to the printed precision. For a pulse on the left against one on the right, we can read the displacement for much longer. The two centers are 0.691 cells apart at 300 and 0.477 at 8,000. Follow those histories on the long clock. Certainty reaches 0.997 at 8,000, 0.524 at 25,000, 0.081 at 45,000 and 0.019 at 60,000. The grid is slowly erasing the subcell position record. To look for an internal scar we still need the position-matched control of <a href="ch024.xhtml#ch-scar">Chapter 18</a>.</p>
+<p>By recovery the ring-pulsed spot has drawn 49.43 fewer units of fuel from the reservoir and shed 49.43 fewer units of product than the undisturbed spot. A ledger can contain those two totals. A physical reader would need a place from which to acquire the difference. Add a sediment field that collects the removed product in the cell where it left. The sediment neither spreads nor decays, and exerts no force back on the spot. At 1,200, when the two product fields look alike, the sediment differs by as much as 0.778 in one cell. At 8,000 that difference is still there.</p>
+<p><span id="fig-read-forget-export"/></p>
+<figure>
+<img src="../media/file72.png" alt="Figure 73. The spot forgets and the sediment remembers. Above, the certainty from the product field falls to zero while the difference in accumulated sediment stays. Below, a left pulse and a right pulse remain distinguishable through the position of the spot long after the aligned fields agree."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 73.</span> The spot forgets and the sediment remembers. Above, the certainty from the product field falls to zero while the difference in accumulated sediment stays. Below, a left pulse and a right pulse remain distinguishable through the position of the spot long after the aligned fields agree.</figcaption>
+</figure>
+<p>We designed the sediment to keep whatever came its way. For actual surroundings we would have to find out where such a trace could be kept and how anyone could read it. The calculation establishes that the encounter can still have a physical consequence after its record has vanished at the interface we first tested.</p>
+<p>A closed reversible system permits a stronger inference. Reversible evolution preserves distinguishability of alternative <em>global</em> states once the history has been encoded. If one part fully resets, the distinction survives in the rest or in correlations between the rest and that part. The coarse, driven reaction–diffusion description used for the spot is dissipative. The reversible inference needs a complete description of a different kind. Landauer’s principle specifies when a logically irreversible reset incurs a thermodynamic cost [<a href="ch061.xhtml#ref-landauer1961">38</a>]. A meter relaxing to rest need not erase one entire bit at a fixed price.</p>
+</section>
+<section id="from-two-readings-to-one-history" class="level3">
+<h3>From two readings to one history</h3>
+<p>There is a similar question about where two records go when they leave the same sheet. Connect the sum meter to one notebook and the difference meter to another. Tomorrow someone with both notebooks can reconstruct both edge motions. Up to that moment no part of the recording apparatus has used the two readings together.</p>
+<p>Instead let the two meters report to a device that selects the next edge to test. If both records guide that selection, changing one can change what the other means for the ensuing encounter. We could put a matched replay from another run on one meter’s live route and ask whether the next probe is still chosen appropriately. Match the activity and noise as closely as possible. This extends the test in <a href="ch025.xhtml#ch-use">Chapter 19</a> to two readers. It is an experiment we have designed and still need to run.</p>
+<p>Each encounter offers a perspective through the differences that reach a response or a record. It can also enter a history through the changes it makes to a later encounter. Jakob von Uexküll called an animal’s world as constituted through what that animal can perceive and do its <em>Umwelt</em> [<a href="ch061.xhtml#ref-uexkull1934">39</a>]. The spot calculations give a quantitative treatment of one small aspect of that idea for a chemical pattern.</p>
+<p>If an experimenter opens both notebooks, the records meet in the experimenter’s activity. If both guide the device’s choice, they meet in the device. How far does the organization extend to which both now belong? We will come back to that question in the final part. First we owe a verdict on the wager that sent us looking for higher-order terms when the center of the spot was already in view.</p>
+<section id="in-the-notebook-24" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+For the recovered spot, the gap between two centers predicts the certainty between two full fields to within 0.0122.
+</dd>
+<dd>
+<p>On sixty unseen patterns, carrying the measured early center forward predicts the late center with a mean error of 0.0008 cells. An expansion in source subsets through the third order has a mean error of 0.0125 cells, and its corrections grow twelvefold in time while the quantity they correct barely changes.</p>
+</dd>
+<dd>
+<p>A state is what must be carried forward to predict the next encounter. For the recovered spot, the center is a very good one.</p>
+</dd>
+<dd><p>At the tested setting, the shade displaced the spot by nearly the same amount on three grids. From time 600 to 2,000 the center crept back appreciably only on the coarsest grid. One matched pair remained hard for the product-field reader to distinguish on a finer grid.</p>
+</dd><dd>
+<p>A record lost at one interface need not be lost everywhere. The spot’s field forgot the ring pulse by time 1,200, and an added sediment field still held it at 8,000.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+The matched-center bet has passed for three histories and three weak probes on this grid. The remaining tests are wider families of disturbances, other readers and mesh refinement.
+</dd>
+<dd>
+<p>The two-reader replay test has not been run.</p>
+</dd>
+<dd>
+<p>The working position of <a href="ch006.xhtml#ch-orders">Chapter 4</a> has now lost a direct comparison. What is left of it?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-state">state</a>.
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr/>
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>Why some cases are held back.</em> A formula with adjustable numbers can always be made to match the cases it was adjusted on. The honest test is to adjust it on some cases, the training set, and then check it on others it has never met, the held-out set. Good performance there is evidence that the formula has captured something real.</p>
+</aside>
+</section>
+</body>
+</html>

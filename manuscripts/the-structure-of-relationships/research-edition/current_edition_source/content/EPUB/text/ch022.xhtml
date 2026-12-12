@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <title>ch022.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css" />
+</head>
+<body epub:type="bodymatter">
+<section id="ch-spot-needs-supply" class="level2">
+<h2>16. A spot that needs a supply</h2>
+<p>A flame can burn longer than the material that is burning in it. From the chair you can see both halves of this curious arrangement. Wax has melted around the wick. Some goes up the wick, turns to vapor near its tip and reacts with oxygen. Hot gas rises past the tip and leaves. If the wick goes out, you can still pick up the candle. The wax that remains has survived something the flame did not.</p>
+<p>For a closer look at those two lifetimes, we need a pattern whose incoming and outgoing material we can measure. Imagine a flat sheet with a little round place near the middle where one chemical is concentrated. The region is our <strong>spot</strong>. It may look as motionless as the seven-peak patch we wrote earlier. Its continued existence depends on something that picture leaves out.</p>
+<section id="following-the-material" class="level3">
+<h3>Following the material</h3>
+<p>The sheet contains a fuel, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>, and a reaction product, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>. Both diffuse. The local reaction consumes fuel and produces product, a reservoir supplies fuel, and product is continually removed. In the Gray–Scott model, every point on the sheet obeys the same two equations [<a href="ch061.xhtml#ref-pearson1993">29</a>]. The computer represents the continuous sheet on a grid.<span id="xloc-reading-pde"></span><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a></p>
+<div id="eq-gray-scott" class="display-equation">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>∂</mi><mi>t</mi></msub><mi>u</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>D</mi><mi>u</mi></msub><msup><mi>∇</mi><mn>2</mn></msup><mi>u</mi><mo>−</mo><mi>u</mi><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"><msub><mi>∂</mi><mi>t</mi></msub><mi>v</mi></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><msub><mi>D</mi><mi>v</mi></msub><msup><mi>∇</mi><mn>2</mn></msup><mi>v</mi><mo>+</mo><mi>u</mi><msup><mi>v</mi><mn>2</mn></msup><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo>+</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>v</mi><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+\partial_t u&amp;=D_u\nabla^2u-uv^2+F(1-u),\\
+\partial_t v&amp;=D_v\nabla^2v+uv^2-(F+k)v.
+\end{aligned}</annotation></semantics></math> <span class="eqno">(37)</span></p>
+</div>
+<p>Read down the two lines at a single point. The first gives the rate at which the fuel concentration changes there. The second gives the corresponding rate for the product. The reaction term <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">uv^2</annotation></semantics></math> has opposite signs because the reaction takes from one substance and adds to the other. Fuel can also arrive from the reservoir, and both substances can enter or leave from neighboring points. A cell at the edge obeys the same law as one at the center, although their balances may come out quite differently.</p>
+<section id="reading-a-steady-level" class="level4 unnumbered unlisted inset mathbox">
+<h4 class="unnumbered unlisted">Reading a steady level</h4>
+<p>A bath can stay at the same level with the tap running and the drain open. Here there are two substances to account for. The diffusion constants <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mi>u</mi></msub><mo>,</mo><msub><mi>D</mi><mi>v</mi></msub></mrow><annotation encoding="application/x-tex">D_u,D_v</annotation></semantics></math> govern spreading. In the chosen units the reservoir has concentration 1. Wherever <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> falls below 1, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(1-u)</annotation></semantics></math> adds fuel. Product leaves at a rate proportional to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>, with rate constant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>+</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">F+k</annotation></semantics></math>.</p>
+<p>We can change the reservoir concentration to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi></mrow></msub><annotation encoding="application/x-tex">u_{\mathrm{res}}</annotation></semantics></math> and leave the rate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> alone. The new feed term is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>u</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>−</mo><mi>u</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">F(u_{\mathrm{res}}-u)</annotation></semantics></math>. A material budget for the flame would likewise track what enters and leaves its reaction region. There fuel and oxygen arrive from different directions, and the escaping products carry energy as well as matter. Calculating those rates would take a model of combustion and gas flow.</p>
+</section>
+<p>Changing settings can give a persistent single spot, a spot that vanishes or splits, or a more complicated growing pattern. We will begin with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">F=0.04</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.067</mn></mrow><annotation encoding="application/x-tex">k=0.067</annotation></semantics></math>. Slight departures from roundness shrank again in the tests at this setting.</p>
+</section>
+<section id="two-ways-to-keep-time" class="level3">
+<h3>Two ways to keep time</h3>
+<p>Imagine a meter that weighs the product in the spot and another that counts how much leaves per unit time. The first holds nearly steady. The second registers a flow all the while. Divide the stock by the rate of removal and you get the time required to remove an amount equal to that stock. Here removal is proportional to stock, so this <em>turnover time</em> is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>F</mi><mo>+</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/(F+k)</annotation></semantics></math>, about 9.35 model time units.</p>
+<p>Now keep a different record. Is there still one spot? Five runs began with small random changes to the initial conditions. There was no further noise. At time 20,000 all five still held a single spot. We had watched each one through about 2,140 turnover times.</p>
+<div id="eq-persistence-ratio" class="display-equation">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝒫</mi><mo>=</mo><mfrac><msub><mi>τ</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">g</mi></mrow></msub><msub><mi>τ</mi><mrow><mi mathvariant="normal">t</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">v</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">r</mi></mrow></msub></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\mathcal P=\frac{\tau_{\mathrm{org}}}{\tau_{\mathrm{turnover}}}.</annotation></semantics></math> <span class="eqno">(38)</span></p>
+</div>
+<p>The numerator is the measured lifetime of the organization. The denominator is the material turnover time. For a stone, both times would effectively be its age and the comparison would tell us little. For the spot, even the lower limit on the numerator gives a ratio in the thousands. The calculation follows flow and form. Individual molecules carry no labels in these equations.</p>
+<p><span id="fig-fed-spot"></span></p>
+<figure>
+<img src="../media/file42.png" alt="Figure 43. The fed spot. Fuel flows in from the reservoir and product is removed. The turnover time of the material is about 9.35 units, and the spot was watched for 20,000." />
+<figcaption aria-hidden="true"><span class="figno">Figure 43.</span> The fed spot. Fuel flows in from the reservoir and product is removed. The turnover time of the material is about 9.35 units, and the spot was watched for 20,000.</figcaption>
+</figure>
+<p>To estimate a mean lifetime under continuing noise, we would first have to decide how far the shape may change and still count as one spot. The first time it passes that limit is the <em>first-exit time</em>. We would then need repeated runs under the stated noise. The five observations ending at 20,000 supply lower bounds under their actual conditions. A perfectly symmetric spot at the neighboring setting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.066</mn></mrow><annotation encoding="application/x-tex">k=0.066</annotation></semantics></math> lasted longer still. In <a href="ch023.xhtml#ch-possible-responses">Chapter 17</a> a small disturbance at that setting will matter.</p>
+</section>
+<section id="what-an-interruption-reveals" class="level3">
+<h3>What an interruption reveals</h3>
+<p>Consider two copies of the same spot at the instant before an interruption. The copies could have indistinguishable pictures in the notebook. Feed one as before. For the other, change the reservoir. The separate supply tests included stopping the supply and cutting it to half. A complete interruption lasting five units destroyed the spot in every such trial. Restoring the reservoir did not bring the spot back. Five units is less than one turnover time.</p>
+<p>Shorter interruptions and partial reductions narrowed the question. At both settings, keeping the reservoir at 97% of its ordinary concentration sustained one spot at the stated reading time. At 96% the spot was lost. As with the small block removed from the magnet in <a href="ch019.xhtml#ch-where-is-memory">Chapter 14</a>, a change outside the place where we are looking changed what happened there. The block forgot its direction sooner. Here the spot itself disappeared. <a href="ch027.xhtml#ch-three-circles">Chapter 21</a> measures the region from which support arrives.</p>
+<p>This is a fed <strong><a href="ch059.xhtml#g-organization" class="term">organization</a></strong>. Its continuing exchange with the sheet belongs in the account of what maintains it. An inventory of the spot’s outline would miss that exchange. The magnet has a physical organization too. Its direction and the flame’s burning depend on different relationships.</p>
+<p>A single image records position and shape. A hierarchy calculated over an ensemble of images describes statistics at the chosen time. To identify what maintains a spot, we label the histories of interventions and compare their consequences, as in <a href="ch018.xhtml#ch-forget-or-reader">Chapter 13</a>. The consequence we count matters. Five spots that stayed single gave us five survival records. To learn whether they could keep a written bit for that long, we would have to write different bits at the start and find a reading that still separated them at the end. Even if the shape recovers after a cut, the two written histories might now look alike. Next we will leave the reservoir running and remove some product from the spot itself.</p>
+<section id="in-the-notebook-15" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+Five lightly disturbed spots at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>0.067</mn></mrow><annotation encoding="application/x-tex">k=0.067</annotation></semantics></math> were still single after 20,000 units. Stock divided by removal rate gave a turnover time of about 9.35 units.
+</dd>
+<dd>
+<p>Five units without the supply destroyed the spot. In the concentration tests 97% sustained it at the reading time and 96% did not. A photograph taken just before the change would have shown no warning.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+We have a lower bound from runs stopped while the spots persisted. Their mean lifetime under ongoing noise is unknown.
+</dd>
+<dd>
+<p>If a cut takes material from the spot, which features return? How far beyond the visible spot does its fuel come from?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+Revised: <a href="ch059.xhtml#g-organization">organization</a> (sense 2).
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr />
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>Reading the two equations.</em> Each line says how fast a concentration is changing at one point of the sheet, and lists the reasons. The symbol ∂ with a subscript t is the rate of change in time. The term with ∇² is spreading: it is positive where a point has less than its neighbors, so that material flows in. The remaining terms are the reaction, the resupply and the removal. The box after the equations goes through them one at a time.</p>
+</aside>
+</section>
+</body>
+</html>

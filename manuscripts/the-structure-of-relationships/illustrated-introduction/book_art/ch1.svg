@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="842" viewBox="0 0 640 421" role="img" aria-labelledby="title description">
+  <title id="title">Holding force and extension</title>
+  <desc id="description">The two straight lines meet at zero. After one millimeter of extension one spring requires a holding force of one newton and the other two newtons. Filled dots show measured points. The dashed guide marks a half millimeter.</desc>
+  <rect id="paper" width="640" height="421" fill="#ffffff" />
+  <g id="drawing" fill="none">
+    <text id="label-holding-force-n" x="28" y="31.667" text-anchor="start" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c2b2f" xml:space="preserve">Holding force (N)</text>
+    <polyline points="69,258.5 76,258.5" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <text id="label-0-5" x="61" y="267.833" text-anchor="end" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">0.5</text>
+    <polyline points="69,195 76,195" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <text id="label-1" x="61" y="204.333" text-anchor="end" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">1</text>
+    <polyline points="69,68 76,68" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <text id="label-2" x="61" y="77.333" text-anchor="end" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">2</text>
+    <g id="dashed-vertical">
+      <polyline points="259,195 259,202" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="259,210 259,217" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="259,225 259,232" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="259,240 259,247" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="259,255 259,262" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="259,270 259,277" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="259,285 259,292" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="259,300 259,307" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="259,315 259,319" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+    </g>
+    <polyline points="76,322 76,60" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+    <polyline points="76,322 449,322" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+    <polyline points="76,322 76,329" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <text id="label-0" x="76" y="357.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">0</text>
+    <polyline points="259,322 259,329" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <text id="label-0-5-2" x="259" y="357.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">0.5</text>
+    <polyline points="442,322 442,329" fill="none" stroke="#476066" stroke-width="2" stroke-linejoin="round" />
+    <text id="label-1-2" x="442" y="357.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">1</text>
+    <polyline points="76,322 442,195" fill="none" stroke="#1c4e55" stroke-width="4" stroke-linejoin="round" />
+    <g id="dot">
+      <ellipse cx="442" cy="195" rx="6" ry="6" fill="#1c2b2f" stroke="none" stroke-width="2" />
+    </g>
+    <text id="label-1-n-mm" x="460" y="204.667" text-anchor="start" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c4e55" xml:space="preserve">1 N/mm</text>
+    <polyline points="76,322 442,68" fill="none" stroke="#1c4e55" stroke-width="4" stroke-linejoin="round" />
+    <g id="dot-2">
+      <ellipse cx="442" cy="68" rx="6" ry="6" fill="#1c2b2f" stroke="none" stroke-width="2" />
+    </g>
+    <text id="label-2-n-mm" x="460" y="77.667" text-anchor="start" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c4e55" xml:space="preserve">2 N/mm</text>
+    <g id="dot-3">
+      <ellipse cx="76" cy="322" rx="6" ry="6" fill="#1c2b2f" stroke="none" stroke-width="2" />
+    </g>
+    <text id="label-extension-mm" x="259" y="404.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c2b2f" xml:space="preserve">Extension (mm)</text>
+  </g>
+</svg>

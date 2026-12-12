@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch025.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-use" class="level2">
+<h2>19. Can an object use its own information?</h2>
+<p>Someone looking at the sheet can read the spot’s displacement and infer where it was cut. What would convince us that the spot could use its own scar? We ought to be able to say what the spot does because the record is there. In the magnet chapter we imagined wiring a detector to a switch, changing its reading and watching for a movement. We can do a more revealing version of that experiment in a device whose wiring is known. Its controller has a bit to protect and two possible places to keep it.</p>
+<p>The choice matters because the noise comes in two forms. Recall <a href="ch015.xhtml#ch-two-fading-memories">Chapter 11</a>. When both signs flip together, a sign read alone becomes unreliable. Their agreement can survive every shared flip. Under independent flips, an individual flip changes the agreement. Under these conditions storing the bit in one group is safer. If the surroundings can switch between kinds of noise, a well-timed move can help the bit last. The controller only needs to find out what the noise is doing. It never needs to know the value of the bit.</p>
+<section id="how-to-give-the-controller-the-wrong-news" class="level3">
+<h3>How to give the controller the wrong news</h3>
+<p>There are three components besides the environmental switch. A sensor records its position. A controller receives the signal and selects an encoding. The bit occupies whatever storage the controller last chose. Unplugging the sensor is a tempting test. But then the controller would lose both the news of the present noise and the activity of moving the bit. If performance worsened, which loss mattered?</p>
+<p>Let the controller listen to a sensor recording from an independent run. The recorded switch changes at the same average rate. The controller can follow its usual rule, and it will move the bit just as often. What the playback has lost is the timing of the changes <em>in the current run</em>. Sometimes its reading agrees with the live switch by chance. Sometimes it recommends just the wrong storage.</p>
+<section id="a-trial-in-which-the-two-signals-disagree" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">A trial in which the two signals disagree</h4>
+<p>Start a bit under shared noise. The live sensor reports that setting, sending the bit into storage by agreement. Suppose the replay, at the same instant, reports independent noise. The controller puts the bit in a single group. Its policy is working in both trials. Only one move suits the noise the bit actually encounters.</p>
+<p>Read the bit after five time units and compare it with the one originally written. Repeating the trial gives us a recovery rate. For a device with several sensors it is possible to replay just one input. Match how often it adjusts, and examine which adjustments it makes and what follows.</p>
+</section>
+<p><span id="fig-live-loop"/></p>
+<figure>
+<img src="../media/file46.png" alt="Figure 47. The live arrangement and the replayed one. The noise switch acts on the stored bit in both. In the live arrangement the sensor tells the controller what the switch is doing now. In the replay the controller is fed a sensor record from a different run."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 47.</span> The live arrangement and the replayed one. The noise switch acts on the stored bit in both. In the live arrangement the sensor tells the controller what the switch is doing now. In the replay the controller is fed a sensor record from a different run.</figcaption>
+</figure>
+</section>
+<section id="what-five-units-bought" class="level3">
+<h3>What five units bought</h3>
+<p>The table gives the recovery probabilities and their conversion into certainties using <a href="ch018.xhtml#ch-forget-or-reader">Chapter 13</a>. For example, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.819</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>1</mn><mo>=</mo><mn>0.638</mn></mrow><annotation encoding="application/x-tex">2(0.819)-1=0.638</annotation></semantics></math>. A tested decoder gives a lower bound on certainty. It reaches equality if the decoder is optimal.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Storage method</th>
+<th>Correct recovery</th>
+<th>Certainty at least</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fixed single-group encoding</td>
+<td>62.2%</td>
+<td>0.244</td>
+</tr>
+<tr class="even">
+<td>Fixed agreement encoding</td>
+<td>77.4%</td>
+<td>0.548</td>
+</tr>
+<tr class="odd">
+<td>Immediate live sensing</td>
+<td>81.9%</td>
+<td>0.638</td>
+</tr>
+<tr class="even">
+<td>Independent replay</td>
+<td>68.3%</td>
+<td>0.366</td>
+</tr>
+</tbody>
+</table>
+<p><span id="fig-live-replay"/></p>
+<figure>
+<img src="../media/file47.png" alt="Figure 48. Recovery of the bit after five time units under the four arrangements. The controller is equally active with the live sensor and with the replay."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 48.</span> Recovery of the bit after five time units under the four arrangements. The controller is equally active with the live sensor and with the replay.</figcaption>
+</figure>
+<p>The best fixed policy recovered 77.4% of the bits. A live signal improved the rate by 4.5 percentage points. Following the replay cost 9.1 points relative to the same fixed policy. Together these make the 13.6-point difference between immediate live sensing and independent replay. The controller was equally busy in the two runs.</p>
+<p>This device <strong><a href="ch059.xhtml#g-use" class="term">uses</a></strong> a record. We selected the bit, sensor and policy in advance. Changing the reading under matched conditions changed both the controller’s choice and the prospect of recovering the bit. There is a quantitative limit to what the two success rates could tell us about the sensor. Assume the full replay stream has the marginal distribution of the live sensor, is independent of the exogenous environmental history, and feeds the same downstream mechanism. Under those assumptions, the relative entropy between the live and replay joint laws equals the mutual information between environment history and sensor stream. Passing the joint data through the recovery test cannot increase relative entropy. Treating the measured success rates as the probabilities in the calculation gives at least 0.0682 bits per trial about the conditions for keeping the bit. <a href="ch057.xhtml#note-l">Note L</a> gives the derivation.</p>
+<p id="work-alongside-replay">If we built the controller, we could put a meter on its power supply and ask how much work each policy cost per trial. Two controllers could draw the same power and put the bit in different places. We would still need to read the bit at the end. <a href="ch057.xhtml#controller-energy-comparison">Note L describes the work and heat measurements we could make alongside a replay.</a></p>
+</section>
+<section id="why-watching-the-wires-isnt-enough" class="level3">
+<h3>Why watching the wires isn’t enough</h3>
+<p>Record the noise switch, sensor signal, controller action and final bit. Connected statistics can join all of them. The switch sends information to the sensor and selects noise that acts directly on the stored bit. That common source can make the sensor and outcome vary together even if the controller takes no notice of the sensor. Playback breaks the route from the <em>present</em> switch to the controller’s input. It leaves the direct action of noise on the bit and the controller’s activity in place. It is the middle-seat experiment of <a href="ch012.xhtml#ch-outlives-parts">Chapter 8</a>, now performed on a record.</p>
+<p>In another apparatus we would have to check what might change along with the signal. Match the energy used, amount of activity, noise statistics and timing. Where possible, overwrite the sensor register or hold its value fixed while leaving every other input alone. Breaking and then restoring a connection supplies another test when two mechanisms behave alike before the break.</p>
+<h4 class="unnumbered unlisted" id="network-verb-intervention">Which verb will the network choose?</h4><p>A similar swap is possible inside a neural network. Imagine a language model that has just read “The key beside the old locks.” Suppose it expects <em>is</em>. Give it “The keys beside the old locks” and it favors <em>are</em>. In both trials the last word it read was <em>locks</em>. Somewhere in the computation the earlier noun has made a difference.</p>
+<p>Pause the model after <em>locks</em> and save the numbers at one position in a middle layer. Train a separate reader, a <em>probe</em>, to guess from those numbers whether the subject was singular or plural. Test it on sentences with nouns it has never seen. If it succeeds, we have found a place from which we can read the distinction. To ask what supports that reading, we can remove the directions the probe relied on, train a fresh probe of the same kind, and see how much it can recover. This removal is an <em>ablation</em>. Repeat it with the same number of randomly chosen directions to see how much any removal of that size costs. If the reading disappears, we have learned something about its support at this site for this kind of reader. Elazar and colleagues used such removals to test what readable features contribute to a model’s behavior. <a href="ch061.xhtml#ref-amnesic">[89]</a></p>
+<p>We can ask the model itself. Run the singular sentence again. At the chosen position, replace the candidate signal with its value from the plural run, then let the computation finish. Does <em>are</em> gain ground against <em>is</em>? Try the reverse swap, repeat it with other nouns, and use a donor sentence with a different noun but the same number as a control. This exchange of internal values is called <em>activation patching</em>. If the verb follows the donor’s number under those controls, we have evidence that the route contributes to this choice on these sentences. The exchanged values might also carry a correlated feature. If the verb stays put, the model might have another route for agreement. Which inputs we exchange and how we score the result can change what the test reveals. <a href="ch061.xhtml#ref-patching">[90]</a></p>
+</section>
+<section id="when-the-reader-is-walking" class="level3">
+<h3>When the reader is walking</h3>
+<p>A fruit fly has a heading estimate visible to an investigator as a bump of activity in a ring of neurons in its central complex. The bump follows visual landmarks. In darkness the network continues to update its estimate from the fly’s own motion. Seeing the bump move tells the investigator what the circuit records. The question about use is what the fly will do if the estimate changes while the animal is already walking.</p>
+<p>Green and colleagues rotated the internal estimate away from its previous value by a chemogenetic intervention. The flies slowed and turned in the direction that would restore the earlier internal heading [<a href="ch061.xhtml#ref-green2019">30</a>]. The observed turns support a model in which the fly uses the heading estimate to control its walking. Assigning knowledge of the direction to every part of the neural ring would require different evidence. We shall return to the compass after studying a recovering reader, when we can ask how a changed association between a landmark and the bump’s position persists.</p>
+<p>The controller was built to protect a bit. The fly’s behavior supplied evidence for a route already present in a living organization. Both experiments tell us how to pose a further test. Let two readers register different features of the same surroundings and feed one decision. First replace both streams with a pair recorded together on an independent trial. That keeps the two readings in step with one another while taking away their connection to the present surroundings. A loss of accuracy, with timing and other conditions held fixed, would tell us that the choice depended on fresh news from at least one reader. We could then interrupt their routes separately and test their combination. Even a device that merely adds the two live signals can use both without exhibiting a higher-order effect in its response. <a href="ch041.xhtml#ch-horizons">Chapter 32</a> describes this as a proposed test of a shared history.</p>
+<p>On the chemical sheet, the open question is closer to home. A trace of a first cut might alter the spot’s response to another injury. To separate the effect of the first injury from the effect of its record we will need to find something on the sheet we can exchange between histories.</p>
+<section id="in-the-notebook-18" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+Matched changes in a record can establish what a process uses it for. Live and replayed controllers moved the bit equally often, yet recovered it 81.9% and 68.3% of the time, respectively.
+</dd>
+<dd>
+<p>The switch was a common cause of the sensor reading and the bit’s fate. Playback interrupted one route while preserving the other.</p>
+</dd>
+<dd>
+<p>Walking flies slowed and turned when their internal heading estimate was changed. This is observed behavior. A replayed route between two readers making a joint decision is a proposed experiment.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+Does the spot use its scar? Could a record help maintain its own source, so that the source can make another reading?
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-use">use</a>.
+</dd>
+</dl>
+</section>
+</section>
+</section>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="856" viewBox="0 0 640 428" role="img" aria-labelledby="title description">
+  <title id="title">Two ways to say red</title>
+  <desc id="description">With eyes closed, someone can hear and remember the word red. With eyes open, light from the peel can lead to a memory of its color. A listener hears the same word in both cases.</desc>
+  <rect id="paper" width="640" height="428" fill="#ffffff" />
+  <g id="drawing" fill="none">
+    <text id="label-eyes-closed" x="163" y="34.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c2b2f" xml:space="preserve">Eyes closed</text>
+    <text id="label-eyes-open" x="477" y="34.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="700" fill="#1c2b2f" xml:space="preserve">Eyes open</text>
+    <polyline points="27,53 613,53" fill="none" stroke="#779195" stroke-width="2" stroke-linejoin="round" />
+    <g id="eye">
+      <polyline points="129,99 130,99.638 131,100.256 132,100.856 133,101.436 134,101.997 135,102.54 136,103.063 137,103.567 138,104.053 139,104.519 140,104.966 141,105.394 142,105.804 143,106.194 144,106.565 145,106.917 146,107.25 147,107.564 148,107.859 149,108.135 150,108.392 151,108.63 152,108.849 153,109.048 154,109.229 155,109.391 156,109.534 157,109.657 158,109.762 159,109.848 160,109.914 161,109.962 162,109.99 163,110 164,109.99 165,109.962 166,109.914 167,109.848 168,109.762 169,109.657 170,109.534 171,109.391 172,109.229 173,109.048 174,108.849 175,108.63 176,108.392 177,108.135 178,107.859 179,107.564 180,107.25 181,106.917 182,106.565 183,106.194 184,105.804 185,105.394 186,104.966 187,104.519 188,104.053 189,103.567 190,103.063 191,102.54 192,101.997 193,101.436 194,100.856 195,100.256 196,99.638 197,99" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" />
+      <polyline points="141,105.394 138.58,111.394" fill="none" stroke="#1c2b2f" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="163,110 163,116" fill="none" stroke="#1c2b2f" stroke-width="2" stroke-linejoin="round" />
+      <polyline points="185,105.394 187.42,111.394" fill="none" stroke="#1c2b2f" stroke-width="2" stroke-linejoin="round" />
+    </g>
+    <g id="eye-2">
+      <polyline points="443,99 444,99.753 445,100.484 446,101.193 447,101.879 448,102.542 449,103.183 450,103.802 451,104.398 452,104.971 453,105.522 454,106.051 455,106.557 456,107.041 457,107.502 458,107.94 459,108.356 460,108.75 461,109.121 462,109.47 463,109.796 464,110.099 465,110.381 466,110.639 467,110.875 468,111.089 469,111.28 470,111.449 471,111.595 472,111.719 473,111.82 474,111.899 475,111.955 476,111.989 477,112 478,111.989 479,111.955 480,111.899 481,111.82 482,111.719 483,111.595 484,111.449 485,111.28 486,111.089 487,110.875 488,110.639 489,110.381 490,110.099 491,109.796 492,109.47 493,109.121 494,108.75 495,108.356 496,107.94 497,107.502 498,107.041 499,106.557 500,106.051 501,105.522 502,104.971 503,104.398 504,103.802 505,103.183 506,102.542 507,101.879 508,101.193 509,100.484 510,99.753 511,99" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" />
+      <polyline points="443,99 444,98.247 445,97.516 446,96.807 447,96.121 448,95.458 449,94.817 450,94.198 451,93.602 452,93.029 453,92.478 454,91.949 455,91.443 456,90.959 457,90.498 458,90.06 459,89.644 460,89.25 461,88.879 462,88.53 463,88.204 464,87.901 465,87.619 466,87.361 467,87.125 468,86.911 469,86.72 470,86.551 471,86.405 472,86.281 473,86.18 474,86.101 475,86.045 476,86.011 477,86 478,86.011 479,86.045 480,86.101 481,86.18 482,86.281 483,86.405 484,86.551 485,86.72 486,86.911 487,87.125 488,87.361 489,87.619 490,87.901 491,88.204 492,88.53 493,88.879 494,89.25 495,89.644 496,90.06 497,90.498 498,90.959 499,91.443 500,91.949 501,92.478 502,93.029 503,93.602 504,94.198 505,94.817 506,95.458 507,96.121 508,96.807 509,97.516 510,98.247 511,99" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" />
+      <ellipse cx="477" cy="99" rx="8" ry="8" fill="#ffffff" stroke="#1c2b2f" stroke-width="2" />
+      <ellipse cx="477" cy="99" rx="4" ry="4" fill="#1c2b2f" stroke="none" stroke-width="2" />
+    </g>
+    <text id="label-you-hear-someone" x="163" y="156.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">You hear someone</text>
+    <text id="label-say-red" x="163" y="187.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">say “red.”</text>
+    <g id="arrow">
+      <polyline points="163,209 163,231" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+      <polyline points="158,225 163,231 168,225" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+    <text id="label-light-from-the-peel" x="477" y="156.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">Light from the peel</text>
+    <text id="label-reaches-your-eyes" x="477" y="187.667" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="26" font-weight="400" fill="#1c2b2f" xml:space="preserve">reaches your eyes.</text>
+    <g id="arrow-2">
+      <polyline points="477,209 477,231" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+      <polyline points="472,225 477,231 482,225" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+    <text id="label-you-remember" x="163" y="269.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">You remember</text>
+    <text id="label-the-word" x="163" y="299.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">the word.</text>
+    <text id="label-you-remember-2" x="477" y="269.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">You remember</text>
+    <text id="label-the-color-you-saw" x="477" y="299.333" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="25" font-weight="400" fill="#1c2b2f" xml:space="preserve">the color you saw.</text>
+    <polyline points="163,313 163,335 477,335 477,313" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+    <g id="arrow-3">
+      <polyline points="320,335 320,357" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+      <polyline points="315,351 320,357 325,351" fill="none" stroke="#476066" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+    <rect x="27" y="369" width="586" height="59" rx="0" fill="#edf3f1" stroke="none" stroke-width="2" />
+    <text id="label-your-listener-hears-red" x="320" y="408" text-anchor="middle" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="29" font-weight="700" fill="#1c4e55" xml:space="preserve">Your listener hears “Red.”</text>
+  </g>
+</svg>

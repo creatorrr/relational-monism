@@ -1,0 +1,61 @@
+body { margin: 5%; font-family: Georgia, "Times New Roman", serif; line-height: 1.62; font-size: 1em; orphans: 2; widows: 2; }
+p { margin: 0.82em 0; text-indent: 0; text-align: left; }
+h1,h2,h3,h4 { font-family: sans-serif; line-height: 1.25; font-weight: 650; text-align: left; hyphens: none; }
+h1 { font-size: 1.65em; margin-top: 1.8em; margin-bottom: 1.05em; }
+h2 { font-size: 1.38em; margin-top: 1.4em; margin-bottom: .8em; }
+h3 { font-size: 1.12em; margin-top: 1.5em; }
+h4 { font-size: 1em; margin: .2em 0 .5em; }
+a { color: #086c76; text-decoration: none; border-bottom: 1px solid rgba(8,108,118,.4); overflow-wrap: break-word; }
+a.term { color: inherit; border-bottom: 1px dotted rgba(128,128,128,.9); }
+a.footnote-ref { border-bottom: none; }
+img { max-width: 100%; height: auto; object-fit: contain; }
+figure { display: block; margin: 1.45em 0 1.55em; text-align: center; break-inside: avoid; page-break-inside: avoid; }
+figure img { display: block; margin: 0 auto; width: 100%; max-width: 100%; height: auto; background: white; border-radius: 4px; }
+figcaption { display: block; margin: .6em .15em 0; font-family: sans-serif; font-size: .82em; line-height: 1.4; text-align: left; }
+.figno { font-weight: 650; }
+.display-equation { margin: 1.1em 0; break-inside: avoid; page-break-inside: avoid; }
+.display-equation p { display: flex; align-items: center; margin: 0; text-align: center; }
+.display-equation math { flex: 1 1 auto; min-width: 0; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.eqno { flex: 0 0 auto; margin-left: .6em; font-family: sans-serif; font-size: .78em; opacity: .65; }
+blockquote { margin: 1.2em 0; padding: .25em 0 .25em 1em; border-left: 3px solid #398f90; }
+.inset, .explainer, .notebook { margin: 1.55em 0; padding: .65em .85em; border-radius: .25em; }
+.inset { border: 1px solid #398f90; border-left-width: .28em; }
+.inset.predict, .inset.tryit { border-color: #7b55a6; }
+.inset.definition { border-color: #5c6f82; }
+.inset.mathbox { border-color: #b5651d; }
+.inset > :first-child, .explainer > :first-child, .notebook > :first-child { margin-top: .18em; break-after: avoid; page-break-after: avoid; }
+.inset > :last-child, .explainer > :last-child, .notebook > :last-child { margin-bottom: .18em; }
+.inset > .display-equation { margin: .65em 0; }
+.inset table { margin: .55em 0; }
+.explainer { border: 1px dashed #b5651d; background: rgba(181,101,29,.07); font-size: .95em; }
+.explainer h4::before { content: "In plain terms: "; font-weight: 400; opacity: .75; }
+.notebook { border-top: 2px solid #5c6f82; border-bottom: 2px solid #5c6f82; background: rgba(128,128,128,.08); font-family: sans-serif; font-size: .9em; line-height: 1.5; }
+.notebook dt { font-variant: small-caps; letter-spacing: .05em; font-weight: 650; margin-top: .7em; }
+.notebook dd { margin: .15em 0 .3em 0; }
+.notebook dd p { margin: .3em 0; }
+.gterm { font-family: sans-serif; font-weight: 650; }
+dl > dt { margin-top: .9em; }
+dl > dd { margin-left: 1.1em; }
+table { border-collapse: collapse; margin: 1em 0; width: 100%; font-size: .88em; }
+th, td { border-bottom: 1px solid #9ca5af; text-align: left; padding: .4em .3em; vertical-align: top; }
+th { font-family: sans-serif; }
+pre,code { white-space: pre-wrap; overflow-wrap: anywhere; }
+li { margin: .35em 0; }
+nav ol { padding-left: 1.25em; }
+nav li { margin: .45em 0; }
+section.footnotes { font-size: .9em; }
+.edition { font-family: sans-serif; font-size: .9em; letter-spacing: .04em; }
+@media (min-width: 800px) { body { max-width: 42em; margin: 2.5em auto; padding: 0 1.2em; } }
+
+/* narrow screens: give equations and tables a little more room */
+th { -webkit-hyphens: auto; hyphens: auto; overflow-wrap: break-word; }
+@media (max-width: 32em) {
+  .display-equation math { font-size: .9em; }
+  .eqno { margin-left: .35em; }
+  table { font-size: .8em; }
+  th, td { padding: .35em .22em; }
+}
+
+/* Alternate encodings belong to the formula, not to the printed line. */
+annotation, annotation-xml { display: none; }
+p > math[display="block"] { max-width: 100%; overflow-x: auto; }

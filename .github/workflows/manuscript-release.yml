@@ -1,0 +1,82 @@
+name: Manuscript release
+
+on:
+  push:
+    tags:
+      - 'manuscript-the-structure-of-relationships-v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: manuscript-release-${{ github.ref }}
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - name: Get version
+        id: version
+        run: |
+          version=preview
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            if [[ ! "$GITHUB_REF_NAME" =~ ^manuscript-the-structure-of-relationships-(v[0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
+              echo "::error::Use the tag manuscript-the-structure-of-relationships-vMAJOR.MINOR.PATCH"
+              exit 1
+            fi
+            version="${BASH_REMATCH[1]}"
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: jdx/mise-action@v4
+        with:
+          version: '2026.10.3'
+          cache: false
+      - name: Install Chromium and fonts
+        run: |
+          mise exec -- uv run --locked playwright install --with-deps chromium
+          sudo apt-get install -y fonts-liberation fonts-noto-core fonts-stix
+      - name: Render both editions
+        env:
+          MANUSCRIPT_VERSION: ${{ steps.version.outputs.version }}
+          MANUSCRIPT_OUTPUT_DIR: ${{ runner.temp }}/manuscript-renders
+        run: mise run manuscript:render
+      - uses: actions/upload-artifact@v6
+        with:
+          name: manuscript-renders
+          path: ${{ runner.temp }}/manuscript-renders
+          if-no-files-found: error
+
+  publish:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: render
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: manuscript-renders
+          path: renders
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.render.outputs.version }}
+        run: |
+          assets=()
+          for edition in research-edition illustrated-introduction; do
+            for extension in pdf epub; do
+              asset="renders/the-structure-of-relationships-$edition-$VERSION.$extension"
+              test -s "$asset"
+              assets+=("$asset")
+            done
+          done
+          gh release create "$GITHUB_REF_NAME" "${assets[@]}" \
+            --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "The Structure of Relationships $VERSION" --generate-notes

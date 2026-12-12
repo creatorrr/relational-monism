@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <title>ch015.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css" />
+</head>
+<body epub:type="bodymatter">
+<section id="ch-two-fading-memories" class="level2">
+<h2>11. When two fading memories remember something together</h2>
+<p>Here is a place to put a message where a certain kind of noise can never touch it. The two sign displays on the table each have a private clock that reverses that display alone. A third clock can reverse them both at once. Set both signs to plus. Hold the private clocks still while the shared clock gives one tick. Now both read minus. Someone who comes in at this point can still tell you one thing that was true before the tick. The signs agreed.</p>
+<p>Suppose that agreement <em>was</em> the message. Every tick of the shared clock would then change what a visitor saw while preserving what the visitor needed to learn.</p>
+<section id="where-to-write-a-zero" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">Where to write a zero</h4>
+<p>Choose the sign A at random. To write 0, make B agree with A. To write 1, give B the opposite sign. A reader looking at either display alone sees a fair sign for either message. A reader who multiplies the signs gets <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">+1</annotation></semantics></math> for 0 and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> for 1.</p>
+<p>One shared pulse gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">(-A)(-B)=AB</annotation></semantics></math>. If both signs have just gone from plus to minus, a private pulse at A will now make A plus and leave B minus. The product changes sign, since <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>A</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi><mo>=</mo><mi>−</mi><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">(-A)B=-AB</annotation></semantics></math>. In a larger group of sites the same test tells us which products survive a known disturbance. A flip affecting an odd number of a product’s signs reverses the record.</p>
+</section>
+<p><span id="fig-shared-flips"></span></p>
+<figure>
+<img src="../media/file24.png" alt="Figure 25. Storing a bit in the agreement of two signs. The shared flip reverses both signs and leaves their product. A flip of either sign alone reverses the product." />
+<figcaption aria-hidden="true"><span class="figno">Figure 25.</span> Storing a bit in the agreement of two signs. The shared flip reverses both signs and leaves their product. A flip of either sign alone reverses the product.</figcaption>
+</figure>
+<p>We can ask how long each of our three possible records lasts. Give the two private clocks rates <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">\beta</annotation></semantics></math>, and the shared clock rate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>γ</mi><annotation encoding="application/x-tex">\gamma</annotation></semantics></math>. From <a href="ch013.xhtml#eq-parity-decay">(21)</a>, the correlation of A with its starting sign decays as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>exp</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>α</mi><mo>+</mo><mi>γ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\exp[-2(\alpha+\gamma)t]</annotation></semantics></math>. Both clocks that can flip A enter the rate. For B it is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>exp</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>β</mi><mo>+</mo><mi>γ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\exp[-2(\beta+\gamma)t]</annotation></semantics></math>. For the product we get <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>exp</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>α</mi><mo>+</mo><mi>β</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\exp[-2(\alpha+\beta)t]</annotation></semantics></math>. We could run the shared clock as fast as we pleased. Its rate would still never appear in the lifetime of the product.</p>
+<p>The two-triple model of <a href="ch013.xhtml#ch-empty-memory">Chapter 9</a> gives a sense of the size of the effect. After five time units, a receiver recovered individual starting signs about 53% of the time. Reading the agreement bit succeeded about 77% of the time. In <a href="ch012.xhtml#ch-outlives-parts">Chapter 8</a> we followed a relationship as it changed carriers. Here we have deliberately entrusted a message to a relationship because the noise treats that relationship more gently than it treats either carrier.</p>
+<section id="finding-where-the-protection-lies" class="level3">
+<h3>Finding where the protection lies</h3>
+<p>So far someone has let us see the wiring. What if we are allowed to inspect six spins and nobody tells us which ones share a disturbance?</p>
+<p>Draw two arrows at right angles in the notebook and turn both a quarter turn clockwise. They still meet at a right angle. Turn only one and they now lie along the same line. This little drawing helps with a six-spin search in which a hidden triple underwent the same random rotation on every trial. All the other sites rotated independently. For a pair of spin-half particles the collective quantity preserved by a common rotation is the total spin. The singlet has total spin zero and the triplet total spin one<span id="xloc-singlet"></span><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a>. A common rotation never mixes the two. An exchange observable, built from the pair’s X, Y and Z correlations together, tells them apart.</p>
+<p>The investigators could search for a group whose readings revealed the starting value well. That was the raw transmission score. They could also subtract whatever the separate parts transmitted on their own and rank the groups by the remainder, the connected score. For either sort of search, knowing to try the exchange observable was an additional physical clue.</p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Test conditions</th>
+<th style="text-align: right;">Preparations per trial</th>
+<th>Recovery of the correct triple</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Standard test</td>
+<td style="text-align: right;">1,024</td>
+<td>Raw and connected searches: 15 of 40 each. Search with the exchange observable: 40 of 40.</td>
+</tr>
+<tr class="even">
+<td>Standard test</td>
+<td style="text-align: right;">8,192</td>
+<td>All three searches: 40 of 40.</td>
+</tr>
+<tr class="odd">
+<td>Strong individual memories at the other sites</td>
+<td style="text-align: right;">8,192</td>
+<td>Raw search and raw exchange ranking: 0 of 40 each. Connected search: 40 of 40.</td>
+</tr>
+<tr class="even">
+<td>Strong individual memories at the other sites</td>
+<td style="text-align: right;">1,024</td>
+<td>Connected search without prior information: 6 of 40. Connected search with the exchange observable: 35 of 40.</td>
+</tr>
+</tbody>
+</table>
+<p>In the ordinary runs, knowing which observable to try helped more than making the subtraction. With 8,192 preparations the three searches all succeeded. The revealing variation was to let unrelated individual sites have strong memories of their own. Comparing two good individual memories can give a large transmission score even when nothing special happens to the pair together. In those runs the raw rankings missed the hidden triple every time. The connected search stripped out the individual transmissions and found the triple on every run with enough preparations. At 1,024 preparations, the exchange observable gave that search a considerable advantage. These counts belong to simulations under the stated noise models. They tell us where the subtraction proposed in <a href="ch006.xhtml#ch-orders">Chapter 4</a> actually earned its place.</p>
+</section>
+<section id="can-a-single-column-keep-itself-up-to-date" class="level3">
+<h3>Can a single column keep itself up to date?</h3>
+<p>There is an unexpected economy in the original displays. Someone maintaining the product column can work out its next entry without knowing either sign. For a moment keep all three columns and check the claim against a run we can do by hand.</p>
+<section id="follow-the-same-pulses-in-two-notebooks" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">Follow the same pulses in two notebooks</h4>
+<p>Begin with A plus and B minus. In one notebook record each sign and multiply them. In the other write only their initial product and which clock ticks.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Event</th>
+<th>A and B after the event</th>
+<th>Product from both signs</th>
+<th>Product without the sign columns</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Start</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mo>,</mo><mi>−</mi></mrow><annotation encoding="application/x-tex">+,-</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
+<td>Start with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math>.</td>
+</tr>
+<tr class="even">
+<td>A shared flip</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mo>,</mo><mi>+</mi></mrow><annotation encoding="application/x-tex">-,+</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
+<td>Keep <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math>.</td>
+</tr>
+<tr class="odd">
+<td>Flip A alone</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mo>,</mo><mi>+</mi></mrow><annotation encoding="application/x-tex">+,+</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math></td>
+<td>Change <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math>.</td>
+</tr>
+<tr class="even">
+<td>Flip B alone</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>+</mi><mo>,</mo><mi>−</mi></mrow><annotation encoding="application/x-tex">+,-</annotation></semantics></math></td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math></td>
+<td>Change <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math>.</td>
+</tr>
+</tbody>
+</table>
+<p>These two ways of keeping the product agree for any sequence of flips. If the next event is unknown, the private clocks still give its combined reversal rate. We can predict the probabilities of subsequent products from the present product and the rates.</p>
+</section>
+<p>A smaller description has <strong><a href="ch059.xhtml#g-closure" class="term">closure</a></strong> when that description can predict its own changes. The rail we studied in <a href="ch009.xhtml#ch-relationship-becomes-property">Chapter 6</a> could be treated as a beam on a workbench. Near a joint, the ways the ends were held mattered. We could test a single vibration mode of the steel table in the same spirit. Disturb the table again and try to predict the motion of that mode using it alone. If other modes affect what it does next, they have been crossed out of our notebook too soon.</p>
+</section>
+<section id="keeping-all-the-columns" class="level3">
+<h3>Keeping all the columns</h3>
+<p>Before deciding what we can afford to cross out, consider a change of coordinates that retains everything. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> be the list of all independent coordinates in the connected hierarchy. The map <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Φ</mi><annotation encoding="application/x-tex">\Phi</annotation></semantics></math> takes the state <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> to that list. The generator of the dynamics<span id="xloc-generator"></span><a href="#fn2" class="footnote-ref" id="fnref2" epub:type="noteref">2</a>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℒ</mi><annotation encoding="application/x-tex">\mathcal L</annotation></semantics></math>, gives the state’s instantaneous rate of change. Changing our coordinates amounts to applying the chain rule.</p>
+<div id="eq-hierarchy-dynamics" class="display-equation">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="center" style="text-align: center"><mover><mi>ρ</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>ℒ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ρ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mover><mi>k</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>D</mi><msub><mi>Φ</mi><mi>ρ</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mi>ℒ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ρ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>,</mo></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>ρ</mi><mo>=</mo><msup><mi>Φ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{gathered}\dot\rho=\mathcal L(\rho),\\\dot k=D\Phi_\rho[\mathcal L(\rho)],\\\rho=\Phi^{-1}(k).\end{gathered}</annotation></semantics></math> <span class="eqno">(25)</span></p>
+</div>
+<p>The first line supplies the original law of motion. The derivative of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Φ</mi><annotation encoding="application/x-tex">\Phi</annotation></semantics></math> in the second line turns the state’s motion into the motion of its list. Since the third line recovers <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math> from that list, the complete hierarchy can supply everything its own equation requires.</p>
+<p>What happens if we try to keep just the first few orders instead? For a finite isolated system the Hamiltonian supplies the generator. With memoryless surroundings an open system may have a Lindblad generator<span id="xloc-lindblad"></span><a href="#fn3" class="footnote-ref" id="fnref3" epub:type="noteref">3</a>. Neighbor interactions can couple the one-site equations to two-site states, the two-site equations to three-site states, and so on [<a href="ch061.xhtml#ref-gerasimenko2008">14</a>]. The same coupling appears in the connected coordinates. Dropping higher orders can deprive the terms we keep of the information they need to change correctly.</p>
+<section id="the-rate-survives-a-change-of-units" class="level4 unnumbered unlisted inset mathbox">
+<h4 class="unnumbered unlisted">The rate survives a change of units</h4>
+<p>A quantity <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> obeys <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>−</mi><mi>a</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\dot x=-a x</annotation></semantics></math>. Someone who records twice its value, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y=2x</annotation></semantics></math>, obtains <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>y</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>−</mi><mi>a</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">\dot y=-a y</annotation></semantics></math>. Both observers find the same decay rate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>. In several coordinates, a Jacobian can mix the coordinates of a small displacement as well as rescale them.</p>
+</section>
+<p>Choose a stationary state and write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>J</mi><mo>*</mo></msub><annotation encoding="application/x-tex">J_*</annotation></semantics></math> for the Jacobian<span id="xloc-jacobian"></span><a href="#fn4" class="footnote-ref" id="fnref4" epub:type="noteref">4</a> of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Φ</mi><annotation encoding="application/x-tex">\Phi</annotation></semantics></math> there. It takes a small departure <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mi>ρ</mi></mrow><annotation encoding="application/x-tex">\delta\rho</annotation></semantics></math> from that state to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mi>k</mi><mo>=</mo><msub><mi>J</mi><mo>*</mo></msub><mi>δ</mi><mi>ρ</mi></mrow><annotation encoding="application/x-tex">\delta k=J_*\delta\rho</annotation></semantics></math>. The reference state stays put, so this linear change of coordinates stays fixed. The equation for a small departure becomes</p>
+<div id="eq-similarity" class="display-equation">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mover><mi>k</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>A</mi><mspace width="0.167em"></mspace><mi>δ</mi><mi>k</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>A</mi><mo>=</mo><msub><mi>J</mi><mo>*</mo></msub><mi>ℒ</mi><msubsup><mi>J</mi><mo>*</mo><mrow><mi>−</mi><mn>1</mn></mrow></msubsup><mi>.</mi></mrow><annotation encoding="application/x-tex">\delta\dot k=A\,\delta k,\qquad A=J_*\mathcal L J_*^{-1}.</annotation></semantics></math> <span class="eqno">(26)</span></p>
+</div>
+<p>To use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>, translate a displacement back to the original coordinates, let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℒ</mi><annotation encoding="application/x-tex">\mathcal L</annotation></semantics></math> act, and translate the result to the hierarchy. This similarity transformation leaves the decay rates and oscillation frequencies intact. Keeping all independent coordinates buys us a way to see which orders of relationship a mode occupies.</p>
+<p>In a finite isolated system the oscillation frequencies come from differences between energies divided by Planck’s constant. There is no exact exponential decay. Decaying modes occur in open systems, in effective descriptions that have discarded information, and in certain large-system limits. For an eigenvalue <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> with negative real part, the decay time is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">e</mi></mrow><mspace width="0.167em"></mspace><mi>λ</mi></mrow><annotation encoding="application/x-tex">-1/\mathrm{Re}\,\lambda</annotation></semantics></math>. A system with a few times much longer than the rest is called metastable. After the fast modes have died away, the slow ones may make a good reduced description [<a href="ch061.xhtml#ref-macieszczak2016">15</a>]. A conserved or slowly varying quantity can be spread over many sites. The linear calculation concerns small departures from the chosen stationary state. A pattern far away from it requires its own analysis.</p>
+</section>
+<section id="how-wrong-can-the-shorter-notebook-be" class="level3">
+<h3>How wrong can the shorter notebook be?</h3>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℰ</mi><annotation encoding="application/x-tex">\mathcal E</annotation></semantics></math> take the full state to a compressed state <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>. For the shorter notebook we propose a physically legitimate law of motion <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ℒ</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi><mi mathvariant="normal">f</mi></mrow></msub><annotation encoding="application/x-tex">\mathcal L_{\mathrm{eff}}</annotation></semantics></math>. We can check it by taking the same small step in time in two ways.</p>
+<div id="eq-closure" class="display-equation">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℰ</mi><mi>ℒ</mi><mo>=</mo><msub><mi>ℒ</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi><mi mathvariant="normal">f</mi></mrow></msub><mi>ℰ</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\mathcal E\mathcal L=\mathcal L_{\mathrm{eff}}\mathcal E.</annotation></semantics></math> <span class="eqno">(27)</span></p>
+</div>
+<p>On the left we evolve the full state and compress what it becomes. On the right we compress first and follow the effective law. Agreement throughout the specified family gives exact closure. We will meet this test again in <a href="ch033.xhtml#a-state-for-the-next-encounter">Chapter 26</a>, when we decide what a record must retain for future probes, and in <a href="ch036.xhtml#transforms-of-readings">Chapter 28</a>, when we ask whether a physical change induces a change of a reading. In our two displays the product column passes this test after every private or shared flip.</p>
+<p>Suppose the two routes differ a little. The trace norm of their difference is the closure defect. If it stays below <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math> along the relevant trajectories, and the effective evolution cannot increase trace distance, the discrepancy after a time <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> is at most <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\varepsilon t</annotation></semantics></math>. A mistake made at one instant adds to the later errors, with no amplification. <a href="ch049.xhtml#note-d">Note D</a> gives the derivation and considers a compression that changes in time.</p>
+<p>Sometimes a discarded variable continues to influence what will happen. A record of the <em>past</em> of the retained variables may then be needed to predict their future [<a href="ch061.xhtml#ref-grigoletto2025">16</a>, <a href="ch061.xhtml#ref-mori1965">17</a>]. There is a danger at the opposite extreme, too. A meter stuck at a single value is wonderfully easy to predict. It tells its owner nothing that distinguishes one input from another. The product gave us both properties we wanted. We can update it from one column, and it carries the message. Private flips will eventually erase that message, however faithfully we calculate its decay.</p>
+</section>
+<section id="who-gets-to-see-the-two-signs" class="level3">
+<h3>Who gets to see the two signs?</h3>
+<p>To read the agreement bit we reached both displays, recorded their signs on the same trial, and multiplied. A lamp wired to light when the signs agree could do that job too. If the lamp stays lit when the displays are cleared, you can still recover the message. You cannot tell from that light whether both signs were plus or both were minus. Until now we have been free to look at either display ourselves. In the next part the reader has a definite place in the room. We begin with a row of 65 detectors that almost miss a distinction. A single additional detector in the right place can make it plain.</p>
+<section id="in-the-notebook-10" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+A shared reversal preserves a bit stored in the agreement of two signs. Private reversals set its lifetime.
+</dd>
+<dd>
+<p>Strongly transmitting individual sites can obscure the protected group. Removing their separate contributions helped recover it in the six-spin search.</p>
+</dd>
+<dd>
+<p>A closed description follows its own change. With contractive effective dynamics and a defect bounded by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>, accumulated error is at most <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\varepsilon t</annotation></semantics></math>.</p>
+</dd>
+<dd>
+<p>The full hierarchy has the same rates as the state. Interactions can make different orders depend on one another.</p>
+</dd>
+<dt>Crossed out</dt>
+<dd>
+<em>An object is what persists.</em> We learned to distinguish a lasting shape, a surviving readable difference, and a predictive law. A message can outlast every one of its carriers. The reference test, the intervention and the check for closure survive that revision.
+</dd>
+<dt>Open</dt>
+<dd>
+Which products can a reader with limited access actually read? Can one test ask both whether a proposed compression closes and what message it keeps?
+</dd>
+<dd>
+<p>We have tested how long a memory remains readable. What would show that anything uses the reading?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-closure">closure</a>.
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr />
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>Singlet and triplet.</em> Two spins can combine in four independent ways. In one of them, the singlet, the spins are exactly opposed whatever axis is chosen, and the pair has no net spin. The other three, the triplet, behave together like one larger spin. Rotating both spins by the same amount cannot turn a singlet into a triplet or the reverse, and the memory in this section relies on that fact.</p>
+</aside>
+<aside epub:type="footnote" id="fn2">
+<p><a href="#fnref2" class="footnote-back" role="doc-backlink">2</a>. <em>The generator, and the dot.</em> A dot over a symbol means its rate of change in time, as velocity is the rate of change of position. The generator is the rule that produces that rate from the present state: give it the state now and it returns how fast, and in what way, the state is changing. To know the generator is to know the law of motion.</p>
+</aside>
+<aside epub:type="footnote" id="fn3">
+<p><a href="#fnref3" class="footnote-back" role="doc-backlink">3</a>. <em>Lindblad generator.</em> A system in contact with its surroundings loses information to them. If the surroundings forget what they receive quickly enough, the system’s law of motion takes a standard form, worked out in the 1970s by Lindblad and by Gorini, Kossakowski and Sudarshan. It adds terms for damping and noise to the ordinary reversible motion.</p>
+</aside>
+<aside epub:type="footnote" id="fn4">
+<p><a href="#fnref4" class="footnote-back" role="doc-backlink">4</a>. <em>Jacobian.</em> When one list of numbers is computed from another, the Jacobian is the table that says how a small change in each input number changes each output number. It is the many-variable version of a slope. Here it converts a small change of the state into the corresponding small change of the hierarchy.</p>
+</aside>
+</section>
+</body>
+</html>

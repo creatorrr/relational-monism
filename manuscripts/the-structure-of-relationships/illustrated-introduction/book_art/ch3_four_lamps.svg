@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="318" viewBox="0 0 640 318" role="img" aria-labelledby="title desc">
+  <title id="title">Two lamp mixtures give the same three readings</title>
+  <desc id="desc">Each row is one counter. At unit power, lamps one, two and three contribute two, one and one to the first counter, one, two and one to the second, and one, one and two to the third. Lamp four alone contributes four to every counter. All six bars have equal length.</desc>
+  <rect x="0" y="0" width="640" height="318" fill="#ffffff" />
+  <g font-family="IBM Plex Sans, DejaVu Sans, sans-serif" fill="#1c2b2f" text-anchor="middle" font-size="25">
+    <g id="column-headings">
+      <text x="260" y="34" font-size="26" font-weight="700">Lamps 1, 2 and 3</text>
+      <text x="510" y="34" font-size="26" font-weight="700">Lamp 4 alone</text>
+      <text x="260" y="67" font-size="22" fill="#476066">each at unit power</text>
+      <text x="510" y="67" font-size="22" fill="#476066">at unit power</text>
+      <line x1="22" y1="88" x2="614" y2="88" stroke="#779195" stroke-width="2" />
+    </g>
+    <g id="counter-1">
+      <text x="20" y="141" font-size="23" text-anchor="start" font-weight="700" fill="#1c4e55">Counter 1</text>
+      <g id="counter-1-lamp-1">
+        <rect x="158" y="111" width="102" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="209.0" y="142" font-size="27">2</text>
+      </g>
+      <g id="counter-1-lamp-2">
+        <rect x="260" y="111" width="51" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="285.5" y="142" font-size="27">1</text>
+      </g>
+      <g id="counter-1-lamp-3">
+        <rect x="311" y="111" width="51" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="336.5" y="142" font-size="27">1</text>
+      </g>
+      <g id="counter-1-lamp-4">
+        <rect x="408" y="111" width="204" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="510" y="142" font-size="27" font-weight="700" fill="#1c4e55">4</text>
+      </g>
+    </g>
+    <g id="counter-2">
+      <text x="20" y="209" font-size="23" text-anchor="start" font-weight="700" fill="#1c4e55">Counter 2</text>
+      <g id="counter-2-lamp-1">
+        <rect x="158" y="179" width="51" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="183.5" y="210" font-size="27">1</text>
+      </g>
+      <g id="counter-2-lamp-2">
+        <rect x="209" y="179" width="102" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="260.0" y="210" font-size="27">2</text>
+      </g>
+      <g id="counter-2-lamp-3">
+        <rect x="311" y="179" width="51" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="336.5" y="210" font-size="27">1</text>
+      </g>
+      <g id="counter-2-lamp-4">
+        <rect x="408" y="179" width="204" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="510" y="210" font-size="27" font-weight="700" fill="#1c4e55">4</text>
+      </g>
+    </g>
+    <g id="counter-3">
+      <text x="20" y="277" font-size="23" text-anchor="start" font-weight="700" fill="#1c4e55">Counter 3</text>
+      <g id="counter-3-lamp-1">
+        <rect x="158" y="247" width="51" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="183.5" y="278" font-size="27">1</text>
+      </g>
+      <g id="counter-3-lamp-2">
+        <rect x="209" y="247" width="51" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="234.5" y="278" font-size="27">1</text>
+      </g>
+      <g id="counter-3-lamp-3">
+        <rect x="260" y="247" width="102" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="311.0" y="278" font-size="27">2</text>
+      </g>
+      <g id="counter-3-lamp-4">
+        <rect x="408" y="247" width="204" height="44" fill="#edf3f1" stroke="#476066" stroke-width="1.7" />
+        <text x="510" y="278" font-size="27" font-weight="700" fill="#1c4e55">4</text>
+      </g>
+    </g>
+  </g>
+</svg>

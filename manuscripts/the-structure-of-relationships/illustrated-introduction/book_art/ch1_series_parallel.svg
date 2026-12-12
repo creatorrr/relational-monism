@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="908" viewBox="0 0 640 454" role="img" aria-labelledby="title description">
+  <title id="title">Two arrangements of the same springs</title>
+  <desc id="description">A 1 mm extension of two 3 N/mm springs requires a holding force of 1.5 N for the end-to-end arrangement and 6 N for the side-by-side arrangement. The two springs in series each stretch 0.5 mm. Each parallel spring stretches 1 mm and pulls with 3 N.</desc>
+  <rect id="white-background" x="0" y="0" width="640" height="454" fill="white" />
+  <g id="common-loading">
+    <text x="30" y="31" font-family="IBM Plex Sans, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#1c2b2f">Each assembly stretches 1 mm</text>
+    <text x="30" y="61" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1c2b2f">Each spring has a stiffness of 3 N/mm.</text>
+    <path d="M30 81 H610" fill="none" stroke="#779195" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="end-to-end">
+    <text x="30" y="115" font-family="IBM Plex Sans, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#1c2b2f">End to end</text>
+    <path d="M59 131 V172" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 142 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 152 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 162 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 172 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M59 151 H80" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M80 151 h10 L95.14 140 L105.41 162 L115.68 140 L125.95 162 L136.23 140 L146.50 162 L156.77 140 L167.05 162 L177.32 140 L187.59 162 L197.86 140 L203 151 h10" fill="none" stroke="#1c2b2f" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M213 151 H225" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="231" cy="151" r="6" stroke="#1c2b2f" stroke-width="3" fill="white" />
+    <path d="M237 151 H250" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M250 151 h10 L265.14 140 L275.41 162 L285.68 140 L295.95 162 L306.23 140 L316.50 162 L326.77 140 L337.05 162 L347.32 140 L357.59 162 L367.86 140 L373 151 h10" fill="none" stroke="#1c2b2f" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M383 151 H400" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="397" y="136.0" width="6" height="30" fill="#1c2b2f" />
+    <path d="M411 151 H475" fill="none" stroke="#1c4e55" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M486 151 l-13 -6 v12 z" fill="#1c4e55" />
+    <text x="505" y="161" font-family="IBM Plex Sans, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#1c4e55">1.5 N</text>
+    <text x="146" y="195" font-family="IBM Plex Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#476066">+0.5 mm</text>
+    <text x="317" y="195" font-family="IBM Plex Sans, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#476066">+0.5 mm</text>
+    <text x="30" y="231" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1c2b2f">Both springs carry the same pull.</text>
+    <path d="M30 251 H610" fill="none" stroke="#779195" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="side-by-side">
+    <text x="30" y="285" font-family="IBM Plex Sans, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#1c2b2f">Side by side</text>
+    <path d="M59 320 V398" fill="none" stroke="#1c2b2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 331 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 341 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 351 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 361 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 371 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 381 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 391 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M47 401 l10 -10" fill="none" stroke="#476066" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M59 337 H105" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M105 337 h10 L120.14 326 L130.41 348 L140.68 326 L150.95 348 L161.23 326 L171.50 348 L181.77 326 L192.05 348 L202.32 326 L212.59 348 L222.86 326 L228 337 h10" fill="none" stroke="#1c2b2f" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M238 337 H265" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M59 381 H105" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M105 381 h10 L120.14 370 L130.41 392 L140.68 370 L150.95 392 L161.23 370 L171.50 392 L181.77 370 L192.05 392 L202.32 370 L212.59 392 L222.86 370 L228 381 h10" fill="none" stroke="#1c2b2f" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M238 381 H265" fill="none" stroke="#1c2b2f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="262" y="326.0" width="6" height="66" fill="#1c2b2f" />
+    <path d="M274 359 H339" fill="none" stroke="#1c4e55" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M350 359 l-13 -6 v12 z" fill="#1c4e55" />
+    <text x="366" y="369" font-family="IBM Plex Sans, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="start" fill="#1c4e55">6 N</text>
+    <text x="171" y="316" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#476066">3 N</text>
+    <text x="171" y="417" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#476066">3 N</text>
+    <text x="30" y="445" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#1c2b2f">Both stretch 1 mm. Their pulls add.</text>
+  </g>
+</svg>

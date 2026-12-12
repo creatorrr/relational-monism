@@ -231,6 +231,7 @@ svg-inkscape/
 *.sout
 
 # Local PDF exports
+/.venv/
 /manuscripts/*/manuscript.pdf
 /papers/*/paper.pdf
 /templates/manuscript/manuscript.pdf

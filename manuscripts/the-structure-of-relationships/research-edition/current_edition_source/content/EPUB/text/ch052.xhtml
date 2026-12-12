@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <title>ch052.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css" />
+</head>
+<body epub:type="bodymatter">
+<section id="note-g" class="level2">
+<h2>Note G · Notes on the numerical examples</h2>
+<p>This note says where the numbers in the book come from: which were recomputed from saved data, which were reproduced by running programs, and which are reported from earlier work and were not recomputed. File names refer to the source archive of the first-year edition, which holds the data and the programs. Nothing here is needed to follow the argument. It is needed to check it.<span id="xloc-note-g"></span></p>
+<div id="x-note-g" class="explainer">
+<section id="note-g-in-plain-terms" class="level4 unnumbered unlisted">
+<h4 class="unnumbered unlisted">Note G in plain terms</h4>
+<p>This note is the book’s audit trail. For each numerical result it says which of three kinds it is. Some were computed for the book directly from saved tables, and anyone with the files can repeat them. Some were reproduced by running the original programs. And some are reported from earlier work whose data we did not have, and are marked as reported.</p>
+<p>It also lists the experiments that are proposed and have not been run.</p>
+</section>
+</div>
+<section id="room-magnet-trial" class="level3">
+<h3>Testing the block in the magnet</h3>
+<p>The two windows in <a href="ch003.xhtml#ch-how-many-objects">Chapter 1</a> illustrate what we could learn by watching one spin. Draw a square block around that spin and its near neighbors in each of two copies of the array. In one copy all the links remain. In the other, switch off every link that crosses the perimeter. Begin each trial with both arrays aligned in the same direction. A cut changes which spins can influence one another. At the instant of the cut it changes neither their positions nor their directions. Read the same spin in each block at the start and again after the same wait. Over repeated trials, compare the fractions of readings that still agree with the starting direction.</p>
+<p><a href="ch019.xhtml#ch-where-is-memory">Chapter 14</a> reports a related simulation. In a square array of 144 spins it isolates a block of four rows of four. The value scored in the comparison is the <strong>majority direction of the sixteen spins</strong>. The isolated block loses its starting majority sooner than the same block with its connections intact. A separate one-spin test there asks how reliably a single spin can reveal the initial direction of the entire ordered magnet. These tests have distinct outcomes and readouts.</p>
+<p>The right-hand panel of <a href="ch003.xhtml#fig-two-blocks">Figure 3</a> shows a third arrangement. After isolating the block, let a second magnet, the donor, act on the spins along its edge. Influence runs from donor to block. Flipping a spin inside the block has no effect on the donor. In the simulation a donor pointing in the original direction keeps the block’s direction readable throughout the test of 400 sweeps. A donor started the other way can turn the block to match it.</p>
+<p>The chapter also suggests a physical test. In an assembly whose couplings can be adjusted, leave the probe in place, change which parts can act on the region under it, and compare how long the reading stays reliable. This is a proposed application. The counts reported in the book belong to the computer model. <a href="ch003.xhtml#room-two-windows">Return to the prediction at the two windows.</a></p>
+</section>
+<section id="provenance-and-reproducibility" class="level3">
+<h3>Provenance and reproducibility</h3>
+<p>The examples use two research manuscripts:</p>
+<ul>
+<li><em>What quantum correlations can tell us about persistent structure</em>, a PDF with the script <code>reproduce.py</code> embedded in it.</li>
+<li><em>From Physical Structure to Observation</em>, Essays I–III and their technical notes.</li>
+</ul>
+<p>The corrected third essay, <em>What a reader can tell apart</em>, gives the later results on readers, symmetry, scars, and pairs of spots. The initial review reproduced the numerical summaries for the hidden triples and the spin chain using the embedded script.</p>
+<p>The complete corrected third-essay source ZIP, as received, is <code>research_sources/Third-essay-sources-corrected.zip</code>. It contains the updated reader and fed-spot programs, figures, and saved results. Its guide lists the programs that run independently and those that require the earlier <code>patch-study</code> and <code>pulse-scan</code> directories. The archive lacks those dependencies and the full continuous-field arrays. It does include <code>analysis_data/patch-register-from-field.csv</code>, the discrete simulation register with all 4,096 write words and their settled words at time 300.</p>
+<p>The original independent review files are <code>patch_register_cumulants.py</code> and <code>patch-register-cumulants.txt</code>. The exact documented discrete map is in <code>reconstructed_words.npz</code>, and <code>reproduce_review.py</code> is the wrapper. Run the original script on the reconstructed register to reproduce every printed spatial and input–output result exactly. The wrapper converts the recorded Gaussian field distances to certainties and writes them to <code>review-checks.json</code>.</p>
+<section id="definition-a-check-of-the-register" class="level4 unnumbered unlisted inset definition">
+<h4 class="unnumbered unlisted">Definition: A check of the register</h4>
+<p>Each row of the register gives the initial write word and twelve readings after the field settles. The script <code>organization_comparison.py</code> applies the reconstructed rule to the write word and checks each prediction against the saved reading. The predictions agree in every row.</p>
+<p>This checks the discrete rule at the beginning and recorded end of each trial. The script does not calculate what the continuous field did between them. This edition does not repeat the continuous-field experiments, so the check gives no result for changed pulse shapes or materials.</p>
+</section>
+</section>
+<section id="cumulant-calculations-on-the-saved-registers" class="level3">
+<h3>Cumulant calculations on the saved registers</h3>
+<p>The script <code>analysis_data/cumulant_checks.py</code> reconstructs the documented twelve-site map and examines the saved measurements of the reader and the fed register. The files <code>results.json</code>, <code>summary.txt</code>, and the transformed reach CSV give the exact conventions and results.</p>
+<p>Use a consistent code for binary signs sᵢ ∈ {−1,+1}, for example the +1 eigenstate for the sign +1. The scalar cumulant κ_S of distinct sites gives the diagonal operator K_S = 2^{−|S|}κ_S∏ Zᵢ, so ‖K_S‖₁ = |κ_S|. For two or three distinct variables, subtract the mean from each sign and average the product to get the cumulant.</p>
+<p>The script also calculates the certainty from conditional probabilities or Gaussian binary discrimination. It gives operator cumulants for a diagonal model rather than a tomographic reconstruction of the full continuous fields.</p>
+<p>Label the twelve patch sites 0 through 11 in ring order, with even labels for the corners. The documented rule leaves each corner at its write value. A notch is present at readout if you wrote the notch or both adjacent corners. Enumerating all words gives 2,041 distinct output words and 2,041 fixed words, which the rule leaves unchanged.</p>
+<p>Give the independent fair inputs equal weight. The twelve rim pair terms and the six largest triple terms each have value +0.25 in the +1 occupied convention. Weight the distinct output layouts equally instead: six adjacent-corner pairs rank first at −0.1484818449, followed by twelve rim pairs at +0.1321061310. The analysis checks these values independently on the field-run CSV.</p>
+<p>In the uniform output ensemble, the counts above threshold 10⁻⁹ are 66, 220, and 495 at orders two, three, and four. Those are all the terms at these orders. Both the ranking and the count of nonzero terms therefore depend on the ensemble.</p>
+<p>The original review code uses the opposite sign convention: +1 for empty and −1 for occupied. Local sign reversals leave the trace norms unchanged. For the uniform input ensemble, the exact reconstruction gives these counts above the threshold 10⁻⁹:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Order</th>
+<th style="text-align: right;">Nonzero terms</th>
+<th style="text-align: right;">Possible terms</th>
+<th style="text-align: right;">Largest norm</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">0.25</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">220</td>
+<td style="text-align: right;">0.25</td>
+</tr>
+<tr class="odd">
+<td>4</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">495</td>
+<td style="text-align: right;">0.0625</td>
+</tr>
+</tbody>
+</table>
+<p>The unconditional input–output calculation uses a joint classical ensemble of all twelve independent write bits and one later output. Among terms with a corner output and up to three inputs, only the pair containing the write at that corner is nonzero. Its norm is 1.</p>
+<p>For a notch, let L and R be the neighboring corner writes, W the notch write, and N the notch output. These are the only nonzero terms that contain N through total order four:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Terms</th>
+<th style="text-align: right;">Norm of each term</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>NW</td>
+<td style="text-align: right;">0.75</td>
+</tr>
+<tr class="even">
+<td>NL, NR</td>
+<td style="text-align: right;">0.25</td>
+</tr>
+<tr class="odd">
+<td>NLW, NLR, NWR</td>
+<td style="text-align: right;">0.25</td>
+</tr>
+<tr class="even">
+<td>NLWR</td>
+<td style="text-align: right;">0.25</td>
+</tr>
+</tbody>
+</table>
+<p>These terms describe relations within one record. Their magnitudes do not add as independent amounts of information. In the conditional AND experiment, set W = 0. The NLR norm is then 0.5, and all other triples with the target and two inputs are zero. With the conditional 0/1 code, the cumulant is 1/16.</p>
+<p>The calibration and test use a fixed split:</p>
+<ol type="1">
+<li>Permute the write words with the NumPy default generator and seed 20261129.</li>
+<li>Use the first 2,048 words for calibration. Use all the other words for the test.</li>
+<li>For each target, use only words in which you did not write the target.</li>
+<li>Rank triple terms and pair terms separately on each calibration set. Fit the best binary lookup from each pair of selected bits.</li>
+</ol>
+<p>Both two-bit methods select the two correct inputs for each notch and predict all 6,227 eligible test cases correctly. The method that uses only the strongest single bit scores 74.26%. Two test cases for different notches can use the same word.</p>
+<p>The reconstruction and the field-run CSV agree in every row. A test on held-out words from that register confirms the selection algebra and shows a tie with the pair method for the AND rule. The test uses the saved register, without a new partial differential equation (PDE) simulation.</p>
+<p>For the Gaussian calculation, use equal priors, common covariance σ²I, and means a and b. The likelihood-ratio test projects the record onto a−b. Its optimal success rate is Φ(‖a−b‖/(2σ)), where Φ is the standard-normal cumulative distribution function. The certainty is 2Φ(‖a−b‖/(2σ))−1 = erf(‖a−b‖/(2√2σ)). The 90% threshold is exactly ‖K‖₁≥0.8. At σ=0.05 the threshold distance rounds to d=0.128.</p>
+<p>Applying the formula to <code>who_wrote_it.txt</code> gives the time series in <a href="ch018.xhtml#ch-forget-or-reader">Chapter 13</a>. At time 2,400, four of the six comparisons are above threshold, with a minimum norm of 0.7667388 and a maximum of 0.9999961. For the exact binary peak pattern, the norm is zero for equal layouts and one for different layouts.</p>
+<p>The 132 ordered pairs in <code>reach.csv</code> give 24 nearest-neighbor links with norms from 0.97198 to 0.99842. All other values are at most 0.44460. These grouped history terms describe specified channels. The distances alone do not give a spatial hierarchy for the full field, and the archive lacks the field itself.</p>
+<p>In <code>fed_words.csv</code>, each spacing has all 128 write and read words. Site 0 is the center, surrounded by six ring sites. The two center writes are equally probable. The certainty is the absolute difference between their probabilities of occupation at readout.</p>
+<p>For the signed connected terms, include only cases in which you write the center. Use the six independent fair neighbor write signs and the final center reading sign. This gives the pair and triple terms in <a href="ch026.xhtml#ch-own-observations">Chapter 20</a> and the differences between pairs of neighbors. The same records give retained-reading frequencies grouped by the number of neighbors. These input–output pairs are not the equal-time output pairs. <a href="ch054.xhtml#note-i">Note I</a> verifies the relation to averaged causal contrasts and separates missing readings from physical disappearance.</p>
+<p>These calculations use the enumerated outcomes. The later blind-spot experiment does use new PDE perturbations to test a linear response model (<a href="ch055.xhtml#note-j">Note J</a>); the proposed comparison of higher-order detector selection methods is still separate.</p>
+</section>
+<section id="the-directed-comparison-of-readers" class="level3">
+<h3>The directed comparison of readers</h3>
+<p>The script <code>analysis_data/organization_comparison.py</code> checks the field-run CSV and calculates cumulants of orders two through four for both weightings. It lists 330 three-site readouts, using all 55 pairs of extra sites for each of the six target notches.</p>
+<p>Count the 4,096 equally weighted write words to get exact conditional probabilities, Bayes decision success, and mutual information. The conditional probabilities given H are the same for other priors on H if the other bits stay independent and fair. A finite linear program finds the stochastic matrix that minimizes the worst-case total-variation (TV) error to the three-outcome target. The auxiliary variables bound the absolute errors for the separate outcomes. The program limits half their sum by the same ε for each history.</p>
+<p>All 330 readers give 87.5% success under equal priors. Only the six that use both true neighbors have zero deficiency. The ranking by |K_{H,N,X}| selects the true neighbors. The pair scores |K_{H,X}| outside N are all zero.</p>
+<p>The six readers reach 95% success at p=0.2 and 0.750 bits of mutual information at p=0.5. The other selections reach at most 90% success and about 0.660 bits under the respective priors. Their smallest deficiency is 0.0625.</p>
+<p>These comparisons use the exact laws of the saved register, without new perturbations of the continuous field. The results are in <code>organization_comparison.json</code> and <code>context_reader_candidates.csv</code>. The same script checks the optimal notch translator and the moment-sector formulas for the partial swap. It also checks the Gaussian two-tray bound using the report’s rounded measurements.</p>
+<p><a href="ch035.xhtml#ch-same-knowledge">Chapter 27</a> cites the latest written review for the eight-reader directional loss fractions and the worst-pair bounds, which are close to saturation. The archive lacks the code and the arrays for individual pairs. The comparison on new continuous-field histories with equal resource limits for detector selection is still a proposal.</p>
+</section>
+<section id="numerical-protocols-and-limits" class="level3">
+<h3>Numerical protocols and limits</h3>
+<p>The revised patch reader uses independent Gaussian noise with standard deviation 0.05 and a uniform prior over 2,041 distinct settled layouts. The threshold for binary discrimination is 90%. The pairwise-list bounds use 3,000 greedy orderings and partition layouts into groups whose elements the reader can confuse with one another. Multiclass decoding for the list and mutual information for the uniform bench measure different things.</p>
+<p>The cross has 130 detector readings in the table; the full window has 4,225. The information estimate uses one uniform prior, without optimizing for communication capacity.</p>
+<p>The twelve-site register is a binary reduction of a 128-by-128 Swift–Hohenberg field. Each write pulse has peak amplitude one and width two grid spacings. The stated step size is 0.25, and the readout uses local peaks at time 300. The research technical notes give the parameters and definitions.</p>
+<p>The sheet in the fed model is a 96-by-96 periodic grid with F=0.04, D_u=0.2, D_v=0.1. The initial plan specified k=0.066, a settling time of 4,000 units, the cuts, and a reading at 2,000 units. The later tests used k=0.067, longer readings, a revised measure of mass, a finer radial scan, and writes on seven sites. The symmetry and scar controls also came after the initial plan.</p>
+<p>The weak-pulse map, the threshold of 0.25 on an empty sheet, and the finer scan show a radial response. This protocol found no discrete writable sites. At k=0.066 a perfectly symmetric trajectory continues through 80,000 units. The uneven cut and random perturbations of 10⁻⁴ show an asymmetry that increases slowly. At k=0.067 the five spots with initial perturbations each stay single through 20,000 units.</p>
+<p>The turnover time 1/(F+k) is the inventory divided by the removal flux. It neither counts replaced molecules nor measures a stochastic lifetime. For lifetime under continuous noise, use a separate distribution of first-exit times.</p>
+<p>The earlier scar classifier held out 32 trials, of which 23 were side cuts. A rule that always guesses side cut scores 23/32.</p>
+<p>The balanced test used 120 surviving trials with equal numbers of center and side cuts. The dose was 0.2–0.3 of the sum of squared product values, with 1% initial random variation. The classifier used leave-one-out nearest-neighbor scoring on the two fields within a 33-by-33 window. The finer reader rescales the eight leading directions of variation. The aligned scores of 83.3% and 93.3% come from pooling the trials.</p>
+<p>For the position-matched control, place an uncut spot at the position of the healed spot. Let both evolve for another 2,000 units, then compare their fields. The corrected <code>scar-readers.txt</code> gives σ = 0.0141 for detector noise. It gives a rounded separation of 0.0361 for the 90% threshold. Use the Gaussian binary reader with equal covariances and the rounded inputs from the report:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Comparison</th>
+<th style="text-align: right;">Field distance</th>
+<th style="text-align: right;">Certainty</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>After alignment</td>
+<td style="text-align: right;">0.0093–0.0488</td>
+<td style="text-align: right;">0.2584–0.9165</td>
+</tr>
+<tr class="even">
+<td>After position matching</td>
+<td style="text-align: right;">2.8×10⁻⁵–3.9×10⁻⁴</td>
+<td style="text-align: right;">0.000792–0.011034</td>
+</tr>
+</tbody>
+</table>
+<p>The norm ranges reproduce the rounded values from the independent review. They give ideal discrimination for each pair rather than classifier performance. The ranges also do not show that the fields are equal. Consult the longer position-pinning test before applying the result to a continuum sheet.</p>
+<p>The two-spot pilot test reports a local survival effect. The exchange-of-gaps, coupled-receiver, and spare-gate interventions are still proposals.</p>
+<p>The figures plot exact calculations, analyses in this note, or reported summaries. They also include credited field panels and diagrams labeled as conceptual. None establishes causality on its own.</p>
+<p>In the proposed comparison, use the calibration data to select a readout you can implement. Fix it before a test on new histories. Give the competing methods equal resources and control other variables that could change the result.</p>
+<p>Compare the hierarchy with pair terms alone, direct distance, mutual information, fixed physical groups, and readouts for the specified task. The hierarchy helps with hidden parity, but ties simpler methods on the AND register and in the earlier spin-chain comparison. Together with the contextual-reader test, these results motivate a continuous-field comparison under controlled conditions. They do not show a general advantage for the hierarchy.</p>
+</section>
+<section id="partv-gap-controls" class="level3">
+<h3>Controls for exchanging the gaps between two pairs</h3>
+<p>The proposed test in <a href="ch026.xhtml#ch-own-observations">Chapter 20</a> assigns the gap left by each first cut to the pair with the other recorded history. Fix the interval from that cut to reassignment and to the second cut before beginning. Spots gradually drift apart, so the time available to read the gap is limited. Use identical second cuts, supply, delay and reading schedule in exchanged and control trials. Match the positions relative to grid cells as closely as possible. Check the fields to see whether imposing the new gap perturbs spot shape. A change in survival could otherwise come from a deformation introduced while resetting the separation.</p>
+<p>Record the first cut, the local concentration fields, the gap, and survival at the specified time after the second cut. Use independent new trials to compare readouts chosen from connected history terms against position, distance, and the number of neighbors. A larger group would need a specification of which separations change and which are held fixed when a spot moves. The two-spot design changes one separation. <a href="ch026.xhtml#partv-gap-design">Return to the proposed exchange.</a></p>
+</section>
+</section>
+</body>
+</html>

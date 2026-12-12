@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <title>ch004.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css" />
+</head>
+<body epub:type="bodymatter">
+<section id="ch-two-cards" class="level2">
+<h2>2. Two cards, and what neither one holds</h2>
+<p>The first card is showing H. The second lies face down beside it. Call them A and B, and give the person who wrote them one fair coin. Out of sight of the table they either tossed once and wrote that result down twice, or made a fresh toss for each card. We would like to know which. There is evidence about that little piece of history here on the table, and it matters how we go about collecting it.</p>
+<p>Suppose we leave B alone and ask for another pair. A could come up T next time. After a thousand pairs, the record you have kept of A will look like a thousand fair tosses whichever method was used. Someone at the other end of the table who kept track of B alone would come away with exactly the same difficulty. Each of you had access to a real reading. Neither reading by itself could answer the question you came with.</p>
+<p>What would it take for the two of you to find out? Turn over the B beside your H. If B shows T, you can cross out the copying method, provided the writer followed one of the two instructions and copied faithfully. If B shows H, both methods are still possible. A second toss can land the same way as the first, and on this occasion it may have done just that. But in a long run the two methods leave quite different records. Copies agree every time. Two independently tossed cards disagree half the time. If the writer chose the methods equally often, two of every three H,H pairs would come from a copy in the long run. The second H gives a reason to favor copying even on a day when it cannot settle the question.</p>
+<p>Our first piece of bookkeeping is worth an extra stroke of the pencil. Enter both letters <em>on the same line</em>, so that later we can tell what belonged to the same trial. An A pile and a B pile without those pairings would give us two perfectly good counts of heads. They would have thrown away the very evidence we want.</p>
+<section id="what-the-page-holds" class="level3">
+<h3>What the page holds</h3>
+<p>The chances for A alone are its <strong><a href="ch059.xhtml#g-marginal" class="term">marginal</a></strong> probabilities. They tell us how often A shows H or T regardless of what B does. Knowing these chances for both cards lets us write down a prediction. If the two tosses are independent<span id="xloc-independence"></span><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a>, then half of the trials will give H on A, and half of <em>those</em> will also give H on B. That makes a quarter of all trials HH. All four combinations have the same chance on that account.</p>
+<p>We can give <strong><a href="ch059.xhtml#g-relationship" class="term">relationship</a></strong> a precise meaning for records like these. Two records have a relationship when their joint results depart from what their separate chances predict under independence. To see how big the departure is, subtract the independent prediction for a row from its actual probability. The difference is the <strong><a href="ch059.xhtml#g-residual" class="term">residual</a></strong>. For HH, copying the toss raises the chance from a quarter to a half. The residual is positive. For HT, copying takes a quarter down to zero. The residual is negative. When knowing A makes no difference to any prediction about B, every residual is zero.</p>
+<section id="keeping-the-two-letters-together" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">Keeping the two letters together</h4>
+<p>One toss written twice gives HH or TT with probability 1/2 each. Separate fair tosses give HH with probability 1/2 × 1/2 = 1/4. The same multiplication works for HT, TH and TT. Here is the whole page, including the subtraction for the copied preparation.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Joint result</th>
+<th style="text-align: right;">Two copies</th>
+<th style="text-align: right;">Independent tosses</th>
+<th style="text-align: right;">Difference</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>HH</td>
+<td style="text-align: right;">1/2</td>
+<td style="text-align: right;">1/4</td>
+<td style="text-align: right;">+1/4</td>
+</tr>
+<tr class="even">
+<td>HT</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1/4</td>
+<td style="text-align: right;">−1/4</td>
+</tr>
+<tr class="odd">
+<td>TH</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1/4</td>
+<td style="text-align: right;">−1/4</td>
+</tr>
+<tr class="even">
+<td>TT</td>
+<td style="text-align: right;">1/2</td>
+<td style="text-align: right;">1/4</td>
+<td style="text-align: right;">+1/4</td>
+</tr>
+</tbody>
+</table>
+<p>To recover A’s chance of showing H, cover the second letter and add the first two rows. Both columns give 1/2. To find what was lost by covering B, uncover it and follow a single row across instead. In the HH row the difference is 1/2 − 1/4 = +1/4. In the HT row it is 0 − 1/4 = −1/4.</p>
+</section>
+<p><span id="fig-two-cards"></span></p>
+<figure>
+<img src="../media/file3.png" alt="Figure 4. The subtraction as a picture. Each small table gives the probability of every joint result. The table for copies minus the table for independent tosses leaves the residual, whose entries have both signs and add to zero." />
+<figcaption aria-hidden="true"><span class="figno">Figure 4.</span> The subtraction as a picture. Each small table gives the probability of every joint result. The table for copies minus the table for independent tosses leaves the residual, whose entries have both signs and add to zero.</figcaption>
+</figure>
+</section>
+<section id="how-many-observations" class="level3">
+<h3>How many observations?</h3>
+<p>We have found agreement without a message traveling from A to B. The writer took both letters from one toss. A notebook and a photocopy agree for the same reason. Instruments fed by the same signal can do it too. The question to ask before counting their readings as independent trials is what separate events they observed.</p>
+<p>If the person across the table hands you a hundred photocopies of one measurement, the stack contains one observation. This will matter again in <a href="ch008.xhtml#ch-where-object-ends">Chapter 5</a>, when counting a common record over and over makes a measure of the tie between two regions look much larger than it is. We will need to know both which readings belong together and where they came from.</p>
+</section>
+<section id="a-page-to-leave-open" class="level3">
+<h3>A page to leave open</h3>
+<p>The card’s history has survived in ink. How would you tell where a history went in something that can recover its shape after you disturb it? The flame in our room is one reminder that matter can keep moving through a pattern. In <a href="ch022.xhtml#ch-spot-needs-supply">Chapter 16</a> we make a small spot on a sheet where chemicals react, a relative of that flame. I want to leave one set of observations here in the notebook so we can come back to it with an idea of what needs explaining.</p>
+<p>On one trial we disturb the spot weakly on one side. On another we touch it in two places, sixty degrees to either side of the first. Together the two touches push the spot in the same net direction as the single touch. They also change its shape differently. Soon afterwards a detector can tell the two treatments apart about 79% of the time. After the spot recovers it scores 50.4%, about what we would expect from guessing.</p>
+<p>We might write in the margin that the spot has forgotten the disturbance. But at that same late time, if the choice is between a disturbance on one side and one on the <em>opposite</em> side, the detector is right 99.7% of the time. In <a href="ch030.xhtml#ch-reader-recovers">Chapter 23</a> weak calibration pulses applied beforehand predict most of this pattern before any of the test trials has run.</p>
+<p>What survived the wait? Was it something we could find in one piece of the spot, in its shape as a whole, or in where it sat on the sheet? Our cards have given us one reason to keep the question open. A reading can be perfectly good for its own small patch and still miss a distinction that a different reading would reveal.</p>
+</section>
+<section id="when-the-reading-has-a-dial" class="level3">
+<h3>When the reading has a dial</h3>
+<p>There is a complication we can meet without leaving the table. Behind the surface of the bar magnet are spins, the tiny magnetic parts we drew as arrows. For the cards there was only one way to ask for the letter on a face. For a spin, the instrument has a choice of direction. Along one direction a spin can give an answer with certainty, along a perpendicular direction a coin toss. Two preparations that agree on a page of readings made with both dials upright may part company as soon as we turn the dials sideways.</p>
+<p>We can carry our bookkeeping to that experiment almost as it stands. Keep the readings from one trial together. Find the chances each part gives on its own, and subtract what those chances predict under independence. The difference is that we need a description capable of supplying a whole page for <em>each</em> choice of settings. Next we will prepare one pair of spins by dealing two matching results, just as with the copied cards. Along one direction it agrees every time. A second preparation will agree along that direction <em>and</em> along another. Both looked alike on the first page. It is the second page that will make us ask what kind of relationship we had.</p>
+<section id="in-the-notebook-1" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+A row keeps the two readings made on one trial together. Separate counts of heads can hide the difference between copying a toss and tossing twice.
+</dd>
+<dd>
+<p>The residual compares each joint result with the prediction from independent parts. Its sign says whether the result became more or less likely.</p>
+</dd>
+<dd>
+<p>A common source can make records agree without either acting on the other. A hundred copies of one observation still count as one observation.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+The chemical spot seems to lose the distinction between one touch and two while retaining which side was touched. Where could that difference persist?
+</dd>
+<dd>
+<p>How do we keep a residual for a pair of spins when each instrument has a choice of settings?</p>
+</dd>
+<dd>
+<p>Could three records hold something that no two of them hold?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-marginal">marginal</a>, <a href="ch059.xhtml#g-residual">residual</a>, <a href="ch059.xhtml#g-relationship">relationship</a>.
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr />
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>What independence predicts.</em> Two things are independent when knowing one tells you nothing about the other. For independent things the chance of a joint result is the product of the separate chances: if each card says H half the time, independence predicts HH a quarter of the time. The residual measures how far the real table departs from that product.</p>
+</aside>
+</section>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch013.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-empty-memory" class="level2">
+<h2>9. An empty memory is still a memory</h2>
+<p>Suppose I hand you a sign display and say that it remembers what I put into it. Today it shows a plus. Yesterday, I tell you, I gave it a plus. It would be reasonable to wonder what it would have shown today if I had given it a minus. An apparatus that always displays plus could satisfy everything you have seen so far. To find out what it can remember we must vary the message.</p>
+<p>Bring the six displays of <a href="ch009.xhtml#ch-relationship-becomes-property">Chapter 6</a> back to the table. Number them 1 through 6. There are two reasons to group these signs, and we know enough about the apparatus to give the two different answers. The original preparation correlated the product on 1, 2, 3 with the product on 4, 5, 6. Mark the first of these triples lightly in pencil. All that the pencil marks tell us is how the signs were prepared.</p>
+<p>Now add a few clocks that ring at random. Every fast clock turns two signs over together. Its two wires end inside one of the triples 1, 2, 4 or 3, 5, 6. Much slower clocks turn over single signs. Site 4, outside our pencil marks, shares a fast flip with site 1, inside them. Which group would you choose to keep a message, the one whose signs once had a relationship, or the one whose relationship the clocks preserve?</p>
+<section id="worked-example-one-clock-two-results" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">Worked example: One clock, two results</h4>
+<p>The first four displays read <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>+</mi><mo>,</mo><mi>+</mi><mo>,</mo><mi>−</mi><mo>,</mo><mi>+</mi></mrow><annotation encoding="application/x-tex">+,+,-,+</annotation></semantics></math>. After the clock flips sites 1 and 4, they read <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mo>,</mo><mi>+</mi><mo>,</mo><mi>−</mi><mo>,</mo><mi>−</mi></mrow><annotation encoding="application/x-tex">-,+,-,-</annotation></semantics></math>. Calculate the parity of each triple by multiplying its three signs.</p>
+<table>
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Initial signs</th>
+<th>Signs after the flip</th>
+<th>Effect on its parity</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Prepared triple 1, 2, 3</td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>+</mi><mo>,</mo><mi>+</mi><mo>,</mo><mi>−</mi></mrow><annotation encoding="application/x-tex">+,+,-</annotation></semantics></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mo>,</mo><mi>+</mi><mo>,</mo><mi>−</mi></mrow><annotation encoding="application/x-tex">-,+,-</annotation></semantics></math></td>
+<td>The product changes from <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>−</mi><annotation encoding="application/x-tex">-</annotation></semantics></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math>.</td>
+</tr>
+<tr class="even">
+<td>Wired triple 1, 2, 4</td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>+</mi><mo>,</mo><mi>+</mi><mo>,</mo><mi>+</mi></mrow><annotation encoding="application/x-tex">+,+,+</annotation></semantics></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mo>,</mo><mi>+</mi><mo>,</mo><mi>−</mi></mrow><annotation encoding="application/x-tex">-,+,-</annotation></semantics></math></td>
+<td>The product is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>+</mi><annotation encoding="application/x-tex">+</annotation></semantics></math> both times.</td>
+</tr>
+</tbody>
+</table>
+<p>Both groups use site 1, but only the wired group uses site 4. The same flip changes one factor in the prepared product and two in the wired product.</p>
+</section>
+<p>Two sign reversals cancel in the product. Every fast clock gives its own wired triple this protection, even when the individual signs are flipping too rapidly to make good records on their own.</p>
+<p>Draw a line between the sites of each fast pair flip. A set preserves its product under all those flips if every line either stays inside the set or stays outside. Any line that crosses its edge can change one of its signs by itself and reverse the product.</p>
+<p><span id="fig-wiring"/></p>
+<figure>
+<img src="../media/file22.png" alt="Figure 23. Prepared groups and wired groups in the six-sign apparatus. A fast flip reverses two signs inside a wired group and so leaves its parity alone."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 23.</span> Prepared groups and wired groups in the six-sign apparatus. A fast flip reverses two signs inside a wired group and so leaves its parity alone.</figcaption>
+</figure>
+<p>The smallest nonempty protected sets are the connected components of the wiring diagram. Every site joined by a line to a member must be included with it. When the pair flips connect the three sites of each wired triple, the triple is just such a component. A clock can also flip more than two sites. Mark with ones the sites it flips, and on a second list the sites whose product you want to preserve. Multiplying the lists entry by entry and counting ones tells you the size of the overlap. If the count is even, the product survives that clock.</p>
+<section id="an-input-the-reader-hasnt-seen" class="level3">
+<h3>An input the reader hasn’t seen</h3>
+<p>Survival under a particular disturbance makes a parity a <em>candidate</em> memory. We can give it a test. Start the six displays independently, each with an equal chance of plus or minus. Write their signs at time zero on a sheet and cover it. After five time units calculate the products for the prepared and the wired triples from the displays you can see. Only now uncover the earlier sheet and score each guess.</p>
+<p>Suppose the first four signs started +, +, −, +. At time one the fast clock for sites 1 and 4 rings, leaving −, +, −, −. If the relevant sites stay as they are until time five, the product on 1, 2, 4 is still positive, just as it was when we covered the sheet. If a slow clock flips site 2 in between, the four signs all read minus. The wired product is negative and our guess at its earlier value is wrong. We chose a group that survives the fast flips, but the single flips still reach it.</p>
+<p>Over many trials at these rates, the prepared triple gives the right earlier sign about half the time at time five. A guess would do as well. The wired triple recovers the earlier sign about 87 percent of the time. At the moment we started, however, the six signs were independent and fair. Every connected term above first order vanished. No outline drawn from that state’s cumulants would have revealed where the working memory was. We found its capacity in a property of what happens <em>between</em> readings.</p>
+<section id="check-your-prediction-two-fair-outputs" class="level4 unnumbered unlisted inset predict">
+<h4 class="unnumbered unlisted">Check your prediction: Two fair outputs</h4>
+<p>Put two closed boxes side by side. Each accepts a bit and gives an answer. The first box gives back the input bit. The second ignores it and uses a fair coin to make a new bit.</p>
+<p>Give both boxes a 0. If the coin also gives 0, the two answers agree. Give both boxes a 1 next. If the coin gives 0 again, the first box gives 1 and the second still gives 0. Record each input beside its output.</p>
+<p>With fair inputs, each box gives 0 half the time and 1 half the time on average. The first box always agrees with its input; the second agrees half the time. The wired parity is also fair before and after the test. Its reliability as a memory is the frequency with which its later sign agrees with its earlier one.</p>
+</section>
+<p>Someone knowing the intended answers in advance might score well even if the device had kept nothing. Let a separate record preserve the input labels, keep it hidden from the reader who guesses from the outputs, and compare the two afterwards. This test works for many possible messages as readily as for two. In this sense a <strong><a href="ch059.xhtml#g-memory" class="term">memory</a></strong> is a device whose later readings track its earlier inputs. Even a memory holding zero can look exactly like a device stuck at zero, right up to the trial where we give it a one.</p>
+<p id="unused-write-path">Suppose the two boxes spend the whole morning at zero. In one, the wire that brings a write pulse to the memory is sound. In the other, its tip is just clear of the contact. No pulse comes that morning. A film of the displays would be the same down to the last frame. And yet, all morning, there was something you could have done with the first box that you could not have done with the second.</p>
+<p>This is what it means to say that the first box has a <em>disposition</em> to take a new value. The wire, the contact and the supply are there on the quiet morning. They make a difference to what a write pulse would do under those conditions. No imaginary pulse needs to travel down the wire. A later inspection can give us grounds for believing that the path was intact, just as a new write can test whether it is intact now. In the six displays the paths are working, and we can go one better. We know enough about the clocks to work out how long the earlier sign should remain readable.</p>
+</section>
+<section id="which-clocks-set-the-lifetime" class="level3">
+<h3>Which clocks set the lifetime?</h3>
+<p>The wiring diagram lets us calculate the 87 percent. Let clock <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math> ring at rate <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>γ</mi><mi>j</mi></msub><annotation encoding="application/x-tex">\gamma_j</annotation></semantics></math> and flip the set of sites <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>F</mi><mi>j</mi></msub><annotation encoding="application/x-tex">F_j</annotation></semantics></math>. In the model its rings form an independent Poisson process<span id="xloc-poisson"/><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a>, with random event times and a constant average rate. To affect the product on the set <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>, the clock must flip an odd number of its signs. A clock that changes an even number is absent from the calculation of forgetting, however often it rings.</p>
+<p>Multiply the initial product by the product at time <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>. The result is +1 for a correct guess and −1 for a wrong one. For fair initial inputs and state-independent flips the average of that signed score is</p>
+<div id="eq-parity-decay" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"/><mtd columnalign="left" style="text-align: left"><mi>𝔼</mi><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>p</mi><mi>S</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>p</mi><mi>S</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"/><mtd columnalign="left" style="text-align: left"><mspace width="1.0em"/><mo>=</mo><mo>exp</mo><mspace width="-0.167em"/><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>2</mn><mi>t</mi><munder><mo>∑</mo><mrow><mi>j</mi><mo>:</mo><mspace width="0.167em"/><mrow><mo stretchy="true" form="prefix">|</mo><mi>S</mi><mo>∩</mo><msub><mi>F</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">|</mo></mrow><mspace width="0.278em"/><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi><mi mathvariant="normal">d</mi></mrow></mrow></munder><msub><mi>γ</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}&amp;\mathbb E[p_S(t)p_S(0)]\\&amp;\quad=\exp\!\left[-2t\sum_{j:\,|S\cap F_j|\;\mathrm{odd}}\gamma_j\right].\end{aligned}</annotation></semantics></math> <span class="eqno">(21)</span></p>
+</div>
+<p>The sum includes the rates of precisely the clocks with odd overlap. The factor of two is important because changing a score from +1 to −1 changes it by two. To get the fraction correct from the signed average, add one and divide by two. For our wired triple the fast clock on 1 and 4 drops out and the slow one on 2 contributes. By choosing the group we have chosen which clocks can shorten the life of its reading. Give the wired triple an ideal interval with every single-sign clock stopped. Its signs can still change, yet the product will hold the message throughout that interval without anyone refreshing it. The signs alone tell us little about the work done by a clock or the cost of preparing the displays for another message. <a href="ch051.xhtml#reversible-register">Note F works through a register that can run its write operation backwards.</a></p>
+</section>
+<section id="the-information-the-sign-test-leaves-open" class="level3">
+<h3>The information the sign test leaves open</h3>
+<p>The product on three displays stores one classical bit. Replace the six displays with quantum spins and read their signs along the Z axis. If that sign experiment gives the same results as before, what could we promise someone who wanted to store a superposition? Two devices with the same Z readouts can answer quite differently when tested in another basis.</p>
+<section id="mathematics-a-quantum-memory-can-keep-a-relative-phase" class="level4 unnumbered unlisted inset mathbox">
+<h4 class="unnumbered unlisted">Mathematics: A quantum memory can keep a relative phase</h4>
+<p>A Pauli X operation exchanges the two Z-axis signs. Compare a device that applies X flips directly with one that first dephases the state in the Z basis. Z dephasing removes the relative phase between different Z states and leaves the Z probabilities unchanged. The two devices agree on Z parity tests. An X-axis superposition can give different results.</p>
+<p>For one wired triple, compare the states |+++⟩_X and |−−−⟩_X. A single X operation multiplies the first state by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>+</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">+1</annotation></semantics></math> and the second by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>. A pair applies those factors twice, so it leaves both states and any superposition of them unchanged. A single slow flip, by contrast, changes the relative phase between the two components.</p>
+</section>
+<p>The device maker can now give the buyer a precise answer about the sign. It stayed readable for a measured length of time under the disturbances we tried. To promise a lifetime for a relative phase, the maker needs a second test whose readings depend on that phase. One set of sites can earn different lifetimes for the two things it carries.</p>
+<p>Noiseless subsystems and information-preserving structures give a general theory of which quantum or classical degrees of freedom a channel protects [<a href="ch061.xhtml#ref-blumekohout2008">13</a>]. Connected terms can suggest a promising variable and an accessible place to look for it. The input labels, the later readings, and the intervening disturbances still have to be supplied by the memory experiment.</p>
+<p>We have followed the fate of one earlier distinction to one later readout. There is another relationship in full view on the bench. Given the same starting signs, one ring of a shared clock changes two outputs together. That relationship belongs to the rule that takes inputs to outputs. We will need a hierarchy for a process to describe it.</p>
+<section id="in-the-notebook-8" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+The first preparation favored the triple 1, 2, 3. The wiring protected 1, 2, 4. To keep a message we needed to know which flips could reach its product.
+</dd>
+<dd>
+<p>Six independent fair signs gave no clue to the capacity of the empty device. Comparing later readings with hidden input labels revealed what it could remember.</p>
+</dd>
+<dd>
+<p>For independent Poisson clocks, the signed agreement with the earlier parity decays at twice the combined rate of the clocks that flip an odd number of its signs.</p>
+</dd>
+<dd>
+<p>Knowing how long a sign survives leaves the lifetime of an encoded relative phase to a further test.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+One clock can coordinate two outputs whose starting signs were independent. Where is that relationship recorded in a description of the process?
+</dd>
+<dd>
+<p>Could two memories that suffer the same disturbance hold a message between them that neither could keep alone?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-memory">memory</a>.
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr/>
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>Poisson process.</em> A Poisson process is the mathematical model of events that happen at random at a steady average rate and with no memory, like the clicks of a Geiger counter or raindrops on one paving stone. However long it has been since the last event, the chance of one in the next instant is the same.</p>
+</aside>
+</section>
+</body>
+</html>

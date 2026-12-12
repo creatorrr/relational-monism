@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <title>ch048.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css" />
+</head>
+<body epub:type="bodymatter">
+<section id="note-c" class="level2">
+<h2>Note C · Change of scale and soft masks</h2>
+<p>This note shows what happens to the hierarchy when sites are gathered into groups, and when each site is partly forgotten by a local channel. <a href="ch009.xhtml#ch-relationship-becomes-property">Chapter 6</a> rests on the first result and the soft boundaries of <a href="ch008.xhtml#ch-where-object-ends">Chapter 5</a> on the second.<span id="xloc-note-c"></span></p>
+<div id="x-note-c" class="explainer">
+<section id="note-c-in-plain-terms" class="level4 unnumbered unlisted">
+<h4 class="unnumbered unlisted">Note C in plain terms</h4>
+<p>Two changes of description are worked out here. In the first, parts are merged into larger parts, as when the fibers of a chair rail are treated as one beam. The relationships among the new, larger parts can be computed from the old ones, and relationships that fall inside one group turn into properties of that group.</p>
+<p>In the second example, each site has a chance of having its state replaced by a fixed state. A connected term on several sites survives only in the contribution where all those sites keep their inputs. This gives the product of their retention factors. For more general separate channels we can still bound the size of the term after processing.</p>
+</section>
+</div>
+<p>Let P = {B₁,…,B_m} be a partition of the sites V into new groups. The cumulant over all the groups is:</p>
+<div id="eq-nc1" class="display-equation">
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>K</mi><mrow><msub><mi>B</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>B</mi><mi>m</mi></msub></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>𝒫</mi><mo stretchy="true" form="postfix">)</mo></mrow></msubsup><mo>=</mo><munder><mo>∑</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mrow><mi>π</mi><mo>∈</mo><mi>Π</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>V</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mrow><mi>π</mi><mo>∨</mo><mi>𝒫</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>V</mi><mo stretchy="false" form="postfix">}</mo></mrow></mtd></mtr></mtable></munder><msub><mo>⨂</mo><mrow><mi>S</mi><mo>∈</mo><mi>π</mi></mrow></msub><msub><mi>K</mi><mi>S</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">K^{(\mathcal P)}_{B_1,\ldots,B_m}=
+\sum_{\substack{\pi\in\Pi(V)\\\pi\vee\mathcal P=\{V\}}}
+\bigotimes_{S\in\pi}K_S.</annotation></semantics></math> <span class="eqno">(64)</span></p>
+</div>
+<p><em>In words.</em> When sites are gathered into groups, the connected term among the groups is a sum of products of the old connected terms. A product is kept only if its pieces, taken together with the grouping, link every group to every other. Old terms that sit inside one group become part of that group’s own state.</p>
+<p>The join condition keeps a term only if the blocks of π and P together connect all the new groups. Substitute the moment reconstruction into the grouped definition. Partition inversion cancels the terms that fail the join condition. This is the operator form of the Leonov–Shiryaev product-cumulant formula [<a href="ch061.xhtml#ref-burchardt2020">5</a>]. <a href="ch009.xhtml#ch-relationship-becomes-property">Chapter 6</a> gives the three-site case.</p>
+<p>If each block has its own CPTP map, trace preservation gives consistent marginals of the transformed state. Substituting these marginals in the partition formula gives K′_S = (⊗Eᵢ)K_S. The tensor product of CPTP maps is CPTP and cannot increase the trace norm of the Hermitian input K_S.</p>
+<p>Define the local replacement channel Eᵢ(X) = μᵢX + (1−μᵢ)Tr(X)τᵢ, where τᵢ is fixed. For a cumulant with two or more sites, the replacement term is zero because the partial trace is zero. Thus K′_S = (∏μᵢ)K_S. Each one-site state changes according to its own channel.</p>
+<p>If you set τᵢ = ρᵢ for a specified preparation, that choice keeps the original marginal. If τ changes with the unknown input, the construction does not define one fixed linear channel for arbitrary inputs.</p>
+</section>
+</body>
+</html>

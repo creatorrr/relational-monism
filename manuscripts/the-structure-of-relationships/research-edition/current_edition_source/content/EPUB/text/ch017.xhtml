@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="generator" content="pandoc"/>
+  <title>ch017.xhtml</title>
+  <style>
+  </style>
+  <link rel="stylesheet" type="text/css" href="../styles/stylesheet1.css"/>
+</head>
+<body epub:type="bodymatter">
+<section id="ch-look-alikes" class="level2">
+<h2>12. Two different worlds that look the same</h2>
+<p>From your chair the two square trays are easy to tell apart. Each has a peak in the center and six more around it, like a little relief map. One has six additional peaks farther out. You could name that tray before anyone had finished counting them.</p>
+<p>The person who hands you the instrument makes your task harder. A screen goes up, one tray is slid out of sight, and on your side of the screen there appears a row of 65 numbers. Each number comes from a detector. The detectors form a straight line through the central peak. The same tray is behind the screen. All you can see now is its readout.</p>
+<p><span id="fig-look-alikes"/></p>
+<figure>
+<img src="../media/file26.png" alt="Figure 27. The two trays and what the row reports. The row of detectors crosses the central peak in both. The two sets of readings lie almost on top of each other. The triangle marks a place off the row where the trays differ greatly."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 27.</span> The two trays and what the row reports. The row of detectors crosses the central peak in both. The two sets of readings lie almost on top of each other. The triangle marks a place off the row where the trays differ greatly.</figcaption>
+</figure>
+<p>Trace the two curves below the trays in <a href="ch017.xhtml#fig-look-alikes">Figure 27</a>. There are slight differences even along the line. We can ask whether a single noisy reading will reveal enough of them to name the tray.</p>
+<section id="how-much-difference-reaches-a-detector" class="level3">
+<h3>How much difference reaches a detector?</h3>
+<section id="where-would-you-put-the-cutoff" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">Where would you put the cutoff?</h4>
+<p>One detector averages 0.08 on A and 0.14 on B. Take many readings and they scatter around their respective means. Suppose the two bell curves have equal widths and the trays are equally likely. Halfway between the means, 0.11, is the reading at which neither tray has the edge. Below it choose A, above it B.</p>
+<p>This time the instrument says 0.12. You choose B. The screen comes down and the tray is A. A fluctuation of 0.04 above the mean for A was enough to cross the decision line.</p>
+</section>
+<p>The row lets us combine evidence from many such readings. A detector matters most where the means differ appreciably compared with the noise. In the simulation, independent Gaussian noise<span id="xloc-gaussian"/> with standard deviation 0.05 enters at every site. Take the difference between the tray means at each site, square it, add the squares and take the square root. This Euclidean distance<span id="xloc-euclidean"/><a href="#fn1" class="footnote-ref" id="fnref1" epub:type="noteref">1</a> between the lists of means is 0.116. Every individual difference along the row falls below the noise standard deviation. Even together they miss the distance of about 0.128 needed for 90% correct identifications here.</p>
+<div id="x-gaussian" class="explainer">
+<section id="gaussian-noise-and-the-standard-deviation" class="level4 unnumbered unlisted">
+<h4 class="unnumbered unlisted">Gaussian noise and the standard deviation</h4>
+<p>Every real reading is the true value plus an error. Gaussian noise is the commonest model of the error. Small errors are frequent, large ones are rare, and positive and negative errors are equally likely, which gives the familiar bell curve.</p>
+<p>The standard deviation, written σ, is the typical size of the error. About two readings in three fall within one σ of the true value, and about nineteen in twenty fall within two.</p>
+<p>So when the noise is 0.05 and the average readings for two trays are 0.116 apart, the trays are separated by a little more than twice the typical error of one detector. That is enough to tell them apart on most trials and not on all.</p>
+</section>
+</div>
+<p>Were you free to add one detector, where would you put it? The triangle in <a href="ch017.xhtml#fig-look-alikes">Figure 27</a> marks a place off the row where only B has a peak. The means there are 0.08 and 1.16. The new detector, number 66, separates the trays far better than the entire original row. The difference was present when nobody had a detector there.</p>
+</section>
+<section id="a-bench-with-2041-trays" class="level3">
+<h3>A bench with 2,041 trays</h3>
+<p>The real trays of this experiment are patterns in a computer. A field obeying an equation of the Swift–Hohenberg type<span id="xloc-swift-hohenberg"/><a href="#fn2" class="footnote-ref" id="fnref2" epub:type="noteref">2</a> favors variations of a particular wavelength. It can settle into stripes or into clusters of regularly spaced peaks. The experiment starts with a seven-peak patch. Separate pulses found twelve nearby sites at which another peak could be established. Six corners alternate round the patch with six notches.</p>
+<p>We can write a word of twelve bits by pulsing some sites and leaving the others alone. In one column of the notebook goes the word we wrote. In another goes the word we read at time 300, with a mark wherever a peak was then present. The 4,096 possible writes produced only 2,041 distinct readings. We could number the trays from 1 to 2,041 and still need more than one line for some of their histories. Both counts refer to this set of preparations and this time of reading.</p>
+<p>One settled field is a state. To speak of the chance of seeing a particular layout we must also name an ensemble<span id="xloc-ensemble"/><a href="#fn3" class="footnote-ref" id="fnref3" epub:type="noteref">3</a>, a collection of states with probabilities. We can change those weights in an analysis while leaving every saved field exactly as it was. In <a href="ch020.xhtml#ch-part-records-whole">Chapter 15</a> changing the weights will even change the signs of some connections inferred from the statistics.</p>
+</section>
+<section id="one-row-gets-three-examinations" class="level3">
+<h3>One row gets three examinations</h3>
+<p>The 65 detectors are ready. Before marking their performance we ought to say what the person behind the screen will be asked to do. The same row gets strikingly different marks on three perfectly reasonable examinations.</p>
+<section id="what-is-written-on-the-examiners-card" class="level4 unnumbered unlisted inset definition">
+<h4 class="unnumbered unlisted">What is written on the examiner’s card?</h4>
+<p>In the first examination the examiner names two trays. The row must identify which of those two was used. There is a list of 70 trays for which every pair meets a 90% standard. No list longer than 100 can meet it.</p>
+<p>In the second examination the examiner hands over all 70 names and asks for the one correct name. The row scores 77.7%. A reading might be quite convincing against one named rival and still lead us to one of the other sixty-eight.</p>
+<p>In the third examination every one of the 2,041 trays is initially equally probable. The examiner asks how much of the almost 11 bits of uncertainty the reading removes, on average. For this row the answer is 4.88 bits.</p>
+</section>
+<table>
+<thead>
+<tr class="header">
+<th>Reader</th>
+<th>Pairwise list bounds</th>
+<th>List decoding</th>
+<th>Information</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Row</td>
+<td>70–100</td>
+<td>77.7%</td>
+<td>4.88 bits</td>
+</tr>
+<tr class="even">
+<td>Column</td>
+<td>113–114</td>
+<td>84.8%</td>
+<td>5.79 bits</td>
+</tr>
+<tr class="odd">
+<td>Row + one detector</td>
+<td>168–235</td>
+<td>79.0%</td>
+<td>6.33 bits</td>
+</tr>
+<tr class="even">
+<td>Row and column</td>
+<td>925–946</td>
+<td>86.5%</td>
+<td>9.31 bits</td>
+</tr>
+<tr class="odd">
+<td>Full window</td>
+<td>2,041</td>
+<td>100%</td>
+<td>11.00 bits</td>
+</tr>
+</tbody>
+</table>
+<p>The ranges in the first column bracket the unknown largest list that meets the pairwise standard. List decoding tests a choice among all the names on a list. Information uses the entire uniformly weighted bench. For example, the extra detector helps the row acquire more information and admit a longer pairwise list, yet decoding its list still poses a substantial task.</p>
+<p><span id="fig-readers"/></p>
+<figure>
+<img src="../media/file27.png" alt="Figure 28. Information about the full bench of 2,041 layouts for readers of different shapes, under the stated noise."/>
+<figcaption aria-hidden="true"><span class="figno">Figure 28.</span> Information about the full bench of 2,041 layouts for readers of different shapes, under the stated noise.</figcaption>
+</figure>
+<p>Rotate the row to make a column. The number of detectors and their individual noise levels stay the same, while the information goes from 4.88 bits to 5.79. Leave the row horizontal and add the well-placed detector and it reaches 6.33 bits. Merely counting the peaks gives 2.89 bits. The sum of the squared field amplitudes gives 3.58 bits at the precision tested. <a href="ch052.xhtml#note-g">Note G</a> explains the numerical procedure and the list bounds. In practice we have to tell an instrument maker where the detectors go and what they respond to. A count of detectors leaves both decisions open.</p>
+</section>
+<section id="what-the-word-reader-now-means" class="level3">
+<h3>What the word reader now means</h3>
+<p>In the room we could say “you read the notebook” and take the means for granted. In the tray experiment we need the <strong><a href="ch059.xhtml#g-reader" class="term">reader</a></strong> specified as a measurement channel <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>ℛ</mi><annotation encoding="application/x-tex">\mathcal R</annotation></semantics></math>. On one trial the classical apparatus gives a noisy record. Its channel assigns probabilities to the records a preparation <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><msub><mi>ρ</mi><mi>a</mi></msub><annotation encoding="application/x-tex">\rho_a</annotation></semantics></math> can produce. A quantum reader can leave a state in an output register. To get a mark on the page, someone must measure that register. The trace distance between its two possible states tells us what the best measurement could distinguish. If the only instrument on the table is fixed to one setting, we compare the outcome laws for that setting.</p>
+<div id="eq-reader-distance" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>d</mi><mi>ℛ</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo stretchy="false" form="postfix">∥</mo><mi>ℛ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ρ</mi><mi>a</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>ℛ</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ρ</mi><mi>b</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">d_{\mathcal R}(a,b)=\tfrac12\|\mathcal R(\rho_a)-\mathcal R(\rho_b)\|_1.</annotation></semantics></math> <span class="eqno">(28)</span></p>
+</div>
+<p>For classical records, find for each outcome the difference between its two probabilities, sum the absolute differences and divide by two. This is the trace distance of <a href="ch008.xhtml#ch-where-object-ends">Chapter 5</a> applied to the information that got through the apparatus. The data-processing inequality places a ceiling on it.</p>
+<div id="eq-data-processing" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>d</mi><mi>ℛ</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo stretchy="false" form="postfix">∥</mo><msub><mi>ρ</mi><mi>a</mi></msub><mo>−</mo><msub><mi>ρ</mi><mi>b</mi></msub><msub><mo stretchy="false" form="postfix">∥</mo><mn>1</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">d_{\mathcal R}(a,b)\leq\tfrac12\|\rho_a-\rho_b\|_1.</annotation></semantics></math> <span class="eqno">(29)</span></p>
+</div>
+<p>Even the best measurement cannot distinguish the preparations more successfully than the preparations themselves allow. A particular apparatus generally gives up something. Two distinct trays can even give exactly the same law of records, in which case their distance through that reader is zero. A distance with that property is a pseudometric.</p>
+<p>We call a pair <strong><a href="ch059.xhtml#g-look-alike" class="term">look-alikes</a></strong> for a reader when its records agree exactly or within a specified threshold. In the approximate case one has to test each pair. A can be close to B and B close to C while A is quite far from C. Color vision supplies a familiar example of the part played by the apparatus. Under one lamp two surfaces can give identical signals to the three cone types in the eye. Under another lamp they can differ. They are metamers under the first lamp. A physical detector can likewise have its own metamers. Changing its coupling, position, timing or scale changes which differences it can acquire.</p>
+</section>
+<section id="a-reader-with-room-for-one-bit" class="level3">
+<h3>A reader with room for one bit</h3>
+<p>To identify a tray by name we cared about a great many distinctions. A reader that has to make one decision may have an easier assignment. Suppose its whole memory has room for one bit. We can choose which bit, once we know what happens next.</p>
+<section id="the-two-notes-beside-a-pump" class="level4 unnumbered unlisted inset worked">
+<h4 class="unnumbered unlisted">The two notes beside a pump</h4>
+<p>On the page the first box contains 1 if a resource is available. The second contains 1 if there is a mark. The bits are independent and equally likely to be 0 or 1. Suppose the pump should start whenever the resource is unavailable. The pages 0,0 and 0,1 both call for the pump to start. Keeping the first bit gives every decision correctly, although the two pages look identical in the surviving record.</p>
+<p>Now give the pump a new rule. Start if exactly one box contains 1. On 0,1 it should start, on 0,0 it should stay idle. The first bit is still zero in both cases. One bit of memory still suffices if we first compute the parity, or XOR, of the two marks and store that instead.</p>
+</section>
+<p>A pencil mark can tell us to turn a page while saying very little about what was written there. If position determines an action, a bit about position may be just the one to preserve. When the right quantity is difficult to spot, connected terms linking candidate measurements to the task label can suggest a joint reading worth trying. The apparatus still has to be able to make that reading.</p>
+<p>Information theory lets us ask how well the best possible record of a given budget could serve a task. Denote the alternatives by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>, the record by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>, the action it selects by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">a(R)</annotation></semantics></math>, and the cost of taking action <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> for alternative <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">d(X,a)</annotation></semantics></math>. With a mutual-information budget of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> bits the least attainable average cost is given by the rate–distortion problem below.</p>
+<div id="eq-rate-distortion" class="display-equation">
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable><mtr><mtd columnalign="right" style="text-align: right"><mi>D</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow></mtd><mtd columnalign="left" style="text-align: left"><mo>=</mo><munder><mo>min</mo><mrow><mi>p</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo stretchy="false" form="prefix">|</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="0.167em"/><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></munder><mi>𝔼</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mtd></mtr><mtr><mtd columnalign="right" style="text-align: right"/><mtd columnalign="left" style="text-align: left"><mspace width="2.0em"/><mrow><mtext mathvariant="normal">subject to </mtext><mspace width="0.333em"/></mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>:</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>B</mi><mi>.</mi></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}D(B)&amp;=\min_{p(r|x),\,a(r)}\mathbb E[d(X,a(R))]\\&amp;\qquad\text{subject to } I(X:R)\leq B.\end{aligned}</annotation></semantics></math> <span class="eqno">(30)</span></p>
+</div>
+<p>We may choose how the record is formed and how an action is selected from it. The minimum is the lowest expected cost achievable under that information constraint. Equally we can specify a tolerable cost and seek the smallest budget [<a href="ch061.xhtml#ref-cover2006">20</a>].</p>
+<p>Our row of detectors comes with restrictions the minimum does not include. Location, noise, energy, response time, memory and available actions can all limit it. The coding theorem that approaches the information benchmark allows arbitrarily long data blocks. It does not promise the optimum to an instrument with finite resources. Calling a cost function <em>the</em> animal’s or device’s objective, moreover, requires independent evidence that this is the cost it faces.</p>
+<p id="reader-physical-budget">Time alone can make the difference. Suppose the right action depends on whether a hundred cards carry an even or an odd number of minus signs, and the instrument can uncover only one card each second. One bit of memory may be plenty. Through the ninety-ninth second, either sign could still be under the last card. Even if all hundred signs arrived at once, it would take a physical circuit with time to combine them into an answer. <a href="ch035.xhtml#reading-deadline">Chapter 27 gives the reader freedom to choose the cards and asks what that freedom buys.</a></p>
+<p>There is another way to lose information on the route out. Let a lamp or a motor publish a report <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math> based entirely on the internal record <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>. Then <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>X</mi><mo>→</mo><mi>R</mi><mo>→</mo><mi>Y</mi></mrow><annotation encoding="application/x-tex">X\to R\to Y</annotation></semantics></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>:</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>:</mo><mi>R</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">I(X{:}Y)\le I(X{:}R)</annotation></semantics></math><span id="xloc-mutual-information"/><a href="#fn4" class="footnote-ref" id="fnref4" epub:type="noteref">4</a>. The public report cannot contain more information about <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> than its sole source. A report drawing on another memory or on a direct glimpse of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math> can escape that bound. The scheduled copy and the relay in <a href="ch012.xhtml#ch-outlives-parts">Chapter 8</a> remind us to check the route.</p>
+</section>
+<section id="the-time-of-a-reading" class="level3">
+<h3>The time of a reading</h3>
+<p>From across the room two notebook pages can each show one dark patch. A closer reader can discover a drawing on one and a paragraph on the other. Looking finer is one way to gain a distinction. Looking twice can be another. <a href="ch031.xhtml#ch-recovered-or-gone">Chapter 24</a> will give us two histories that agree in their records at each of two times taken on its own and can be identified perfectly by a reader that keeps both readings together. A trajectory requires access and memory beyond what a snapshot affords.</p>
+<p>For the moment we can stay with the tray. Two write histories can leave exactly the same layout of peaks. Somewhere in the settled field a finer reader might still find which history occurred. To decide whether the distinction survived we will have to put two readers on the <em>same</em> field at the same time.</p>
+<section id="in-the-notebook-11" class="level4 unnumbered unlisted notebook">
+<h4 class="unnumbered unlisted">In the notebook</h4>
+<dl>
+<dt>Kept</dt>
+<dd>
+Detector location, coupling and noise are part of a reader’s specification. Equal detector counts can reveal quite different amounts.
+</dd>
+<dd>
+<p>Look-alikes belong to a particular reader. Move a detector and the pair can become distinguishable without a change to either tray.</p>
+</dd>
+<dd>
+<p>The distance between records is bounded by the distance between their preparations.</p>
+</dd>
+<dd>
+<p>Discriminating named pairs, decoding a whole list and acquiring information about the bench are three different assignments.</p>
+</dd>
+<dt>Open</dt>
+<dd>
+Has a system forgotten a history that one reader cannot distinguish? Which variables carry a difference that no single reading reveals?
+</dd>
+<dd>
+<p>The row stood outside the tray. How much of the tray can one of its own parts record?</p>
+</dd>
+<dt>Words</dt>
+<dd>
+New: <a href="ch059.xhtml#g-look-alike">look-alike</a>; revised: <a href="ch059.xhtml#g-reader">reader</a> (sense 2).
+</dd>
+</dl>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" epub:type="footnotes">
+<hr/>
+<aside epub:type="footnote" id="fn1">
+<p><a href="#fnref1" class="footnote-back" role="doc-backlink">1</a>. <em>Euclidean distance.</em> This is distance as Pythagoras computed it. For two points on a map, square the difference in each coordinate, add, and take the square root. The same recipe works for lists of any length, with one coordinate for each detector.</p>
+</aside>
+<aside epub:type="footnote" id="fn2">
+<p><a href="#fnref2" class="footnote-back" role="doc-backlink">2</a>. <em>The Swift–Hohenberg equation.</em> This is a standard model equation for patterns such as the stripes and spots that form in a heated layer of fluid. It favors variation at one preferred wavelength and suppresses variation at others, so a sheet governed by it settles into arrangements of evenly sized peaks. We use it only as a source of stable patterns that can be written and read.</p>
+</aside>
+<aside epub:type="footnote" id="fn3">
+<p><a href="#fnref3" class="footnote-back" role="doc-backlink">3</a>. <em>Ensemble.</em> An ensemble is a collection of possible cases with a probability attached to each. A statistic such as an average or a correlation is always computed over some ensemble. Change the probabilities and the statistics change, though no individual case has changed.</p>
+</aside>
+<aside epub:type="footnote" id="fn4">
+<p><a href="#fnref4" class="footnote-back" role="doc-backlink">4</a>. <em>Mutual information.</em> The mutual information between two things, written I(X:Y), is the number of bits that knowing one saves in describing the other. It is zero if they are independent, and it equals the full uncertainty of one if the other determines it. The inequality says that a report made only from a record cannot tell you more about the world than the record does.</p>
+</aside>
+</section>
+</body>
+</html>
