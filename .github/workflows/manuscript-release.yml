@@ -42,7 +42,16 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y fonts-liberation librsvg2-bin
-          mise exec -- quarto install tinytex --no-prompt
+          archive="$RUNNER_TEMP/tinytex.tar.xz"
+          curl --fail --silent --show-error --location --retry 3 \
+            https://github.com/rstudio/tinytex-releases/releases/download/v2026.12.04/TinyTeX-linux-x86_64-v2026.12.04.tar.xz \
+            --output "$archive"
+          echo "4623bb08cc7f7e591005d057f926d88b037bc8693222eb577140122a5a6058ea  $archive" | sha256sum --check
+          tar -xJf "$archive" -C "$RUNNER_TEMP"
+          tex_bin="$RUNNER_TEMP/.TinyTeX/bin/x86_64-linux"
+          export PATH="$tex_bin:$PATH"
+          tlmgr --repository https://mirrors.rit.edu/CTAN/systems/texlive/tlnet install luatexbase selnolig
+          echo "$tex_bin" >> "$GITHUB_PATH"
       - name: Render both editions
         env:
           MANUSCRIPT_VERSION: ${{ steps.version.outputs.version }}
