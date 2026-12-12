@@ -1,0 +1,119 @@
+{{< include chapters/_01-part-i-the-room-and-what-an-inventory-leaves-out.qmd >}}
+
+{{< include chapters/_02-1-how-many-objects-are-in-the-room.qmd >}}
+
+{{< include chapters/_03-2-two-cards-and-what-neither-one-holds.qmd >}}
+
+{{< include chapters/_04-3-two-spins-and-the-same-subtraction.qmd >}}
+
+{{< include chapters/_05-4-relationships-have-orders.qmd >}}
+
+{{< include chapters/_06-part-ii-finding-objects-inside-relationships.qmd >}}
+
+{{< include chapters/_07-5-where-does-an-object-end.qmd >}}
+
+{{< include chapters/_08-6-when-a-relationship-becomes-a-property.qmd >}}
+
+{{< include chapters/_09-7-the-shape-of-a-relationship.qmd >}}
+
+{{< include chapters/_10-part-iii-what-survives-when-the-matter-changes.qmd >}}
+
+{{< include chapters/_11-8-the-object-that-outlives-its-parts.qmd >}}
+
+{{< include chapters/_12-9-an-empty-memory-is-still-a-memory.qmd >}}
+
+{{< include chapters/_13-10-a-hierarchy-of-processes.qmd >}}
+
+{{< include chapters/_14-11-when-two-fading-memories-remember-something-together.qmd >}}
+
+{{< include chapters/_15-part-iv-the-world-as-seen-by-a-reader.qmd >}}
+
+{{< include chapters/_16-12-two-different-worlds-that-look-the-same.qmd >}}
+
+{{< include chapters/_17-13-did-the-system-forget-or-did-the-reader.qmd >}}
+
+{{< include chapters/_18-14-where-is-the-memory-really.qmd >}}
+
+{{< include chapters/_19-15-what-can-a-part-record-about-its-whole.qmd >}}
+
+{{< include chapters/_20-part-v-organizations-that-need-a-supply.qmd >}}
+
+{{< include chapters/_21-16-a-spot-that-needs-a-supply.qmd >}}
+
+{{< include chapters/_22-17-the-shape-of-possible-responses.qmd >}}
+
+{{< include chapters/_23-18-a-scar-that-needs-an-external-reference.qmd >}}
+
+{{< include chapters/_24-19-can-an-object-use-its-own-information.qmd >}}
+
+{{< include chapters/_25-20-can-an-organization-need-its-own-observations.qmd >}}
+
+{{< include chapters/_26-21-three-circles-around-a-spot.qmd >}}
+
+{{< include chapters/_27-22-the-freedom-to-remain-oneself.qmd >}}
+
+{{< include chapters/_28-part-vi-the-shape-of-a-perspective.qmd >}}
+
+{{< include chapters/_29-23-a-reader-that-recovers.qmd >}}
+
+{{< include chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd >}}
+
+{{< include chapters/_31-25-find-the-state-that-carries-the-reading.qmd >}}
+
+{{< include chapters/_32-26-a-test-for-a-reduced-description.qmd >}}
+
+{{< include chapters/_33-part-vii-when-are-two-organizations-the-same.qmd >}}
+
+{{< include chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd >}}
+
+{{< include chapters/_35-28-joining-moving-and-matching-organizations.qmd >}}
+
+{{< include chapters/_36-29-before-we-stretch-the-spring.qmd >}}
+
+{{< include chapters/_37-part-viii-quality-and-history.qmd >}}
+
+{{< include chapters/_38-30-quality-is-organization.qmd >}}
+
+{{< include chapters/_39-31-red-a-replacement-and-the-witness.qmd >}}
+
+{{< include chapters/_40-32-whose-history-is-it.qmd >}}
+
+{{< include chapters/_41-33-the-narrator-is-one-of-the-readers.qmd >}}
+
+{{< include chapters/_42-34-how-many-objects-can-you-count-now.qmd >}}
+
+{{< include chapters/_43-technical-notes.qmd >}}
+
+{{< include chapters/_44-a-reader-s-guide.qmd >}}
+
+{{< include chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd >}}
+
+{{< include chapters/_46-note-b-boundaries-and-their-quantitative-error.qmd >}}
+
+{{< include chapters/_47-note-c-change-of-scale-and-soft-masks.qmd >}}
+
+{{< include chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd >}}
+
+{{< include chapters/_49-note-e-process-boundaries-and-reference-assisted-tests.qmd >}}
+
+{{< include chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd >}}
+
+{{< include chapters/_51-note-g-notes-on-the-numerical-examples.qmd >}}
+
+{{< include chapters/_52-note-h-comparing-and-composing-organizations.qmd >}}
+
+{{< include chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd >}}
+
+{{< include chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd >}}
+
+{{< include chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd >}}
+
+{{< include chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd >}}
+
+{{< include chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd >}}
+
+{{< include chapters/_58-glossary.qmd >}}
+
+{{< include chapters/_59-where-the-explainers-are.qmd >}}
+
+{{< include chapters/_60-sources.qmd >}}

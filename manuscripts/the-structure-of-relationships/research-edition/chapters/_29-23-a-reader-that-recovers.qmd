@@ -1,0 +1,164 @@
+## 23. A reader that recovers {#ch-reader-recovers}
+
+A spot can recover its familiar outline and still carry a clue to what disturbed it. We have seen it shift on the chemical sheet. To find out what someone could learn from that shift, imagine two records of the same experiment, each beginning with an undisturbed spot in exactly the same place.
+
+In the first run a small disk of shade appears on one side. In our model, shade means that the reservoir concentration is lowered inside the disk. The spot loses some material and moves away. At time 100 we lift the shade. The missing mass returns, leaving the spot a little way from where it started.
+
+In the second run there are two shaded disks, each sixty degrees around the spot from the position of the first one, on opposite sides of that position. Consider their pushes separately. Their sideways components cancel. On an ideal ring their forward components add up to the forward push of the original disk. We have shaded twice as much of the surroundings and pushed the spot in the same net direction.
+
+If the labels fell off our two records, when could we still put them back on?
+
+[]{#fig-perspective-puzzle}
+
+![[Figure 60.]{.figno} One source of shade, and two sources sixty degrees to either side. Their net direction is the same. The certainty with which they can be told apart fades with time, while two single sources thirty degrees apart remain distinguishable.](media/file59.png){fig-alt="Figure 60. One source of shade, and two sources sixty degrees to either side. Their net direction is the same. The certainty with which they can be told apart fades with time, while two single sources thirty degrees apart remain distinguishable."}
+
+At time 150, the shape of the disturbed field makes the job easy. By 600 the difference is small. At 2,000 someone looking at the product fields would have almost nothing to go on. Try an ordinary change of direction instead, using a *single* disk in each run and turning its position by thirty degrees between runs. That comparison survives at all three times.
+
+This was the puzzle we left penciled into [Chapter 2](#ch-two-cards). [Chapter 22](#ch-freedom) gives us a likely reason for the missing evidence. The spot soon gets back its shape, while a change in position can endure. We can put that reason to a harder test. Can we select the disturbances the spot will later confuse *before* it has encountered them?
+
+### Things that read and recover
+
+A tuning fork is a convenient reader to have on the table because you can hear its response taper off. Give the table itself a tap of the same energy and it answers in its own way. Damping eventually brings both vibrations to rest. Your hand may already have lost the distinction between two taps on the steel while a sensitive instrument could still recover it. Even before damping takes effect, equal-energy pulses of different pitches may each excite an object without exciting it differently enough to reveal the pitch.
+
+An actual physical interaction between two organizations is an **[encounter](#g-encounter){.term}**. A **[recovering reader](#g-recovering-reader){.term}** responds to distinctions in its surroundings and later comes back within a stated tolerance of the state in which we prepared it. An ideal undamped oscillator would ring indefinitely. Give it damping and it can meet the recovery condition. The fed spot both dissipates and receives material. Its shape can recover while its position has scarcely begun to return. Already we have to ask *which* reading and *how long* after the encounter.
+
+Consider the last syllable of a word spoken into a recording telephone. The microphone diaphragm moves with that sound and afterwards comes to rest. It can respond to the next syllable. You can also play the word back tomorrow, because another component kept what the diaphragm passed on. A lasting record and a reader ready for another encounter can be found in quite different places in the same instrument.
+
+[]{#directional-reader}For a stone as much as for the microphone, we can ask how much of a difference it could register. Prepare it the same way each time. Choose the taps we can give, the instrument we can use and the delay before we listen. First take a particular pair of taps. How far apart are the readings they produce, compared with the noise in the instrument? Trying the other pairs tells us which distinction the stone registers best. A clear reading of that pair may leave the pitches of two other taps unresolved. To learn which tap occurred yesterday, we need a record that survived it. The table could have vibrated differently on the two trials even if nobody had been there to measure it. To claim that the table *uses* the difference would also require the intervention of [Chapter 19](#ch-use).
+
+Imagine putting the instrument on the object that struck the stone. We would prepare the striker the same way on each trial and ask which stones we could tell apart from its recoil. The force acts on both bodies. Which one can tell us about the other depends on what we prepared, what could vary and where we put the instrument. [With a pair of spins we can work out how one keeps a perfect record while the other keeps none.](#reciprocal-spin-reading)
+
+### Two readers of one sheet
+
+Let us give two readers access to the very same motion. Imagine a flexible sheet with a spring-loaded meter at each of two fixtures. The left and right edges can rise or fall independently by one unit. One fixture drives its meter according to the sum of the two displacements. The other drives its meter according to their difference, left minus right. Their needles settle back to zero after the pulse. For now we look while the sheet is moving.
+
+  ---------------------------------------------------------------------------------
+  Motion of left edge   Motion of right edge   Sum meter         Difference meter
+  --------------------- ---------------------- ----------------- ------------------
+  +1                    +1                     +2                0
+
+  −1                    −1                     −2                0
+
+  +1                    −1                     0                 +2
+
+  −1                    +1                     0                 −2
+  ---------------------------------------------------------------------------------
+
+::: {.unnumbered .unlisted .inset .tryit}
+#### Try it: Find the blind direction {#try-it-find-the-blind-direction .unnumbered .unlisted}
+
+Begin with both needles at zero. Lift both edges together and follow the difference needle. Lower them together instead. In both trials that needle stays at zero. A conspicuous movement across the whole sheet has given this reader exactly the same answer twice.
+
+Now lift the left edge while lowering the right, then exchange left and right. The sum needle stays at zero in both trials. If you have the two readings together, adding them and dividing by two gives you the left edge’s displacement. Their difference divided by two gives the right edge’s displacement.
+
+With just the sum reading of zero, what difference reading would you supply? The two opposite tilts require opposite answers. The same obstruction occurs if someone gives you a difference reading of zero and asks for the sum. Neither meter alone can supply what the other knows about both trials. A third process receiving both records could recover each edge motion.
+:::
+
+We have used the same sheet, the same four motions and the same instant of observation throughout. Each meter has three possible answers, because its two zeroes coincide. Which two motions coincide depends on which meter we read.
+
+[]{#fig-complementary-readers}
+
+![[Figure 61.]{.figno} Two meters on one sheet. Each distinguishes motions along one diagonal of the plane of possible motions and is blind along the other. With independent noise of equal size, the two together are equally sensitive in every direction.](media/file60.png){fig-alt="Figure 61. Two meters on one sheet. Each distinguishes motions along one diagonal of the plane of possible motions and is blind along the other. With independent noise of equal size, the two together are equally sensitive in every direction."}
+
+The sheet has two independent coordinates. Each meter reduces them to one. Its **[perspective](#g-perspective){.term}** consists of the source differences available through that coupling, at the time of the reading and with the noise it has to contend with. The sum meter alone is sharp for common motion and blind to tilt. Combine the meters with independent noise of equal size and neither direction is favored.
+
+A real reader can lose a distinction at more than one stage between an incoming pulse and a moving needle. To follow the stages separately, write $u$ for a small disturbance, $r$ for the departures of the reader’s internal state from rest, and $y$ for the physical output. Near rest the linear description is
+
+::: {#eq-linear-reader .display-equation}
+$$\dot r=Ar+Bu,\qquad y=Cr.$$ [(43)]{.eqno}
+:::
+
+$B$ tells us which internal movements the pulse excites. $A$ carries them forward and includes their decay. $C$ picks out what actually reaches the output. The reading at time $t$ after a sharp pulse depends on their product $Ce^{At}B$. Perhaps the pulse never excited the motion we need. Perhaps it excited it and we waited too long. Or the motion may still be there in a direction our output misses. The questions about excitation and access are known in control theory as controllability and observability[]{#xloc-controllability}[^sor-29-1]. Once we specify the output and the delay, we can make a prediction about which differences a particular encounter will reveal. Such fading responses can even be used as a memory in reservoir computing, introduced in Part IV. One physical implementation used ripples in a bucket of water \[[18](#ref-maass2002), [19](#ref-fernando2003)\].
+
+### Predicting a blind side before the encounter
+
+Return to the chemical sheet. Arrange twelve small disks around the settled spot and number them from zero in thirty-degree steps. The centers lie about eight cells away. On the square grid their distances differ slightly, so we will use the actual positions. An active disk draws down the local reservoir from time 0 until time 100.
+
+First give each disk a turn on its own. Lower the reservoir by 0.02, save the complete product field at five reading times, and start from the same settled spot for the next disk. At each time subtract the undisturbed field and divide by 0.02. We now have the change per unit of shade in each of 9,216 cells, for each of twelve disks. Write those results in twelve columns of a matrix $M(t)$. If two weak pulses add, multiplying their columns by the pulse strengths and adding predicts what the entire field will show.
+
+The field reader has independent Gaussian noise of standard deviation $\sigma=0.05$ in each cell. Two patterns of strengths $a$ and $b$ should produce fields that differ by $M(t)(a-b)$. How big is that difference compared with the noise? Its squared length in noise units is $J$.
+
+::: {#eq-fisher .display-equation}
+$$\begin{aligned}g(t)&=\frac{M(t)^{\mathsf T}M(t)}{\sigma^2},\\ J&=(a-b)^{\mathsf T}g(t)(a-b).\end{aligned}$$ [(44)]{.eqno}
+:::
+
+All the calibration results needed for that comparison sit in $g(t)$. Give it the difference of two disturbance patterns and it yields $J$. A large value means the field keeps those patterns well apart. Near zero, they lie along a blind direction of the spot at that reading time. For this model the matrix is its Fisher information[]{#xloc-fisher}[^sor-29-2]. For someone trying to identify a pattern, the same separation gives the following certainty.
+
+::: {#eq-certainty-from-j .display-equation}
+$$d(a,b)=\operatorname{erf}\!\left(\frac{\sqrt J}{2\sqrt 2}\right).$$ [(45)]{.eqno}
+:::
+
+The conversion is the Gaussian formula from [Chapter 13](#ch-forget-or-reader), with $\sqrt J$ for the separation in noise units. A certainty of 0.01, or 1%, means 50.5% correct for equally likely alternatives. A reader that accurate would have very little evidence on which to replace a missing label.
+
+Freeze the calibration and its prediction rule. Now increase the shade at each active disk to 0.1, five times its calibration strength. There are twenty-two fresh comparisons. Eight isolate angular patterns. Fourteen compare randomly chosen groups of disks. Before looking at the simulated fields, predict certainty for each comparison at times 150, 600 and 2,000. We have given the prediction sixty-six chances to go wrong.
+
+[]{#fig-blind-predictions}
+
+![[Figure 62.]{.figno} Predicted against measured certainty for all 66 comparisons, and the five pairs predicted to be indistinguishable at time 2,000.](media/file61.png){fig-alt="Figure 62. Predicted against measured certainty for all 66 comparisons, and the five pairs predicted to be indistinguishable at time 2,000."}
+
+The mean discrepancy was 0.022 and the largest 0.098. Fifty-seven of the sixty-six predictions agreed with the measured certainty to within 0.05. The most telling cases were the five pairs predicted to become look-alikes by time 2,000, with certainty below 0.1. All five arrived there. Their measured certainties ranged from zero to 0.077.
+
+  Two patterns compared                 Time 150   Time 600   Time 2,000
+  ------------------------------------- ---------- ---------- ------------
+  One source; two at ±60°               0.572      0.076      0.008
+  Opposite pair; pair at right angles   0.712      0.147      0.001
+  Single source; source 30° away        0.551      0.554      0.501
+  Single source; opposite source        0.995      0.998      0.995
+
+A successful guess about two visibly different fields could have quite an ordinary explanation. Here we picked, in advance, differences that would leave scarcely a visible trace. The test was limited to one model and one starting spot. The new combinations used the twelve disks already calibrated. What we tested was whether weak single-source responses added accurately at the higher strength. The opening comparison leaves two possible explanations tangled together. Shading two disks changes the angular pattern and the total load. Equal increments at all twelve disks would give a cleaner test of load alone.
+
+For this prediction the sum of the weak responses was enough. We have been wagering that higher orders will earn their place in a description. Keep this simpler result in mind for [Chapter 26](#ch-reduced-description).
+
+### The perspective changes while the spot heals
+
+We can now watch the perspective change as the spot heals. At each reading time take the principal directions of $g(t)$, the disturbance patterns that are most or least visible. On a perfectly circular ring, lowering all twelve disks together changes total load. Two independent patterns give directional imbalance, the vector we used in [Chapter 22](#ch-freedom). Two others elongate the spot in different orientations. The square grid mixes these patterns a little.
+
+Call a direction resolved when a disturbance of strength 0.1 along it gives certainty of at least one half. At 100 and 150 the load, two imbalances and two elongations give the reader five resolved directions. At 300 only the imbalances survive the threshold. Patterns with four or more variations around the ring are weak at every time tested. Most of the faint threefold signal comes from a triangle on the grid falling short of equilateral. That contribution would disappear on a perfectly symmetric sheet.
+
+[]{#fig-perspective-modes}
+
+![[Figure 63.]{.figno} Above, the sensitivity of the spot to load, direction and elongation over time. Below, the six leading eigenvalues of its information matrix at five times, against the threshold for a direction to count as resolved.](media/file62.png){fig-alt="Figure 63. Above, the sensitivity of the spot to load, direction and elongation over time. Below, the six leading eigenvalues of its information matrix at five times, against the threshold for a direction to count as resolved."}
+
+In the upper panel of [Figure 63](#fig-perspective-modes), follow the load and directional curves from the instant the shade is lifted, at time 100. The average of the two directional weights then stands at about 2,109. Between 250 and 300 it reaches about 6,600. Over that same interval the load weight drops from 2,643 to 39. Our first reading of this rise was that the directional record was still being written. To find out when the writing occurred, we needed another way of reading the field.
+
+### A record can be present before a meter shows it
+
+Keep the fuel as well as the product and linearize the equations around the settled spot. A small translation has a spatial profile in those fields. Its adjoint, the response mode, tells us which perturbations feed the translation. [Note I](#note-i) obtains the projection for an ideally neutral mode. On our grid we project onto the corresponding slow left eigenvector. The profile that reveals a displacement can differ from the profile through which a pulse produces it.
+
+Lower one disk eight cells to the side by 0.02 for a hundred time units. The response function predicts a displacement of −0.0563 cells. When the pulse ends the slow coordinate reads −0.0556, already close to the prediction. The center of the visible product field reads just −0.0275. At 300 it shows −0.0535 and at 600, −0.0522. More of the displacement becomes visible as the faster distortions disappear.
+
+Increase the shade to 0.1. We predict −0.2813 cells. At time 100 the slow projection reads −0.2693 and the product centroid −0.1299. At 300 the centroid reads −0.2447. Once again most of the directional response was present while the shade was still on the sheet.
+
+[]{#fig-response-and-reading}
+
+![[Figure 64.]{.figno} Writing and revealing a record. At the end of the weak pulse the slow-mode projection is close to its predicted value, while the visible centroid has reached only about half that displacement. The spatial profiles of sensitivity and visible translation also differ.](media/file63.png){fig-alt="Figure 64. Writing and revealing a record. At the end of the weak pulse the slow-mode projection is close to its predicted value, while the visible centroid has reached only about half that displacement. The spatial profiles of sensitivity and visible translation also differ."}
+
+In the diagram the radial profiles calculated on the square grid are each normalized on their own scale. Fuel disturbances have their greatest effect two to three cells from the center. The product-field translation is most visible at four. This mode is far from self-adjoint. White noise applied to both fields projects more strongly onto it than the visible translation alone would lead one to estimate. [Note L](#note-l) gives the noise calculation for this particular model.
+
+At the end of the pulse, judging from the centroid, you could reasonably have said that about half the expected movement was visible. The slow projection would already have given you most of it. What those two readings establish depends on which physical variable each gets to see.
+
+Between about 125 and 250 a later snapshot improves some distinctions and weakens others. From about 300 the leading weights all decline. Yet the difference between successive late matrices has tiny positive components along certain weak directions. [Note J](#note-j) gives their size. In [Chapter 27](#ch-same-knowledge) those small components will matter to the precise question of whether the later perspective is contained in the earlier one.
+
+Someone who keeps an early reading can consult it after the distortions fade. Someone who arrives late sees a spot with its familiar outline. There is a second question to ask of that apparently recovered spot. If it meets another disturbance now, will it respond as it did the first time?
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-22 .unnumbered .unlisted}
+
+Kept
+: A perspective is the set of differences in a source available through a given reader at a given time and noise level. It has sharp directions and blind ones.
+: From the spot’s responses to twelve weak single disturbances we predicted how well it would separate 22 new pairs at five times the strength, at three times. Mean error 0.022. All five pairs predicted to become look-alikes did.
+: The spot resolves five directions of disturbance during and just after an encounter and two once its shape has recovered. Both survivors are directions of imbalance.
+: The information weight of the directional readout grows from about 2,109 to 6,600 after the disturbance ends, while load falls from 2,643 to 39. The projected slow mode shows that the direction has largely been recorded already; the readout reveals it as faster modes decay.
+
+Open
+: The test used one model and one starting spot. A clean test of load alone, with equal increments at all twelve disks, has not been run.
+: When a reader has come back to rest, has it recovered its ability to read, or only lost what it read?
+: Adding responses to single sources was enough here. Where does adding fail, and what replaces it?
+
+Words
+: New: [encounter](#g-encounter), [recovering reader](#g-recovering-reader), [perspective](#g-perspective); revised: [reader](#g-reader) (sense 3).
+:::
+
+[^sor-29-1]: *Controllability and observability.* These are two questions engineers ask of any system. Controllability: can the inputs we are able to apply reach every part of the system’s state? Observability: do the outputs we are able to measure reveal every part of it? A mode can fail either test, and a detector then reports nothing about it.
+
+[^sor-29-2]: *Fisher information.* Fisher information measures how sharply a set of readings would change if the thing being measured changed slightly, compared with the noise in the readings. Large values mean that small differences in the source are easy to detect. With several source variables it becomes a table, the information matrix, with one entry for each pair of directions.

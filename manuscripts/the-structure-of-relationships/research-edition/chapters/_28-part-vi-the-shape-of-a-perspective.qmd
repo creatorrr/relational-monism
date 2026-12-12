@@ -1,0 +1,17 @@
+# Part VI · The shape of a perspective {#part-perspective}
+
+When a disturbance reaches the chemical spot, the spot moves. Long after its outline has settled again, it may still be sitting a little to one side of its old position. Someone who knew where to look might recover a piece of the history from that displacement. Which piece? We will make a prediction before we apply the disturbance. By the end of this part we can ask whether the order-by-order description we first tried in [Chapter 4](#ch-orders) was worth its cost.
+
+[]{#fig-ladder-6}
+
+![[Figure 59.]{.figno} Part VI works on a single rung. One pattern, the fed spot, is treated as a reader of what happens around it, and followed through an encounter and its aftermath.](media/file58.png){fig-alt="Figure 59. Part VI works on a single rung. One pattern, the fed spot, is treated as a reader of what happens around it, and followed through an encounter and its aftermath."}
+
+### Bridge: from a pattern we read to a pattern that reads
+
+In the earlier experiment an array of detectors read the spot. This time there are two readings to keep track of. A change in the surroundings reaches the spot and alters its physical state. Then the detectors examine that state. We call the spot a reader insofar as its response keeps some of the possible disturbances distinguishable. We call the structure of those distinctions its perspective.
+
+We can make the comparison with the same equations for the spot and the same measure of certainty we used for the array. We choose where to put the detectors and when to take a reading. The array tells *us* how much of the disturbance we can recover through those choices. To find out whether the spot itself can use the displacement, we have to follow what it does next.
+
+[Chapter 19](#ch-use) gave a test of use, and so far the spot has yet to pass it. Even a component with no such use can respond differently to two disturbances. It is that physical difference, available during an encounter or for a time afterward, that earns the word *reading* here.
+
+A tuning fork will give us a reading we can hear as it fades. A telephone lets us listen again after its microphone has come to rest. Between them lies the question we will eventually put to the spot. What has recovered, and what has happened to the evidence?

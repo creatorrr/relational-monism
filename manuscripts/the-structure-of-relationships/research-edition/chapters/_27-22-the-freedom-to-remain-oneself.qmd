@@ -1,0 +1,152 @@
+## 22. The freedom to remain oneself {#ch-freedom}
+
+There are twenty ways to put three neighbors around the center of our six-site ring. Each neighbor is sixteen cells from the center. The pulse written at the center is the same in every trial. Yet only six of the twenty leave a center the reader can still find at time 4,000. The distinction tempting us here is an ordinary one. There is sometimes room to get away from a crowd.
+
+Let us first be precise about what “still find” means. We return to the archived register in [Chapter 20](#ch-own-observations), take only trials in which the center was written, and give all the chosen pulses simultaneously. The six ring sites now have 64 possible arrangements. A center is read as present if a detected spot’s center lies within four cells of the original mark.
+
+  Ring sites written   Center reading present   Trials
+  -------------------- ------------------------ --------
+  0                    1                        1
+  1                    6                        6
+  2                    15                       15
+  3                    6                        20
+  4                    0                        15
+  5                    0                        6
+  6                    0                        1
+
+Of the twenty three-neighbor arrangements, six put all three next to one another. Every one of those gives a positive reading. Of the fourteen remaining arrangements, none does. With one or two neighbors the center is always readable, and with four or more it is never readable.
+
+[]{#fig-three-neighbors}
+
+![[Figure 54.]{.figno} Three ways of placing three neighbors. Only when the three are consecutive does the center still read as occupied at time 4,000.](media/file53.png){fig-alt="Figure 54. Three ways of placing three neighbors. Only when the three are consecutive does the center still read as occupied at time 4,000."}
+
+### The difference a delay makes
+
+Suppose we let the center establish itself before writing the six neighbors. Now try letting all six neighbors establish themselves before writing the center. At the same spacing, all seven spots coexist in either order. The seven pulses failed to establish together when delivered simultaneously. To understand the archived table we have to account for a contest during formation. The drop from eighteen to sixteen cells establishes neither an interaction range for settled spots nor a radius of fuel supply. Every write in the notebook needs its time as well as its place.
+
+### A way to describe the crowd
+
+Draw six possible arrows from the center, one unit long and pointing toward each ring site. Keep the ones corresponding to written sites. The number you kept tells you the size of the crowd. Now add the arrows head to tail, without rotating them. The final arrow points toward the crowded side. Three consecutive arrows give a resultant of length two pointing at the middle one. Two adjacent arrows with the third on the other side give length one in the middle arrangement of [Figure 54](#fig-three-neighbors). Three evenly spaced arrows cancel.
+
+Let $x_i$ indicate whether site $i$ was written and $\theta_i$ its direction. The two readings are
+
+::: {#eq-count-imbalance .display-equation}
+$$\begin{aligned}
+n&=\sum_i x_i,\\
+\mathbf m&=\sum_i x_i(\cos\theta_i,\sin\theta_i).
+\end{aligned}$$ [(40)]{.eqno}
+:::
+
+The first counts neighbors. The second, $\mathbf m$, retains the size and direction of their imbalance. Subtract half its length from the count and keep the center when the score is at most 2.25. At three neighbors the three arrangements give 2, 2.5 and 3, respectively. Below three neighbors the score never exceeds 2. At four or more it is at least 3. This one threshold accounts for all 64 entries. We chose it after seeing the outcomes, and its success on these particular pulses and spacing leaves its performance on other preparations open.
+
+Earlier in the book, in [Chapter 4](#ch-orders), we had hoped that enumerating effects by order might always be the best way to describe an organization. Here is a reason to reconsider. About an empty ring, one write cannot change the center outcome. Neither can two. Fourteen of the twenty ways of adding a third do change it, and an expansion in separate write bits needs terms at every higher order as well. Count the outcome as a variable and the first nonconstant connected terms about that baseline join four variables. A count and a measure of imbalance summarize the same table more economically.
+
+[]{#partv-crowd-fits}There is even a threshold on a score built only from counts of sites and pairs that reproduces the register. It matters whether “order” refers to the response measured on the far side of a threshold or to the score that passes through it. [Note L](#note-l) gives [the pair rule and the reason a linear threshold on individual writes fails](#partv-pair-rule). Neither fit tells us yet why the spot moves.
+
+### What changes when one write is added?
+
+In the table we began with an empty ring. Ask instead what an extra neighbor does on average when each of the other five sites is independently written with probability $p$. The change in the center reading when the chosen site is written is
+
+::: {#eq-crowding-effect .display-equation}
+$$\Delta(p)=-p^2(1-p)^2(7-4p).$$ [(41)]{.eqno}
+:::
+
+For $p=0$ one extra neighbor is harmless. At $p=1$ the center is already lost with or without it. Both ends of the curve give zero. Between these limits the effect is negative. At $p=1/2$ it is −0.3125, the single-neighbor result from [Chapter 20](#ch-own-observations). We used the same 64-entry response table for every value of $p$. What changed was the distribution of the background writes.
+
+[]{#fig-crowding-prior}
+
+![[Figure 55.]{.figno} The average effect of one extra write on the center, as a function of how likely the other five sites are to be written. The response table does not change along the curve.](media/file54.png){fig-alt="Figure 55. The average effect of one extra write on the center, as a function of how likely the other five sites are to be written. The response table does not change along the curve."}
+
+An arrow in a diagram of influences is often such an average. Its size can change while the underlying system stays the same. [Note I](#note-i) derives this curve and the relation between signed connected terms and averaged effects of independently randomized writes. Taking the norm of a term removes the sign that distinguishes help from harm.
+
+### Interfering with the motion
+
+There are two things special about three consecutive neighbors. They all stand to one side of the center, and they also stand close to one another. Perhaps the center can retreat. Perhaps the neighbors impede each other’s growth. Our score contains both possibilities. A follow-up simulation at sixteen cells changed the center’s freedom of movement while applying all pulses together as before.
+
+Left free, a center facing three consecutive neighbors moved away from them. By the reading time it had retreated about 3.5 cells and was still moving. That placed it just inside the window. Pin its product field to the original mark, leaving the fuel field free, and the center is lost. Conversely, the center facing two neighbors together and one apart ordinarily died. Carry it one cell away from the crowd and it survived. A pinned center with just one or two neighbors survived, too.
+
+[]{#fig-mobility-tests}
+
+![[Figure 56.]{.figno} Interventions on the position of the center. With three consecutive neighbors, a free center survives and a pinned one is lost. With two and one, an untouched center is lost and one moved a single cell away is rescued.](media/file55.png){fig-alt="Figure 56. Interventions on the position of the center. With three consecutive neighbors, a free center survives and a pinned one is lost. With two and one, an untouched center is lost and one moved a single cell away is rescued."}
+
+The controls give a physical role to position in these runs. A pin acts on a physical field and can also disturb reaction and transport around it. A stronger test would prescribe several matched trajectories during pinning. We have not made that test. The spot follows the equations of the medium. It can retreat because the medium can support it a little farther over. A wall, lattice or defect could remove that possibility.
+
+### A change that relaxes and a change that lasts
+
+Draw a round spot on a uniform, ideal sheet, and draw a second copy displaced a little to the left. If one is a steady solution, every translated copy is a steady solution. A small translation is a neutral mode[]{#xloc-neutral-mode}[^sor-27-1] there. The spot can sit at the new position without being pulled back or pushed farther away. On the grid this freedom is only approximate.
+
+A distortion of a stable outline behaves differently. It relaxes. A single disturbance can therefore leave a shift after the visible injury has healed. In a small illustrative model, let $b(t)$ be a disturbance of limited duration, $X$ a displacement and $a$ a deformation. The equations are
+
+::: {#eq-neutral-restoring .display-equation}
+$$\begin{aligned}
+\dot X&=\alpha b(t),\\
+\dot a&=-\lambda a+\beta b(t).
+\end{aligned}$$ [(42)]{.eqno}
+:::
+
+While the disturbance acts it accumulates in $X$. Once it ends, $X$ stays put. The other coordinate relaxes to zero at rate $\lambda$. Even a weak restoring rate for $X$ would eventually erode its record. Under continual random forcing a perfectly neutral coordinate wanders and ceases to give a clean account of any one incident.
+
+[]{#noisy-spot-question}Two directions in which a spot can move are two coordinates a reader might use. Counting coordinates will not tell us how many distinguishable positions one picture can resolve. Even a bead in a double well can keep a bit for a while. A small displacement from the bottom of either well draws the bead back, yet the choice of well can survive until the next reading.
+
+Think of a reader who returns to the healed spot after a long absence and finds its center to the left. A single shove to the left could have put it there. So could a succession of small shoves while the reader was away. The spot may stay round through every one of them. To find out how long its position tells us about the first shove, we need to repeat the visit at different delays. [Chapter 25 takes up that experiment](#spot-retention-trial).
+
+[]{#fig-neutral-record}
+
+![[Figure 57.]{.figno} The same temporary disturbance acting on a neutral coordinate, a weakly restored one and a strongly restored one. These are exact solutions of the illustrative linear model and are not fitted to the spot.](media/file56.png){fig-alt="Figure 57. The same temporary disturbance acting on a neutral coordinate, a weakly restored one and a strongly restored one. These are exact solutions of the illustrative linear model and are not fitted to the spot."}
+
+In the formation runs, across arrangements with the same neighbor count the central mass at time 100 agreed to within 1%. The displacement at that time was away from the crowd, 0.13 to 0.14 cells per unit length of its imbalance vector. Around a round pattern in a uniform medium, a disturbance equal in every direction can alter mass but cannot choose a direction of motion. An opposite-side difference can couple to translation, and a disturbance varying twice around the circle can excite elongation. Symmetry restricts possible small responses. Their amplitudes and the survival of a forming spot still require calculation or measurement. [Note I](#note-i) gives the response-function approach. The 0.13 to 0.14 coefficient for crowding was measured. Its forward calculation for competing strong writes remains open. The later weak-shade calculation in [Chapter 23](#ch-reader-recovers) concerns a distinct intervention.
+
+### What someone at the center could learn
+
+Suppose a reader cannot see the ring. Give it the count and the imbalance as exactly as possible, as if the mass and position of the center could report them without noise. Choose the 64 arrangements uniformly. Several arrangements can yield one collective record, so distinct records need not be equally probable. Their frequencies determine the information averaged over trials. A reader looking at one particular record can ask a simpler question. Which of the 64 rings could have left this count and this imbalance? A fact true of every ring on the list follows from this trial’s record. Whether the reader can find it in time is another matter.
+
+  Ideal record                    Distinct values   Information about the six writes
+  ------------------------------- ----------------- ----------------------------------
+  Count alone                     7                 2.33 bits
+  Imbalance magnitude and count   13                3.45 bits
+  Imbalance vector alone          19                3.84 bits
+  Imbalance vector and count      53                5.63 bits
+  Six separate write bits         64                6 bits
+
+Nineteen vectors and 53 vector-and-count records are counts for ideal coordinates. A noisy field reading at time 100 can distinguish fewer arrangements. The early dependence of mass on neighbor count may fade as the spot settles. To test lasting memory, we would remove the crowd under matched conditions, wait for recovery, and read displacement against the old center. That test remains to be done. The displacement after a cut in [Chapter 18](#ch-scar) demonstrates that such a record is possible under another history.
+
+A fixed reader could lose the spot entirely when it crossed four cells. A tracking reader might continue to see it and forget where it was written. A reader with both the new center and the original mark could see the shift and compare the outlines after alignment. The center 3.5 cells away at the reading time was still moving. A subsequent crossing of the window is possible, but it was not measured. The eighteen extra detections in [Chapter 21](#ch-three-circles) are a practical reason to be careful with any count of lost lives based on fixed sites.
+
+[]{#fig-survival-memory-readout}
+
+![[Figure 58.]{.figno} One displacement with three consequences. It lets the spot persist, it encodes the disturbance in relation to a reference, and it can carry the spot out of a fixed reader’s window. The last panel illustrates a possible later crossing and is not a measured trajectory.](media/file57.png){fig-alt="Figure 58. One displacement with three consequences. It lets the spot persist, it encodes the disturbance in relation to a reference, and it can carry the spot out of a fixed reader’s window. The last panel illustrates a possible later crossing and is not a measured trajectory."}
+
+### What has survived the change?
+
+A cut can leave an outline that returns toward its earlier form. We call this **[restoration](#g-restoration){.term}**. The rescued central spot persisted by taking up another configuration. We call that **[accommodation](#g-accommodation){.term}**. In the uniform medium translating an already steady spot preserves its shape. During formation in a crowd, a small translation could change whether there would be a spot at all.
+
+Ashby’s essential variables specify conditions an organization must keep within \[[32](#ref-ashby1960)\]. In **[Viability](#g-viability){.term}** theory one chooses the set of acceptable states and asks which starting states have a trajectory that remains there \[[33](#ref-aubin1991)\]. Beer applied related ideas to the perturbations and transformations a Game of Life glider can survive \[[34](#ref-beer2004)\]. We add two readings to the survival test. What can an observer still detect after the change? What can the observer learn about the past? Connected terms can compare the dependencies of those three outcomes.
+
+On a given sheet a passive spot takes the trajectory of its equations. Change the medium and we need a new experiment. A controller with several available actions opens other trajectories and may choose among them on the basis of a current observation. Time and resources matter. A retreat too slow to clear a growing disturbance will fail. A pulse becoming a spot, an established spot remaining intact, and an injured spot recovering a specified shape are three different viability tests. Each requires a measurement schedule suited to it. We have no complete map of the three for these fields.
+
+This also revises our interpretation of boundaries from [Chapter 5](#ch-where-object-ends). A large unsigned connected term can signal strong inhibition as readily as strong support. Ranking sites on the crowded sheet by unsigned crossing terms put the outcomes in the wrong order. Counting neighbors did much better, as [Note I](#note-i) reports. Support calls for the signed effect of an intervention on a specified property. Even a positive joint effect can arise from a ceiling or floor on the property, so its mechanism needs a physical test.
+
+The earlier circles measured visibility, supply and enclosure. The limit we have reached today lies in the range of possible changes. It depends on the medium, the disturbance, the available modes and whether a spot is still forming. A memory bit also has more than one way to come through a change. During the SWAP in [Chapter 8](#ch-outlives-parts), moving the record to another carrier preserved the message. A detector aimed at the old carrier lost it. A reader has to keep or renew its relation to what it observes through such a transformation.
+
+A flame that bends can keep burning, and the bend can tell us something about the draft. A flame that goes out cannot be relit by retrieving a picture of its former shape. Likewise one change in the spot can allow it to persist, record a disturbance, and move it beyond the reach of the observer who first read it. Whether the organization might use such a trace to maintain its own reader is still the proposal in [Chapter 20](#ch-own-observations). Next we ask which features a recovering reader retains and which earlier distinctions it can no longer register.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-21 .unnumbered .unlisted}
+
+Kept
+: At sixteen-cell spacing the six consecutive arrangements of three written neighbors left the center within its window. The count and imbalance threshold fitted all 64 cases. The individual-write expansion had terms from order three upward.
+: Pinning the center cost it survival in a configuration it otherwise survived. Moving another center one cell rescued it. Translation is neutral on the ideal sheet and nearly neutral on the grid, while distortion can relax rapidly.
+: The effect of a single write varied from zero through −0.3125 and back to zero as the background changed. Restoration and accommodation are different ways an organization can persist through a disturbance.
+
+Crossed out
+: *Tightly connected means well supported.* The backwards ranking of crowded sites led us to measure signed intervention effects on stated properties.
+
+Open
+: The threshold needs tests at other spacings and pulse shapes. Pinning along matched trajectories and retention of a crowd record after crowd removal await experiments. How far does the weak-shade calculation extend to strong competing writes?
+: What differences can a recovered spot still read?
+
+Words
+: New: [restoration](#g-restoration), [accommodation](#g-accommodation), [viability](#g-viability); revised: [boundary](#g-boundary) (sense 3).
+:::
+
+[^sor-27-1]: *Neutral mode.* Push a ball in a bowl and it rolls back. Push a ball on a level table and it stays where it stops. A neutral mode is a change of the second kind. For a spot on a uniform sheet, being moved sideways is neutral, because every position is as good as every other.

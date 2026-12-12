@@ -1,0 +1,17 @@
+# Part VII · When are two organizations the same? {#part-same}
+
+Imagine replacing a meter on the bench. Yesterday one needle gave the reading. Today a different device gives exactly the same number. The person copying the numbers into the notebook can go on working. The person who has to connect the new meter would do well to ask a few more questions. Will the two agree at the next setting? Does the new one draw its power through the same contact? Can anything we learned from the old one still reach us through the new?
+
+All three chapters here turn on what it takes for one thing to stand in for another. We’ll start with records we can check ourselves, at the little notch on the patch. By the time we come back to the springs, we’ll be able to work out the stiffness of an assembly its maker has never stretched. We’ll also know the one entry in the notebook whose loss would cost us that answer.
+
+[]{#fig-ladder-7}
+
+![[Figure 76.]{.figno} Part VII compares one reader with another and asks what happens when readers are joined, moved or substituted.](media/file75.png){fig-alt="Figure 76. Part VII compares one reader with another and asks what happens when readers are joined, moved or substituted."}
+
+### What carries over when we put two readers on the bench?
+
+The notch, the trays and the two meters are all at their familiar scales. Up to now we’ve usually followed a distinction through one reader. Its conditional record distance told us how well that reader could tell two histories apart. Adding a second reader brings a surprise. Two instruments can give the same certainty at even odds and the same rescaled history-cumulant norm at *every* prior. Yet changing the odds can make one of them a considerably better witness.
+
+Give the first instrument’s record to someone with no opportunity to peek at the source. Can they generate the second instrument’s distribution of records for each preparation, using the same rule whichever preparation we chose? We call that **[translation](#g-translation){.term}**. At the notch the extra windows let one reader carry out the translation exactly. The one-window reader has to take a guess about the view it missed.
+
+For a translation we can give the instrument its own clock, coin and power supply. When we fit it *in place* of another component it must help make the next record, through the connections available to it there. That is the harder job. It is also the one we need to understand before we ask, in Part VIII, what a replacement would have to preserve to keep the character of an experience.

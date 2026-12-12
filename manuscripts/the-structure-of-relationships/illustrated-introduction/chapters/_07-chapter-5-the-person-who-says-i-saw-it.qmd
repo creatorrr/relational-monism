@@ -1,0 +1,122 @@
+# Chapter 5 · The person who says “I saw it” {#chapter-5-the-person-who-says-i-saw-it}
+
+“Just short of my thumb,” you say.
+
+I’ve been trying to draw the streak on a scrap of paper. I put in the curve of the apple first, then your thumb, then two pencil lines for the edges of the streak. Down at the broad end I’ve drawn the red right up against your thumbnail. I rub out a little pencil and leave a hair’s breadth of white paper between them. You’ve had your eyes shut the whole time I’ve been making that correction. You knew how much room to leave from the look you had a few seconds ago.
+
+I could keep the drawing for years. On the back I could put your name and the words you used when you caught my mistake. Someone who found it later could see where the streak ended. As for the rest of what you saw while you were sitting here, they’d have little to go on. I drew the bit I was trying to get right.
+
+Your eyes were closed the first time we spoke about the color, too. Imagine somebody in the next room hearing just one word through the open door. “Red.” They might have heard you repeat what I’d told you, or they might have heard you a few minutes later, when you could see the color for yourself. On that second occasion you could have named it even if I’d kept quiet from the start. If they know we’re talking about the apple, they can take your word for its color either time.
+
+::: {#figure-7 .scientific-diagram}
+![*Figure 7. The listener hears the same word either way. Your remark about the gap beside your thumb tells me something you had to look at the apple to find out.*](book_art/ch5.png){fig-alt="In one case you hear the color named while your eyes are shut and repeat the word from memory. In the other you see the apple and name the color you remember seeing. The listener hears “Red” in both cases." fig-pos="H"}
+:::
+
+You can tell me rather more than the person in the next room can. You felt the lean of the stem before I said anything about the color. You ran your thumb over the smooth place I’d described, and later you saw the yellow there. Halfway through telling me about it you could stop and point to where my voice came from, straight across the table. By the time you finish a sentence, the sight, the touch and the sound can be several seconds behind you. How do they stay within reach of the person speaking?
+
+## A word that comes after the look
+
+Set the apple on a folded cloth so it won’t roll. Turn the yellow patch toward you and tip the fruit until the red streak runs roughly from left to right. Take your time over the two ends. The broad one is on your left. On your right the streak tapers away into yellow.
+
+Now close your eyes. I get to pick a word, and this time I’ll pick *narrow*. Without touching the apple you can put a finger down on the table to the right of it. Open your eyes and the narrow end is a little way in from your fingertip.
+
+While you could still see the apple, I hadn’t decided what I was going to ask. You knew where both ends were, but you couldn’t yet have chosen a side to point to. And when I did say “narrow,” I could just as easily have said it in front of an apple turned the other way around. The same word would have sent your hand to the left.
+
+Look away for a moment while I arrange the apple in the cloth again. I can set the broad end on either side. You take a fresh look and shut your eyes. I watch your hand resting on the table for a second or two before I say “broad.”
+
+It would be worth recording the two words beforehand and choosing one at random after you close your eyes. Otherwise the way I say “broad” might give away which side I’m looking at. The folded cloth keeps the apple in place, and you can point without touching anything that might tell you which way it lies.
+
+Say you keep getting the side right. If I turn the apple around before you look and play the same word, your finger goes to the other side. I can also leave the apple where it was and play the other word. Again your finger changes sides. Enough of what you saw has lasted for a sound, arriving in the dark, to help you put your finger beside the end I asked about.
+
+:::: {#box-4 .reading-box}
+**At the table · One glimpse and one word**
+
+| Where the broad end was | Word you hear | Where to point |
+| --- | --- | --- |
+| Left | Broad | Left |
+| Left | Narrow | Right |
+| Right | Broad | Right |
+| Right | Narrow | Left |
+
+Call the side where the broad end was *B*, with 0 for left and 1 for right. The word *W* is 0 for “broad” and 1 for “narrow.” Use the same left and right numbers for *D*, the direction to point.
+
+::: {#equation-8 .equation aria-label="Direction equals B exclusive OR W. Broad keeps the original side, and narrow switches it."}
+$$
+D=B\oplus W
+$$
+:::
+
+The circled plus means add the two numbers and wrap back to zero if the sum reaches two. Hearing “broad” leaves you on the side you remember. Hearing “narrow” sends you to the other side.
+
+Suppose I choose each orientation and each word independently, with equal chances. Play the recording to somebody afterward. When they hear “narrow,” left and right are equally good guesses. A photograph of the apple would give them its orientation, but they’d still need to hear which word I chose. Give them both records from the same trial and they can tell you the right side every time.
+::::
+
+Perhaps you said “wide end on the left” to yourself before shutting your eyes. Or perhaps, as soon as I said “narrow,” you knew where to point and couldn’t have told me how you’d kept track. I can learn from your hand that the sight and the sound both helped you choose. I’d need more evidence to tell how you held on to what you saw.
+
+With a good enough notebook I could work out the correct movement for every one of those trials afterward. I’d have the way I’d set the fruit, the word I’d chosen and, if I’d been quick enough with my pencil, the place you’d put your finger. The notebook could have been lying shut at the far end of the kitchen when you made the choice. Somewhere in you the sight of the fruit and the word I spoke had already met in time to move your hand.
+
+## How much of an afternoon belongs to you?
+
+I propose that what makes us subjects is the organization of our continuing histories. By *subject* I mean the someone in the sentence “I saw it.” If you and I were actually sitting here I’d have no trouble picking you out. You’d be the one opposite me with an apple at your elbow. What I want to understand is how you go on being the person who looked at the streak when, a little later, it’s time to put your finger down.
+
+The streak already had its two ends before you saw it. Close your eyes and you lose sight of them both. Even so, where the broad end was a few seconds ago can still settle which way your hand goes when I say “broad.” Open your eyes again. Your finger is lying beside the fruit, and you can see at once if you’ve got muddled. You can move it. One of the things in front of your eyes now is there because of something you saw earlier.
+
+Consider how little of the apple you needed to keep track of for that to happen. There was a shine on the peel where it caught the light. You may have seen it plainly and find, when I ask you afterward, that you can’t say which side it was on. You kept enough about the streak to point to it. The shine could slip away. On the view I’m proposing, it had a particular look for you while you saw it, whether or not you can remember it now.
+
+I use *horizon* for the reach of a history like yours. An earlier look is still within reach when it can come together with a word you’ve just heard and shape what you do next. Your hearing stays available during the quiet between remarks. You could hear me say “broad” or “narrow.” To understand the movement your hand actually made on a given occasion, it matters which word reached you and what you could still remember when it did.
+
+Imagine you’ve learned the first arrangement by heart. You’re tired of shutting your eyes for me and you’ve taken to pointing right whenever I say “narrow.” As long as I leave the narrow end on the right, I can fill a whole page with successes. Then, before your next look, I turn the apple the other way around. I say “narrow” and watch you point to where the narrow end used to be. You heard me perfectly well. What the full page had left me no way of telling was whether you’d made any use of your latest look.
+
+Or you might tell me quite honestly, “I can’t remember.” I pass you the pencil, and with one stroke you put the streak in my drawing the right way around. If I’d closed my notebook when you gave me your answer, I’d have missed what your hand could still do. Now you can tell me about that too, if you like.
+
+You can say “I saw where it ended” without having the least idea which cells changed in your brain as you looked. You can tell me where you put your hand and have considerable trouble telling me how the sound of “narrow” found its way into the movement. I call the activity through which you give me such an account your *narrator*. Listening to you is one way I learn what you saw. Much of what happened in you during that look may be as hard for you to describe as it is for me.
+
+When I first asked where my own experience lived, I gave the word *my* a free pass. There was the red I had to account for, and somewhere farther along there was me, waiting to receive it. But I was already there in the seeing. I can shut my eyes, remember where the streak ended and reach across the table to put it right in somebody’s drawing. The *me* I was looking for has a history in which the earlier look can still guide my hand. That look is as much a part of my life if my hand stays where it is and I never say a word.
+
+## Three outlines on the same page
+
+Suppose we had the means to follow the changes in your brain as you looked at the apple, remembered the end of the streak and told me about your thumb. I would need a rather large sheet of paper. Imagine that on it I've drawn the places where the different changes occur, with lines following the routes that link one to another. For the moment let's keep three things in view: the sight of the apple, what remains of that look while your eyes are shut, and the activity that lets you tell me about it.
+
+I put a piece of tracing paper over the drawing and go round a group of cells that includes all three. On a second sheet I make the line a little wider, taking in a few more cells. On a third I draw it just inside the first. The sound of your voice has come from the same afternoon. There aren't three memories in your brain where a moment ago there was one. I haven't done anything to your brain at all. The parts common to the three drawings have the very same history in each. There may be further relationships in the larger drawing that the others leave out.
+
+::: {#figure-8 .scientific-diagram}
+![*Figure 8. The inner, middle and outer outlines follow the same encounter at three extents. The paths they have in common are the very same physical events, not three copies.*](book_art/nested-readers.png){fig-alt="Three nested outlines enclose the same colored points and paths for the look, memory and report. The wider outlines also take in further points and connections." fig-pos="H"}
+:::
+
+Which drawing have I got you in? I could spend a long time moving the pencil line back and forth a hair's breadth. Nothing we have done requires one of the outlines to contain the real person and the others to contain lesser imitations. The look, and the things it can reach in your history, are there. I can give a physical account of each organization the drawings pick out.
+
+Move the line inward a little at a time. At first there may be very little change in the distinctions the enclosed activity can carry forward. At some point the line may pass between what remains of the look and the activity that makes use of it when I say “narrow.” The smaller drawing may still contain the record that let you point. It no longer includes the whole route by which the record came to guide your hand. If we were to interrupt that route in the actual brain, instead of moving a pencil line, we might find a difference in your next movement. It is the difference between looking at a piece of the work and stopping the work that goes on outside it.
+
+We could go the other way too. Make the drawing wider until it takes in a cell that does something the smaller group could never do on its own. A single new connection might make the difference; we saw as much with the switches at the bench. Farther out there may be stretches of the drawing we can add without improving any of our predictions about your next movement. I would like to find those stretches and the places where a small change in the outline makes a large difference. We could do that for what you see, then for what you remember, and then for what you say. There is no reason for the three studies to give us the same line.
+
+## The next look
+
+I turn over my scrap of paper and look at the line I drew against your thumbnail. I notice how close it came to the edge. I look again at the place where I rubbed it out. That little patch of gray tells me something about how I made the drawing. Next time I put the pencil down I leave a little more room.
+
+Suppose somebody drew me at the table and drew an arrow from my hand to the paper, then another arrow from the paper back to me. On the page the two arrows would go round in a circle. In the afternoon itself my hand made a mark, the mark came into view, and what I saw changed the next movement of my hand. I can draw the afternoon as a row of events instead.
+
+::: {#figure-9 .scientific-diagram}
+![*Figure 9. The loop on the left unfolds into a succession of encounters on the right. The trace of one look can influence the next.*](book_art/feedback-history.png){fig-alt="On the left, a reader and a record are linked by arrows in both directions. On the right, a look leaves a trace, the trace influences the next look, and the sequence continues." fig-pos="H"}
+:::
+
+Something similar can happen while you sit quietly looking at the apple. You see red. A moment later you notice that you've been looking at the red, and then you may wonder how you noticed it. Each occurrence gives something to the next. The character of the first look was there before any of the later looks came along. You don't have to wait for a final observer to make it real. And when you go back to the apple, you may see something you missed before because of what you've just done. The reader has a history of its own.
+
+::: {#plate-6 .art-plate}
+![*The fleck*](plates/print/chapter5.jpg){fig-alt="Two black right angles face one another across ivory space. One bears red, the other blue. A tiny yellow square lies between them." fig-pos="H" width="100%"}
+:::
+
+## From your side of the table
+
+Your remark about your thumb has changed two lines of pencil on my page. I could take the drawing home and remember the afternoon by it. Years later somebody who never met you could make a copy and get that little gap right, because you remembered the sliver of yellow I’d left out.
+
+While we’re both here, I could use your help with the stem. You lift the apple out of the cloth. From my chair the dark tip of the stem is barely visible against the peel. From your side you can see the stretch of peel below it that curves away from me. You ask me to say when the tip comes clear of the far edge of the apple. You can feel it turning in your hand, but you can’t see quite when that will be from where I sit.
+
+A hairline of daylight opens up between the tip and the peel. “There,” I say, and you stop turning the apple. Neither of us could have specified exactly that position before we began. It took your hand and a word from me to find it. And there’s still something you’ve seen that I’ve missed entirely.
+
+I think back to the confidence with which I told you the color of the apple. I’d picked it up in daylight. I’ve been calling things red most of my life. You took my word for it, and if all you’d wanted was to know which fruit to ask for, the two of us could have gone on talking until the light failed. Instead you opened your eyes.
+
+Close to the hollow around the stem there’s a pale fleck, smaller than the yellow patch on the underside. You caught sight of it while we were turning the fruit. From my chair the stem and its little shadow fall right across the place you mean.
+
+You start to tell me where to look. Then you turn the apple toward the window and hold your finger just below the fleck, leaving me room to see.
+
+“Oh,” I say. “There it is.”

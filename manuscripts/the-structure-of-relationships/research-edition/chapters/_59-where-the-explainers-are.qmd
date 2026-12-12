@@ -1,0 +1,296 @@
+::::::::::::::::::::::::::::::::::::::::: unnumbered
+# Where the explainers are {#where-the-explainers-are .unnumbered}
+
+The chapter notes explain the mathematics at the point where it first enters a calculation. You can open a numbered note from the text, or follow one of the links below. The worked examples at the end of the list trace a reading all the way from its source to the answer someone can give.
+
+::: {.unnumbered .unlisted}
+### Chapter 1. How many objects are in the room? {#chapter-1.-how-many-objects-are-in-the-room .unnumbered .unlisted}
+
+- [What a spin is](#xloc-spin) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 2. Two cards, and what neither one holds {#chapter-2.-two-cards-and-what-neither-one-holds .unnumbered .unlisted}
+
+- [What independence predicts](#xloc-independence) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 3. Two spins, and the same subtraction {#chapter-3.-two-spins-and-the-same-subtraction .unnumbered .unlisted}
+
+- [A Bell state](#xloc-bell-state) (note)
+- [The bracket notation](#xloc-ket) (note)
+- [A superposition is not a coin toss](#xloc-superposition) (note)
+- [Matrices, and why a state is one](#xloc-matrix) (box in the text)
+- [A bit, and why logarithms appear](#xloc-bit) (note)
+- [The GHZ state](#xloc-ghz) (note)
+- [The symbol ⊗](#xloc-tensor-product) (note)
+- [An observable](#xloc-observable) (note)
+- [The trace, Tr](#xloc-trace) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 4. Relationships have orders {#chapter-4.-relationships-have-orders .unnumbered .unlisted}
+
+- [Cumulant](#xloc-cumulant) (note)
+- [Partitions of a set](#xloc-partition) (note)
+- [The partial trace](#xloc-partial-trace) (note)
+- [Hermitian](#xloc-hermitian) (note)
+- [Eigenvalues](#xloc-eigenvalue) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 5. Where does an object end? {#chapter-5.-where-does-an-object-end .unnumbered .unlisted}
+
+- [Trace distance](#xloc-trace-distance) (note)
+- [Why e to the L, minus one, is about L](#xloc-exponential-small) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 6. When a relationship becomes a property {#chapter-6.-when-a-relationship-becomes-a-property .unnumbered .unlisted}
+
+- [Channel](#xloc-channel) (note)
+- [Coarse-graining and the renormalization group](#xloc-renormalization) (note)
+- [Sampling along X, Y and Z](#xloc-shadows) (note)
+- [Leading singular vectors](#xloc-singular-vectors) (note)
+- [The Ising interaction](#xloc-ising) (note)
+- [The distribution of Z readings](#xloc-dephased) (note)
+- [Hamiltonian](#xloc-hamiltonian) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 7. The shape of a relationship {#chapter-7.-the-shape-of-a-relationship .unnumbered .unlisted}
+
+- [Critical point](#xloc-critical-point) (note)
+- [Power law](#xloc-power-law) (note)
+- [Reading ∂ and ∇](#xloc-partial-derivative) (note)
+- [Pseudo-density matrix](#xloc-pseudo-density) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 8. The object that outlives its parts {#chapter-8.-the-object-that-outlives-its-parts .unnumbered .unlisted}
+
+- [Reversible operations](#xloc-unitary) (note)
+- [Pauli moments](#xloc-pauli) (note)
+- [Purity](#xloc-purity) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 9. An empty memory is still a memory {#chapter-9.-an-empty-memory-is-still-a-memory .unnumbered .unlisted}
+
+- [Poisson process](#xloc-poisson) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 10. A hierarchy of processes {#chapter-10.-a-hierarchy-of-processes .unnumbered .unlisted}
+
+- [How one state can test a whole process](#xloc-choi-idea) (note)
+- [Entangled](#xloc-entanglement) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 11. When two fading memories remember something together {#chapter-11.-when-two-fading-memories-remember-something-together .unnumbered .unlisted}
+
+- [Singlet and triplet](#xloc-singlet) (note)
+- [The generator, and the dot](#xloc-generator) (note)
+- [Lindblad generator](#xloc-lindblad) (note)
+- [Jacobian](#xloc-jacobian) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 12. Two different worlds that look the same {#chapter-12.-two-different-worlds-that-look-the-same .unnumbered .unlisted}
+
+- [Gaussian noise and the standard deviation](#xloc-gaussian) (box in the text)
+- [Euclidean distance](#xloc-euclidean) (note)
+- [The Swift–Hohenberg equation](#xloc-swift-hohenberg) (note)
+- [Ensemble](#xloc-ensemble) (note)
+- [Mutual information](#xloc-mutual-information) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 13. Did the system forget, or did the reader? {#chapter-13.-did-the-system-forget-or-did-the-reader .unnumbered .unlisted}
+
+- [The error function](#xloc-erf) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 14. Where is the memory, really? {#chapter-14.-where-is-the-memory-really .unnumbered .unlisted}
+
+- [A lattice model](#xloc-lattice-model) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 15. What can a part record about its whole? {#chapter-15.-what-can-a-part-record-about-its-whole .unnumbered .unlisted}
+
+- [Conditional entropy](#xloc-conditional-entropy) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 16. A spot that needs a supply {#chapter-16.-a-spot-that-needs-a-supply .unnumbered .unlisted}
+
+- [Reading the two equations](#xloc-reading-pde) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 22. The freedom to remain oneself {#chapter-22.-the-freedom-to-remain-oneself .unnumbered .unlisted}
+
+- [Neutral mode](#xloc-neutral-mode) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 23. A reader that recovers {#chapter-23.-a-reader-that-recovers .unnumbered .unlisted}
+
+- [Controllability and observability](#xloc-controllability) (note)
+- [Fisher information](#xloc-fisher) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 24. Has the reader recovered, or has the reading gone? {#chapter-24.-has-the-reader-recovered-or-has-the-reading-gone .unnumbered .unlisted}
+
+- [Supremum](#xloc-supremum) (note)
+- [The standard model of a jiggling meter](#xloc-langevin) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 25. Find the state that carries the reading {#chapter-25.-find-the-state-that-carries-the-reading .unnumbered .unlisted}
+
+- [Why some cases are held back](#xloc-held-out) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 27. When do two readers know the same thing? {#chapter-27.-when-do-two-readers-know-the-same-thing .unnumbered .unlisted}
+
+- [Prior probability](#xloc-prior) (note)
+- [Total-variation distance](#xloc-total-variation) (note)
+- [Infimum](#xloc-infimum) (note)
+- [A statistical experiment](#xloc-statistical-experiment) (note)
+- [The triangle inequality](#xloc-triangle-inequality) (note)
+- [Positive semidefinite](#xloc-psd) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 28. Joining, moving and matching organizations {#chapter-28.-joining-moving-and-matching-organizations .unnumbered .unlisted}
+
+- [Mahalanobis distance](#xloc-mahalanobis) (note)
+- [Submodularity](#xloc-submodular) (note)
+- [An angle between two tables](#xloc-hilbert-schmidt) (note)
+- [The controlled-NOT gate](#xloc-cnot) (note)
+- [Carrying the question backwards](#xloc-heisenberg) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 30. Quality is organization {#chapter-30.-quality-is-organization .unnumbered .unlisted}
+
+- [Decoherence](#xloc-decoherence) (note)
+- [An algebra of observables](#xloc-algebra) (note)
+- [The Bloch vector](#xloc-bloch) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 32. Whose history is it? {#chapter-32-switch-traces .unnumbered .unlisted}
+
+- [Which end of the strip came first?](#two-switch-traces) (worked reading)
+- [Where do the switches get their bias?](#where-the-switches-get-their-bias) (two chambers and Rovelli’s box)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 33. The narrator is one of the readers {#chapter-33.-the-narrator-is-one-of-the-readers .unnumbered .unlisted}
+
+- [Metacognitive](#xloc-metacognition) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Chapter 34. How many objects can you count now? {#chapter-34.-how-many-objects-can-you-count-now .unnumbered .unlisted}
+
+- [The dependence thesis](#xloc-supervenience) (note)
+:::
+
+::: {.unnumbered .unlisted}
+### Note A · The partition algebra and what it retains {#note-a-the-partition-algebra-and-what-it-retains .unnumbered .unlisted}
+
+- [Note A in plain terms](#xloc-note-a) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note B · Boundaries and their quantitative error {#note-b-boundaries-and-their-quantitative-error .unnumbered .unlisted}
+
+- [Note B in plain terms](#xloc-note-b) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note C · Change of scale and soft masks {#note-c-change-of-scale-and-soft-masks .unnumbered .unlisted}
+
+- [Note C in plain terms](#xloc-note-c) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note D · Dynamics, modes and reduced prediction {#note-d-dynamics-modes-and-reduced-prediction .unnumbered .unlisted}
+
+- [Note D in plain terms](#xloc-note-d) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note E · Process boundaries and reference-assisted tests {#note-e-process-boundaries-and-reference-assisted-tests .unnumbered .unlisted}
+
+- [Note E in plain terms](#xloc-note-e) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note F · The exact history identity and the limit of self-records {#note-f-the-exact-history-identity-and-the-limit-of-self-records .unnumbered .unlisted}
+
+- [Note F in plain terms](#xloc-note-f) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note G · Notes on the numerical examples {#note-g-notes-on-the-numerical-examples .unnumbered .unlisted}
+
+- [Note G in plain terms](#xloc-note-g) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note H · Comparing and composing organizations {#note-h-comparing-and-composing-organizations .unnumbered .unlisted}
+
+- [Note H in plain terms](#xloc-note-h) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note I · Boundaries, intervention effects and changes that persist {#note-i-boundaries-intervention-effects-and-changes-that-persist .unnumbered .unlisted}
+
+- [Note I in plain terms](#xloc-note-i) (box in the text)
+:::
+
+::: {.unnumbered .unlisted}
+### Note J · Reading processes, response geometry and horizons {#note-j-reading-processes-response-geometry-and-horizons .unnumbered .unlisted}
+
+- [Note J in plain terms](#xloc-note-j) (box in the text)
+- [Two switch traces](#switch-trace-odds) (symmetry proof, odds and finite reservoir)
+:::
+
+::: {.unnumbered .unlisted}
+### Note K · Physical forms, predictive states and accessible observables {#note-k-physical-forms-predictive-states-and-accessible-observables .unnumbered .unlisted}
+
+- [Note K in plain terms](#xloc-note-k) (box in the text)
+- [Why six distances and the side of the fourth tip settle the fit of a jig](#jig-fit-proof)
+:::
+
+::: {.unnumbered .unlisted}
+### Worked readings {#worked-readings .unnumbered .unlisted}
+
+- [Reading a bit and clearing the same register](#reading-in-reverse)
+- [What one mark can settle](#single-mark)
+- [Two affirmative displays on one housing](#two-gauge-displays)
+- [Why a light can settle what a dark lamp leaves open](#one-sided-gauge)
+- [What the red flash at the workshop door favors](#door-warrant)
+- [How much a reading adds before we choose the starting odds](#prior-free-reading)
+- [When a one-minute inspection is worth doing](#inspection-threshold)
+- [How often a decision can go wrong](#graded-record-tests)
+- [Five coins decide which readings get reported](#spring-five-coins)
+- [What two tosses of the same coin can settle](#same-coin-twice)
+- [Challenging the second sensor](#challenging-the-wiring)
+- [A fault shared by every gauge](#gauge-agreement-network)
+- [Which spin can read the other?](#reciprocal-spin-reading)
+- [When local descriptions fit a whole](#matching-extents)
+- [What a reader can compute before the bell](#budgeted-decoders)
+- [Which histories fit a surviving record?](#grounded-reading-histories)
+:::
+:::::::::::::::::::::::::::::::::::::::::

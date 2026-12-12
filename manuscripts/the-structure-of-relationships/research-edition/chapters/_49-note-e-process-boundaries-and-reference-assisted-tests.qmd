@@ -1,0 +1,42 @@
+## Note E · Process boundaries and reference-assisted tests {#note-e}
+
+This note treats processes. It says when a channel is a product of independent channels, what a Choi operator can and cannot certify, and works the partial swap of [Chapter 8](#ch-outlives-parts) exactly.[]{#xloc-note-e}
+
+:::: {#x-note-e .explainer}
+::: {.unnumbered .unlisted}
+#### Note E in plain terms {#note-e-in-plain-terms .unnumbered .unlisted}
+
+A process can be studied with the tools made for states, by letting it act on half of a correlated pair and examining the pair afterward. This note says what such a test shows and what it does not.
+
+If the joint channel factors, the two parts act independently at the chosen interface. A shared random drive can tie their outputs together. To find out whether changing one input changes the other output, we can intervene on one side at a time. The note then works out exactly the example of a state handed from one spin to another, in which the relationship with a bystander passes through a stage where all three hold it.
+:::
+::::
+
+For maximally entangled input-reference states with trace one, the Choi operator has trace one and input-reference marginal I/d_in. A product channel gives a product Choi operator on the same reference and output blocks. Conversely, if the Choi operator factors on those blocks, the inverse Choi map gives a product channel. The reference constraint applies to the marginals of the factors, so the exact cumulant independence theorem applies.
+
+A Choi-state norm needs further dimensional and normalization information to give a diamond-norm bound. A crossing cumulant identifies departure from product structure at the chosen blocks. An intervention answers whether one side can signal to the other. A process tensor maps interventions to outcomes multilinearly, and its Choi representation obeys causal trace constraints. You can calculate cumulants of consistently normalized factors. Relating those cumulants to omitted interventions or physical divisibility requires a separate argument.
+
+Imagine two devices that each flip their own input bit when a common fair coin lands heads. Feed them two zeroes. They return either 00 or 11, each with probability one half. Two independent fair flips would also allow 01 and 10. Now intervene at the left input, leaving the right input and the coin mechanism alone. The right-hand output has exactly the same law for either setting on the left.
+
+In a quantum version, prepare the recipient $V$ in a fixed state $\nu$, choose the state $w$ of $W$ independently and apply the same channel $\mathcal E$ in each trial. Signaling from $W$ to $V$ is possible at this preparation if some two sender states give different recipient states,
+
+$$
+\operatorname{Tr}_W\mathcal E(\nu\otimes w)\ne
+\operatorname{Tr}_W\mathcal E(\nu\otimes w').
+$$
+
+The test identifies an effect at the far end. A relay between the two devices could carry it. To attribute a *direct* encounter we have to say which carriers the model includes and identify the coupling that operated during the trial. In the [Hamiltonian description of Note D](#eq-nd2), that means a genuine pair term between the specified sites. In an open apparatus, an account of the drive and intermediate carriers can be essential to that attribution.
+
+For the three-qubit partial swap, set c=cos(gt) and s=sin(gt). Let W exchange A and C. With ρ(0)=\|Φ⁺⟩⟨Φ⁺\|\_{AB}⊗I_C/2 and U=cI−isW, expand Uρ(0)U†. Each one-site marginal stays maximally mixed and A and C stay independent. The pair residuals are c²K_AB(0) and s²K_BC(T), where T=π/(2g).
+
+The three-site residual is:
+
+::: {#eq-ne1 .display-equation}
+$$\begin{aligned}&K_{ABC}(t)\\&\quad=-ics[W_{AC},K_{AB}(0)\otimes I_C/2].\end{aligned}$$ [(71)]{.eqno}
+:::
+
+*In words.* While the state is being handed from A to C, a three-part term appears. Its size is proportional to the product of a cosine and a sine, so it is zero before the swap starts and after it finishes and largest halfway. The relationship with the reference is never absent during the transfer. It passes through a stage in which all three parts hold it.
+
+The trace norms are 3c²/2, 3s²/2, and √3\|cs\|. The three-site term vanishes at the endpoints and is nonzero halfway through. The joint state of the receiver and the reference is s²\|Φ⁺⟩⟨Φ⁺\|+c²I/4, with Bell overlap (1+3s²)/4.
+
+To measure the overlap, use the three Pauli-pair expectation values: (1+⟨XX⟩−⟨YY⟩+⟨ZZ⟩)/4. A fixed replacement gives 1/4. A value above 1/2 certifies entanglement with the reference. An overlap of one with this Choi probe certifies perfect transfer in the ideal model with equal input and output dimensions. Specify the accessible receiver and test time in advance.

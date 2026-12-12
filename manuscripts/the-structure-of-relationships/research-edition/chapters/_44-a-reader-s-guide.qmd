@@ -1,0 +1,92 @@
+:::::::: unnumbered
+## A reader’s guide {#room-reading-guide .unnumbered}
+
+### Why begin in a room?
+
+The room gives us things we can return to after a difficult stretch of physics. The chair and the steel table let us follow a load to the floor. The magnet offers a direction that many small parts help to hold. The flame outlasts the material going through it. The pencil mark in the notebook keeps a record, and the person at the table is the first reader of that record. By the last chapter we will know enough to ask how a line someone wrote yesterday becomes part of what someone does today.
+
+[Chapter 1 defines *organization*](#definition-and-three-proposals), states physical identity, and puts forward two conjectures and a principle of readership. A spring has a physical relationship between its extension and its restoring force. The relationship constrains which values those quantities can have together. In the magnet the couplings between spins affect the chances of different outcomes. Both belong to organization, the structure of physical relationships, including the constraints they exhibit. We can follow those relationships in a state at one time, through a change or across a shared history.
+
+The *physical exhaustiveness conjecture* asks us to compare two situations. Wherever there is a physical difference, some physical relationship or constraint also differs. In [Chapter 6](#ch-relationship-becomes-property), two springs differ in stiffness even when both rulers and both gauges read zero. Joining them end to end gives the new assembly a stiffness of its own. The [four marked tips in Chapter 30](#four-tip-jig) let us try a different comparison. Two jigs agree in every distance we can measure between their tips. Only one fits the marked sockets.
+
+*Physical identity* is the position that quality is identical to some physical aspect of reality. The *relational identity conjecture* identifies that aspect with physical relational organization. We defend the first independently of the second. The spring’s measured force is an experimental result; the stiffness of two springs in series follows from their calibrated stiffnesses and the conditions at the junction. Neither is a proof of the conjecture for all qualities. [Chapter 30 develops the argument](#ch-quality), and [Chapter 31 fixes the extent and reader in replacement questions.](#ch-red-replacement-witness)
+
+The spring can keep its stiffness in a drawer. Someone who claims to know which spring was in the drawer owes an account of how the evidence reached them. This is the proposed [readership principle](#g-readership-principle){.term} at work. [Chapter 27](#ch-same-knowledge) asks how much one gauge reading can settle about a spring. There need be no gauge in tomorrow’s room for the measurement to matter there. Someone can keep the reading and the conditions under which it was made. In [Chapter 29](#ch-spring), the calibrations survive in a notebook alongside an entry recording how two springs were joined. Its next reader can use all three entries to infer the stiffness of the assembly. The same principle applies to the drawing of the magnet. If its ink is to tell us which way the magnet pointed last night, somebody must have acquired and preserved that information. [Chapter 33](#ch-narrator) asks which distinctions from our own experience can reach a report we make about it.
+
+### Where to pick up the spring experiment again
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Question                                                                                               Where to find the argument
+  ------------------------------------------------------------------------------------------------------ -------------------------------------------------------------------------------------------------------------------------------------
+  What do the two springs at rest tell us about stiffness?                                               [The springs on the workbench](#spring-ch-law) and [the effect of one junction](#spring-ch-join)
+
+  What makes a sequence of readings a clock?                                                             [The pointer and the circle](#spring-ch-clock)
+
+  Can observing a neighbor change the odds while leaving both answers possible?                          [A corner and a notch in the ring](#spring-ch-register)
+
+  When can a single reading settle what is inside a sealed case?                                         [The load test](#spring-ch-reading)
+
+  Can observations that agree in pairs describe an impossible whole? What must a replacement preserve?   [The three switches and overlapping Bell pairs](#spring-ch-local) and [physical congruence](#spring-ch-congruence)
+
+  Can a later reader know the stiffness of an assembly nobody has stretched?                             [The technician’s record of the joint](#spring-ch-warrant)
+
+  Two displays agree about a connection. How much did the second display add?                            [The live gauge, the copy and the replay](#two-gauge-displays), with [the calculation of both kinds of error](#graded-record-tests)
+
+  Can the most accurate gauge agree least often with the others?                                         [The visitor who bypasses the display cabinet](#shared-gauge-setting)
+
+  Why sign on a green light at one bench and open the housing at the other?                              [The two work orders](#signing-at-two-benches) and [the cost of checking the joint](#inspection-threshold)
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### When the examples get larger
+
+The four chapters of Part I stay with states at one time. The first relationships we examine need only two records. Then we consider three. The later examples have six parts, or whole arrays of parts, as in the magnet. A pattern that sustains itself in a medium comes next. We give such a pattern a detector, let detectors read other detectors, and eventually consider several readers with a history together. Size is one way the examples grow. There is also the passage from a state at one time to a process that takes one state to another, and from a process to the history a system carries forward. A pointer can show where it is on a dial while leaving open how long it took to get there. [Chapter 10](#ch-processes) asks what makes the pointer usable as a clock.
+
+[]{#fig-ladder}
+
+![[Figure 110.]{.figno} The ladder of scales runs from a pair of records to several readers with a shared history. The strip beside it distinguishes a state at one time, a process and a history. Part I works with states on the first two rungs.](media/file102.png){fig-alt="Figure 110. The ladder of scales runs from a pair of records to several readers with a shared history. The strip beside it distinguishes a state at one time, a process and a history. Part I works with states on the first two rungs."}
+
+At the entrance to each new part we ask what the earlier example entitles us to carry over. Sometimes a calculation still holds exactly. Sometimes the resemblance is an analogy, and the new example needs its own argument. Two entangled spins can teach us what a joint measurement can reveal. Applying that result to a brain requires an account of the physical steps in between.
+
+We bring a pair of cards, three coins, a ruler, two springs, a lamp with a switch, a tuning fork, an apple, and eventually a second chair into the room as we need them. Some questions take us outside it, to a computer model, a sheet on which chemicals react, or a patient in a clinic. At each departure we say what the new case can help us find out.
+
+### What the notebook keeps
+
+An early bet in the book is that listing relationships first in pairs, then in triples, and then in successively larger groups will always improve our description of an organization. By [Chapter 26](#ch-reduced-description) we have reason to give up that bet. The exact description we have learned to make remains useful. What failed was our expectation about which description would best predict the next encounter.
+
+The notebook at the end of each chapter keeps track of what became of such expectations. *Kept* records what the chapter established. *Crossed out* gives an earlier claim, what taught us to abandon it, and what we learned by taking it seriously. *Open* is the place for questions and experiments we have designed and have yet to run. A prediction stays a prediction until there is a result to compare it with.
+
+Certain ordinary words acquire precise meanings here, among them *object*, *record*, *reader*, *boundary*, *history*, and *quality*. Bold type marks the first use of a defined sense. A notebook entry names the terms we have added or revised. The glossary gives the senses in the order we adopted them and points back to the relevant chapters. A person looking at a card is the first reader we meet. Later a reader can be a device.
+
+### Reading the mathematics
+
+Algebra, graphs, and a first course in calculus are sufficient for the chapters. Probability and quantum mechanics get introductions when the argument first needs them. In the prose, an equation answers a question, and the text tells you what its answer means. A short box may offer a prediction. A longer worked example gives you the steps to check with a pencil. A small table of eight possible outcomes can often settle a point that would take a page to argue in words.
+
+The technical notes contain the derivations and the provenance of the numerical results. They distinguish calculations rerun from saved data or programs from findings reported by investigators whose code was unavailable. For the calculation of how closely a quantum state can meet two competing demands on its parts, see [Note M](#note-m).
+
+#### Seven questions about quality {#seven-questions-about-quality .unnumbered .unlisted}
+
+Readers coming back from the apple sometimes ask where an experiment could settle a disagreement with the book. The answer depends on what both sides have promised to hold fixed.
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Question                                                                                            What follows, and what we could check
+  --------------------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Could a **philosophical zombie** have your entire physical organization and lack your experience?   Accept identity and the duplicate has the same character. Someone who thinks the duplicate conceivable can still dispute identity. [Chapter 30](#the-triangle-that-bears-a-load) gives our grounds for the conjecture.
+
+  Could my **red and green be exchanged** while every physical relationship stayed the same?          Identity rules out that exchange. A change to the wiring could nevertheless escape the person’s ordinary comparisons. [Chapter 31](#spectrum-and-symmetry) asks what another reader could find.
+
+  What does **Mary** gain when she first sees a color she has studied?                                Our account gives her a visual encounter and the opportunity to acquire a skill. The thought experiment granted her the physical facts in advance. What she can identify on sight still depends on what she can compare it with. [Chapter 31](#mary-first-look)
+
+  Could a **table of prepared answers** do everything a person does?                                  Even a long run of matching answers can come from different routes. Vary a source after the answer was prepared and trace what changes. A more capable lookup device may respond to the change too. Its internal history is then a further question. [Chapter 32](#partviii-route-test)
+
+  How could **an experience cause an action** if the physical process already caused it?              Under identity, the experience belongs to that very process. A claim that a particular feature guided the action still needs a test that varies it across physical realizations. [Chapter 30](#what-made-the-lamp-light)
+
+  Does seeing become an experience only when we **notice ourselves seeing**?                          We give the first encounter a character of its own. A further reading can change what the person attends to, remembers or says. Each of those effects can be investigated. [Chapter 33](#encounter-and-its-description)
+
+  Can **experience outrun report**?                                                                   Within our account a distinction can belong to an encounter and never reach speech. The amount a particular person experienced on a particular trial does not follow from silence. We need evidence about that encounter and its readers. [Chapters 15](#what-a-person-can-report-from-a-disappearing-page) and [33](#what-a-seen-trial-shows)
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+[Return to the visitor in the workshop.](#what-the-visitor-can-check)
+
+[Return to the room and the first chapter’s promise.](#room-promise)
+
+::::::::

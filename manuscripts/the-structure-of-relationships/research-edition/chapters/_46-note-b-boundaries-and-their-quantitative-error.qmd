@@ -1,0 +1,35 @@
+## Note B · Boundaries and their quantitative error {#note-b}
+
+This note proves the theorem of [Chapter 5](#ch-where-object-ends). If no connected term crosses a line, the two sides are independent. If the crossing terms are small, the two sides are nearly independent, with an explicit bound on the error.[]{#xloc-note-b}
+
+:::: {#x-note-b .explainer}
+::: {.unnumbered .unlisted}
+#### Note B in plain terms {#note-b-in-plain-terms .unnumbered .unlisted}
+
+Draw a line between two groups of sites in the state description. Check every connected term with members on both sides. If all of them vanish, multiplying the two marginal states gives the full state. This test can be made on a snapshot. A question about whether either side can influence the other calls for [a test of the process](#note-e).
+
+If their total size, the leakage, is small, then treating the sides as independent makes only a small error, and the sum puts an upper bound on that error. A large leakage does not guarantee a large error, because one fact copied many times is counted many times.
+:::
+::::
+
+Divide V into A and B. Let C(A,B) contain the subsets that meet both parts. If all their K_S are zero, reconstruction gives a product state. For a product state, the generating expression factors before you calculate its logarithm, so all terms that cross the cut are zero. The connected components of the hypergraph are therefore the blocks of the finest product factorization.
+
+In ρ−ρ_A⊗ρ_B, the partitions with no crossing blocks cancel. Group the others by their exact family F of disjoint crossing blocks, with union U_F. The sum over partitions that stay on each side reconstructs the corresponding marginal. Use the scalar one for an empty marginal:
+
+::: {#eq-nb1 .display-equation}
+$$\begin{aligned}\rho-\rho_A\otimes\rho_B=\sum_{\mathcal F}&\left(\bigotimes_{S\in\mathcal F}K_S\right)\\ &\otimes\rho_{A\setminus U_{\mathcal F}}\otimes\rho_{B\setminus U_{\mathcal F}}.\end{aligned}$$ [(62)]{.eqno}
+:::
+
+*In words.* The difference between the real state and the product of its two sides is built entirely from connected terms that cross the cut. Each summand takes a set of non-overlapping crossing terms and fills in the untouched sites with their ordinary marginals.
+
+Each marginal has trace norm one. Set w_S = ‖K_S‖₁ and let L sum these weights over all crossing subsets. The triangle inequality and the product rule for trace norms of tensor products give:
+
+::: {#eq-nb2 .display-equation}
+$$\begin{aligned}2\delta&\leq\sum_{\mathcal F}\prod_{S\in\mathcal F}w_S\\&\leq\prod_{S\in\mathcal C(A,B)}(1+w_S)-1\\&\leq e^L-1.\end{aligned}$$ [(63)]{.eqno}
+:::
+
+*In words.* Here $\delta$ is the trace distance between the real state and the product of its sides, which is the error made by treating the sides as independent. The chain says that this error is controlled by the leakage $L$, the total weight of the crossing terms. For small $L$, $e^L-1$ is close to $L$, so the exponential upper bound on $\delta$ is close to $L/2$. Small leakage guarantees two nearly independent regions. The converse fails, as the twenty copies of one rare bit showed in [Chapter 5](#ch-where-object-ends).
+
+The middle inequality adds families with overlapping blocks, whose terms are nonnegative. Combine the bound with δ≤1. The tighter sum over disjoint families is exact for the hidden-triple cut.
+
+The exponential bound gives an upper limit on the error. A weighted or truncated leakage must be at least the full unweighted sum, or include an explicit upper bound on the omitted terms. As the repeated-rare-bit example shows, large leakage alone gives no dimension-independent guarantee of large error. We make no priority claim for the bound or its use as a hypergraph diagnostic.

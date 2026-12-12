@@ -1,0 +1,76 @@
+## Note D · Dynamics, modes and reduced prediction {#note-d}
+
+This note covers how the hierarchy changes in time, why its lifetimes are those of the underlying dynamics whatever coordinates are used, and how large an error a smaller description can make. It supports [Chapter 10](#ch-processes) and [Chapter 11](#ch-two-fading-memories).[]{#xloc-note-d}
+
+:::: {#x-note-d .explainer}
+::: {.unnumbered .unlisted}
+#### Note D in plain terms {#note-d-in-plain-terms .unnumbered .unlisted}
+
+It follows a connected term as the system evolves. With pair interactions, the equation for a group can call for a state on one more site. Closing the equations early takes a physical assumption about the terms that remain.
+
+It shows that describing a system by its hierarchy cannot change how fast things decay, since the physics fixes that. And it gives a test for any smaller description: follow the full system and the smaller description side by side, and the gap between them grows no faster than a quantity called the defect. If the defect is zero the smaller description is exact.
+:::
+::::
+
+For a time-independent linear generator ℒ, differentiate the partition expression with respect to time:
+
+::: {#eq-nd1 .display-equation}
+$$\begin{aligned}\dot K_S&=\sum_{\pi\in\Pi(S)}(-1)^{|\pi|-1}(|\pi|-1)!\\&\quad\times\sum_{B\in\pi}\dot\rho_B\otimes\!\bigotimes_{C\in\pi,\,C\ne B}\rho_C.\end{aligned}$$ [(65)]{.eqno}
+:::
+
+*In words.* The rate of change of a connected term comes from applying the product rule to its defining formula, so that each marginal in each product takes its turn to be differentiated. Because the marginal of a group depends on larger groups, the equations for the low orders involve the higher ones.
+
+Here $\dot\rho_B$ = Tr\_{V∖B}ℒ(ρ), which you can express in the cumulant hierarchy by reconstruction. For a Hamiltonian with single-site terms and pair terms Vᵢⱼ, the marginal obeys:
+
+::: {#eq-nd2 .display-equation}
+$$\begin{aligned}\dot\rho_S={}&-\frac{i}{\hbar}[H_S,\rho_S]\\&-\frac{i}{\hbar}\sum_{i\in S,\,j\notin S}\operatorname{Tr}_j[V_{ij},\rho_{S\cup\{j\}}].\end{aligned}$$ [(66)]{.eqno}
+:::
+
+*In words.* The state of a group changes for two reasons. The first term is its own internal dynamics. The second is its interaction with each site outside it, and evaluating that term requires the joint state of the group with the outside site. This is how each order of the hierarchy comes to depend on the next.
+
+Here H_S contains terms that act only inside S; the partial trace removes terms that act only outside S. For a two-site product state with interaction V, define V_A = Tr_B\[V(I_A⊗ρ_B)\] and V_B = Tr_A\[V(ρ_A⊗I_B)\]. The initial derivative of the pair cumulant is:
+
+::: {#eq-nd3 .display-equation}
+$$\begin{aligned}\dot K_{AB}=-\frac{i}{\hbar}\big[&V-V_A\otimes I_B-I_A\otimes V_B,\\&\rho_A\otimes\rho_B\big].\end{aligned}$$ [(67)]{.eqno}
+:::
+
+*In words.* Starting from two independent sites, a correlation begins to form only through the part of the interaction left over after subtracting what each site feels from the average state of the other. The average parts move each site separately and tie nothing together.
+
+To identify a coupling in (66), fix which degrees of freedom belong to each site. Any part of $V_{ij}$ of the form $X_i\otimes I_j+I_i\otimes X_j$ can go into the local Hamiltonians. A genuine pair term has a remainder after this reassignment. Equation (67) asks a different question about a particular product preparation. If both spins are prepared up along $Z$, the Hamiltonian $gZ_A\otimes Z_B$ multiplies the joint state vector by a phase. The density operator stays fixed and the derivative of its pair cumulant is zero. Turn the first spin into a superposition and the second can change the phase *between* its two components, which the first spin can register. [Note J follows that preparation through the encounter](#reciprocal-spin-reading).
+
+For the full coordinate map k=Φ(ρ), use F(k)=DΦ_ρ\[ℒ(ρ)\]. At a stationary state ρ\_\*, ℒ(ρ\_\*)=0. Set J\_\*=DΦ\_{ρ\_\*}. The derivative of the vector field has two terms: DF\_{k\_\*}(J\_\*X) = D²Φ\_{ρ\_\*}\[X,ℒ(ρ\_\*)\]+J\_\*ℒ(X). The first term is zero at ρ\_\*, so the result is J\_\*ℒ(X).
+
+The similarity transformation is A=J\_\*ℒJ\_\*⁻¹ on the full set of independent trace-zero tangent coordinates, or on their complexification. At a boundary state, check which perturbations yield physical states. For a time-dependent reference solution, the tangent generator is:
+
+::: {#eq-nd4 .display-equation}
+$$\begin{aligned}A_K(t)={}&\dot J(t)J(t)^{-1}\\&+J(t)\mathcal L_tJ(t)^{-1}.\end{aligned}$$ [(68)]{.eqno}
+:::
+
+*In words.* This is the generator of small disturbances, written in cumulant coordinates, along a solution that itself changes in time. The second term is the original generator in the new coordinates. The first is there because the coordinate system is moving.
+
+The instantaneous eigenvalues need not give a lifetime. Use the propagator, or Floquet analysis if the dynamics have the necessary periodicity. In a finite Hamiltonian model, ℒ has eigenvalues −i(E_a−E_b)/ℏ. A change of coordinates cannot cause exponential damping in a finite closed system.
+
+Use a fixed compression E, a fixed effective space, and a valid effective generator ℒ_eff. Set D=Eℒ−ℒ_eff E. Compare σ(t)=Eρ(t) with the effective prediction from the same initial σ. Their difference z satisfies $\dot z = \mathcal L_{\mathrm{eff}}z + D(\rho(t))$, with z(0)=0. Apply variation of constants and trace-norm contraction:
+
+::: {#eq-nd5 .display-equation}
+$$\|z(t)\|_1\leq\int_0^t\|D(\rho(u))\|_1\,du\leq\epsilon t.$$ [(69)]{.eqno}
+:::
+
+*In words.* Here $z$ is the gap between what the smaller description predicts and what the full dynamics give for the same compressed quantities. The gap grows no faster than the defect $D$, which measures how far compressing and then evolving differs from evolving and then compressing. If the defect never exceeds $\epsilon$, the error after time $t$ is at most $\epsilon t$. This is the closure test of [Chapter 11](#ch-two-fading-memories) with a number attached.
+
+Where D is zero, the effective prediction is exact. For a differentiable E_t that changes with time into a fixed effective space, replace D by $\dot E_t + E_t\mathcal L_t - \mathcal L_{\mathrm{eff},t}E_t$. The same integral proof applies to two-time propagators that do not increase trace distance.
+
+A global inverse of a reversible evolution can give zero defect without a useful reduction. Thus specify the allowed location, reach, resources, and task for the compression in advance. For exact and approximate physical model reduction see \[[16](#ref-grigoletto2025)\].
+
+Keeping only some cumulant coordinates does not guarantee closed dynamics. Divide the linearized coordinates into x, which you keep, and y, which you discard. They obey $\dot x = A_{xx}x + A_{xy}y$ and $\dot y = A_{yx}x + A_{yy}y$. Solve for y and put the result in the equation for x:
+
+::: {#eq-nd6 .display-equation}
+$$\begin{aligned}
+\dot x(t)={}&A_{xx}x(t)+A_{xy}e^{A_{yy}t}y(0)\\
+&+\int_0^t A_{xy}e^{A_{yy}(t-u)}A_{yx}x(u)\,du.
+\end{aligned}$$ [(70)]{.eqno}
+:::
+
+*In words.* If some coordinates are kept and the rest discarded, the kept ones obey an equation with three parts: their own dynamics, a term that remembers what the discarded coordinates were at the start, and a term through which the kept coordinates’ own past returns after passing through the discarded ones. The smaller description is closed only if the last two can be neglected or modeled.
+
+The second term contains the initial conditions for y; the integral contains feedback through y at earlier times. This projection-memory formula is related to the method of Mori \[[17](#ref-mori1965)\]. A compression gives an approximately closed law only if you can neglect or model these terms.

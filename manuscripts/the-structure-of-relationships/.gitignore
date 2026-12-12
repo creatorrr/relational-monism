@@ -1,3 +1,7 @@
 /*/exports/
 /exports/
+/*/_output/
+/*/manuscript.tex
+/*/manuscript_files/
+.quarto/
 __pycache__/

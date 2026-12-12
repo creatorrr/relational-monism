@@ -1,0 +1,109 @@
+## 26. A test for a reduced description {#ch-reduced-description}
+
+Imagine leaving a friend a message on six cards. Each card shows a plus on one face and a minus on the other. You can set the six signs any way you like before you leave. While you are out, the fast clocks from [Chapter 9](#ch-empty-memory) will turn cards over, two at a time. Each clock acts inside one of two groups, cards 1, 2, 4 or cards 3, 5, 6. Your friend knows the rule and has no idea which clocks will ring.
+
+You want to leave the message −1. You could turn card 1 minus-side up, and the first flip of 1 and 4 would reverse its message. Is there something your friend could read that an afternoon of these operations would leave intact? This little problem will help us judge a much larger claim we made about relationships early in the book.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### Worked example: Four steps for a spin memory {#worked-example-four-steps-for-a-spin-memory .unnumbered .unlisted}
+
+1.  Number the cards. Join each pair a fast clock can turn together with a pencil line. One of the lines should join 1 to 4.
+2.  Loop a piece of string around 1, 2 and 4. A fast clock will turn either two of the enclosed cards or none of them. Give the enclosed cards the signs +, −, +. On a separate slip write the message −1 and leave it face down outside the string.
+3.  Multiply the three enclosed signs. Their product is −1. Before turning any cards, see if you can predict what the product will become when 1 and 4 turn over.
+4.  Turn 1 and 4. Inside the string you now have −, −, −. Next turn 1 and 2. The signs become +, +, −. Work out the product after each move, then turn over the slip. Both products agree with the message.
+
+Now make one move the clocks could never make. Turn card 1 alone. The signs −, +, − give a product of +1. The slip still reads −1.
+:::
+
+Why was that one move so destructive? Each turn changes the sign of the product. One change reverses it. Two changes restore it. We can throw away the details of an entire afternoon and keep just one number, provided we know what the clocks can do. Change their rule and we need to ask again what survives.
+
+A carpenter has the same reason to ask how a chair will be used. A simple model might predict which legs carry a weight at the middle of the seat while saying very little about the pieces of wood. Slide the weight toward a corner. If the prediction breaks down, the carpenter has a reason to examine the joints. A particular failure has told her where more detail might pay.
+
+In [Chapter 4](#ch-orders) we proposed to recover such detail in a particular sequence, working up from pairs of parts to triples and larger groups. Twenty-odd chapters later, we have examples in hand. We can separate what that proposal discovered from what it promised.
+
+### The method
+
+Start with whatever suggests a group worth examining. On the table, the pencil lines picked out three cards that the fast clocks treated together. In a physical system a connected term can suggest a group even when a drawing gives us no reason to try it. With all the single-part states and the complete hierarchy of connected terms, we could reconstruct the joint state at the scale we chose. The corresponding hierarchy for a process describes transformations and can extend over a sequence of operations.
+
+The hard part begins when we keep less. Perhaps a physical channel combines the parts into one output. Perhaps a meter reads a collective variable like the product of three signs. We have to try the smaller description on a fresh preparation, or give it more time, or change what we do to the system. If its predictions fail, the particular change we made matters.
+
+[]{#fig-framework}
+
+![[Figure 74.]{.figno} The method as a loop. Hierarchies of states and processes suggest boundaries and collective variables. Readers and compressions keep some distinctions. Dynamics and interventions test what was kept, and a failed test sends the inquiry back.](media/file73.png){fig-alt="Figure 74. The method as a loop. Hierarchies of states and processes suggest boundaries and collective variables. Readers and compressions keep some distinctions. Dynamics and interventions test what was kept, and a failed test sends the inquiry back."}
+
+Even a list of every nonzero correlation would leave us with a choice. What distinction do we need to keep? How long must it last, and what might happen meanwhile? If the claim concerns a memory, give the reader an unknown input and compare its verdict with an untouched reference. If the claim concerns a meter, state its resources and its noise, then count how often it mistakes one input for another. For a system said to maintain its own record, break the link between that record and what the system does. Measure whether it can still obtain and protect the record. Repair the link and see whether the ability returns.
+
+We owe a description three measurements. How large is the state we have to carry forward? How far do its predictions stray from the observed dynamics? Which distinctions can we still read? A meter with its pointer glued in place is wonderfully easy to predict. It earns that distinction at the price of every message we might have entrusted to it. Even a good division into parts has conditions attached. Switch on an interaction that crosses the division and yesterday’s predictions may fail.
+
+### What the orders cost and what they bought
+
+Our wager in [Chapter 4](#ch-orders) was that keeping successively higher orders of connected relationship would generally improve a description of a physical organization. There was a reason it was tempting. A pair can share something neither part holds alone. Three parts can share something no pair holds. Why stop looking?
+
+Expense is one answer. For labeled parts the full hierarchy grows exponentially. Locality or symmetry may let us omit much of it. Modes, low-order estimates and tensor networks offer other economies, and the physical channels within reach can limit what we need to track. We have an exact rule for transforming the hierarchy under independent channels on the parts. We have no rule of comparable generality for a field theory or a change in the algebra of observables.
+
+But suppose we could afford the extra orders. Would they tell us where to look?
+
+[]{#cost-of-winding-reading}Recall the [eight-edge row on the torus](#toric-sector-scene). The fourth-order check around a single square could establish a constraint across a cut. To recover the sign the preparer wrote around the torus, we needed the eighth-order reading on a row that went all the way around. We knew where to spend the extra readings because we had specified the sign we were trying to recover. Paying for every larger subset would have been a costly way to find that row.
+
+Higher orders did tell us where to look when there was a hidden parity to find. Every pair in [Chapter 6](#ch-relationship-becomes-property) was silent about it. The connected term disclosed it, as other joint tests could also do. In [Chapter 11](#ch-two-fading-memories), louder signals concealed the protected triple from every raw score we tried. Its connected score picked it out.
+
+Away from those deliberately constructed examples, the advantage disappeared. Five ways of dividing the spin chain picked the same cut. In the AND register, pairs already picked the two corners that the triple terms selected.
+
+For the fed register, counting neighbors was enough to describe the outcomes. Ranking by the size of connected terms without their signs actually put those outcomes in reverse order.
+
+The spot gave the higher orders a particularly fair invitation. We knew the response to each of twelve weak sources. We added the individual responses and used the sum to make predictions about 22 fresh pairs at five times the calibration strength. It found even the five pairs that would become blind. The signed hierarchy did earn a place in the experiment. It gave an exact account of what remained after the additive fit.
+
+For the late record, carrying the center of the spot forward gave about a fifteenfold improvement over expanding in subsets of sources through third order. The center required two coordinates. There is a qualification worth carrying along with that result. Those subset contrasts used the empty ring as their reference. They belong to the same family of expansions by order, but they differ from the centered cumulants of a uniform ensemble. The direct contest tested the subset expansion.
+
+Two promising questions still await a fair trial. Given equal budgets, would the hierarchy pick better detectors in a continuous field? Could it find a useful object in a field without anyone pointing to the neighborhood first? The examples in hand establish neither result.
+
+We can now cross out the wager in its general form. A description deserves the extra terms when they improve a prediction that matters. Simply knowing how high the expansion goes gives us no such assurance.
+
+Crossing out the wager still leaves us its discoveries. The connected hierarchy made precise what it means for a relationship to belong to no part on its own, and what an account by parts leaves out. It gave us an exact test for independence in states and processes. Two sides are independent precisely when no connected term crosses between them.
+
+The signs of a residual gave us two ways of preparing a system that one reader could mistake for each other. Those became the look-alikes and then the self-metamers. The simplest connected term, between a label and a record, gave us a measure of certainty. Finally the signed test measured what the additive fit missed. We could watch the corrections grow in coordinates that predicted the spot poorly. That seems a fitting use for an exact chart. It can help us discover when we ought to put it down.
+
+[]{#fig-positions}
+
+![[Figure 75.]{.figno} The positions taken up in the book so far, what became of each, and what each one paid for. The last is the subject of the final part.](media/file74.png){fig-alt="Figure 75. The positions taken up in the book so far, what became of each, and what each one paid for. The last is the subject of the final part."}
+
+### A state for the next encounter
+
+If we keep just one thing about a system, what should it be? The friend at the card table needed the product. The late reader of the spot needed its position. Both answers came from looking ahead to the next encounter. Imagine two entirely different pasts. If every question we are equipped to ask from now on would give the same chances of the same answers, we can use one entry in our notebook for both pasts.
+
+Computational mechanics uses precisely this idea for sequences of symbols. A *causal state* collects the past histories that give the same probabilities for every future observation \[[40](#ref-crutchfield1989)\]. When an experimenter can also choose future inputs, the epsilon-transducer takes those inputs into account \[[41](#ref-barnett2015)\].
+
+To use the idea at a laboratory bench we have to name the reader, say which probes we can physically apply in the future, and specify when the records will be taken. Now ask about any allowed sequence of probes. If the probability distribution of future records is the same for two histories under every such sequence, those histories share a predictive class. For this reader, that class is the **[state](#g-state){.term}** of the organization. This is the question of [closure from Chapter 11](#can-a-single-column-keep-itself-up-to-date) approached from the other direction. Instead of choosing a smaller description and testing its evolution, we ask what distinctions must survive every allowed future probe. In a deterministic box with freely composable transformations, [Note H gives the exact coarsest refinement](#induced-record-transforms) of a present record that closes under them. The recovered spot is an approximate, experimentally tested example; the exact construction is not a claim that its two coordinates are sufficient for every possible probe.
+
+Add access while preserving all the old observations and you may split a class into finer ones. Histories the old reader could tell apart stay distinguishable. Give two readers different kinds of access, with neither reader able to do everything the other can, and even that ordering can vanish. The sum meter recognizes changes along one diagonal. The difference meter recognizes them along the other.
+
+How much evidence do we have for giving the position of the spot this job? On the original grid, three preparations could reach the same center and pass the three probe comparisons. A separate reconstruction repeated one matched pair on a finer grid. The reader could still distinguish the unmoved control, and still found very little to distinguish the matched histories. Meanwhile the slow pull toward a cell center weakened sharply as the grid was refined. Position carried a readable displacement across the three tested meshes. The law for how fast that displacement faded belonged to the grid on which it was measured. More histories and other kinds of probe could still expose a difference. [Chapter 25 follows the spot across the three grids.](#gs-refinement-main)
+
+Suppose for now that our display can only read signs. Compare two memories that give the same distribution of answers to every reading we can make there. For that job the same predictive state serves both. One could keep a message on one spin, the other in the relation between two spins. If we also want to describe the carrier, we have to say which spins we mean and how they hold the sign. In the next chapter we gain another way to reach the memories. We can flip a spin before reading the sign.
+
+### What an object is
+
+This gives us a way to recognize an **[object](#g-object){.term}**. Choose a scale and a stretch of time. At that scale, an object is an organization identified by the distinctions it keeps and what they let us predict or test. To visit it again we need at least one distinction to persist between visits. A fleeting relationship has an organization too, for as long as it lasts. An object that lasts much longer may replace every microscopic part, or depend on a continuing exchange with its surroundings. We may read its record at a single point while it takes a much larger system to keep the record there.
+
+Think back to the inventory we started with. A single question earned an object one line on that list. The knot of relationships told us how far its correlations reached. Persistence told us what it kept. The four extents gave us several boundaries, and the edge of survivable change told us how far we could press an organization before losing it. We can now say what each of those observations contributes. The two memories will ask something harder. When their messages agree, in what respect have we found the same thing twice?
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-25 .unnumbered .unlisted}
+
+Kept
+: The method: let relationships suggest groups, compress to a smaller description, and test the description on new preparations, later times and new disturbances. Judge it by the size of its state, the error of its dynamics and the distinctions it keeps, all three.
+: The state of an organization, for a given reader and given future probes, is its predictive class: the set of histories that no allowed future can tell apart.
+: A predictive class belongs to an interface. Things in the same class at one interface can differ physically.
+: An object is an organization at a scale, for a stretch of time, identified by the distinctions it keeps and what they let us predict or test.
+
+Crossed out
+: *More orders of relationship make a better description.* It held where a high-order relationship had been built in, tied with pairs elsewhere, and lost by a factor of fifteen to a two-component state on the fed spot. What it paid for: the exact meaning of a relationship that no part holds, the independence theorem for states and processes, look-alikes and self-metamers, certainty, and the residual test by which it was itself found out. The hierarchy stays as a chart.
+
+Open
+: Whether the hierarchy improves the choice of detectors in continuous fields, given equal budgets, is untested.
+: Two things in the same predictive class can differ physically. When are two organizations the same, and in what respects?
+: If the weights of an ensemble, the choice of parts and the choice of reader are all ours, what is it that is there whatever we choose?
+
+Words
+: Revised: [object](#g-object) (sense 4), [hierarchy](#g-hierarchy) (sense 2), [state](#g-state) (sense 2).
+:::

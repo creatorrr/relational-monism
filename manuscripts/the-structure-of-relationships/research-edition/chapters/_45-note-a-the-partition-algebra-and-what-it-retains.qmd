@@ -1,0 +1,48 @@
+## Note A · The partition algebra and what it retains {#note-a}
+
+This note is about the hierarchy as a way of writing down a state. It shows that the connected terms contain exactly the information in the state, that each term is invisible to every proper subset of its sites, and that the norm of a term is the largest signal that any measurement on those sites can draw from it. [Chapter 4](#ch-orders) uses all three.[]{#xloc-note-a}
+
+:::: {#x-note-a .explainer}
+::: {.unnumbered .unlisted}
+#### Note A in plain terms {#note-a-in-plain-terms .unnumbered .unlisted}
+
+Choose a state and name its parts. We can write that state down a piece at a time, starting with what each part does alone. The subtraction for pairs uses those single-part states. The subtraction for triples uses the singles and the pairs.
+
+The inverse formula puts the original state back together. Counting the entries checks how many coordinates the description needs. Each connected term for two or more sites disappears if we discard any one of its sites. Its trace norm tells us the largest absolute expectation it can contribute to a joint observable whose values lie between −1 and 1. Which observables a given apparatus can measure is a separate physical question.
+:::
+::::
+
+Let V be the full set of labels and ρ_S = Tr\_{V∖S}ρ. Möbius inversion on the lattice of set partitions gives the cumulant and moment identities in [Chapter 4](#ch-orders).
+
+The pair subtraction has zero partial trace over either site. For more sites, trace out i in the reconstruction formula. The terms with i alone in a block reconstruct the marginal on the other sites, because the state of i has trace one. The terms with i in a smaller block of two or more sites vanish by induction. These terms already account for the marginal, so the only term left, TrᵢK_S, is zero.
+
+The cumulant is Hermitian by definition. For order two or higher, tracing out any nonempty set of sites gives zero, even the whole set.
+
+Let dᵢ be the Hilbert space dimension at site i. A higher-order cumulant is in the tensor product of the local spaces of traceless Hermitian operators. Include the independent coordinates of the one-site states. The total real dimension is:
+
+::: {#eq-na1 .display-equation}
+$$\sum_{\varnothing\ne S\subseteq V}\prod_{i\in S}(d_i^2-1)
+=\prod_i d_i^2-1.$$ [(60)]{.eqno}
+:::
+
+*In words.* The left side counts the independent numbers in all the connected terms, one batch for each group of sites. The right side counts the independent numbers in a state of the whole system. The two are equal, so the hierarchy has exactly as many free numbers as the state it describes. It loses nothing and adds nothing.
+
+This is also the dimension of the space of Hermitian operators with trace one. Positivity limits which points represent physical states without changing the dimension.
+
+When you order subsets by size, the map from moments to cumulants is triangular, with an inverse for each diagonal block. Both maps are polynomial on the affine space of Hermitian operators with trace one. The full set of cumulants determines the state. Setting some higher orders to zero can give a reconstruction that is not positive.
+
+For nonzero K_S with \|S\|≥2, the positive and negative parts have the same nonzero trace. Set m = ‖K_S‖₁/2 and ρ\_± = K_S\^±/m. These positive operators have trace one and act on orthogonal eigenspaces. Their difference has zero partial trace, so their marginals on every proper subset are equal.
+
+Trace-norm duality with the operator norm gives max \|Tr(KO)\| over −I≤O≤I, attained when O is the spectral sign of K. For a pair, the subtraction uses the independent state as its reference. At higher orders, that reference can fail to be positive. The two states from the spectral construction need not be alternative histories of the physical source.
+
+One generating description uses local observables Oᵢ and parameters λᵢ:
+
+::: {#eq-na2 .display-equation}
+$$W(\lambda)=\log\operatorname{Tr}\left[\rho\bigotimes_i(I_i+\lambda_i O_i)\right].$$ [(61)]{.eqno}
+:::
+
+*In words.* $W$ is a bookkeeping function. Each $\lambda_i$ is a dial attached to an observable on one site. The logarithm turns products of independent contributions into sums, so differentiating once with respect to each dial in a group picks out exactly what that group holds jointly.
+
+Differentiate once in each distinct source variable in S and evaluate at zero. This gives the trace of the product of K_S and the tensor-product observable ⊗\_{i∈S}Oᵢ. Local observables that span the local operator spaces suffice to recover K_S.
+
+In a Gaussian state, scalar cumulants of linear quadratures above order two can be zero while higher density-operator cumulants are nonzero. The latter also include correlations of nonlinear observables. Connected Euclidean field generating functionals and effective actions require a choice of operator ordering and regularization.

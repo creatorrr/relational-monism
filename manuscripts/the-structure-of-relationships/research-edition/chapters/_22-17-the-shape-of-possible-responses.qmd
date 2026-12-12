@@ -1,0 +1,60 @@
+## 17. The shape of possible responses {#ch-possible-responses}
+
+At time 2,000 the experiment seemed to have gone our way. We had cut a round spot at its center and later found a round spot on the sheet. If the first reading had been the last, we would have closed the notebook on a recovery. At time 4,000 there were two spots.
+
+To understand what failed here, consider the chair you are sitting on. Its four feet delimit an area on the floor. So long as the combined downward load of chair and occupant acts above that area, the chair can stay upright. Lean far enough toward one edge and that condition can fail. A drawing of the empty chair gives us very little sense of how far we might have to lean. We need the position, direction and magnitude of the change we intend to make. For the spot the corresponding question is how much product we can remove, from which cells, and how long we must wait to find out whether the spot recovered.
+
+We entered two predictions before running the tests. A surviving spot should regain its starting size after a center cut or a side cut of equal dose. And we should find nowhere on a round spot the twelve distinct places at which another peak could be written on the seven-peak patch. We began at $k=0.066$ with our measurement times fixed in advance.
+
+### Watching a cut for long enough
+
+A center cut clears cells from the middle outward. A side cut begins at an edge and works in. We set the dose by adding the squared product concentrations in the original spot and removing a stated fraction of that sum. Squaring gives concentrated cells greater weight. A quarter dose need not remove a quarter of the mass.
+
+At the quarter-dose center cut, the count went from one at 2,000 to two at 4,000, eight at 8,000 and 36 at 20,000. A three-quarter-dose side cut also left one spot at 4,000. By 20,000 there were 32. Some of the larger center cuts destroyed the spot outright. Every spot that survived a planned cut eventually divided. Our recovery prediction had failed.
+
+There was an overlooked detail at the edge of a center cut. When the prescribed dose ran out in the last ring, we had cleared some cells in that ring and left others untouched. Try removing exactly the same dose, this time taking an equal amount all the way around the last ring. The roundness is preserved. In this control the spot recovered its shape and stayed single through 20,000 units. As on the chair, the same load can act at different places and produce different responses. The chair analogy ends at the distribution of the load. Its joints do not heal by the process that restores the spot.
+
+### The cost of breaking the circle
+
+If asymmetry was enough to start a division, a very gentle one might do it given time. In five fresh runs we made no cut and changed the concentration of each cell at random by one part in ten thousand. All five still showed one spot at 8,000 units. At 20,000 one run gave two spots and each of the other four gave eight. A perfectly symmetric start at the same setting stayed single through 80,000 units, about 8,480 turnovers. A change of one part in a hundred million also gave no division before 20,000.
+
+There was a way to read the instability before any spot divided. Compare the concentration profiles along two lines passing through the center at different angles. Their directional difference measures *anisotropy*. In the lightly disturbed runs at $k=0.066$, that difference grew by a factor of about 1.37 every 500 units. Doubling took roughly 1,100 units, more than a hundred turnover times. The count stayed at one for a good while after the difficulty was already visible in the profiles. Those observations establish slow growth for some disturbances that break the symmetry. Other disturbances require their own rates.
+
+A pencil balanced exactly on its tip in an ideal model can stay upright. A second pencil begun at a slight angle moves farther from the vertical. That is the distinction between a particular state’s persistence and its stability to small changes. Even for the chair, a shift that was harmless with the load in the middle can matter when the load is near the tipping point and only some feet can stay on the floor.
+
+At $k=0.067$, the measured anisotropy shrank about sevenfold every 500 units after the first reading. All five lightly disturbed spots remained single. A quarter-dose cut from either direction and a half-dose side cut could leave one spot with total product mass near its reference value.
+
+We made three changes in this follow-up. We changed the parameter, controlled the symmetry, and measured size by total product mass. The original measure had counted the occupied cells in a binary footprint. Moving a spot a little can change that count even if the mass and the aligned shape hardly change. The follow-up explains what the planned test missed. Its choice of conditions was made after we saw the original prediction fail.
+
+[]{#fig-recovery}
+
+![[Figure 44.]{.figno} Cuts of equal dose with different outcomes. At 0.066 the uneven center cut leads to division and the even cut does not. A tiny random nudge also leads to division at 0.066, and dies away at 0.067.](media/file43.png){fig-alt="Figure 44. Cuts of equal dose with different outcomes. At 0.066 the uneven center cut leads to division and the even cut does not. A tiny random nudge also leads to division at 0.066, and dies away at 0.067."}
+
+### Where a second spot can start
+
+The next experiment leaves the first spot intact. Begin with one settled spot, pulse the sheet weakly at a chosen position, and count the spots that follow. Restore the original before testing a new position. At $k=0.067$ just 16 of the 441 positions yielded a second spot. The other 425 still gave one. Mark only the successes and the sheet appears to offer a handful of discrete sites.
+
+Sampling more finely along seven directions filled in the gaps. A weak pulse worked within a continuous band between 6.25 and 7.75 cells from the center. The first scan had stepped over parts of the band. A stronger positive pulse close to the spot merged with it. Farther away it made a second spot. Negative pulses at each of the nine nearest test positions removed the original spot. Outcomes at the same distance agreed at both settings. Our prediction about the absence of discrete write sites survived this test.
+
+[]{#fig-response-geometry}
+
+![[Figure 45.]{.figno} Two geometries of response. The seven-peak patch can be written at twelve discrete sites. The fed spot responds to a weak pulse anywhere in a ring around itself.](media/file44.png){fig-alt="Figure 45. Two geometries of response. The seven-peak patch can be written at twelve discrete sites. The fed spot responds to a weak pulse anywhere in a ring around itself."}
+
+The ring in [Figure 45](#fig-response-geometry) lies entirely outside the spot you can see. The concentration picture tells you where the product is. The pulse map tells you where a particular intervention can produce a second spot. Give “pulse at this position” and “no pulse” equal prior chances, and use the final count as the record. In the terminology of [Chapter 13](#ch-forget-or-reader), the count reader has certainty one when these two preparations give different counts and zero when they give the same count. Suppose someone delivers that same weak pulse and hides its position from us. Finding two spots narrows the search to the band sampled in the calculation. Several positions there gave that very count.
+
+We could record changes at several times, estimate higher-order terms joining pulse history to groups of cells, and choose collective readouts to test on fresh pulses. That experiment remains open. Distance from the center already predicts the outcomes in this scan. A more elaborate procedure would have to improve upon it.
+
+By “recover” we might mean regaining shape, remaining at the same place, or remaining one spot. A cut can spare one of those properties and cost another. The correlations in the region where a spot ends up cannot by themselves tell us which property it kept. For that we need the before and after readings. In the next experiment the mark we made at the *old* center will be the most useful measurement on the sheet.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-16 .unnumbered .unlisted}
+
+Kept
+: The quarter-dose center cut at $k=0.066$ left one spot at the first scheduled reading and 36 at the last. Every survivor of the planned cuts eventually divided.
+: Preserving roundness at the same dose changed the outcome. A symmetric start persisted for 80,000 units even though one part in ten thousand of random disturbance was sufficient to initiate division.
+: Weak pulses produced a second spot in a band 6.25 to 7.75 cells from the original center. Finer sampling made the continuity of that band visible.
+
+Open
+: [Chapter 25](#ch-state-carries) gives the modes around the resting spot on this grid. Their convergence under mesh refinement remains to be tested.
+: Can the shift of a healed spot tell us where it was cut? Would readouts selected from history terms beat the distance rule on fresh pulses?
+:::
