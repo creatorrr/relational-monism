@@ -6,8 +6,10 @@ version="${MANUSCRIPT_VERSION:-preview}"
 output="${MANUSCRIPT_OUTPUT_DIR:-$book/exports}"
 
 editions=(research-edition illustrated-introduction)
+# Keep the SVG-to-PDF media bag separate from EPUB rendering.
 for edition in "${editions[@]}"; do
-    quarto render "$book/$edition"
+    quarto render "$book/$edition" --to pdf
+    quarto render "$book/$edition" --to epub --no-clean
 done
 
 mkdir -p "$output"
