@@ -1,0 +1,14 @@
+interface:
+  display_name: Write Clear Nonfiction
+  short_description: Draft and revise clear, lively nonfiction
+  default_prompt: Use $write-clear-nonfiction to revise this draft for clarity, structure,
+    and voice.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

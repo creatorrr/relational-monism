@@ -20,6 +20,8 @@ quarto render manuscripts/<slug>/manuscript.qmd --to pdf
 
 Run these commands from the repository root, substituting the work's slug. PDFs are generated beside their sources. For agent-assisted editing, launch `codex` or `claude` from the repository root. Both tools use the guidance in [AGENTS.md](AGENTS.md).
 
+The [project skills](.agents/README.md) are included in the checkout for both tools.
+
 ## Publishing
 
 Files pushed to GitHub, including drafts and files on branches, are public. See the [publishing guide](guides/publishing.md) to select overviews for the website or share a PDF as a tagged edition.

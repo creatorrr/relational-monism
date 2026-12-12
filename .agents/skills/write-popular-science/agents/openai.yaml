@@ -1,0 +1,14 @@
+interface:
+  display_name: Write Popular Science
+  short_description: Turn ideas or manuscripts into engaging science writing
+  default_prompt: Use $write-popular-science to qualify my idea or manuscript, choose
+    a revealing example, and develop it through a tested outline and sample draft.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

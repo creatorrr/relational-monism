@@ -1,0 +1,14 @@
+interface:
+  display_name: Edit The Structure of Relationships
+  short_description: Build chapters around a physical question readers can follow.
+  default_prompt: Use $edit-structure-of-relationships to plan and revise this chapter
+    in the book’s established voice.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

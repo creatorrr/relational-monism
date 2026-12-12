@@ -1,0 +1,23 @@
+# One idea, seven treatments
+
+Use this exercise to select an approach when the writer requests an engaging style but the desired reader experience is open. The setup and all seven passages are original teaching examples.
+
+## Keep the facts fixed
+
+Draw a rectangular grid with equal blocks one unit long. Put a station at one intersection and a library three blocks east and four north. Assume all the streets along the grid are open, and only those streets may be used. The shortest street walk is seven units. The straight-line separation is five units, from the right triangle with legs three and four. If the diagonal becomes an open, walkable path, five is also the shortest walk. These are stipulated rules in a toy model. A real city would require evidence about its actual routes.
+
+| Aim | Original treatment | What makes it work, and where to stop |
+|---|---|---|
+| Picture two scales of distance, as in Tyson’s calibrated comparisons | Stretch a string straight across the map. Now bend another along the streets, with one turn at the corner. Against the map’s scale the first string spans five blocks’ worth of distance. The bent one uses seven. | Give the lengths before pressing the comparison further. A string represents the route’s length. It says nothing about how fast someone can walk it. |
+| Track a consequence when one condition changes, as in Hawking’s model comparisons | The library is five units away in a straight line. Today that diagonal is closed to walkers. Tomorrow a new path opens along it. The buildings stay put. What changes overnight is the shortest journey between them. | Keep the endpoints and unit fixed. Change only the permitted path. State the original seven and the new five before drawing a consequence. |
+| Discover a necessary operation, as in Feynman’s puzzles | Try reaching the library in six street steps. You owe the map three steps east and four north. Spend one step any other way and the debt grows. Seven is both a lower bound and a walk you can actually take. | The imagined failed attempt earns the lower bound. Show that a seven-step walk exists so the reader has a complete proof. |
+| Give the reader an observation to make, as in Lewin’s demonstrations | Put a finger on the station. Move one intersection at a time and count aloud until you reach the library. Try a different order of east and north moves. Which orders let you get there in seven? Which extra move spoils it? | The directions stage the discovery. Supply the diagram or the coordinates. Invite the reader to check a repeatable pattern. |
+| Give a measurement a human consequence, as in Sagan’s changes of viewpoint | A resident reads that the library is five units from the station. A planner has measured a straight line. The resident will spend seven units getting there. Choosing what distance to publish is a small decision about whose journey the map describes. | Ground the judgment in an actual difference. In this toy city we can establish a two-unit detour. Claims about unequal access in a real community would need further evidence. |
+| Make a familiar word become strange, as in Rovelli’s reversals of everyday intuition | The library stays where it is. One path opens. Suddenly the library is nearer. What, then, had the original distance belonged to? Part of the answer lay in the streets a walker was free to take. | Return to the everyday word after the example. The geographical separation stays fixed while the permitted journey changes. |
+| Test a proposed meaning, as in Deutsch’s arguments about explanation | Suppose distance means the length of the shortest journey. Journey by what rules? A walker following the streets gets seven. A walker allowed across the diagonal gets five. To use the definition as a prediction, we must specify the paths that count. | A fair counterexample exposes the missing condition. Give both cases the same endpoints and the same measuring unit. |
+
+## Choose by the reader’s next task
+
+For a middle-school proof, the six-step challenge gives the cleanest route into why seven is minimal. For map users, the resident and the planner reveal why a distance label needs a definition. For a worksheet, the finger exercise makes the discovery repeatable. These choices change the place a reader enters and the understanding they carry away. The numbers remain answerable to the same grid.
+
+**Try a transfer case.** Move the library to six blocks east and eight north. A reader who can transfer the argument gives fourteen along the streets and ten on the diagonal, then names the access condition under which ten becomes a possible walk. A reader who remembers only “the longer way feels farther” needs the argument about permitted directions.
