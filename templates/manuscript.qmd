@@ -1,0 +1,17 @@
+---
+title: "Manuscript title"
+author: "Author name"
+format:
+  pdf:
+    toc: true
+---
+
+© YEAR RIGHTS HOLDER. Licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/), except where otherwise noted.
+
+# Introduction
+
+<!-- Introduce the question and outline the manuscript. -->
+
+# First chapter
+
+<!-- Add chapters as top-level sections. To cite sources, add a bibliography field to the front matter and keep the .bib file beside this source. -->

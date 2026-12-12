@@ -1,0 +1,20 @@
+---
+title: "Paper title"
+author: "Author name"
+abstract: "Summarize the question, argument, and result."
+format: pdf
+---
+
+© YEAR RIGHTS HOLDER. All rights reserved.
+
+# Introduction
+
+<!-- State the research question and summarize the contribution. -->
+
+# Argument or results
+
+<!-- Develop the argument, state assumptions, and support claims with citations. Add a bibliography field to the front matter when needed. -->
+
+# Conclusion
+
+<!-- Summarize the results and open questions. -->
