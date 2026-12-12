@@ -1,0 +1,17 @@
+{{< include chapters/_01-foreword.qmd >}}
+
+{{< include chapters/_02-where-the-seeing-happens.qmd >}}
+
+{{< include chapters/_03-chapter-1-a-spring-before-anyone-pulls-it.qmd >}}
+
+{{< include chapters/_04-chapter-2-when-one-thing-reads-another.qmd >}}
+
+{{< include chapters/_05-chapter-3-the-physical-shape-of-a-viewpoint.qmd >}}
+
+{{< include chapters/_06-chapter-4-where-the-red-lives.qmd >}}
+
+{{< include chapters/_07-chapter-5-the-person-who-says-i-saw-it.qmd >}}
+
+{{< include chapters/_08-source-note.qmd >}}
+
+{{< include chapters/_feature-index.qmd >}}

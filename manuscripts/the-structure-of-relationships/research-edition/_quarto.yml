@@ -1,0 +1,38 @@
+project:
+  type: default
+  render: [manuscript.qmd]
+  output-dir: _output
+
+title: "The Structure of Relationships — Research Edition"
+subtitle: "How physical objects emerge, persist, remember and observe"
+author: Diwank Tomer
+date: '2026-12-11'
+lang: en-US
+rights: Exploratory manuscript
+execute:
+  enabled: false
+toc: true
+toc-depth: 4
+number-sections: false
+from: markdown-smart
+
+format:
+  pdf:
+    pdf-engine: lualatex
+    documentclass: scrreprt
+    top-level-division: part
+    mainfont: Liberation Serif
+    fontsize: 11pt
+    linestretch: 1.26
+    geometry: [paperwidth=8in, paperheight=10.5in, hmargin=0.80in, top=0.72in, bottom=0.73in]
+    filters: [../typesetting/boxes.lua]
+    include-in-header:
+      - file: ../typesetting/pdf.tex
+      - text: '\ManuscriptCover{media/cover-B.jpg}'
+    include-before-body:
+      - text: '\begin{center}\small Exploratory manuscript\end{center}'
+  epub:
+    css: reader.css
+    epub-cover-image: media/cover-B.jpg
+    split-level: 2
+    html-math-method: mathml

@@ -1,0 +1,143 @@
+## 11. When two fading memories remember something together {#ch-two-fading-memories}
+
+Here is a place to put a message where a certain kind of noise can never touch it. The two sign displays on the table each have a private clock that reverses that display alone. A third clock can reverse them both at once. Set both signs to plus. Hold the private clocks still while the shared clock gives one tick. Now both read minus. Someone who comes in at this point can still tell you one thing that was true before the tick. The signs agreed.
+
+Suppose that agreement *was* the message. Every tick of the shared clock would then change what a visitor saw while preserving what the visitor needed to learn.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### Where to write a zero {#where-to-write-a-zero .unnumbered .unlisted}
+
+Choose the sign A at random. To write 0, make B agree with A. To write 1, give B the opposite sign. A reader looking at either display alone sees a fair sign for either message. A reader who multiplies the signs gets $+1$ for 0 and $-1$ for 1.
+
+One shared pulse gives $(-A)(-B)=AB$. If both signs have just gone from plus to minus, a private pulse at A will now make A plus and leave B minus. The product changes sign, since $(-A)B=-AB$. In a larger group of sites the same test tells us which products survive a known disturbance. A flip affecting an odd number of a product’s signs reverses the record.
+:::
+
+[]{#fig-shared-flips}
+
+![[Figure 25.]{.figno} Storing a bit in the agreement of two signs. The shared flip reverses both signs and leaves their product. A flip of either sign alone reverses the product.](media/file24.png){fig-alt="Figure 25. Storing a bit in the agreement of two signs. The shared flip reverses both signs and leaves their product. A flip of either sign alone reverses the product."}
+
+We can ask how long each of our three possible records lasts. Give the two private clocks rates $\alpha$ and $\beta$, and the shared clock rate $\gamma$. From [(21)](#eq-parity-decay), the correlation of A with its starting sign decays as $\exp[-2(\alpha+\gamma)t]$. Both clocks that can flip A enter the rate. For B it is $\exp[-2(\beta+\gamma)t]$. For the product we get $\exp[-2(\alpha+\beta)t]$. We could run the shared clock as fast as we pleased. Its rate would still never appear in the lifetime of the product.
+
+The two-triple model of [Chapter 9](#ch-empty-memory) gives a sense of the size of the effect. After five time units, a receiver recovered individual starting signs about 53% of the time. Reading the agreement bit succeeded about 77% of the time. In [Chapter 8](#ch-outlives-parts) we followed a relationship as it changed carriers. Here we have deliberately entrusted a message to a relationship because the noise treats that relationship more gently than it treats either carrier.
+
+### Finding where the protection lies
+
+So far someone has let us see the wiring. What if we are allowed to inspect six spins and nobody tells us which ones share a disturbance?
+
+Draw two arrows at right angles in the notebook and turn both a quarter turn clockwise. They still meet at a right angle. Turn only one and they now lie along the same line. This little drawing helps with a six-spin search in which a hidden triple underwent the same random rotation on every trial. All the other sites rotated independently. For a pair of spin-half particles the collective quantity preserved by a common rotation is the total spin. The singlet has total spin zero and the triplet total spin one[]{#xloc-singlet}[^sor-14-1]. A common rotation never mixes the two. An exchange observable, built from the pair’s X, Y and Z correlations together, tells them apart.
+
+The investigators could search for a group whose readings revealed the starting value well. That was the raw transmission score. They could also subtract whatever the separate parts transmitted on their own and rank the groups by the remainder, the connected score. For either sort of search, knowing to try the exchange observable was an additional physical clue.
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Test conditions                                       Preparations per trial Recovery of the correct triple
+  ----------------------------------------------- ---------------------------- ---------------------------------------------------------------------------------------------------------------
+  Standard test                                                          1,024 Raw and connected searches: 15 of 40 each. Search with the exchange observable: 40 of 40.
+
+  Standard test                                                          8,192 All three searches: 40 of 40.
+
+  Strong individual memories at the other sites                          8,192 Raw search and raw exchange ranking: 0 of 40 each. Connected search: 40 of 40.
+
+  Strong individual memories at the other sites                          1,024 Connected search without prior information: 6 of 40. Connected search with the exchange observable: 35 of 40.
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+In the ordinary runs, knowing which observable to try helped more than making the subtraction. With 8,192 preparations the three searches all succeeded. The revealing variation was to let unrelated individual sites have strong memories of their own. Comparing two good individual memories can give a large transmission score even when nothing special happens to the pair together. In those runs the raw rankings missed the hidden triple every time. The connected search stripped out the individual transmissions and found the triple on every run with enough preparations. At 1,024 preparations, the exchange observable gave that search a considerable advantage. These counts belong to simulations under the stated noise models. They tell us where the subtraction proposed in [Chapter 4](#ch-orders) actually earned its place.
+
+### Can a single column keep itself up to date?
+
+There is an unexpected economy in the original displays. Someone maintaining the product column can work out its next entry without knowing either sign. For a moment keep all three columns and check the claim against a run we can do by hand.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### Follow the same pulses in two notebooks {#follow-the-same-pulses-in-two-notebooks .unnumbered .unlisted}
+
+Begin with A plus and B minus. In one notebook record each sign and multiply them. In the other write only their initial product and which clock ticks.
+
+  --------------------------------------------------------------------------------------------------------
+  Event             A and B after the event   Product from both signs   Product without the sign columns
+  ----------------- ------------------------- ------------------------- ----------------------------------
+  Start             $+,-$                     $-$                       Start with $-$.
+
+  A shared flip     $-,+$                     $-$                       Keep $-$.
+
+  Flip A alone      $+,+$                     $+$                       Change $-$ to $+$.
+
+  Flip B alone      $+,-$                     $-$                       Change $+$ to $-$.
+  --------------------------------------------------------------------------------------------------------
+
+These two ways of keeping the product agree for any sequence of flips. If the next event is unknown, the private clocks still give its combined reversal rate. We can predict the probabilities of subsequent products from the present product and the rates.
+:::
+
+A smaller description has **[closure](#g-closure){.term}** when that description can predict its own changes. The rail we studied in [Chapter 6](#ch-relationship-becomes-property) could be treated as a beam on a workbench. Near a joint, the ways the ends were held mattered. We could test a single vibration mode of the steel table in the same spirit. Disturb the table again and try to predict the motion of that mode using it alone. If other modes affect what it does next, they have been crossed out of our notebook too soon.
+
+### Keeping all the columns
+
+Before deciding what we can afford to cross out, consider a change of coordinates that retains everything. Let $k$ be the list of all independent coordinates in the connected hierarchy. The map $\Phi$ takes the state $\rho$ to that list. The generator of the dynamics[]{#xloc-generator}[^sor-14-2], $\mathcal L$, gives the state’s instantaneous rate of change. Changing our coordinates amounts to applying the chain rule.
+
+::: {#eq-hierarchy-dynamics .display-equation}
+$$\begin{gathered}\dot\rho=\mathcal L(\rho),\\\dot k=D\Phi_\rho[\mathcal L(\rho)],\\\rho=\Phi^{-1}(k).\end{gathered}$$ [(25)]{.eqno}
+:::
+
+The first line supplies the original law of motion. The derivative of $\Phi$ in the second line turns the state’s motion into the motion of its list. Since the third line recovers $\rho$ from that list, the complete hierarchy can supply everything its own equation requires.
+
+What happens if we try to keep just the first few orders instead? For a finite isolated system the Hamiltonian supplies the generator. With memoryless surroundings an open system may have a Lindblad generator[]{#xloc-lindblad}[^sor-14-3]. Neighbor interactions can couple the one-site equations to two-site states, the two-site equations to three-site states, and so on \[[14](#ref-gerasimenko2008)\]. The same coupling appears in the connected coordinates. Dropping higher orders can deprive the terms we keep of the information they need to change correctly.
+
+::: {.unnumbered .unlisted .inset .mathbox}
+#### The rate survives a change of units {#the-rate-survives-a-change-of-units .unnumbered .unlisted}
+
+A quantity $x$ obeys $\dot x=-a x$. Someone who records twice its value, $y=2x$, obtains $\dot y=-a y$. Both observers find the same decay rate $a$. In several coordinates, a Jacobian can mix the coordinates of a small displacement as well as rescale them.
+:::
+
+Choose a stationary state and write $J_*$ for the Jacobian[]{#xloc-jacobian}[^sor-14-4] of $\Phi$ there. It takes a small departure $\delta\rho$ from that state to $\delta k=J_*\delta\rho$. The reference state stays put, so this linear change of coordinates stays fixed. The equation for a small departure becomes
+
+::: {#eq-similarity .display-equation}
+$$\delta\dot k=A\,\delta k,\qquad A=J_*\mathcal L J_*^{-1}.$$ [(26)]{.eqno}
+:::
+
+To use $A$, translate a displacement back to the original coordinates, let $\mathcal L$ act, and translate the result to the hierarchy. This similarity transformation leaves the decay rates and oscillation frequencies intact. Keeping all independent coordinates buys us a way to see which orders of relationship a mode occupies.
+
+In a finite isolated system the oscillation frequencies come from differences between energies divided by Planck’s constant. There is no exact exponential decay. Decaying modes occur in open systems, in effective descriptions that have discarded information, and in certain large-system limits. For an eigenvalue $\lambda$ with negative real part, the decay time is $-1/\mathrm{Re}\,\lambda$. A system with a few times much longer than the rest is called metastable. After the fast modes have died away, the slow ones may make a good reduced description \[[15](#ref-macieszczak2016)\]. A conserved or slowly varying quantity can be spread over many sites. The linear calculation concerns small departures from the chosen stationary state. A pattern far away from it requires its own analysis.
+
+### How wrong can the shorter notebook be?
+
+Let $\mathcal E$ take the full state to a compressed state $\sigma$. For the shorter notebook we propose a physically legitimate law of motion $\mathcal L_{\mathrm{eff}}$. We can check it by taking the same small step in time in two ways.
+
+::: {#eq-closure .display-equation}
+$$\mathcal E\mathcal L=\mathcal L_{\mathrm{eff}}\mathcal E.$$ [(27)]{.eqno}
+:::
+
+On the left we evolve the full state and compress what it becomes. On the right we compress first and follow the effective law. Agreement throughout the specified family gives exact closure. We will meet this test again in [Chapter 26](#a-state-for-the-next-encounter), when we decide what a record must retain for future probes, and in [Chapter 28](#transforms-of-readings), when we ask whether a physical change induces a change of a reading. In our two displays the product column passes this test after every private or shared flip.
+
+Suppose the two routes differ a little. The trace norm of their difference is the closure defect. If it stays below $\varepsilon$ along the relevant trajectories, and the effective evolution cannot increase trace distance, the discrepancy after a time $t$ is at most $\varepsilon t$. A mistake made at one instant adds to the later errors, with no amplification. [Note D](#note-d) gives the derivation and considers a compression that changes in time.
+
+Sometimes a discarded variable continues to influence what will happen. A record of the *past* of the retained variables may then be needed to predict their future \[[16](#ref-grigoletto2025), [17](#ref-mori1965)\]. There is a danger at the opposite extreme, too. A meter stuck at a single value is wonderfully easy to predict. It tells its owner nothing that distinguishes one input from another. The product gave us both properties we wanted. We can update it from one column, and it carries the message. Private flips will eventually erase that message, however faithfully we calculate its decay.
+
+### Who gets to see the two signs?
+
+To read the agreement bit we reached both displays, recorded their signs on the same trial, and multiplied. A lamp wired to light when the signs agree could do that job too. If the lamp stays lit when the displays are cleared, you can still recover the message. You cannot tell from that light whether both signs were plus or both were minus. Until now we have been free to look at either display ourselves. In the next part the reader has a definite place in the room. We begin with a row of 65 detectors that almost miss a distinction. A single additional detector in the right place can make it plain.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-10 .unnumbered .unlisted}
+
+Kept
+: A shared reversal preserves a bit stored in the agreement of two signs. Private reversals set its lifetime.
+: Strongly transmitting individual sites can obscure the protected group. Removing their separate contributions helped recover it in the six-spin search.
+: A closed description follows its own change. With contractive effective dynamics and a defect bounded by $\varepsilon$, accumulated error is at most $\varepsilon t$.
+: The full hierarchy has the same rates as the state. Interactions can make different orders depend on one another.
+
+Crossed out
+: *An object is what persists.* We learned to distinguish a lasting shape, a surviving readable difference, and a predictive law. A message can outlast every one of its carriers. The reference test, the intervention and the check for closure survive that revision.
+
+Open
+: Which products can a reader with limited access actually read? Can one test ask both whether a proposed compression closes and what message it keeps?
+: We have tested how long a memory remains readable. What would show that anything uses the reading?
+
+Words
+: New: [closure](#g-closure).
+:::
+
+[^sor-14-1]: *Singlet and triplet.* Two spins can combine in four independent ways. In one of them, the singlet, the spins are exactly opposed whatever axis is chosen, and the pair has no net spin. The other three, the triplet, behave together like one larger spin. Rotating both spins by the same amount cannot turn a singlet into a triplet or the reverse, and the memory in this section relies on that fact.
+
+[^sor-14-2]: *The generator, and the dot.* A dot over a symbol means its rate of change in time, as velocity is the rate of change of position. The generator is the rule that produces that rate from the present state: give it the state now and it returns how fast, and in what way, the state is changing. To know the generator is to know the law of motion.
+
+[^sor-14-3]: *Lindblad generator.* A system in contact with its surroundings loses information to them. If the surroundings forget what they receive quickly enough, the system’s law of motion takes a standard form, worked out in the 1970s by Lindblad and by Gorini, Kossakowski and Sudarshan. It adds terms for damping and noise to the ordinary reversible motion.
+
+[^sor-14-4]: *Jacobian.* When one list of numbers is computed from another, the Jacobian is the table that says how a small change in each input number changes each output number. It is the many-variable version of a slope. Here it converts a small change of the state into the corresponding small change of the hierarchy.

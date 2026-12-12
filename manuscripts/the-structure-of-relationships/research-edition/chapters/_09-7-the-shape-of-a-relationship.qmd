@@ -1,0 +1,97 @@
+## 7. The shape of a relationship {#ch-shape-of-relationship}
+
+Lay a ruler along the steel table. Put one detector at the 2 cm mark and another at 6 cm. Give the table a light tap and read both detectors at the same instant. Keep the pair of readings together in the notebook. An average at 2 cm and an average at 6 cm would tell us something about each place, yet leave us unable to say whether a high reading at one tended to come with a high reading at the other.
+
+On the coins, A and B could keep their names wherever we put them. Here there is an experiment in the difference between 2 cm and 6 cm. Perhaps it matters that the sensors are four centimeters apart. Perhaps it matters that their midpoint is here, away from the edge and the joint. We shall want a separate answer to each question.
+
+### A quantity with two addresses
+
+A temperature field assigns a temperature to each position in a material. One address will do. To enter our table readings we need a number for a *pair* of addresses. To enter a triple relationship we need three. For chosen observables at $n$ points we write the connected term as
+
+::: {#eq-kernel .display-equation}
+$$K_n(x_1,x_2,\ldots,x_n).$$ [(17)]{.eqno}
+:::
+
+and call it a kernel. The subtraction is the cumulant subtraction of [Chapter 4](#ch-orders). The new information its arguments carry is where each reading was taken.
+
+[]{#fig-fields}
+
+![[Figure 16.]{.figno} A field and a kernel. The field on the left has a value at each point. The kernel on the right has a value for each set of three points. The triangle marks which three are meant and is not a surface in the material.](media/file15.png){fig-alt="Figure 16. A field and a kernel. The field on the left has a value at each point. The kernel on the right has a value for each set of three points. The triangle marks which three are meant and is not a surface in the material."}
+
+If the addresses are in spacetime, each has three spatial coordinates and a time. We need $4n$ coordinates for $n$ addresses before we specify the quantities measured there. In a continuous quantum field a real instrument averages over a small region. A notation that accepts a point for each argument does not endow those points with separate physical controls. The choice of observables and the regions they sample belong in the description.
+
+### Moving a pair along the ruler
+
+Suppose the first readings show a strong correlation. Is that because the detectors sit near a joint, or because they sit four centimeters apart? For the first question we need to move the pair without changing its spacing. For the second we need to change its spacing without taking it somewhere else.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### Worked example: Two detectors on a ruler {#worked-example-two-detectors-on-a-ruler .unnumbered .unlisted}
+
+Keep the ruler fixed throughout the test. Start with the detectors at 2 and 6. Mark the midpoint X with a pencil at 4 cm. The separation r is also 4 cm.
+
+Slide both detectors 1 cm to the right, to 3 and 7. Put a second pencil mark at the new midpoint, 5 cm. The detectors are still 4 cm apart. If the correlation changes, you can rule out a change in separation.
+
+Keep the pencil mark at 5 cm and move each detector 1 cm away from it. At the new positions, 2 and 8, the midpoint is still 5 cm and the separation is 6 cm. A change in the correlation this time cannot be due to a different midpoint. In a spatially uniform material, the correlation can depend on the separation but not the midpoint.
+
+Under the real steel top, vertical acceleration sensors would let us compare locations near and far from a joint. The feet should stay where they are, and each pair of readings should come at the same delay after a small tap made under the same conditions.
+:::
+
+In either experiment an unusually hard tap may give two unusually large readings. The sensors share the tap as a cause. Knowing the first reading can improve our guess at the second without implying that motion of the first sensor brought about motion of the second. We had just this problem with two cards copied from a single toss.
+
+The table has joints, irregularities of shape, and particular contacts with the floor. A ruler laid along one line of its top will miss much of that organization. Even on the ruler, a relationship can change sign as we move the detectors. There is no general reason for it to dwindle smoothly with distance.
+
+### A length we can read off a curve
+
+Sometimes the decay *is* smooth, and then a single number can do much of the work. Suppose the measured component of a pair correlation is proportional to $\exp(-r/\xi)$ at separation $r$. At zero the factor is one. Move the detectors apart by $\xi$, and the factor becomes $\exp(-1)$, about 0.37. The distance over which that component falls to 37 percent of its starting value is its correlation length. In wood we might get one length along the grain and another across it. Near a critical point[]{#xloc-critical-point}[^sor-09-1] we may see a power law[]{#xloc-power-law}[^sor-09-2], for which there is no single exponential length.
+
+[]{#fig-correlation-length}
+
+![[Figure 17.]{.figno} Two components of a kernel, each with its own correlation length. At a separation equal to its correlation length, each has fallen to about 37% of its value at zero separation.](media/file16.png){fig-alt="Figure 17. Two components of a kernel, each with its own correlation length. At a separation equal to its correlation length, each has fallen to about 37% of its value at zero separation."}
+
+Choosing the region in which to take the readings also changes what counts as a typical pair. Make a ball, a thin sheet and a narrow strip of equal volume. They offer different pairs of positions at different separations, and different triples and larger groups besides. Each samples its own portion of every kernel. In some physical regimes the entanglement across a surface grows with the area. A sum of connected terms inside the region counts a different quantity, and requires its own argument for any such law.
+
+### When a changing correlation has a balance equation
+
+We have two mathematical conveniences that are easily asked for more than they provide. One lets us obtain many statistics without writing a separate subtraction for each. In [Chapter 4](#ch-orders) a measurement $O$ gave a response $\mathrm{Tr}(KO)$ to a cumulant $K$, and its signs picked out the strongest response. Attach a dial $\lambda_i$ to each observable $O_i$ in a generating function. Take the logarithm, differentiate once for each dial of interest, and set all the dials to zero. The result is the connected statistic for that choice of observables. Vary the observables and we can retrieve every term. [Note A](#note-a) gives the function.
+
+Field theory uses generating functionals and effective actions on this principle. Its Legendre transform relates sources to fields. A Hodge dual would be a different mathematical operation, on a differential form. The source-to-field transform supplies no such dual for the cumulant.
+
+The other convenience applies in a particular physical circumstance. Let $q$ be the density of conserved mass or charge and $j$ its current. A change in $q$ in a small region must be accounted for by what flowed across its boundary. Write that balance at both detector positions, $x$ and $y$. Their equal-time connected density correlation then obeys[]{#xloc-partial-derivative}[^sor-09-3]
+
+::: {#eq-kernel-transport .display-equation}
+$$\partial_t C_2(x,y)+\nabla_x\cdot J_x+\nabla_y\cdot J_y=0,$$ [(18)]{.eqno}
+:::
+
+The $J_x$ term pairs current at $x$ with density at $y$. The $J_y$ term does the converse. The two divergences tell us how the flows at either end change the density correlation $C_2$. For this conserved quantity the balance accounts for the change. If the field has production or loss, the corresponding balance needs more terms.
+
+A correlation in general is free to appear or vanish under an interaction, and even the order at which it is recorded can change when we regroup parts. We have traced a particular correlation using the conservation of its underlying density. Calling a steep gradient in our statistical plot a force would require evidence of something that gradient moves.
+
+### What happened between the readings?
+
+All the kernels we have used to describe a state concern what we could read at the same time. A detector that measures once and reads again later presents a fresh difficulty. The first measurement can disturb what happens next, even when we throw its result away. A pseudo-density matrix[]{#xloc-pseudo-density}[^sor-09-4] records sequence correlations given conventions for making the measurements \[[8](#ref-fitzsimons2015)\]. To predict dependence on which interventions were carried out and in which order, [Chapter 10](#ch-processes) uses a process tensor \[[9](#ref-pollock2018)\].
+
+A correlation map and a record of disturbances can certainly suggest a place to put another detector. Once we have chosen that place, we can collect fresh trials there. To compare selections made from pairs with selections made from triples we give each method the same detector budget. [Chapter 15](#ch-part-records-whole) makes such a comparison on a twelve-site patch. Its ranking can depend on the preparation. Even a complete correlation diagram by itself cannot tell us the direction in which physical influences run.
+
+The table stays where it is while a disturbance can travel along its length. Suppose the detector at the far end picks up a pulse just after the one near us does. Someone could have tapped each end in turn. To test for a pulse traveling through the table, we could tap our end at times chosen afresh and check whether the far detector follows with the expected delay. That test depends on what other paths the tap can take to the detector. In the next part we will keep a witness out of the exchange and see what the two can tell us together.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-6 .unnumbered .unlisted}
+
+Kept
+: The address of a kernel lists every position whose reading it relates. Moving a pair together tests its location. Opening the gap about a fixed midpoint tests its reach.
+: An exponential fall-off supplies a correlation length. A power law at criticality keeps changing with distance without supplying one such scale.
+: Two accelerometers can agree because the table has been tapped. Their agreement alone leaves the direction of influence open.
+: When the measured density obeys a local conservation law, mixed density-current terms account for changes in its pair correlation at both ends. Correlation itself carries no general conservation law and exerts no force.
+
+Open
+: What kind of description could follow a relationship from one time to another, even as new material takes up its shape?
+: Our accounts of a single moment have grown increasingly exact. What experiment on a real system could settle whether the extra orders improve what we can predict?
+:::
+
+[^sor-09-1]: *Critical point.* A critical point is a condition at which a material is balanced between two phases, as water is at the top of its boiling curve, or an iron magnet at the temperature where it just loses its magnetism. There, fluctuations occur on every length scale at once, and correlations reach much farther than usual.
+
+[^sor-09-2]: *Power law.* A quantity follows a power law if doubling the distance always multiplies it by the same factor, whatever the distance was to begin with. Exponential decay has a built-in yardstick, the distance over which it falls by a fixed fraction. A power law has none, which is why no single length describes it.
+
+[^sor-09-3]: *Reading ∂ and ∇.* The symbol ∂ with a subscript t means “the rate at which this changes in time at a fixed place”. The symbol ∇ followed by a dot, applied to a flow, means “the net amount flowing out of a small region around a point”. The equation is bookkeeping: whatever the correlation loses at a place has flowed away from it, and whatever it gains has flowed in.
+
+[^sor-09-4]: *Pseudo-density matrix.* An ordinary density matrix describes several systems at one time. A pseudo-density matrix uses the same format for one system at several times, and is filled in from the correlations between earlier and later measurements. It can have negative eigenvalues, which an ordinary state cannot, and that is a sign that the correlations run through time.

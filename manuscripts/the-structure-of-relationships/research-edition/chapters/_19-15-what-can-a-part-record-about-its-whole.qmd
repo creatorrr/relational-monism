@@ -1,0 +1,203 @@
+## 15. What can a part record about its whole? {#ch-part-records-whole}
+
+Suppose someone has ticked a small box in the margin of your notebook to tell you that there is a mark overleaf. You can learn one fact about the next page without turning it. The tick gives no description of the mark. It can do its job perfectly while leaving almost the entire page a mystery.
+
+We used a window in [Chapter 13](#ch-forget-or-reader) to read a part of the field from outside. Now we have occasion to watch the field write its own version of that tick. The place that receives it is a notch between two corners of the tray. How much of what happened elsewhere could anyone learn by looking only there?
+
+### Reading a peak nobody wrote
+
+Leave the notch unwritten. Give its left corner a pulse and wait 300 time units. The corner can retain its write, yet the notch remains empty. Try again with a pulse at each corner. This time there is a peak at the notch. [Figure 33](#fig-notch) puts the four initial corner patterns beside their outcomes.
+
+[]{#fig-notch}
+
+![[Figure 33.]{.figno} Four starting patterns at the two corners of an unwritten notch. The notch ends with a peak only in the last, when both corners were written.](media/file32.png){fig-alt="Figure 33. Four starting patterns at the two corners of an unwritten notch. The notch ends with a peak only in the last, when both corners were written."}
+
+::: {.unnumbered .unlisted .inset .worked}
+#### What would a peak entitle you to infer? {#what-would-a-peak-entitle-you-to-infer .unnumbered .unlisted}
+
+  ----------------------------------------------------------------------------------
+    Left corner: initial write   Right corner: initial write    Notch: final reading
+  ---------------------------- ----------------------------- -----------------------
+                             0                             0                       0
+
+                             0                             1                       0
+
+                             1                             0                       0
+
+                             1                             1                       1
+  ----------------------------------------------------------------------------------
+
+The first two columns record initial writes. The last records a settled peak. If the notch started unwritten, a 1 in that last column picks out one row. Both corners were pulsed. A 0 admits three rows, in each of which at least one corner was left alone. The notch cannot identify the missing pulse. Now let the person doing the writing reach the notch as well. A settled peak could be the trace of that direct write. To infer both corner pulses from a peak, tomorrow’s reader needs grounds for treating the notch as unwritten. The write record in the experimenter’s notebook can supply that piece of history.
+:::
+
+Across all six notch positions and all twelve-site patterns, the study checked 12,288 instances of a notch that received no write. The AND rule held in every one. We could build this rule out of switches requiring two conditions before they turned on. Here, peaks in a field encouraged a new peak to form between them. Testing this dependence establishes this rule for these preparations. A proposed second rule would need a further test.
+
+Give the corner writes A and B independent fair values and call the final unwritten-notch reading C. The three-variable connected term is 1/16 in the 0,1 convention. Recoding the signs as −1 and +1, with +1 for a write or peak, gives 1/2. Each corner alone also correlates with the notch, unlike the single coins in our parity preparation. And for another requested fact the little record is useless. Of the 32 six-corner patterns of even parity, it fills on eight. Of the 32 with odd parity it also fills on eight. Its certainty about the parity of all six corners is zero.
+
+### Could we have discovered the neighbors?
+
+The full twelve-site rule gives us a rare chance to test the proposal in [Chapter 7](#ch-shape-of-relationship). We know which sites interact. Hide those locations from the analyst, give them only the records, and see whether their calculation reconstructs the ring.
+
+A corner keeps its initial write. A notch fills if it receives a write of its own or if both neighboring corners receive writes. This rule reproduces the measured final peak pattern for all 4,096 input words, giving 2,041 distinct settled layouts. Start the analysis by giving each input word an equal vote. Then find the connected terms among the final site values.
+
+Twelve pairs have magnitude 0.25. Place a line between the members of each and you recover precisely the twelve corner–notch neighbors. The next largest pair has magnitude 0.0625. Six triples also reach 0.25. Each consists of a notch and its two corners. Every other triple is at most 0.0625. There are remarkably few nonzero entries in the lists we calculated. They number 18 of 66 pairs, 24 of 220 triples and 24 of 495 fourth-order terms, whose largest magnitude is 0.0625. The calculation ended at order four.
+
+[]{#fig-patch-cumulants}
+
+![[Figure 34.]{.figno} The connected terms recover the ring. The strongest pairs join neighboring sites and the strongest triples join each notch to its two corners. The third panel uses a different weighting of the same layouts.](media/file33.png){fig-alt="Figure 34. The connected terms recover the ring. The strongest pairs join neighboring sites and the strongest triples join each notch to its two corners. The third panel uses a different weighting of the same layouts."}
+
+We can recover the neighbors here without knowing where the marks on the slips came from. There is a choice hidden in the success of our tally, though. We gave one vote to each *write*. How many should we give to a *layout* that can be written in several ways?
+
+::: {.unnumbered .unlisted .inset .worked}
+#### A way to draw the same tray twice {#a-way-to-draw-the-same-tray-twice .unnumbered .unlisted}
+
+Make two input pages with marks at both corners. Give one of them a mark at the intervening notch. Leave the notch blank on the other and keep all the remaining entries identical. Both pages give the same tray number. A draw from the pile of write pages can reach that tray by either route. In a pile with one page for each distinct final tray, its number appears once.
+:::
+
+Under uniform layout weights, the six adjacent corner pairs have negative terms of magnitude about 0.1485. The strongest corner–notch terms now reach 0.1321. A corner pattern with many occupied neighbors forces many of the notches to fill. It leaves fewer free notch choices, and so has fewer distinct trays to contribute to the pile. Neighboring occupied corners occur less often in this pile than when we draw from the write pages. Using the threshold 10^−9^, *all* 66 pairs, 220 triples and 495 fourth-order terms now count as nonzero.
+
+[]{#fig-ensemble-sparsity}
+
+![[Figure 35.]{.figno} One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero.](media/file34.png){fig-alt="Figure 35. One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero."}
+
+The two maps came from the same register. An analyst can give every saved layout equal weight without touching a tray. An apparatus that performs twelve independent fair writes samples according to the multiplicities supplied by the preparation itself. Either set of weights can be meaningful. To use one of the maps as evidence about the physical arrangement we have to know how the weights arose. We will need this distinction in [Chapter 30](#ch-quality).
+
+### What the notch can rule out {#spring-ch-register}
+
+Walk round the ring counting sites instead of votes. If you ever passed a filled corner, an empty notch, then a filled corner, you could conclude the three observations did not belong together in a settled layout of this model. Either set of weights gives that little sequence zero chance. This is a restriction on which words can exist within the description.
+
+[]{#fig-spring-ring}
+
+![[Figure 36.]{.figno} The six corners and six notches alternate around the ring. A notch with two occupied corner neighbors must end up occupied.](media/file35.png){fig-alt="Figure 36. The six corners and six notches alternate around the ring. A notch with two occupied corner neighbors must end up occupied."}
+
+There are six places where the forbidden sequence 1,0,1 could occur. Those six exclusions suffice. To check this, pick any twelve-bit word that passes all six tests and use it as the input. The corners keep their bits. Every notch that the corner writes could force is filled already. The word thus settles to itself. Of the 4,096 candidate words, 2,041 occur. This argument is exact for the twelve-site reduction and the settling rule checked at time 300. When the subject is the chemical field itself, we need independent grounds for the resolution and reduction before assigning it that count.
+
+A pair turns out to be too small to rule anything out. Every assignment to any one or two sites occurs in some settled layout. Nevertheless one corner reading can change what we expect of a neighboring notch. Under independent fair writes, an empty left corner leaves the notch entirely to its own fair write. The notch is occupied with probability 1/2. With an occupied left corner, an empty notch requires *both* a zero at the opposite corner and a zero in its own write. The chance of occupation is now 3/4. We have learned something while all four possible pairs are still on the list.
+
+Pick one final layout $x$. Count its pairs of occupied neighboring corners, including the pair across the place on the ring where we started, and call the count $A(x)$. At each forced notch either original write would give the observed result. Each of the other notches kept its own write. Exactly $2^{A(x)}$ input pages lead to this layout. Its probability under uniform writes is therefore $2^{A(x)}/4096$. Uniform layouts give each probability $1/2041$.
+
+The three-site probability tables are enough to reconstruct the maximum-entropy law for either preparation. Each of the six forbidden corner–notch–corner patterns must have probability zero in every compatible distribution. For uniform layouts the actual distribution already maximizes entropy on the permitted list. For uniform writes, the log probability on that list is an affine function of $A$. The triple tables fix the pair probabilities and therefore the expected number of occupied neighboring corner pairs. Any compatible law has the same mean of the target law’s log probability. The relative entropy from a compatible law to the target is therefore the difference between their entropies. Relative entropy is nonnegative, so the target has the larger entropy, or they tie. Under either preparation, the maximum-entropy law with the triple tables supplied is the full law.
+
+  Weighting         Pairs (bits)   Triples (bits)   All higher orders (bits)
+  --------------- -------------- ---------------- --------------------------
+  Equal writes          0.607767         0.618837                          0
+  Equal layouts         0.306831         0.391957                          0
+
+[]{#fig-register-two-hierarchies}
+
+![[Figure 37.]{.figno} The two hierarchies for the twelve-site register. Reweighting makes the connected terms dense, but under either weighting the maximum-entropy hierarchy terminates at triples.](media/file36.png){fig-alt="Figure 37. The two hierarchies for the twelve-site register. Reweighting makes the connected terms dense, but under either weighting the maximum-entropy hierarchy terminates at triples."}
+
+The drops in the table were obtained in the numerical reconstruction in [Note L](#note-l). The argument above explains the zeros at higher orders. Counting newly excluded rows measures something else. All 4,096 candidate words get through the pair tests. Only 2,041 get through the triple tests. The log-count loss at order three is $\log_2(4096/2041)$, about 1.00494 bits, for both preparations. [Note M relates this count to the entropy drops and gives the parity example and two independent enumerations of the ring.](#spring-support)
+
+What of the fourth-order connected terms that all appeared with uniform layout weights? We already saw in [Chapter 4](#ch-orders) how four fair copies, with their entire distribution fixed by the pair constraints, can have fourth cumulant minus two. Here all 495 terms at fourth order can be nonzero while the triples already specify the distribution. Before asking where an order first matters, decide what the reader lacks. Is an entire word still possible? How probable is it? What part of this statistic remains after the contributions of smaller groups have been subtracted? The three computations can disagree about the very same marks.
+
+### What inputs produced the settled peak?
+
+Lay each input page beside its output page again. Let $W$ be the notch write, $L$ and $R$ the corner writes. The rule we have learned can be carried out with an additive score and a threshold. Set $N=1$ when $2W+L+R\geq2$, and zero otherwise. An exact polynomial giving the same value on those binary inputs is $W+LR-WLR$. In that representation a cubic term is necessary. The threshold representation performed the same operation with a weighted sum. Its degree depends on what we permit the readout to do. [Note L](#note-l) works out both versions.
+
+Under the randomized writes a final corner has a pair term of norm one with its initial write. All other terms connecting that output to up to three initial bits vanish. A final notch has a term of norm 0.75 with its own write and 0.25 with each neighboring corner’s. Three terms join it to two writes at a time, and one joins it to all three. Each has norm 0.25. The remaining terms from second to fourth order are zero.
+
+[]{#fig-input-output}
+
+![[Figure 38.]{.figno} Every non-zero connected term that includes a final reading. A corner records only its own write. A notch records its own write, each corner’s, and their combinations.](media/file37.png){fig-alt="Figure 38. Every non-zero connected term that includes a final reading. A corner records only its own write. A notch records its own write, each corner’s, and their combinations."}
+
+These are relationships between separately recorded classical input and output bits from a known randomized preparation. In the quantum case a sequence of events cannot simply be treated as a set of independent sites in a state. The slots and interventions of [Chapter 10](#ch-processes) matter there.
+
+Could a search discover which inputs count for a notch? Keep its own write at zero. From the other eleven inputs rank every candidate pair by the term connecting both inputs to the final notch. The true pair of corners gives norm 0.5. All rivals give zero. Choose the pair on the first half of the recorded pages and use its bits to predict the outputs on the second half. The search selected the correct corners at all six notches and predicted all 6,227 applicable held-out cases correctly.
+
+Here the two strongest single-bit correlations would also have located the two corners, although the best single bit predicted the output only 74.3% of the time. The three-way term exposes the joint dependence. On parity data the pair search would have had no clue. Our held-out pages came from the same recorded run. A fresh field experiment with different pulse shapes, amplitudes or disturbances would put the rule to a further test.
+
+### How much fits on the part of the page we can read?
+
+The notch knows whether both its neighbors were written, under the stated conditions. Asking it which *entire tray* was written would be a different assignment. An elementary counting argument tells us just how extravagant such a request can become.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### Four pages, one bit {#four-pages-one-bit .unnumbered .unlisted}
+
+Give each page two boxes. A is blank, B has the left box marked, C the right, D both. Draw a page with equal odds and uncover only its right box. Guess A for a blank and C for a mark. You will get A and C right. B goes into the same pile as A, and D into the pile with C. Guessing B in the blank pile merely trades the page you identify correctly. Two successes out of four are possible, even though you can report the right box’s contents without a single error.
+:::
+
+In a family of $M$ equally likely alternatives, a record with $r$ distinct states can name at most one alternative per state. Its success is at most $\min(1,r/M)$. Noise cannot loosen that bound. For each reported result the best guess selects the alternative with the largest likelihood of giving it. Add those largest likelihoods, each at most one, and divide by $M$.
+
+For a single readout of a quantum register of dimension $d$, the bound is $\min(1,d/M)$. One way to see even the imperfect-discrimination bound is to write the effect for guessing label $i$ as $E_i$. Its probability on the corresponding normalized state is at most $\operatorname{Tr} E_i$. The effects sum to the identity, whose trace is $d$. Perfect discrimination also needs mutually orthogonal supports, of which at most $d$ can fit. A continuous family of nonorthogonal quantum states offers no escape on one trial. Repeated trials with storage elsewhere would enlarge the reader.
+
+Breuer proved a limit on a proper part’s complete measurement of its own system \[[22](#ref-breuer1995)\]. Wolpert studied wider limits of physical inference devices \[[23](#ref-wolpert2008)\]. These results bound the assignment. Within the bound we still need to examine what relationships the part can actually acquire and which its dynamics will preserve.
+
+### What a person can report from a disappearing page
+
+Consider a test where it matters enormously *which* assignment we give the reader. In George Sperling’s 1960 experiments a card carrying twelve letters in three rows could be flashed for fifty milliseconds. Asked afterward for a whole report, observers gave a little over four symbols on average. In another condition, a tone sounded after the card disappeared and specified one of the three rows. The observer could not know which row to attend to beforehand. In the twelve-symbol displays, 76% of the requested symbols were reported correctly \[[24](#ref-sperling1960)\]. With a delayed cue, the benefit diminished as the rich short-lived record faded toward the capacity of immediate report.
+
+[]{#fig-partial-report}
+
+![[Figure 39.]{.figno} A schematic partial-report trial. A twelve-letter array is flashed and removed; a tone subsequently selects one row. The whole report and the partial report ask for different records. The letters are illustrative, not the original experimental stimulus.](media/file38.png){fig-alt="Figure 39. A schematic partial-report trial. A twelve-letter array is flashed and removed; a tone subsequently selects one row. The whole report and the partial report ask for different records. The letters are illustrative, not the original experimental stimulus."}
+
+The tone selected one row on a given trial. Adding the three possible partial reports as if one person had made all three on that trial would give a fictitious whole report. What we can conclude is that the family of immediate partial-report tests reached more distinctions than the whole-report count by itself suggested. Changing access changed what the reporting process could recover.
+
+This performance difference leaves a philosophical question open. Did the cue select an already experienced portion of the scene, or did the selection help form the experience later reported? The data alone do not measure the capacity of every internal reader or show that all twelve symbols were consciously experienced at once. An account on which experience can exceed report and an account on which access helps constitute experience must both explain the performance. We return to them in [Chapter 31](#ch-red-replacement-witness).
+
+### When the reader itself is inside
+
+Let P be the part of a system that reads and Q the rest. Two global states with the same marginal on P give identical probabilities for every immediate measurement of P alone. We know how to construct examples. Split a higher-order cumulant into its positive and negative parts and rescale them. [Chapter 4](#ch-orders) showed how this gives two perfectly distinguishable whole states with identical marginals on every proper subset. We call two *allowed* arrangements with identical records for their internal reader **[self-metamers](#g-self-metamer){.term}**. Our look-alikes from [Chapter 12](#ch-look-alikes) now have a reader inside the object being read.
+
+The word *allowed* earns its place. If the parity of three coins is fixed and known, two readings determine the third. Change the candidate family and you change what the reader can infer. On the uniformly weighted bench of 2,041 settled layouts, $k$ binary peak values give at most $2^k$ distinct records. Six peak values offer at most 64. Even an optimal guess can name the whole tray on at most about 3.14% of trials, with at least $\log_2 2041-6$ bits, nearly five, still unknown.
+
+[]{#fig-self-metamers}
+
+![[Figure 40.]{.figno} The number of distinct records available from subsets of the twelve sites, against the ceiling set by counting.](media/file39.png){fig-alt="Figure 40. The number of distinct records available from subsets of the twelve sites, against the ceiling set by counting."}
+
+An eleven-site reader comes much closer. Omit a corner and there are 1,268 possible records. Of them 495 specify one layout and 773 fit two. Optimal guesses succeed 62.1% of the time. The residual uncertainty is 0.757 bits. Omit a notch instead and success falls to 55.3%, leaving 0.894 bits. Eleven bits’ worth of sites have been exposed both times. Which site disappeared makes a measurable difference.
+
+Classically, for a complete word $X=(P,Q)$ and an exact record of P, the conditional entropy[]{#xloc-conditional-entropy}[^sor-19-1] gives $H(X|P)=H(Q|P)$. It measures average uncertainty after a reading. Quantum conditional entropy can be negative, and taking a quantum marginal does not constitute a classical reading. Specify the labels, probabilities, measurement channel and scoring rule before making that comparison. The Holevo bound allows at most $\log_2 d$ bits of classical information from a measurement of a $d$-dimensional register \[[25](#ref-watrous2018)\]. Exact naming of one among many alternatives has the counting bound above. For a named pair at a specified reader we use the certainty of [Chapter 13](#ch-forget-or-reader). Three assignments call for three different numbers.
+
+### A promise about which messages?
+
+One bit can be hidden locally in a Bell pair. It is tempting to put any spin state into the same two carriers. Test the promise on paper. Let the encoder take $|0\rangle$ to $|\Phi^+\rangle$ and $|1\rangle$ to $|\Phi^-\rangle$. For those two messages either carrier alone has the same state. Now send the two X-basis messages $|+\rangle$ and $|-\rangle$. Linearity sends them to the normalized sum and difference of the Bell vectors, giving $|00\rangle$ and $|11\rangle$. Either carrier can tell those messages apart with certainty.
+
+[]{#fig-bell-masking}
+
+![[Figure 41.]{.figno} One encoder, two families of inputs. A classical sign is hidden locally in the Bell pair, but the plus and minus superpositions give definite, different readings at each spin.](media/file40.png){fig-alt="Figure 41. One encoder, two families of inputs. A classical sign is hidden locally in the Bell pair, but the plus and minus superpositions give definite, different readings at each spin."}
+
+A claim about where a message is hidden needs its family of permitted inputs. No isometric encoding can hide an arbitrary unknown quantum state from *both* of two individual outputs \[[26](#ref-modi2018)\]. Give the input a maximally entangled reference $R$ and encode it into outputs P and Q. The three systems are jointly pure. Their entropies obey
+
+::: {#eq-reference-budget .display-equation}
+$$I(R:P)+I(R:Q)=2S(R).$$ [(36)]{.eqno}
+:::
+
+If $S(R)$ is positive, the two shares of mutual information cannot both be zero. The result leaves room for large cumulants, for a masked classical sign, and for restricted families of quantum messages. The five-qubit error-correcting code illustrates what changes with more carriers. Any two give no information about a maximally entangled logical reference, and any three suffice to recover the logical state \[[27](#ref-laflamme1996)\]. [Note L](#note-l) gives the proof and checks the reference calculations.
+
+#### One square and a winding row {#toric-sector-scene .unnumbered .unlisted}
+
+In the five-qubit code we could count the carriers the reader held. With three, any choice would do. Change the arrangement and *which* carriers the reader holds begins to matter. Picture a page ruled into eight rows and eight columns of squares, with a quantum spin on each edge. A pencil line that runs off the right margin comes back at the left. Top and bottom join in the same way. This is one way of drawing the torus in Kitaev’s *toric code* [\[87\]](#ref-kitaev).
+
+A reader with access to one square can learn something certain. On a freshly prepared ground state, read its four edges along the Z axis and multiply the signs. The product is always plus. Each individual sign is still as likely to be minus as plus. Suppose you hold two edges of that square and I hold the other two. Your product predicts mine perfectly. We have found a relationship across the line between us. We would find it whichever ground state the preparer chose.
+
+Now the preparer writes one of two labels in the notebook. The two chosen ground states differ in the parity of a horizontal loop that winds once around the page. Give me any seven spins, wherever I ask to put my probes. Even a joint measurement of those seven gives the very same odds for every result under either label. Give me the eight edges along one complete horizontal row, and I can read the label on a single preparation. I take the Z reading from each edge and multiply the eight signs. The two preparations give opposite answers. Eight edges gathered around a little patch would do me no such good. [Note L works through what the missing edge conceals.](#toric-sector-derivation)
+
+What a particular part can read depends on its physical couplings. Many spins could report one magnet’s majority. One notch told us something about two corners. A circuit could collect a parity inaccessible to its proper subsets and store it at one site. For noncommuting quantum states the no-broadcasting theorem also limits the production of multiple exact copies \[[28](#ref-barnum1996)\]. And while a larger reader able to perform every test of a smaller one can always do as well, a well-placed small record can beat a large instrument with the wrong access.
+
+A person reporting on themselves is making a physical record too. Another internal reader could register a distinction the reporting process missed. If their records reach a common reader in time, that reader can sometimes answer a question neither could answer alone. How much else it can report depends on what survives the meeting and on the size of its own record. This is a limit on *specified alternatives under specified access*. A two-position switch can report its own position perfectly. The gap that matters for the rest of the book is between being in a physical state and possessing a record adequate to identify that state among all the alternatives in question.
+
+We have asked how much the notebook can keep on one page. The mark on that page can last through a night with no visitor. Beside it the flame persists by a quite different means, taking in fresh material while the old goes on its way. Could a record help sustain a pattern whose material is always passing through it?
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-14 .unnumbered .unlisted}
+
+Kept
+: In 12,288 checked cases an unwritten notch recorded the AND of its corner writes. A 1 identifies both writes. A 0 leaves which corner was empty open.
+: The recorded patterns let a connected-term search find the neighboring sites and their joint dependence. Pair scores would also have located the two corners of each notch in this register.
+: Changing how layouts are weighted changes statistical connections, including their signs. Uniform-layout weighting filled every zero through fourth order. The six forbidden triples still exclude exactly the same words under either law.
+: A classical record with $r$ outcomes achieves at most $r/M$ success on $M$ equally likely labels, even with noise. Self-metamers are permitted whole states giving identical records to a specified internal reader.
+: A system can be in a state while its records of itself leave some of its distinctions unresolved.
+
+Crossed out
+: *What a system holds, for a reader, is what that reader can tell apart.* As a statement about access this earns its keep. It gave us certainty, look-alikes, self-metamers and the counting limit. As an account of everything physically present it failed at the patch, where the peak reader and the fine-field reader both answered correctly about their differing records.
+
+Open
+: Which physical relationships belong to the register across changes in an analyst’s weighting?
+: Can any of the organizations we study put its own record to use? What keeps a recognizable pattern going while its material passes through?
+
+Words
+: New: [self-metamer](#g-self-metamer).
+:::
+
+[^sor-19-1]: *Conditional entropy.* The vertical bar is read “given”. H(X\|P) is the uncertainty about X that remains, on average, after P has been read. If P determines X it is zero, and if P says nothing about X it equals the whole uncertainty of X.

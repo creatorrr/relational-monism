@@ -1,0 +1,19 @@
+\usepackage{caption}
+\usepackage{eso-pic}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\captionsetup{labelformat=empty}
+
+\newcommand{\ManuscriptCover}[1]{%
+  \AtBeginDocument{%
+    \thispagestyle{empty}%
+    \AddToShipoutPictureBG*{\AtPageCenter{\makebox[0pt]{%
+      \raisebox{-.5\height}{\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{#1}}}}}%
+    \null\clearpage
+  }%
+}
+
+\newtcolorbox{manuscriptbox}[1]{%
+  breakable, colback=#1!5!white, colframe=#1!55!white,
+  boxrule=.5pt, arc=0pt, left=5pt, right=5pt
+}

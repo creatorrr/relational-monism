@@ -1,0 +1,126 @@
+## 5. Where does an object end? {#ch-where-object-ends}
+
+A drawing of the notebook on the table would give us an excellent outline of both objects. It would be a poor guide to where the notebook’s weight goes. Its cover touches the steel top. The top presses on the joints, the joints on the legs, and the four feet on the floor. A few centimeters of movement can change those forces while leaving the outline of the table exactly as it was.
+
+We have [worked out the readings](#room-table-arithmetic) for an 8 N load. At the center it adds 2 N at each foot. Move it 25 centimeters to the right. The increase is now 1 N at each left foot and 3 N at each right foot ([Figure 2](#fig-load)). Four scales could tell us which of the two positions the notebook occupies. They leave us quite free to be mistaken about the forces inside the steel top.
+
+Now put the notebook on a shelf in a rack. Perhaps there are still four feet with scales beneath them, but this time a wall mount helps carry the shelf. Some of the weight we were trying to follow has gone into the wall. We have to draw a larger boundary if we want to account for the whole vertical load. [The force balance and its assumptions are in Note I.](#room-table-test)
+
+Perhaps relationships could help us find objects in much the same way. If two parts always have to be described together, there is a reason to put them on the same side of a line. If everything about one group can be specified independently of everything about another, there is a reason to put the line between them. We can test that proposal in a case where we know every possible reading.
+
+### A line between three coins
+
+Begin with a collection of parts and its full hierarchy of connected terms. Draw a line that divides the parts into two groups. For this chapter we will call it a **[boundary](#g-boundary){.term}** if every connected term that crosses the line vanishes. Each side may then be treated as a separate **[object](#g-object){.term}**. The definition gives a precise meaning to the thought that an object might be a knot of relationships. It also gives us something to do in a new room. We can look for boundaries by measuring relationships among its contents.
+
+For this purpose a coin can be represented by a dot on a page. Connect two dots when there is a nonzero pair cumulant. Shade a triangle when the three dots carry a triple cumulant. For four or more dots we can draw a single connection enclosing the whole group. This is a hypergraph. It keeps track of who shares a relationship, and we can move the dots to make the connections legible even when the actual coins are lying somewhere else.
+
+[]{#fig-hypergraph}
+
+![[Figure 10.]{.figno} A hypergraph of relationships. Lines are pair terms and shaded shapes are higher terms. Two dense groups appear, and the point marked P belongs clearly to neither.](media/file9.png){fig-alt="Figure 10. A hypergraph of relationships. Lines are pair terms and shaded shapes are higher terms. Two dense groups appear, and the point marked P belongs clearly to neither."}
+
+Suppose we put an upright sheet of paper on the table. On one side lies a single coin. On the other lie the remaining two. There is such an obvious separation on the table that it is instructive to see what it takes to find one in the readings.
+
+::: {.unnumbered .unlisted .inset .predict}
+#### Check your prediction: A cut through three coins {#check-your-prediction-a-cut-through-three-coins .unnumbered .unlisted}
+
+Call the lone coin A and the two behind the sheet B and C. By the positive-parity rule of [Chapter 4](#ch-orders), the four equally likely rows in the notebook read +++, +−−, −+−, and −−+.
+
+Cover C and look at A and B. In the list the pairs ++, +−, −+, and −− each occur once, so A gives no information about B. If you cover B and compare A with C, each pair again occurs once. No pair line crosses the paper.
+
+Uncover both coins behind the sheet. When their signs match, what does the first column say? Every matching pair has a plus beside it. Every mismatched pair has a minus.
+:::
+
+Knowing the two signs behind the sheet tells us what the single coin says. So the sheet cuts through a relationship, even though we could check every pair and never find one that crossed it. In any group whose total parity is fixed, the product on one side of a nonempty cut determines the product on the other. For three or more fair signs with that one constraint, every cross-boundary pair can look independent.
+
+Here is the reward for drawing the *whole* hypergraph. When no nonzero term crosses between A and B, each piece of the sum in [(9)](#eq-reconstruct) can be assembled entirely on one side or the other. The sum separates, and the joint state equals the product of the two marginals. Conversely, a product state has zero connected terms on every set that crosses the division. The connected pieces of the complete diagram are thus the smallest independent blocks. Finding them can require every order of the hierarchy.
+
+### The cost of treating two sides independently
+
+The coins give us a way to measure a mistake. In their actual preparation the product of all three signs is always positive. If we prepare the single coin independently of the other pair, keeping the original chances on each side, the product is positive only half the time. We would underestimate the chance of an event by one half. In a less obliging system we might have to search for the measurement that exposes the biggest mistake.
+
+The trace distance[]{#xloc-trace-distance}[^sor-07-1] between the actual state and the product of its two marginals does that search for us. It gives the largest discrepancy in event probability over every allowed measurement. Call the distance $\delta$. It is half the trace norm of the difference of the two states. For our three coins, $\delta=1/2$.
+
+We would like to know whether the connected terms alone could give fair warning of that error. Add up the trace norms of all the terms on sets of sites $S$ that cross the proposed boundary. We call the sum **[leakage](#g-leakage){.term}**.
+
+::: {#eq-leakage .display-equation}
+$$L(A:B)=\sum_{S\text{ crossing }A|B}\|K_S\|_1.$$ [(11)]{.eqno}
+:::
+
+The trace norm measures the largest response a bounded measurement can draw from each term. At the sheet between the three coins there is just one term to count, the triangle, and its norm is one. A system with many parts could send a great many terms across our line. [Note B](#note-b) shows what we can conclude from their sum.
+
+::: {#eq-leakage-bound .display-equation}
+$$\begin{aligned}2\delta(A:B)&=\|\rho-\rho_A\otimes\rho_B\|_1\\&\leq\min\{2,e^{L(A:B)}-1\}.\end{aligned}$$ [(12)]{.eqno}
+:::
+
+On the left is twice the worst error in probability. The right is a ceiling. Two states can differ in trace norm by at most 2, hence the minimum in that expression. At small $L$, $e^L-1$ is close to $L$[]{#xloc-exponential-small}[^sor-07-2], so the worst probability error is at most about $L/2$. A small total leakage lets us approximate the two sides as independent to a stated accuracy.
+
+It is easy to give that certificate more credit than it deserves. We have to add all the terms or put a separate upper bound on the ones we omit. Looking only at pairs and triples could miss one large six-site term. And as the leakage grows the exponential ceiling soon reaches 2. Beyond that point the calculation permits every value of the distance, right up to one.
+
+[]{#fig-bound}
+
+![[Figure 11.]{.figno} The ceiling on the error of a cut. At a leakage of 0.2, the exponential bound gives about 0.111. The six-sign parity model in the next chapter has an actual error of 0.1. In the dephased spin chain the ceiling has already reached 1 at a leakage of 1.511, while the computed error is only 0.091.](media/file10.png){fig-alt="Figure 11. The ceiling on the error of a cut. At a leakage of 0.2, the exponential bound gives about 0.111. The six-sign parity model in the next chapter has an actual error of 0.1. In the dephased spin chain the ceiling has already reached 1 at a leakage of 1.511, while the computed error is only 0.091."}
+
+### Losing sight of a part
+
+We put a sheet between the coins to keep their memberships clear. In practice a reader may lose access a little at a time. At site $i$, suppose that on any trial we retain the actual state with probability $\mu_i$. Otherwise we substitute a fixed state. We make the choices independently at different sites and keep no record of them. What becomes of a relationship when any of the readings needed for it might be replaced?
+
+::: {#eq-soft-mask .display-equation}
+$$K'_S=\left(\prod_{i\in S}\mu_i\right)K_S,\qquad |S|\geq 2.$$ [(13)]{.eqno}
+:::
+
+For a set of two or more sites the connected term survives multiplied by the probability that *all* those sites were retained. Retain one site half the time and another all the time, and their pair term is halved. As more sites with imperfect retention enter a term, the chance that they survive together falls. A particularly revealing choice is to replace each site’s state by its own marginal. Every local reading then has the same statistics as before. What fades is the part of the evidence that we could obtain only by reading sites together. How much access to preserve depends on our resources and on the prediction or memory we mean to keep.
+
+### Twenty records of one event
+
+There is a reason why a large leakage can coexist with a small error. Suppose we toss for one rare bit and write the result on twenty slips. If ten slips go to you and ten to me, every one of yours agrees with every one of mine. The sum counts a hundred pair terms across the boundary. How many observations make us agree?
+
+::: {.unnumbered .unlisted .inset .worked}
+#### Worked example: Count copies or compare the information? {#worked-example-count-copies-or-compare-the-information .unnumbered .unlisted}
+
+Generate a bit that is 1 with probability 0.01 and 0 with probability 0.99. Write the same result on twenty slips. Give one slip each to two people and set the others aside. If both slips arrived intact, each person can read the bit. A second slip copied from the first would give the holder a spare if the first got lost. While the first is still legible, the spare cannot help decide whether the original scribe misread the toss.
+
+If each person had an independent bit with the same probabilities, the chance of (1, 0) would be 0.01 × 0.99 = 0.0099. The chance of (0, 1) would also be 0.0099. Copies cannot disagree, so the chance of a mismatch changes by 0.0198.
+
+The matching outcomes gain the probability that the mismatch outcomes lose. No event gives a larger change, so the trace distance is 0.0198. The mutual information between the two sides is the entropy of that single bit, approximately 0.0808 bits.
+
+Give one person a single slip and the other the nineteen others. The single slip pairs with each of the nineteen across the cut. Instead give each person ten slips. Each slip on the left now pairs with each slip on the right, for one hundred crossing pairs.
+
+The trace norm of each pair term is twice 0.0198, or 0.0396. The pair contribution to leakage is 19 × 0.0396 = 0.7524 for the first cut and 100 × 0.0396 = 3.96 for the second. Both people still know only the same bit. The sum counts it again for every crossing pair.
+:::
+
+Giving away a second slip can be worthwhile. If you lose the first you still have a record. It cannot tell you the outcome of a second toss, because there never was one. With sufficiently many copies, the contributions to leakage can grow arbitrarily large while our knowledge of one another’s bit stays the same. Terms of higher orders can repeat evidence in the same way.
+
+A search for the cut with the smallest sum has a bias of its own. In a group that has scarcely anything on one side there are fewer opportunities for terms to cross, so the sizes or the number of the groups must be fixed in advance. When we have the actual state, we can compare it directly with the proposed independent description. We can also weight terms for a particular task. To use [(12)](#eq-leakage-bound) as a guarantee, however, our quantity must be at least as large as the full unweighted leakage.
+
+### What we would have to change
+
+The four scales at the table tell us what reaches the floor at each foot. Even all four leave open how the steel is stressed inside the top. A statistical boundary has a limit of its own. It tells us what an independent description of the two sides would leave out **under the current conditions**.
+
+Consider once more the small block in the magnet. Cover the picture of the surrounding arrows and they still influence the spins inside. Switch off the links that cross the edge of the block and the dynamics change. To predict the consequence we need evidence about how those spins evolve with their neighbors disconnected. [Chapter 1](#ch-how-many-objects) predicted that a cut block could start with its uncut twin’s direction and lose it sooner. Comparing the two blocks after a wait is a test of support. Testing whether something *uses* the reading would call for a device able to act on it.
+
+The line drawn here answers which parts vary together. Where a fact can be read, what maintains it, and which process makes use of it can take us to three further boundaries. [Chapter 14](#ch-where-is-memory) puts them side by side. For the present there is something closer to hand to settle. So far we have been given the parts and asked how to group them. Under the seat of the chair is a wooden rail. Whether we treat it as one part depends on what we are going to ask of the chair.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-4 .unnumbered .unlisted}
+
+Kept
+: The scales under the table follow the notebook’s weight to four feet. The same reckoning for the shelf has to include the wall.
+: A line separates two independent groups exactly when every connected term crossing it vanishes. It takes only three coins to fool a test that looks at pairs alone.
+: Adding up the sizes of the crossing terms gives a ceiling on the error. A low ceiling licenses the approximation. A high one leaves the error open.
+: Under independent partial replacement, a relationship survives in proportion to the chance that all its sites are retained. At a common retention probability, higher orders fade faster.
+
+Crossed out
+: *An object is whatever has a line on the inventory.* Counting tables and shelves gave us a place to begin. For the narrower question of statistical independence, we can now draw an edge by looking for connected terms that cross it.
+
+Open
+: A hundred pairs of slips may all record one toss. How can we count what two people learn about each other without counting the same toss a hundred times?
+: Where would we draw the edge if we wanted to know what keeps an object working, or who uses what it tells them?
+: The parts in these calculations came ready labeled. What if the natural parts turn out to be groups, or ways the whole can move?
+
+Words
+: New: [boundary](#g-boundary), [leakage](#g-leakage); revised: [object](#g-object) (sense 2).
+:::
+
+[^sor-07-1]: *Trace distance.* Trace distance answers a practical question: given one look at a system, how well could anyone tell which of two states it is in? It is the largest difference, over every conceivable measurement, between the probability that one state gives an outcome and the probability that the other does. Zero means that no measurement can tell them apart. One means that some measurement always can.
+
+[^sor-07-2]: *Why e to the L, minus one, is about L.* The number e is about 2.718. For a small exponent, e raised to that power is very nearly one plus the exponent: e to the power 0.1 is 1.105, and e to the power 0.01 is 1.01005. Subtracting one leaves nearly the exponent itself. For large L the expression grows enormously and the bound says nothing useful.

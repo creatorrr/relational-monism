@@ -1,0 +1,236 @@
+## Note L · Two hierarchies, physical limits and the spot’s slow dynamics {#note-l}
+
+This note supplies the calculations behind the fourth card ([Chapter 4](#ch-orders)), the limits on hiding a quantum state, the two hierarchies of the register, the comparison of binary readers, and the new explanation of the late spot record. The source of the numerical follow-up is `research_sources/SoR_left_on_the_table.zip`; its numbered scripts and original output files are preserved unmodified. These are calculations on the supplied models, not new observations of a biological or laboratory specimen.
+
+### What smaller marginals determine
+
+For a finite classical distribution or quantum state $\rho$ on $n$ fixed parts, let $\sigma_k$ maximize entropy subject to having the same marginals as $\rho$ on every subset of at most $k$ parts. The feasible sets are nonempty, compact and nested. Entropy is strictly concave, so the maximizer is unique. With entropy in bits, define
+
+::: {#eq-irreducible-order .display-equation}
+$$C_k=S(\sigma_{k-1})-S(\sigma_k),\qquad k=2,\ldots,n.$$ [(92)]{.eqno}
+:::
+
+*In words.* The information added at order $k$ is the reduction in maximum possible entropy when the $k$-part tables are supplied. Each drop is nonnegative. The one-body maximum-entropy state is the product of the given marginals, by subadditivity, and $\sigma_n=\rho$. Telescoping gives $\sum_{k=2}^n C_k=\sum_i S(\rho_i)-S(\rho)$, the total correlation. This is the classical information-geometric and quantum maximum-entropy hierarchy \[[3](#ref-amari2001), [4](#ref-zhou2008)\]. An individual $C_k$ need not decrease under local processing \[[80](#ref-zhou2009)\], though total correlation does by relative-entropy data processing. Neither this hierarchy nor the cumulant one alone determines the physical mechanism.
+
+[Note M](#note-m) also counts which configurations the local tests exclude. For a finite classical register its maximum-entropy law $p_k$ agrees with $\sigma_k$ here for $k\geq1$. That note starts one step earlier, with $p_0$ uniform on the full product of candidate symbols. Its first entropy drop measures what the single-site probabilities fix relative to that uniform law. The total correlation above begins at $k=2$, after those probabilities have already been supplied.
+
+For the twelve-site register, every one- and two-site assignment occurs. Requiring the allowed patterns at each of the six corner–notch–corner triples at order three reduces the set of candidates from 4,096 to 2,041. The log-count loss is $\log_2(4096/2041)\simeq1.00494$ bits in either preparation. An entropy drop also depends on how the preparation weights the surviving configurations, so the calculated values of $C_2$ and $C_3$ below depend on which law is supplied.
+
+For four copies of a fair sign, the fourth connected scalar term is $1-3=-2$, yet the pairs require all signs to agree almost surely, so $C_4=0$. In the uniform even-parity distribution all proper marginals are uniform, $S(\sigma_3)=4$ and $S(\rho)=3$, giving $C_4=1$ and connected scalar term $+1$. The numbers refer to sign cumulants, not to four independently varying physical ingredients.
+
+The twelve-site register has an exact explanation. Write $A(x)$ for the count of neighboring occupied corners in a valid settled word $x$. Each of these pairs forces its intervening notch to be occupied, leaving two choices of the original notch write; all other writes are fixed by the settled word. Consequently the number of preimages is $2^{A(x)}$. The uniform-write law is $p(x)=2^{A(x)}/4096$ and the uniform-layout law is $q(x)=1/2041$, on the same valid support. Any distribution with the same three-site marginals must avoid every forbidden corner–notch–corner triple. It also has the same expectation of $A$ as the target because $A$ is a sum of pair functions. The uniform law maximizes entropy on this support. For the write law, $\log_2 p=A-12$ on the support, so for any feasible $r$, $D_{\mathrm{KL}}(r\|p)=S(p)-S(r)\geq0$. Both laws thus already maximize entropy at order three. This is an exact result for the register rule, not a claim about every field observable. Script `02_register_dual_hierarchy.py` reproduces the connected counts and gives $C_2=0.607767$, $C_3=0.618837$ bits for uniform writes and $C_2=0.306831$, $C_3=0.391957$ for uniform layouts; numerical residuals above order three are below $10^{-12}$ bits.
+
+The partial SWAP of [Chapter 8](#ch-outlives-parts) conserves total correlation at two bits because the one-spin states remain maximally mixed and the total state has entropy one bit. Likewise $I(B:AC)=2$ bits throughout, since the exchange is a unitary on AC. The maximum-entropy calculation in `05_swap_irreducible.py` gives $C_3=0.8113$ bits halfway, with the remaining $1.1887$ at order two, and zero $C_3$ at either end. The follow-up `11_small_checks.py` checks the closed expression $C_3=H_2((1-\sqrt{1-\|K_{ABC}\|_1^2})/2)$ against the numerical reconstruction for this particular family at 25 angles (agreement about $3\times10^{-8}$ bits). This is a numerical check of the expression, not a general conversion between the two hierarchies. For a GHZ triple, the two entropy drops are two and one bits; for three copies, two and zero; for fair parity coins, zero and one.
+
+### Response order and decision thresholds
+
+The notch response is $N=W\lor(L\land R)=\mathbf 1\{2W+L+R\geq2\}$. Its anchored expansion $W+LR-WLR$ has degree three, but a linear score followed by a threshold suffices. The 64-word crowd register at sixteen cells has a degree-two threshold representation: $\mathbf 1\{2.5-n+0.5P_1-0.4P_2-0.4P_3\geq0\}$, where $P_j$ counts unordered pairs at ring distance $j$. The reconstruction in `01_threshold_order.py` checks all words and the earlier anchored counts. No linear score can do this: a strictly separating linear score could be averaged over the six rotations while preserving its sign on every word (a finite set permits a small threshold shift to remove ties). That would give a score depending only on count, which fails on triples. Parity on $n$ signs requires polynomial threshold degree $n$: if a polynomial of lower degree had the strict sign of parity everywhere, its uniform inner product with parity would be positive, whereas all its lower-degree sign monomials are orthogonal to parity. These are statements about input coordinates and specified responses, not deductions about the order of microscopic forces.
+
+### An operational process bound
+
+Let $J_\Phi$ be the normalized Choi state of a CPTP channel with input dimension $d$. Write $D_J=\|J_\Phi-J_\Psi\|_1/2$ and $D_\diamond=\|\Phi-\Psi\|_\diamond/2$. A maximally entangled input with a retained reference is a permitted discrimination test, so $D_J\leq D_\diamond$. A pure input and reference can be represented as $(A\otimes I)|\Omega\rangle$ for a normalized maximally entangled $|\Omega\rangle$, with $\operatorname{Tr}A^\dagger A=d$. The resulting output difference has trace norm at most $\|A\|_\infty^2\|J_\Phi-J_\Psi\|_1\leq d\|J_\Phi-J_\Psi\|_1$. Convexity deals with mixtures; reference dimension $d$ suffices. Thus $D_\diamond\leq\min(1,dD_J)$. Group input references and outputs consistently with the cut. Each grouped marginal of the normalized Choi state is itself a channel Choi state because its input marginal is maximally mixed. Their product represents the product of those marginal channels. Applying [Note B](#note-b) gives the bound in [Chapter 10](#ch-processes). The example in `11_small_checks.py` attains the dimension factor for $d=2,4,8$: a constant-zero output versus a channel printing one only for a specified basis input. The normalized Choi distance is $1/d$; the specified basis input distinguishes perfectly.
+
+### A budget on local records of a pure encoding
+
+If $RPQ$ is pure, then $S(RP)=S(Q)$ and $S(RQ)=S(P)$. Substitution in the two mutual informations gives $I(R:P)+I(R:Q)=2S(R)$. For an isometric encoding of an arbitrary unknown quantum input, take R maximally entangled with that input. If either local channel returns a fixed state for every pure input, linearity (or polarization) makes it a constant channel also on all density matrices and implies a product state with the reference. Both local channels cannot be constant for nontrivial R. This is the two-output no-masking limitation \[[26](#ref-modi2018)\]. It is not a limit on the existence or magnitude of high-order quantum correlations or on masking restricted families. Script `04_reference_identity.py` checks pure encodings, the five-qubit code and a purified partial-SWAP example. In the five-qubit code, all one- and two-carrier marginals are independent of the logical reference; all three-carrier subsets have mutual information two bits with a maximally entangled logical reference, and recover the encoded qubit \[[27](#ref-laflamme1996)\].
+
+#### What seven edges can reveal {#toric-sector-derivation .unnumbered .unlisted}
+
+On a periodic square lattice with L × L faces, the ideal toric code has 2L² edge qubits and a four-dimensional ground space. At each vertex the product of X on the four incident edges is a check. Around each face the product of Z on its four boundary edges is another. All the checks have eigenvalue +1 throughout the ground space. Two commuting Z products on loops winding in the two independent directions label a basis of four ground states. For the horizontal test in [Chapter 15](#toric-sector-scene), choose a pair with opposite horizontal labels and the same vertical label. [\[87\]](#ref-kitaev) [\[88\]](#ref-toric-local)
+
+The code distance is L, the length of a shortest winding loop on the lattice or its dual. Let $P$ project onto the ground space. A Pauli product $E$ supported on fewer than $L$ edges either anticommutes with a check, giving $PEP=0$, or has only a scalar action in that space. In the latter case it is a product of checks up to a phase. Every observable on those edges is a linear combination of such Pauli products. Its expectations, hence the entire reduced state, are identical for every encoded state. This remains true for disconnected sets of fewer than L edges. Reaching L removes that guarantee. The particular support and observable then decide what the reader can distinguish.
+
+There is an exact connection to cumulants for the straight, simple horizontal loop in the chapter. Any nonempty proper subset of its Z readings has a product with zero expectation. The subset leaves at least one open endpoint, where the X check reverses the sign of that product without changing the state. Every subtraction involving a partition into smaller sets therefore vanishes. The ordinary connected cumulant of the measured Z signs on the complete loop equals its product expectation, +1 in one chosen state and −1 in the other. An equal mixture of the two gives zero for this observable. The local four-edge check still gives +1 in each case. A bipartition can consequently have correlations across it even when its smaller side has no information about the encoded label. Code distance counts the support required for a logical distinction. A norm of the connected terms across a cut or an entropy drop in a reconstruction answers a different question.
+
+### Decision curves and the value of a live record
+
+For finite classical experiments on two hypotheses, with unrestricted stochastic translation and worst-case total-variation deficiency as in [Note H](#note-h), the testing characterization of deficiency for dichotomies gives the largest positive difference of the optimal binary success curves over priors. It is an established comparison theorem \[[42](#ref-blackwell1953)\], not a new result from the simulations. In the notch the largest gap is $0.95-0.80=0.15$ at prior 0.2. For the rescaled history norm, both readers give $4(0.2)(0.8)(0.75)=0.48$; the norms of the prior-weighted difference operators are 0.60 and 0.90. The connected subtraction removes a first-order term needed to make that decision. `03_binary_history_curve.py` compares the theorem’s curve with linear-programming deficiencies for 2,000 random pairs (agreement about $2.3\times10^{-10}$). For two qubit record states, the Alberti–Uhlmann criterion uses all prior-weighted trace norms to characterize exact channel convertibility \[[44](#ref-alberti1980)\]. Do not extend the finite classical numerical deficiency formula to general quantum outputs, or the qubit exact-ordering criterion to arbitrary higher dimensions.
+
+For the controller comparison of [Chapter 19](#ch-use), let $P_{ES}$ be the live joint law of an exogenous environment history and full sensor stream, and let replay give $P_EP_S$. If the downstream response is the same stochastic channel in both conditions, including the conditional recovery test, the data-processing inequality gives
+
+::: {#eq-sensor-information .display-equation}
+$$I(E:S)=D_{\mathrm{KL}}(P_{ES}\|P_EP_S)\geq D_{\mathrm{KL}}(\operatorname{Bern}(.819)\|\operatorname{Bern}(.683))\simeq0.0682\ \text{bits}.$$ [(93)]{.eqno}
+:::
+
+*In words.* Under these assumptions, the difference in recovery rates is evidence of at least that much information in the sensor stream about the environment per trial. The stream need not contain the protected bit. The inequality treats the reported rates as exact probabilities, not as a finite-sample confidence bound. If the downstream policy changes the environment, the exogenous history and shared mechanism must first be specified so that the product-law comparison is justified. Replay is worse than the best tested fixed policy by 9.1 percentage points; live sensing beats that policy by 4.5 points. The full live–replay gap of 13.6 points is not wholly a gain over the best fixed policy.
+
+#### Comparing the energy costs of sensing and replay {#controller-energy-comparison .unnumbered .unlisted}
+
+A work measurement would answer a separate question about this controller. In a physical implementation, specify the boundary around sensor, memory and actuator. Meter the work entering that boundary and, if a heat measurement is available, the heat released to the bath. Compare live and replay trials over equal intervals, with the same preparation, distribution of environmental conditions and switching activity. Account for any change in stored energy and say whether obtaining and playing the replay falls inside the measured boundary. Report the two recovery rates alongside the energy per trial. The five-unit experiment measured bit recovery and supplied no work or heat data.
+
+For a specified thermodynamic feedback protocol, information acquired by a measurement can enter a bound on average work. Translating that bound to this device would require a physical model of its degrees of freedom, bath and driving protocol. Either signal could cost more to process in a particular implementation. A warmer controller, by itself, tells us nothing about whether its sensor led it to the right storage. [\[91\]](#ref-feedback) [Return to the live and replayed controller.](#work-alongside-replay)
+
+### The grid, its spectrum and its slow flow
+
+The follow-up reimplements the Gray–Scott equations on the 96 by 96 periodic grid with $F=0.04$, $D_u=0.2$, $D_v=0.1$, nine-point Laplacian (axial weights 4, diagonal weights 1, center −20, divided by 6) and explicit Euler integration. The original transient measurements reproduce at step one. The spectrum (`07_spot_spectrum.py`, `spectrum.json`) is of the continuous-time Jacobian of the spatially discretized RHS, not the time-discrete Euler map. Selected rates, identified by approximate angular form:
+
+  $k$       Translation   Elongation (two modes)   Load (complex pair)
+  ------- ------------- ------------------------ ---------------------
+  .0655        +.000150         +.00286, +.00299       −.0131 ± .0212i
+  .0660       −.0000356       +.000632, +.000633       −.0125 ± .0243i
+  .0665        −.000164         −.00155, −.00171       −.0120 ± .0267i
+  .0670       −.0000979         −.00374, −.00389       −.0114 ± .0286i
+
+The elongation rates change sign near .0661 by interpolation, and their inverse magnitudes give lifetimes of roughly 260 at .067 and 600 at .0665. The calculation does not prove a universal threshold or stability of every other mode. The load period is about 220 and decay time 87 (about 217 for the step-one map, with a slightly changed decay rate). Translation is weakly restoring on this grid, in contrast to a continuously invariant sheet. If position alone is a deterministic closed state and the unforced map is translation-equivariant on a homogeneous sheet, $F(x+a)=F(x)+a$ implies $F(x)=x+F(0)$; inversion symmetry gives $F(0)=0$. Neither hypothesis is granted on the square grid.
+
+Take $\lambda_1=-9.788222\times10^{-5}$ and approximate the periodic pinning drift by $\dot X=(\lambda_1/2\pi)\sin(2\pi X)$, where X is relative to a stable cell center. Its derivative at zero is $\lambda_1$. Integrating within a cell gives the tangent formula in [Chapter 25](#ch-state-carries), with elapsed time since the starting position. The eigenvalue alone fixes only the local slope, not the sinusoidal form. The pure translation controls in `08_pinning_law_and_probe.py` track within .004 cells over 7,700 units; the left–right gap predicted from the reported early gap is about .463 against .477 measured. In `13_orders_vs_lattice_law.py` the mean and maximum errors for 60 held-out four-source patterns are .0013/.0038 cells for the one-eigenvalue approximation, .0009/.0028 for the pure-translation calibrated map, .0008/.0041 for the earlier polynomial, .0242/.0357 for no motion, and .0125/.0467 for the direct third-order subset expansion. The first four propagate the measured early center; the last starts from source patterns. The rms three-source correction grows from .0017 to .0207 cells. Propagating the early centers and recomputing corrections gives .0207 with rms discrepancy .0014 from the late corrections. This accounts for the large growth at this resolution; it does not prove that every residual is grid pinning. The refinement study below tests the spatial grid at one parameter setting. A spectral-scheme comparison remains open.
+
+In `10_centre_state_test.py` the matched histories are left disk; a physically translated resting field; and two disks at ±60 degrees with adjusted lowering .10221. At time 2,000 their centers are .325508 cells. The first history compared with the other two gives certainty .0003 and .0005 before the probes. Three new probes (disk above, ring, disk at 30 degrees) and three read delays (100, 300, 1,000) give respective comparisons with the first history no larger than .0003, against .834–.964 for the unmoved control. This tests conditional prediction from matched centers for the named protocols, not equality for all probes. `12_long_record.py` gives late left/right certainty at times 300, 2,000, 8,000, 15,000, 25,000, 35,000, 45,000, 60,000, 80,000: 1.000, 1.000, .997, .925, .524, .213, .081, .019, .003. The long record is not a permanent one on this grid.
+
+### Refining the sheet beneath the spot {#gs-refinement-note}
+
+The supplied *Gray-Scott spot refinement* archive reconstructs the fed-spot experiment from the book’s model description. It uses a periodic square of side 96, feed 0.04, removal parameter 0.067, and diffusion coefficients 0.2 and 0.1 for fuel and product. Each grid uses the same nine-point finite-difference Laplacian and explicit Euler time stepping. The 96, 192 and 384 nodes along each side give spacings of 1, 0.5 and 0.25 in the original length units. On the original grid the resting spot, the split elongation rates, the oscillatory load mode and the weak and strong pulse displacements reproduce the book’s reported values to the precision shown in the archive.
+
+The disk was centered eight units to the right. The local supply was lowered by 0.1 for the first 100 time units and then restored. The finer meshes used area-weighted projections of the same 21 unit cells. The table uses a common time step of 0.1 for the center coordinate. Negative positions lie to the left. The separately computed rates describe infinitesimal perturbations of the resting solution.
+
+  ------------------------------------------------------------------------------------------------------------
+  Quantity                                             Spacing 1            Spacing 0.5           Spacing 0.25
+  --------------------------------------- ---------------------- ---------------------- ----------------------
+  Center at time 600                                 −0.24143568            −0.24136053            −0.23928184
+
+  Center at time 2,000                               −0.22068851            −0.24136059            −0.23928190
+
+  Translation eigenvalue, per unit time             −9.79 × 10⁻⁵          −6.88 × 10⁻¹²          −2.66 × 10⁻¹³
+
+  Two elongation rates, per unit time       −0.003738, −0.003886   −0.005960, −0.005961   −0.006496, −0.006496
+
+  Half-height radius                                       3.867                  3.807                  3.789
+
+  Product mass                                            21.174                 20.998                 20.973
+
+  Fuel screening length                                    2.254                  2.241                  2.237
+  ------------------------------------------------------------------------------------------------------------
+
+Two effects have different dependence on resolution. The restoring translation rate approaches numerical zero rapidly. The elongation rates retain a finite magnitude and change substantially from the original mesh. At the finest spacing their characteristic time is about 154 units, compared with 257 to 267 on the original grid. A spot can recover its round shape while keeping the displacement. The two finer rates for translation are too small to support a precise lifetime estimate. The strong-pulse center at time 2,000 also agrees within 0.00002 length units when the time step is reduced from 1 to 0.1 on the original grid, or from 0.4 to 0.1 on the half-width grid. This gives a separate check on the effect of spatial refinement. Only one removal parameter and one spatial stencil were tested. A refined stability-threshold sweep and a comparison with a spectral scheme remain open.
+
+For the matched-center comparison, the writing disk was on the **left**, so the signed displacement was positive. History A received the 0.1 pulse for 100 units. For history B the resting fields were shifted by Fourier interpolation and left to evolve for 2,000 units, with the initial shift tuned to match A’s center at that time. History C began from the resting spot without a shift. The matched centers were about +0.221 on the original mesh and +0.241 on the half-width mesh. These are the reconstruction’s own preparations. The original three-history comparison earlier in this note used a different common center.
+
+Each history was then given the same fresh probe, either a disk above the spot, a disk at about thirty degrees, or a ring with inner radius 6 and outer radius 9. The local supply lowering was 0.1 for 100 time units. The product field was averaged back onto unit cells so that extra sampling points on the finer mesh would confer no extra observations. The comparison uses independent Gaussian noise with standard deviation 0.05 per unit cell. At even odds, a certainty of zero corresponds to a correct-guess probability of one half. The table includes the reading before the probe and nine later readings, at 100, 300 and 1,000 units from the onset of each probe.
+
+  ------------------------------------------------------------------------------------------------------------------------------
+  Readout                                                                                    Spacing 1               Spacing 0.5
+  -------------------------------------------------------------------------- ------------------------- -------------------------
+  Greatest certainty for A versus matched B, including the initial reading                    0.000191                0.00000310
+
+  Greatest certainty for A versus matched B after a probe began                              0.0001215                0.00000159
+
+  Range for A versus unshifted C across all readings                                       0.646–0.837               0.701–0.873
+  ------------------------------------------------------------------------------------------------------------------------------
+
+This is evidence about a particular noisy reader, one pair of histories and three probes in a numerical model. The control shows that the reader could see a displacement when one was present. No matched-center test was run on the quarter-width mesh. The reconstruction did not repeat the third matched history or the sixty held-out source patterns. The comparison with a fly compass remains a proposed experiment.
+
+The supplied archive contains the model and analysis code, the numerical summaries, the resting fields and five late strong-pulse field pairs. For this edition we reran the original-grid equilibrium and spectrum and the matched-center script at both of its resolutions. We independently recomputed the final center from each saved late product field. The fine-grid eigenspectra and the intermediate pulse readings in the first table come from the supplied numerical output. [Return to the grid experiment](#gs-refinement-main) or [the matched-center comparison](#gs-refinement-pair).
+
+### A record written and a record revealed
+
+Let $z_*$ denote the resting fuel–product field and $L$ its Jacobian. For the weak restoring mode use right and left eigenvectors with eigenvalue $\lambda_1$, the left eigenvector $\psi$ normalized on a true infinitesimal translation. For small deviations $a=\psi^\mathsf T(z-z_*)$ satisfies $\dot a=\lambda_1 a+\psi^\mathsf T g$ to first order, with $g$ the perturbation to the RHS. The visible centroid need not equal this projection until faster modes relax. Script `14_response_function.py` computes both eigenvectors and obtains residuals below $2\times10^{-16}$ relative to their norms. For a shade at +8 cells, lowering .02 for 100 units, the response-function approximation neglecting the very small restoring drift over the pulse predicts −.0563 cells. The projected record at time 100 is −.0556, the visible centroid −.0275; the centroid at times 300 and 600 is −.0535 and −.0522. For lowering .1 these are −.2813, −.2693, −.1299, −.2447 and −.2414. This is a distinction between availability to a chosen reader and the excitation of a dynamical mode, not a universal inference about when experience occurs.
+
+The left eigenvector is non-normal relative to the visible translation: the excess-noise factor reported is 36.5, $\|\psi\|^2=26.72$ (fuel 3.85, product 22.88, rounded) versus the naive self-adjoint .734. If independent white noises of intensity $\eta^2$ are added per cell and field component, the linearized mode starting at a fixed position has variance
+
+::: {#eq-pinned-noise .display-equation}
+$$\operatorname{Var}a(t)=\eta^2\|\psi\|^2\frac{1-e^{2\lambda_1 t}}{-2\lambda_1}.$$ [(94)]{.eqno}
+:::
+
+*In words.* Noise initially makes variance grow at rate $26.72\eta^2$ in this normalization; the weak restoring drift saturates the linearized variance rather than allowing unlimited neutral diffusion. This is a projected stochastic-model calculation, not a simulated stochastic PDE or an estimate of spontaneous jumps between cells. The radial curves in [Figure 64](#fig-response-and-reading) are the supplied axis samples normalized to each curve’s own peak, not absolute sensitivities at every angle.
+
+#### How long could a wandering spot keep one bit? {#noisy-spot-protocol .unnumbered .unlisted}
+
+The proposed trial starts with the recovered fuel and product profiles translated together by equal distances to either side of a fixed origin. Choose the side by a fair toss. This writes a known displacement without adjusting the dose of shade for each spot size. Record the displacement, the half-height radius and the accuracy of a reading at zero delay.
+
+During the wait, make the reservoir concentration fluctuate around its usual value. One reproducible convention is to tile the physical sheet in fixed squares. In each square and each fixed time interval, toss an independent fair sign and add or subtract the same small amount from the reservoir concentration. Keep the concentration positive. Specify the square’s width, interval and amplitude in the original physical units. Randomize the tile origin from trial to trial independently of the written side. The camera error is a separate draw, applied only when taking the picture. A repeat on another mesh should average the same physical supply pattern onto its cells. Giving every new mesh point its own fluctuation changes the experiment.
+
+For the size comparison, hold the physical domain, mesh spacing and time step fixed at a resolution checked for both radii. One way to seek a family of stable, single spots is to multiply both diffusion coefficients by the same factor, with feed and removal held fixed. Measure the radii obtained. Compare spots well separated from their periodic images. Changing diffusion also changes the response to a disturbance of fixed width. A difference between members of this family alone would not establish a size law for other media.
+
+At each delay the reader gets one product image averaged onto the original unit cells, with independent Gaussian measurement errors of standard deviation 0.05 per cell. Use the same field of view and fixed coordinate origin for every condition. Give the reader a center-estimation rule and calibrate its decision on separate trials. Count correct left-or-right decisions on held-out runs. Specify in advance the required accuracy, for example 75%, and record the first tested delay below it, together with the uncertainty in the success rates. If every tested delay meets the criterion, report the longest delay tested and the sampling schedule. Those observations leave longer waits open. Record extinction or splitting separately and retain those trials in the overall score under a declared rule, such as guessing at random when no unique center can be read.
+
+Run the same writes with a steady supply to measure deterministic drift. Use unwritten spots with the fluctuating supply to measure spontaneous motion. For each written side, keep track of the mean position and the spread about that mean. The two means can move together, or the clouds of positions can spread until they overlap. Both can lower guessing accuracy. A variance growing approximately linearly with delay would support diffusion over that interval. A neutral translation mode by itself gives neither a diffusion rate nor a retention time, and counting modes does not establish how either changes with radius. In a neural-field model Kilpatrick and Ermentrout found that noise could make a localized bump wander and spatial heterogeneity could temporarily pin it [\[92\]](#ref-wandering-bumps). The chemical spot’s retention curve remains to be measured. [Return to the reader’s one-picture test](#spot-retention-trial) or [the two ways a healed spot could have moved](#noisy-spot-question).
+
+In `09_probe_scan.py` the second pulse is the annulus $6\leq r<9$, lowering .1 for 100 units. Probe-minus-wait changes sign: at starts 160, 180, 200, 220 the differences are −.105, −.115, +.164 and +.230. The mass deviation oscillates on the load clock; in the linear response approximation an identical probe cancels in the difference of histories, so a probe advantage requires nonlinearity or a change of the measurement. The supplied scan is consistent with the damped mode, not a proof that one phase variable completely determines the advantage. Step .5 gives .460/.321 at start 200 versus .494/.330 at step one; at start 300 it gives .125/.123 versus .139/.127. A probe-only advantage over waiting is not proof of additional history information beyond a joint record of the pre-probe field. That test remains open.
+
+### The variation a reader misses
+
+For the two-lamp example in [Chapter 31](#ch-red-replacement-witness), let $X$ be a finite set of admissible physical realizations, and $C:X\to\mathcal C$, $R:X\to\mathcal R$ deterministic maps to a specified effective form and a record. Work only with attained values of the maps. Then $C=f\circ R$ exists exactly when every fiber of $R$ is contained in a fiber of $C$: if $R(x)=R(x')$ implies $C(x)=C(x')$, assign $f(r)$ the common value of $C$ on $R^{-1}(r)$. The other direction follows by exchanging the maps. Equality of both partitions does not assert equality of the physical implementations. If either factorization fails on a subset of preparations, adding preparations cannot restore it while keeping the maps fixed. An exact factorization on the smaller set, however, need not extend to the larger one.
+
+Now treat $C$ and $R$ as record families, with total-variation distance in the classical case or trace distance for quantum output states. For any $\delta\in[0,1]$, define the hidden-variation profile
+
+::: {#eq-hidden-variation .display-equation}
+$$\Omega_\delta(C\mid R)=\sup_{x,x':\,d_R(x,x')\leq\delta}d_C(x,x').$$ [(95)]{.eqno}
+:::
+
+*In words.* Among pairs that this reader separates by at most $\delta$, how far apart can the target’s records be? At zero tolerance this measures the greatest distinction in the target among exactly identical records of the reader. Both families must be specified, including any physical channel that makes the target form measurable. It is an operational profile of organizational variation, not an independent scale of phenomenal difference.
+
+The inequality of [(53)](#eq-deficiency-bound), with the two records substituted for A and B, gives
+
+::: {#eq-hidden-variation-bound .display-equation}
+$$\varepsilon(R\to C)\geq\tfrac12[\Omega_\delta(C\mid R)-\delta]_+.$$ [(96)]{.eqno}
+:::
+
+*In words.* A translator cannot recover a target distinction that exceeds the reader’s distance by more than twice its worst-case error. This is true for each tolerance; at $\delta=0$ the lower bound is half the largest completely hidden target distinction. It need not be the exact deficiency. Exact absence of hidden variation does not by itself guarantee a stochastic translator for general noisy records. The finite deterministic case is special.
+
+For the finite deterministic record families, with all stochastic maps allowed and no access to the original realization, the deficiency can be computed without an optimization. For a given source record $r$ let $m_r$ be the number of distinct target values attained on that fiber. The translator must assign a distribution to the target, and its total-variation error against the point mass at target $c$ is $1-q(c\mid r)$. Among the $m_r$ possible targets some has probability at most $1/m_r$. Uniform sampling from those targets attains the bound simultaneously. Therefore
+
+::: {#eq-deterministic-fiber-deficiency .display-equation}
+$$\varepsilon(R\to C)=1-\frac{1}{\max_r m_r}.$$ [(97)]{.eqno}
+:::
+
+*In words.* The greatest number of distinct target values consistent with a source record fixes the exact worst-case error in this deterministic model. The guarantee assumes unrestricted stochastic postprocessing; a particular physical circuit may have fewer resources. The formula gives zero exactly when the target is constant on each source fiber. Unlike the pairwise bound, this error can exceed one half when a fiber contains more than two target values.
+
+For the two lamps take $X=\{-1,+1\}^3$, $C=ab$ and $R=bc$. Both combinations of the signs of the products can occur independently, with two microscopic realizations for each pair of outputs. Each record value leaves both target values possible, and vice versa. Hence $\Omega_0=1$ and the deficiency is $1/2$ in each direction. If instead the target is $(ab,bc)$, it determines $R$ exactly, but each $R$ leaves two target values, so the deficiencies from target to reader and reader to target are zero and one half respectively. This is the counting obstruction of [Chapter 15](#ch-part-records-whole) in an operational form. A larger target containing a reader does not force this obstruction for every restricted family of physical realizations. The eight assignments, the four changes from all up and the fiber formula are checked in `tools/check_reader_form.py`. None of these calculations shows which particular human quality factors through a narrator.
+
+### Scope and provenance
+
+The raw archive is preserved with this edition; the earlier source collection is also bundled. The previously reproduced small checks, binary-reader calculation, reference budget, partial-SWAP entropy comparison, matched-center test and adjoint calculation agree with the supplied reports to numerical precision. The full spectral sweep, 359-pattern pinning comparison, long-duration trace and entropy-fitting outputs are reported from the supplied archive rather than independently rerun in this editorial pass. The register’s termination at triples is proved above, independent of the numerical fit. The earlier formation pinning and rescue interventions are distinct from weak native lattice pinning and retain their original provenance. Nothing here establishes phenomenal character in the models. The fly, bacterium, working-memory and color examples in the chapters are published experiments by other researchers; the matched-heading proposal is not an experiment carried out for this book. The identity and dependence theses remain interpretations or hypotheses about the physical basis of qualitative character, not theorems from any of these numerical results.
+
+### The price of an error at the notch {#notch-scoring-proof}
+
+In the eight equiprobable cases of [the comparison of the two notch readers](#notch-translation-main), award one point for a correct answer, zero for passing, and deduct $\lambda$ points for a wrong answer. Both readers have the same optimal score for $0\leq\lambda\leq1$. For $1<\lambda<4$, B earns $(\lambda-1)/8$ more per trial. For $\lambda\geq4$, B’s advantage is $3/8$. At even odds B can certify all six readings on which both corners are not occupied together. A can certify only the three empty readings. A peak offers A odds of four to one for a direct write, which explains the other change of policy at a penalty of four.
+
+For the bag translator, order the outputs as definite 0, definite 1, unknown. Under history 0 the translated probabilities are $(0.75,0.15,0.10)$ and B’s are $(0.75,0,0.25)$. Under history 1 they are $(0,0.60,0.40)$ and B’s are $(0,0.75,0.25)$. In each case the total-variation error is 0.15.
+
+To see why this is optimal, suppose a rule achieved error at most $\varepsilon$. Under history 1 the rule must say “definite 1” on at least $0.75-\varepsilon$ of the trials. Here A always reads “occupied.” A gets that same reading a quarter of the time under history 0. There the translator wrongly says “definite 1” on at least $(0.75-\varepsilon)/4$ of trials. This number must itself be at most $\varepsilon$, giving $\varepsilon\geq0.15$. Drawing with replacement from the six-and-four bag attains the bound. [Return to the notch and the record it can imitate.](#notch-translation-main)
+
+#### The cost of recovering a parity {#reading-budget-note .unnumbered .unlisted}
+
+For [the hundred cards on the table](#reading-deadline), let $X=(X_1,\ldots,X_{100})$ be independent fair signs and $H=\prod_i X_i$. The product is plus when the number of minuses is even. A correct report costs zero and a wrong report costs one. For a prior $\pi$, a loss $\ell$ and a set $\mathcal A_b$ of reading procedures that fit a budget $b$, the best average loss is
+
+$$
+R_b=\inf_{A\in\mathcal A_b}\mathbb E_\pi[\ell(H,A(X,Z))].
+$$
+
+Here $A$ sees only what its permitted queries reveal about $X$. $Z$ names any separately supplied evidence. A fair comparison keeps the target, prior, loss, available evidence and cost accounting fixed while varying one restriction. The budget here is a hard limit on exact single-card queries per trial. The reader may remember its answers and compute their running product in time for the bell. A reader limited by energy, storage or processing time needs the corresponding operations and costs specified too.
+
+With at most 99 queries and no side information, fix the reader’s random choices and any attainable transcript. At least one card is unread. Flipping that card pairs each compatible deal with an equally probable deal of opposite parity and exactly the same transcript. Thus either parity has conditional probability one half, even if the reader decides where to look next or when to stop. The least error is $R_b=1/2$ for $b\leq99$ and $R_b=0$ for $b\geq100$. A fixed scan needs one working bit for the running product, apart from the mechanism that presents the next card. The full vector on the table has one bit of Shannon mutual information with $H$. The transcript through the 99th query has zero. No amount of extra calculation on that transcript can identify the last sign.
+
+For the circuit comparison every input wire carries its sign at time zero. Wiring is fixed before the deal, each gate reads at most two earlier values in a tick, and the answer must appear on one output. With unlimited gates in parallel, one output after $d$ ticks still depends on at most $2^d$ input signs. Through tick six, a fair unused sign leaves the parity unpredictable. A balanced product tree, carrying any unpaired value forward, finishes on tick seven. The optimum success is therefore one half at six ticks and one at seven for this circuit model. Both deadlines give the instrument the same full, noiseless input. Counting only the queries in the earlier example would miss this processing limit.
+
+If someone may inspect the freshly dealt cards before the timer starts, a stored parity bit settles the next shift’s question with one query. That changes the inputs available to the reader. Training a reader on independent *earlier* deals does nothing to pick the missing sign on a fresh deal. A secret key illustrates a different restriction. Encode a fair message $H$ as $C=HK$, where $K$ is a fresh, independent fair sign. Every message gives precisely the same law for $C$. The ciphertext alone carries zero Shannon information about the message even with unlimited time. Give the reader $K$ as well and the product $CK$ recovers $H$. This one-bit example has Shannon’s perfect-secrecy property. [\[94\]](#ref-shannon-secrecy)
+
+The card scores above follow exactly from the stated preparation. A score estimated from a finite run measures the performance of the reader actually tried and has sampling uncertainty. It takes a separate argument to show that no other permitted reader could do better. Xu and colleagues ask a related question about a specified family of probabilistic predictors. Their predictive $\mathcal V$-information is the reduction in the family’s best *expected logarithmic loss* when it receives the input. The card experiment scores right and wrong answers under a query deadline. A success percentage on that task cannot be read off as a value of predictive $\mathcal V$-information. [\[93\]](#ref-usable-info)
+
+#### Which translator can reach the output in time? {#budgeted-decoders .unnumbered .unlisted}
+
+The bell also supplies a physical meaning for a decoder. On each deal the full record fixes the parity. To ask whether this reader can answer by event $e$, specify the procedures $\mathcal{D}_{r,e}(\mathbf{b})$ that its wiring and budget $\mathbf{b}$ admit. Mathematical recovery requires $q=D\circ R$ on the attained records. Physical recovery requires such a $D$ in this class. To establish that the reader gave the answer on this trial we must also establish that the procedure ran. Six ticks and seven ticks give different answers to the physical question with exactly the same input record.
+
+For a claim $E$, the error pairs achievable by the reader form the region
+
+$$
+\mathcal{W}_{r,e}(E\mid G,\mathbf{b})=
+\{(\alpha_E(\delta),\beta_E(\delta)):\delta\in\mathcal{D}_{r,e}(\mathbf{b})\},
+$$
+
+where $G$ gives its grounding premises and [Note H](#graded-record-tests) defines the errors. More admissible procedures enlarge this set or leave it unchanged. Write $\varepsilon_{\mathbf{b}}(A\to B)$ for the usual deficiency when only translators within budget $\mathbf{b}$ are allowed. If every translator with budget $\mathbf{b}$ can be followed by one with budget $\mathbf{c}$ within a combined allowance $\mathbf{b}\oplus\mathbf{c}$, contraction and the triangle inequality give
+
+$$
+\varepsilon_{\mathbf{b}\oplus\mathbf{c}}(A\to C)
+\leq\varepsilon_{\mathbf{b}}(A\to B)+\varepsilon_{\mathbf{c}}(B\to C).
+$$
+
+What counts as a combined allowance depends on the apparatus. Two stages of a circuit take time in succession. The second may reuse a memory cell once the first has released it. The claim that one translator can feed the next also requires a wire, signal or other means of delivering its output in time.
+
+[Return to the cards at the bell.](#reading-deadline)
+
+### Testing a pair score on the crowding register {#partv-pair-rule}
+
+The 64 entries in [Chapter 22](#ch-freedom) have the center written and six binary ring writes at spacing sixteen. About an empty ring, fourteen three-write contrasts of the binary outcome are nonzero and contrasts continue to higher orders. Define $P_j$ as the number of occupied ring pairs with shorter separation $j$ steps around the ring. The center reading is recovered on all 64 words by keeping it when $2.5-n+0.5P_1-0.4P_2-0.4P_3$ is nonnegative. This is a threshold on a pair score. Expanding the bounded yes-or-no outcome itself requires higher-order contrasts.
+
+Why is a threshold on a linear function of the six individual occupancies insufficient? The outcomes are invariant under rotation of the ring. If a linear score classified every word, each of its six rotations would classify every word, and so would their average. In the average each occupied site has the same coefficient. The averaged score then depends only on the number of occupied sites. Three occupied sites give both positive and negative outcomes in the observed table. This rules out such a classifier. Both the pair score and the count-and-imbalance threshold fit the archived register. Neither has been tested as a mechanism for spot movement. [Return to the two descriptions of the crowd.](#partv-crowd-fits)

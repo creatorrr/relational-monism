@@ -1,0 +1,140 @@
+## 3. Two spins, and the same subtraction {#ch-two-spins}
+
+For the two cards it was enough to leave a little room in the notebook for four joint results. A spin experiment asks us to leave room for another entry, the setting of the instrument. Two preparations can give us the very same pairs of readings for as long as we care to watch. Then someone turns the instruments sideways and the preparations give themselves away.
+
+The bar magnet on the table gets its magnetism in large part from electrons. An electron has a fixed amount of spin and behaves in this respect like a tiny magnet. Our drawing let each arrow point up or down the page. To see what was left out of the drawing, imagine that we have two electron spins, held apart, and an instrument at each. Each instrument asks about a direction of its own choosing. It can find the spin along that direction, giving +, or against it, giving −. There is no third result, whatever the preparation.
+
+We will use three directions at right angles to one another. Call the upward direction Z and a horizontal one X. Y is perpendicular to both. A reading with the dial at X means making a fresh measurement with that setting. An earlier Z reading cannot give us the result by calculation. As with the cards, we put the two results from the same trial on the same line.
+
+### The page with the dials upright
+
+A physicist has prepared a pair in a particular Bell state[]{#xloc-bell-state}[^sor-04-1]. We start with both dials at Z. Read A as often as you please and the chances of + and − stay even. Read the two instruments together and the signs match on every trial. Once you have seen a + at A, you know B will show + on that trial. We have seen a page like this already. A fair toss copied onto two cards gives just these probabilities.
+
+In fact we could prepare the spins in the manner of those cards. Toss a fair coin. On heads, prepare both spins pointing up along Z. On tails, prepare both pointing down. If someone handed us a notebook of Z results and asked which way the pair had been prepared, we would be stuck. Half the trials give ++ and half give −− for *either* preparation.
+
+Leave the old pages as they are, turn both dials to X and start again with fresh pairs. The Bell pairs still agree every time. The coin-toss preparation, which physicists call a mixture, gives agreement only half the time. Turn both dials to Y and every Bell pair gives *opposite* signs. Through all these changes a person following just one of the Bell instruments sees + and − equally often. An X trial with opposite signs rules out this Bell preparation. Matching signs on that trial leave both preparations in play. Someone finding the two signs in the notebook also needs to know where the dials were set.
+
+### What the plus sign keeps
+
+We can now read the notation for the Bell pair with an idea of what it must account for. Physicists write $|0\rangle$ for up along Z and $|1\rangle$ for down along Z[]{#xloc-ket}[^sor-04-2]. These two states are called orthogonal. An instrument set to Z can tell them apart without error. Two symbols side by side, as in $|00\rangle$ or $|11\rangle$, describe both spins. Here is the state we used.
+
+::: {#eq-bell .display-equation}
+$$|\Phi^+\rangle=\frac{|00\rangle+|11\rangle}{\sqrt 2}.$$ [(1)]{.eqno}
+:::
+
+The coefficients give probabilities when we square their magnitudes. Each of the two Z cases gets one half because the square of one over the square root of two is one half. The equal coefficients also have a specified sign relative to one another. That little plus sign between the two cases belongs to the preparation. The pair is in a superposition[]{#xloc-superposition}[^sor-04-3] of the cases. It is precisely when we turn away from Z that the difference between this sum and a coin-toss mixture makes itself visible.
+
+With cards, four probabilities described everything we could read from the two faces. Here we need a way of getting four probabilities for *each* choice of the pair of dials. Some pages will agree even for physically different preparations. The X page told us something that no number of Z pages could.
+
+[]{#fig-bell}
+
+![[Figure 5.]{.figno} The Bell pair. The pair as a whole is in one definite state, while each spin taken alone is a fair coin along every axis. The two local descriptions together leave out the relationship.](media/file4.png){fig-alt="Figure 5. The Bell pair. The pair as a whole is in one definite state, while each spin taken alone is a fair coin along every axis. The two local descriptions together leave out the relationship."}
+
+### What fits in a description of one spin?
+
+A **density operator** is the mathematical description that answers for all these settings. It is a matrix[]{#xloc-matrix}, a set of numbers in rows and columns. We take the same matrix for each page, and use the measurement appropriate to that page to calculate its probabilities.
+
+:::: {#x-matrix .explainer}
+::: {.unnumbered .unlisted}
+#### Matrices, and why a state is one {#matrices-and-why-a-state-is-one .unnumbered .unlisted}
+
+A matrix is a table of numbers arranged in rows and columns. A density operator is such a table for a quantum state.
+
+The numbers on the diagonal are the probabilities of the possible results of one particular measurement, so they add up to one. The numbers off the diagonal say how the state will behave under other measurements. They are what distinguishes a superposition from a coin toss.
+
+Two operations on matrices come up repeatedly. The trace adds up the diagonal. Multiplication combines the rows of one matrix with the columns of another by a fixed rule, and the trace of a state multiplied by a measurement is the average result of that measurement. The book needs no more matrix algebra than this.
+:::
+::::
+
+::: {.unnumbered .unlisted .inset .definition}
+#### Reading a density operator {#reading-a-density-operator .unnumbered .unlisted}
+
+Write $\rho$ for the density operator. Its trace is the sum of the entries along the diagonal, from top left to bottom right. For a two-by-two matrix that is just the top-left entry plus the bottom-right one. The trace of a density operator is one. In the basis for a complete measurement its diagonal entries give the probabilities of the outcomes, which have to add up to one.
+:::
+
+Suppose the instrument at B is packed away for the day. With the cards, to predict a reading of A alone we added the probabilities for all the letters B might have shown alongside it. There is a corresponding way to get a *reduced state* of A from the density operator of the pair. It gives the right probabilities for every measurement on A, whichever way we turn its dial. In a large array of spins the full matrix is enormous. A reader who has access to only a few sites can use the reduced state on just those sites. A joint probability involving any of the missing sites requires information that their matrix leaves out. Like the marginal for card A, the reduced state answers for what the reader has in view.
+
+The word *qubit* applies to any two-dimensional quantum system. It has two states that a suitable detector can tell apart perfectly, as with up and down along Z for our spin. To specify the density operator of $N$ qubits takes $4^N-1$ independent real coordinates after fixing the trace. The values must also give nonnegative probabilities. Even for a single spin we need three coordinates to describe what can happen as we turn the dial. Yet the instrument gives just one binary result on one specimen. Counting how many coordinates we need to describe a state is a different undertaking from counting how many bits one measurement can give us.
+
+### How much is the pair holding together?
+
+A face-down fair card leaves us with one bit[]{#xloc-bit}[^sor-04-4] of uncertainty. If we know the letter in advance, that uncertainty is zero. There is a measure for a quantum state that agrees with this reckoning. Look for a complete measurement in which the state is as definite as it can be. In matrix language this means choosing a basis in which the off-diagonal entries vanish. The remaining diagonal entries are ordinary probabilities. For each one, take the base-two logarithm of its reciprocal and average those numbers with their respective probabilities. The result, in bits, is the von Neumann entropy.
+
+::: {#eq-entropy .display-equation}
+$$S(\rho)=-\operatorname{Tr}(\rho\log_2\rho).$$ [(2)]{.eqno}
+:::
+
+For either spin in the Bell pair the best choice of direction still gives a fair coin. Its entropy is one bit. The pair as a whole, though, has been prepared in *one definite state*, the vector in our formula. Physicists call this a pure state. There is a joint measurement that recognizes it with certainty, so the entropy of the whole pair is zero. When we chose Z, we asked a question whose answers *were* random, even of this pure state. The question a pair is prepared to answer with certainty and the question on a dial need not be the same one.
+
+This gives us a way to measure a tie among parts. Add the uncertainties of all the parts considered separately and see how much of the sum we lose when we account for the whole together.
+
+::: {#eq-total-correlation .display-equation}
+$$C(\rho)=\sum_i S(\rho_i)-S(\rho).$$ [(3)]{.eqno}
+:::
+
+For independent parts the entropies add and the difference is zero. For our Bell pair it is 1 + 1 − 0 = 2 bits. With two parts this measure is called quantum mutual information. With more it is called total correlation. The two bits here describe a property of the preparation. The actual page we filled with both dials at Z gave us one random bit on a trial, written twice.
+
+There is a question this number cannot settle. Suppose one lab prepares a hundred qubits as fifty separate Bell pairs. Another prepares a hundred qubits in a single GHZ state[]{#xloc-ghz}[^sor-04-5], a superposition of all zeros and all ones with equal positive coefficients. In each lab, the whole is pure. In each, a qubit considered on its own is a fair coin. The arithmetic gives 100 bits of total correlation for each preparation. If all a lab sends us is that number, what chance have we of finding out whether each qubit belongs to a private pair or to a shared tie of a hundred? For that we must keep more of what the instruments can read.
+
+### Subtracting what the parts supply separately
+
+On the card page one column gave the actual chances for the pair, another what we would expect from separate fair tosses. We could subtract them because they listed the same four joint results. We had made the independent column ourselves by multiplying the two marginals, each of which had only two entries.
+
+To make the corresponding column for spins, take the reduced states at A and B and imagine independently preparing a spin in each. The joint density operator for this preparation is their tensor product[]{#xloc-tensor-product}[^sor-04-6], written ⊗. It has the same size as the actual joint state, and either spin alone still gives all the same readings as before. For cards this operation was just the multiplication of the marginals. For any number of parts, the difference between the state we have and the product of its separate local states is the residual.
+
+::: {#eq-residual .display-equation}
+$$\Delta\rho=\rho-\bigotimes_i\rho_i.$$ [(4)]{.eqno}
+:::
+
+When there are two parts we will call this difference $K_{AB}$. Its labels tell us which parts were taken together.
+
+::: {#eq-pair-residual .display-equation}
+$$K_{AB}=\rho_{AB}-\rho_A\otimes\rho_B.$$ [(5)]{.eqno}
+:::
+
+Like the last column of the card table, $K_{AB}$ gives a *difference*. It is a matrix the size of the joint state, but the difference of two states is not itself a preparation. For any complete measurement the outcome differences add to zero. Where a nonzero departure shows up, the outcomes that occur more often than independence predicts come with positive differences, and the rarer ones with negative differences. The matrix keeps enough information to answer for a different measurement tomorrow.
+
+To see how we get a number out of it, give each detector a quantity to measure, its observable[]{#xloc-observable}[^sor-04-7]. Multiply the two readings on each line and average the products over many trials. Then average each instrument’s readings by themselves and multiply *those* averages. The difference between the two results is a familiar measure of how the readings vary together, the covariance. Angle brackets in the formula mean a trial average.
+
+::: {#eq-connected-pair .display-equation}
+$$\begin{aligned}\operatorname{Tr}[K_{AB}(O_A\otimes O_B)]&=\langle O_AO_B\rangle\\&\quad-\langle O_A\rangle\langle O_B\rangle.\end{aligned}$$ [(6)]{.eqno}
+:::
+
+On the left, the trace[]{#xloc-trace}[^sor-04-8] pairs $K_{AB}$ with the measurement instruction $O_A\otimes O_B$, “measure $O_A$ at A and $O_B$ at B, then multiply.” On the right is the average of the product less the product of the averages. If you want a quick way through the calculation, try scoring H as +1 and T as −1 on the original cards. Each fair card averages zero. For copies, every product is +1, giving 1 − 0 = 1. For separate tosses the products are +1 and −1 equally often, giving 0 − 0 = 0.
+
+Physicists call this a **[connected](#g-connected){.term}** statistic. Here it keeps what is left in a joint measurement after subtracting the contribution of independently prepared parts. At higher orders the subtraction has to account for smaller *groups* of parts as well. With both instruments set to Z our Bell pair gives a connected statistic of 1. It gives 1 at X and −1 at Y. The mixture gives 1 at Z and 0 at X. A single $K_{AB}$ for each preparation accounts for every one of its pages.
+
+With just two parts, we have all we need to put the state back together. We take the product of the marginals and add $K_{AB}$. Three parts give us a new question. Suppose we could find no trace of a relationship on *any* page for two parts. Is there still anything that a third part could let us read? We can settle that at our table with three coins and a hand to cover one of them.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-2 .unnumbered .unlisted}
+
+Kept
+: At Z the Bell pair and a coin-toss mixture give identical records. At X the Bell signs still agree and the mixture’s signs agree only half the time. One page can hide a distinction another exposes.
+: A density operator gives probabilities at every setting. A reduced state answers for measurements on the parts it includes. A pure pair can have a certain joint outcome even though each spin alone is a fair coin.
+: Fifty Bell pairs and a hundred-qubit GHZ state both have 100 bits of total correlation. To ask where the ties are takes more than their total.
+: Subtract the product of two local states from their joint state to get $K_{AB}$. Apply any pair of local measurement instructions to that difference and it gives their connected statistic.
+
+Open
+: How should we do the subtraction for three parts, where the pairs may already hold relationships of their own?
+: What do the two signs of a residual mean, and how could we give a fair measure of its overall size?
+
+Words
+: New: [connected](#g-connected); revised: [residual](#g-residual) (sense 2).
+:::
+
+[^sor-04-1]: *A Bell state.* A Bell state is a particular way of preparing two spins together. Neither spin has a definite direction of its own, yet the two results are perfectly related whenever both are measured along the same axis. It is named after John Bell, who showed that the full pattern of such correlations, including detector settings at intermediate angles, cannot be produced by spins that each carry answers written in advance.
+
+[^sor-04-2]: *The bracket notation.* The symbol \|0⟩ is a label and nothing more, read “ket zero”. It names a state the way a tag names a jar. Two labels written together, as in \|00⟩, name the state of two spins: the first is in state 0 and so is the second.
+
+[^sor-04-3]: *A superposition is not a coin toss.* A superposition is one definite state that happens to be written as a sum of two cases. A coin toss between the same two cases is a different preparation. One setting of the detectors cannot tell them apart, and the paragraph that follows shows the setting that can.
+
+[^sor-04-4]: *A bit, and why logarithms appear.* One bit is the uncertainty of a fair coin: one yes-or-no question settles it. Two fair coins take two questions, so they carry two bits, although they have four possible outcomes. The number of questions is the logarithm, to base 2, of the number of equally likely outcomes, which is why logarithms appear in every measure of information. Entropy is the average number of questions needed when the outcomes are not equally likely.
+
+[^sor-04-5]: *The GHZ state.* A GHZ state, named after Greenberger, Horne and Zeilinger, is the many-spin relative of the Bell state: a superposition of “all up” and “all down”. Measured along Z, every spin gives the same result as every other. Its special feature is that the superposition belongs to the whole group. Any smaller group, examined alone, shows only the matching that a shared coin toss would give.
+
+[^sor-04-6]: *The symbol ⊗.* The symbol ⊗ builds the description of a combined system from descriptions of its parts. For probabilities it amounts to the familiar rule for independent things: multiply every entry of one table by every entry of the other, so that two tables of two entries give a table of four. Here it builds the state the pair would have if its members were unrelated, so that this can be subtracted from the state the pair does have.
+
+[^sor-04-7]: *An observable.* An observable is a recipe that assigns a number to each possible result of a measurement, for instance +1 for “up” and −1 for “down”. In the mathematics it is a matrix. Its average value in a given state is what a long run of measurements would report.
+
+[^sor-04-8]: *The trace, Tr.* Tr means “add up the diagonal entries of this matrix”. When a state is multiplied by an observable and the trace is taken, the result is the average value the measurement would give. An expression of the form Tr(K O) can be read as “what K contributes to the average of O”.

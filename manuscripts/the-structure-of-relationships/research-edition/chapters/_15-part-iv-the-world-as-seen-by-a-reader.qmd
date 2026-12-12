@@ -1,0 +1,19 @@
+# Part IV · The world as seen by a reader {#part-readers}
+
+Cover one of the two signs on the table. Their product still carries our message, but a visitor who can reach only the other sign sees a fair toss whichever message we wrote. For eleven chapters we have been free to uncover any sign we please. Now a reading must travel through an actual piece of apparatus. Where it sits, which quantity it responds to, how much noise accompanies its reading, and whether its wires can bring two readings together will determine what reaches it.
+
+Our third working position gives that limitation a sharp form. What a system holds for a particular reader is what that reader can tell apart. We will put two readers on the same system and see how far we can carry this statement.
+
+[]{#fig-ladder-4}
+
+![[Figure 26.]{.figno} Part IV climbs to very many parts and to patterns in a medium, and for the first time attaches a limited reader to them.](media/file25.png){fig-alt="Figure 26. Part IV climbs to very many parts and to patterns in a medium, and for the first time attaches a limited reader to them."}
+
+### From the system on the page to the apparatus that reads it
+
+To make this change we can keep the subtraction and the trace distance we have already learned. We apply them to the records the apparatus actually makes. Someone might put one detector beside each display and give them separate clocks. Before multiplying the two signs, a reader would need a way to tell which readings belonged to the same tick. The lines we drew across the two-card notebook did that job for us.
+
+We will need three computer experiments. In a simulated field of the Swift–Hohenberg type, peaks form stable layouts, rather like a tray with high places we can inspect. We will put readers on that tray, return to the square lattice of thermally agitated spins that represents the room’s magnet, and then use the tray as a register that accepts an input and keeps a record of it. [Note G](#note-g) distinguishes numbers we recalculated from results reported by the original investigators.
+
+The readings in these models are classical, as they were for the cards. A probability table over patterns with entries zero and one has the same connected statistics as its diagonal density operator. Part I’s formulas apply directly. For continuous amplitudes we calculate connected functions of the quantities the detector actually measures. The argument here needs no entanglement.
+
+One last feature of a reader is easy to overlook. A disturbance can give a system a response worth reading while that response is dying away. Reservoir computing exploits this transient motion to produce a later readout \[[18](#ref-maass2002), [19](#ref-fernando2003)\]. In [Chapter 23](#ch-reader-recovers) and [Chapter 24](#ch-recovered-or-gone) we will have occasion to ask how long a record lasts, when its keeper can read again, and what two readings at different times can disclose together.

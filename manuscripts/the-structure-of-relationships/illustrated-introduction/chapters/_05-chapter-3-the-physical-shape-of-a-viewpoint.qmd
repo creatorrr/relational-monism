@@ -1,0 +1,107 @@
+# Chapter 3 · The physical shape of a viewpoint {#chapter-3-the-physical-shape-of-a-viewpoint}
+
+The light from the red streak and the light from the yellow beside it enter through the same pupil. For you to see the edge of the streak, the two have to do something different once they get there. A screen lets us vary the two lights independently and find out when the edge comes into view.
+
+Imagine sitting in front of a round patch of light with a fine black cross at its center. Every few seconds the color of the patch changes. For a while it looks a little warmer, then the warmth goes out of it. The cross stays put. On the table beside you are controls for adjusting the light during one half of that cycle. You have time to try them and see which way to turn a dial to bring the two colors closer together.
+
+After a few minutes you’re having trouble telling when the change comes. You give the dial another nudge. There it is again. You ease the control back and sit for a while looking at what seems to be a steady patch of light. An instrument pointed at the screen could still tell you, every few seconds, that one mixture of wavelengths had given way to the other. You’ve found two settings that look alike to you.
+
+Four lamps stand behind the screen. Each gives out light in its own narrow band of wavelengths. We can set their powers separately and mix their light anywhere on the screen. For the moment each mixture fills the whole patch.
+
+Follow a little of the light from one lamp through the pupil and the lens to the back of your eye. In the outer part of a light-sensitive cell are molecules of pigment that can absorb the light. A single photon can change the shape of a pigment molecule. That small change starts the sequence of chemical events by which the cell responds.
+
+The wavelength of an arriving photon makes a difference to its chances of being caught. Our first lamp gives out light at a wavelength the pigment absorbs readily. Switch to a second lamp, at a wavelength the same pigment absorbs less readily, and keep the number of arriving photons per second the same. More of them get past.
+
+Now turn up the second lamp. Each photon still has the same modest chance of being caught, but more of them arrive. With a suitable setting we can activate just as many pigment molecules, on average, in a brief exposure to the second lamp as we did in the same time with the first. Once a molecule has caught its photon, it goes through the same signaling sequence either way. Its response carries no mark to tell us which lamp was on.
+
+Suppose we had an excellent instrument attached to the cell. If we knew how many photons were arriving each second, the reading could help us decide which wavelength we’d used. If we knew the wavelength, the same reading could help us estimate the rate of arrival. Our difficulty comes when we have only the reading and want to know both. A change of wavelength can be offset by a turn of the dial. With only that one kind of pigment and no independent measure of the incoming light, the eye has no way to tell those two changes apart.
+
+## Two catches of light
+
+Let the light fall on two neighboring cells. The first contains the pigment we’ve been considering. The other has a different one. For this imaginary pair we’ll choose figures that are easy to keep in mind. The first pigment absorbs the light from lamp one twice as readily as it absorbs the light from lamp two. The second pigment does equally well with either lamp. We’ll keep the light weak enough that plenty of pigment remains ready to absorb it.
+
+Start with lamp one shining steadily. Both cells catch some of its light. Switch to lamp two and turn it up until twice as many photons reach the cells in the same length of time. The first cell is now half as likely to catch each photon and has twice as many chances. Its average catch stays where it was.
+
+The second cell gets twice as many chances too. Its chance of success on each one is as good as it ever was. Its average catch doubles. We could turn the lamp down again until the second cell settled back to its original rate. But while we were watching that cell, the catch in its neighbor would have dropped below the one we’d gone to such trouble to match.
+
+Give the two cells one little counter between them, wired to click whenever either one makes a catch. Every photon caught by either cell earns its click. The sound tells us how many there were altogether. There’s no way to hear which cell supplied which clicks. A circuit that receives the two signals separately can keep track of how much activity in one accompanies a given amount in the other. It could register the doubling in the second cell while the first held steady. In the daylight retina, signals from different kinds of cone enter circuits that compare them.
+
+Most of us have three kinds of cone. The usual names, S, M and L, come from their sensitivities to shorter, middle and longer wavelengths. Their ranges overlap. A cone can catch photons across quite a stretch of the spectrum. Cones of several kinds can catch photons of the same wavelength. Which one catches a particular photon depends on where it lands. What that catch does for us also depends on the cells the signal reaches next.
+
+For an even patch of light, under steady viewing conditions in which cones govern the match, we can describe the catches with three numbers. A laboratory instrument pointed at the patch could give us a long list, one entry for the light in each narrow band of wavelengths. Each kind of cone gathers light from many of those bands, catching more readily in some than in others. Add up the contributions for each cone class and we have our three numbers. Working backward from them, we could come up with quite different lists of wavelengths and amounts that gave the very same totals.
+
+For one cone of class *i*, where *i* can be S, M or L, the sum looks like this. Take a small patch of incoming light. At wavelength λ, the rate at which photons arrive per unit wavelength is *n(λ)*. Write *sᵢ(λ)* for the fraction we expect that cone to catch, allowing for light lost on the way through the eye. Its average catch per second is
+
+::: {#equation-5 .equation aria-label="The mean catch per second for cone class i is the integral over wavelength of the incident photon rate per unit wavelength times the effective sensitivity of that cone."}
+$$
+q_i=\int n(\lambda)\,s_i(\lambda)\,d\lambda
+$$
+:::
+
+The integral adds up the contributions from all the narrow bands. We could give this cone less light from one band and make up the loss with a little more from another. To keep the patch looking steady we have to make that exchange work for all three sensitivities at once.
+
+## A match with four lamps
+
+Suppose three lamps are shining at around the middle of their ranges. We turn on a little of the fourth. An instrument that sorts light by wavelength will pick up the extra light in its band. It will still find it there a moment from now, after we’ve had a chance to adjust the other three lamps.
+
+The new lamp makes its own contribution to each cone catch. Turning down one of the other lamps may take away just the right amount from the L cones and rather too much from the M cones. There’s a lamp that contributes a little more generously to the M cones, so we could turn that one up and give some of the light back. Meanwhile the third catch has been changing too. To get the settings right we need to work out the three adjustments together.
+
+Provided our first three lamps give us three independent ways of changing the catches, we can calculate the size and direction of each turn of a dial. That’s why we left room to move the dials either way and made the contribution from the fourth lamp small. At the new settings all three predicted cone catches are back where they began. If you want to be sure the light has changed, you can point the instrument at the screen again and find the contribution from the fourth lamp right where we left it.
+
+:::: {#box-2 .reading-box}
+**In the light · Four lamps, three readings**
+
+Imagine an instrument with three counters. Turn on lamp one at unit power and the counters read 2, 1, 1. At the same power, lamp two gives 1, 2, 1 and lamp three gives 1, 1, 2. Each counter records an average rate, and the contributions of the lamps add.
+
+With all three lamps burning, the first counter gets 2 + 1 + 1. The second gets 1 + 2 + 1, and the third gets 1 + 1 + 2. The three readings are 4, 4, 4. Our fourth lamp happens to give readings of 4, 4, 4 all by itself at unit power. We can switch off the first three and turn on the fourth, and every counter will be back at four.
+
+Halfway between these settings, the first three lamps, each at half power, supply 2, 2, 2. The fourth lamp at half power supplies the remaining 2, 2, 2. We can pass by degrees from the first setting to the last and keep all the readings steady. These numbers belong to our imaginary counters. For an eye we’d have to measure the sensitivities.
+
+Write *p* for the four lamp powers and *q* for the three average readings. Each column of the table *A* gives one lamp’s contributions to the three counters at unit power. The Greek letter Δ means a change. The settings can change without any counter registering the change if
+
+::: {#equation-6 .equation aria-label="The change in the three readings equals A times the change in the four lamp powers. For a match, all three changes are zero."}
+$$
+\Delta\mathbf{q}=A\,\Delta\mathbf{p}=\mathbf{0}
+$$
+:::
+
+Here the changes in power are −1, −1, −1 and +1. Each counter loses exactly as much from the first three lamps as it gains from the fourth. A different instrument, with its own table of sensitivities, may pick up the exchange.
+::::
+
+::: {#figure-4 .scientific-diagram}
+![*Figure 4. The three segments on the left of each row show what lamps 1, 2 and 3 contribute, in that order. On the right, lamp 4 supplies the whole reading. Every bar totals four.*](book_art/ch3_four_lamps.png){fig-alt="Each of three counters has a pair of equal bars. In the left bars the contributions from lamps 1, 2 and 3 are 2 + 1 + 1, 1 + 2 + 1, and 1 + 1 + 2, respectively. On the right lamp 4 gives each counter 4." fig-pos="H"}
+:::
+
+Two lights with different spectra that match in color for a particular observer under given conditions are called *metamers*. You found a pair when you sat down at the screen. A color photograph makes use of matches like these. Look at one on a screen and you can have the pleasure of seeing the apple again, down to the yellow patch on its underside. The little lights in the screen and the peel out in the sun can send quite different mixtures of wavelengths into your eye.
+
+I’d like a turn in the chair now. On its way to your cones the light has passed through a lens that absorbs more light at some wavelengths than at others. Pigment near the center of the retina filters it further. That filtering varies from person to person. By the time the light reaches my cones the proportions of the wavelengths still available may already differ from those in your eye. The cone pigments themselves vary a little too. Ordinarily there’s enough agreement between us for both of us to enjoy the color in the photograph. With the dials still at the settings you chose, we might be able to find out where the agreement gives out.
+
+It takes a particular kind of difference between us to spoil a match. Suppose one class of cone in my eye caught twice as much light as yours at every wavelength. Two mixtures that gave you the same catch would give me the same catch too, doubled. All three cone classes could differ in sensitivity between us by factors of their own and still preserve every one of your matches, so long as the factor for each class held across wavelengths. What would give me away is a change in the *relative* contributions of the lamps. If the fourth lamp supplies a little more to one class of cone in my eye than the other three supply between them, I may reach for the very dial you just put down.
+
+Yuta Asano, Mark Fairchild and Laurent Blondé used a display of this kind with fifty-eight people who had typical color vision. The observers judged the size of the color difference in each of four pairs of lights close to a match. Their judgments differed appreciably. An average observer might serve well enough in designing the display. To find out what you or I could see on it, I’d still pull up the chair.
+
+::: {#plate-4 .art-plate}
+![*From the other chair*](plates/print/chapter3.jpg){fig-alt="A black line steps across yellow and cobalt fields, dividing some colored planes and joining others. Small red marks interrupt two outer edges." fig-pos="H" width="100%"}
+:::
+
+## Which way the band leans
+
+There’s an experiment I’d like to try on this screen. Before using the lamps to draw anything, we’ll go back to taking turns at the controls. We’ll keep the black cross to steady the eye and give each of us the same time to get used to the background. You can approach the match you made earlier from several different settings, to see how well it holds up. We’ll save the settings for a pair that match for you and try them on me. In one of two intervals the mixture changes. If I can regularly tell you which interval it was, we’ll keep that pair. Call it Pair A. On our sheet you’ll be Observer 1 and I’ll be Observer 2.
+
+For Pair B I take the controls and find a match of my own. We check the two mixtures on you. If the exchange is easy for you to see this time, we have our second pair. Whether we can find both pairs depends on the range of the lamps, the differences between our eyes and how small a change either of us can pick out. With both pairs in hand we can try something neither of us has yet seen on this screen.
+
+Light the round patch with the first mixture in Pair A. Then give a narrow bar running across the black cross the light from the second mixture. Its top leans a little to one side of the vertical. On other trials we can have it lean as far to the other side. We’ll choose the direction at random each time. There are two buttons within reach of the chair, one for a left tilt and one for a right.
+
+So far you’ve judged *when* the mixtures change. To see the bar you have to tell *where* we’ve used each one. If your match for Pair A holds all along the bar, there’s no usable change at its edge for your eye to follow. A guess one way is as good as a guess the other. For me there’s a visible difference between these mixtures. If that gives me enough contrast to trace a bar this size, I should get its tilt right more often than I would by guessing. With the screen in the same place and the bar at the same angle, we can call up Pair B. Now it’s you who should be able to see which way it leans.
+
+::: {#figure-5 .scientific-diagram}
+![*Figure 5. A slanting bar marks a pair of mixtures expected to give that observer enough contrast to judge the tilt. The direction shown is an example. We would choose it at random on each trial.*](book_art/ch3.png){fig-alt="In the two-by-two table, Pair A matches for Observer 1 and gives Observer 2 a visible tilt cue. Pair B gives Observer 1 a tilt cue and matches for Observer 2. A slanting bar marks each predicted cue." fig-pos="H"}
+:::
+
+We’d give ourselves some trials with a plainly visible bar first. Both of us ought to be able to judge its tilt and reach for the right button. It takes longer to establish what happens with a faint bar. Guess at every tilt and over time you’ll still get about half of them right. We’d need enough fresh trials to tell how small an advantage over guessing we might be missing.
+
+Keep your gaze on the cross and think about the upper tip of the bar. Its light falls on a different part of your retina from the light at the cross. Suppose the mixtures match beautifully at the center but one looks a little brighter near the tip. That one bright spot would be enough to guide your finger to the right button. Even a little fringe left by the optics could give it away. We need a match across the whole bar, at the light level and for the viewing time we’ve chosen, since cones and other light-sensitive cells may contribute differently under those conditions. If you saw a tilt we’d expected you to miss, that tip would be a good place to start looking.
+
+Before anybody draws a figure, we’d have measurements of the light from the lamps and of the matches each of us could make. On the strength of those measurements, I could sit you in front of a screen on which the patch looked even. I could bring a tilted bar into view for you by making the very adjustment that made it disappear for me. The difference between our viewpoints reaches right down to what we can make out from the same chair. It has a physical shape we can trace in the way the light meets each eye.
+
+Suppose it works. You sit quite still, your eyes on the cross, and then your hand moves to the button on the left. My notes show which way the bar leaned. I even have the figures that allowed me to predict this would be one of your easy trials. For a moment before your hand moved, you were looking at it.

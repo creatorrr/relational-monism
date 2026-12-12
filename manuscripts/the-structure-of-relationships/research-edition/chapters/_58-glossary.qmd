@@ -1,0 +1,263 @@
+::: unnumbered
+# Glossary {#glossary .unnumbered}
+
+These are the words to which the book gives a meaning of its own. Several were given one meaning early and another later. Each sense is listed in the order it was adopted, with the chapter where it took over, and a later sense replaces an earlier one unless the entry says that both remain in use.
+
+[accessible quality-space]{#g-accessible-quality-space .gterm}
+: *[Chapter 30](#ch-quality).* The geometry of the distinctions that a given reader can make among stated alternatives. It depends on the interaction between reader and source and is what a perspective pictures. It need not exhaust the organization, and a distance in it is not by itself a measure of experience.
+
+[accommodation]{#g-accommodation .gterm}
+: *[Chapter 22](#ch-freedom).* Coming through a disturbance by persisting in a different configuration. A central spot that survives a lopsided crowd by retreating from it has accommodated. The change by which it survives is also a record of the disturbance.
+
+[adequacy]{#g-adequacy .gterm}
+: A description is adequate for a stated purpose when it preserves what that purpose requires. A model of a spring can predict every load measured at its ends and leave out the junction that transmits the force. To identify the form of the assembly we need grounds for saying which relationships constitute it. [Note K](#adequate-physical-forms).
+
+[belonging]{#g-belonging .gterm}
+: *[Chapter 32](#ch-horizons).* For a self-maintaining loop, support membership is tested by dependence in both directions: the thing supports the loop and the loop helps maintain the thing. An event enters a continuing history through physical routes that carry its consequences, which may run one way. Participation in an encounter need not be participation in a maintenance loop or reach a reader. Establish the relationships constituting the specified form before testing its horizon.
+
+[boundary]{#g-boundary .gterm}
+
+: *Sense 1, [Chapter 5](#ch-where-object-ends).* A line dividing a set of parts into two groups such that no connected term has members on both sides. The two sides are then exactly independent. This is the boundary of correlation, and it answers one question only: which things vary together.
+
+  *Sense 2, [Chapter 14](#ch-where-is-memory).* No longer one line. A record has four extents, and the word boundary is used only with a qualifier that says which is meant.
+
+  *Sense 3, [Chapter 22](#ch-freedom).* For an organization the list of edges grows again: where it can be seen, how far its supply reaches, the smallest enclosure in which it survives, and the limit of the changes it can undergo and still be what it is. The last is not a region of space.
+
+[carrier]{#g-carrier .gterm}
+: *[Chapter 8](#ch-outlives-parts).* The parts that hold a relationship or a message at a given time. The carriers can change while what is carried does not, as when the tie between spins A and B becomes a tie between B and C.
+
+[certainty]{#g-certainty .gterm}
+
+: *Sense 1, [Chapter 13](#ch-forget-or-reader).* How well a given reader can tell two equally likely histories apart, on a scale from 0 to 1. It is the trace norm of the connected term between the history label and the reader’s record, which equals the trace distance between the two possible records. The best guess succeeds with probability (1 + certainty)/2, so 0.8 means 90%. Earlier studies call it the grouped history norm or the record distance.
+
+  *Sense 2, [Chapter 27](#ch-same-knowledge).* At even odds two readers can guess equally well and differ in which individual answers one can trust. For two finite classical record families and exactly two histories, the optimum guessing scores over *all* priors determine their unrestricted comparison. For more histories we must ask whether one translator works for the whole family. [Note H](#graded-record-tests) treats claims with several alternatives.
+
+[closure]{#g-closure .gterm}
+: *[Chapter 11](#ch-two-fading-memories).* A smaller description has closure when it predicts its own changes without consulting what was left out. Closure is necessary for a description to stand alone and is not sufficient for it to be worth having, since a description that keeps nothing is perfectly closed.
+
+[compression]{#g-compression .gterm}
+: *[Chapter 6](#ch-relationship-becomes-property).* A description that keeps fewer variables than it was given. It is good for a task if the variables kept still supply what the task needs. Grouping parts is not compression, because grouping loses nothing.
+
+[congruence]{#g-congruence .gterm}
+
+: *Sense 1, [Chapter 28](#ch-joining-moving-matching).* Two complete hierarchies are congruent if every operator of one matches the corresponding operator of the other after a stated relabeling of parts and stated local rotations. This tests sameness of structure in a state. Support and use require further tests.
+
+  *Sense 2, [Chapter 28](#ch-joining-moving-matching).* Exact congruence at a stated extent requires an invertible, physically interpreted correspondence preserving the admissible descriptions, what actually obtains, and the physical structure specified for comparison. Where smaller extents are compared, translating a whole and then restricting it must agree with restricting first and translating the part. Effective congruence applies this test at a retained interface under stated conditions.
+
+[connected]{#g-connected .gterm}
+
+: *Sense 1, [Chapter 3](#ch-two-spins).* Of a statistic: what is left of a joint average after the product of the separate averages has been subtracted. For two quantities it is their covariance.
+
+  *Sense 2, [Chapter 4](#ch-orders).* Of a term in the hierarchy: the operator cumulant, obtained by the partition subtraction. It is a coordinate of the joint state, not a measure of how much information first becomes specified by that marginal.
+
+[correspondence]{#g-correspondence .gterm}
+: *[Chapter 28](#ch-joining-moving-matching).* A translation between two systems that commutes with the interventions that matter: intervening and then translating gives the same result as translating and then making the corresponding intervention. It is closure applied across two systems.
+
+[deficiency]{#g-deficiency .gterm}
+: *[Chapter 27](#ch-same-knowledge).* The smallest worst-case error, in total-variation or trace distance, that any permitted translator leaves when it turns reader A’s records into reader B’s. It is directed: at the notch it is 0 from B to A and 0.15 from A to B. Zero in both directions means the two families of records are equivalent for the alternatives in question.
+
+[dependence thesis]{#g-dependence-thesis .gterm}
+: *[Chapter 34](#ch-count-now).* Quality supervenes, within the relevant physical laws, on an appropriate organizational basis, which may include surroundings and history, without a claim of identity. It leaves the basis and extent of phenomenal character open. Introduced in the closing invitation as a way for a reader who rejects identity to use the same calculus. Physical identity makes the stronger claim that quality is some physical aspect itself; relational identity identifies that aspect with organization.
+
+[encounter]{#g-encounter .gterm}
+
+: *Sense 1, [Chapter 23](#ch-reader-recovers).* Any actual physical interaction between two organizations. An encounter may or may not leave differences in one of them that depend on the other.
+
+  *Sense 2, [Chapter 30](#ch-quality).* An actual physical interaction between organizations, now set beside reading. Two different preparations may leave a reader in exactly the same state: it has had an encounter in each case and has read nothing that separates them. The capacity to encounter a difference is not an encounter.
+
+[exact establishment]{#g-exact-establishment .gterm}
+: A particular reading establishes a claim exactly, under the stated premises, when at least one admissible history yields the reading and every such history makes the claim true. The instrument may leave the answer open on another trial. [Chapter 27](#single-mark).
+
+[extent]{#g-extent .gterm}
+: *[Chapter 14](#ch-where-is-memory).* One of four regions that belong to a record. Its extent of correlation is what varies with it. Its extent of readout is where it can be read to a stated accuracy. Its extent of support is whatever keeps it stable, changes it or restores it. Its extent of function is whatever process uses it. The four can have different edges in the same matter, and none need be unique.
+
+[grounding]{#g-grounding .gterm}
+: The grounds for deciding which physical histories must be considered when interpreting a record. A gauge may have a loose wire whose condition nobody has checked. If a gap can never light the lamp, every history that gives a light still contains a connection. An earlier shift can supply the calibration. A fault that could light the lamp over a gap would call that conclusion into question. [Note M](#grounded-reading-histories).
+
+[hierarchy]{#g-hierarchy .gterm}
+
+: *Sense 1, [Chapter 4](#ch-orders).* The full list of connected terms of a set of parts, at every order, with the single-part states counted as the first order. The hierarchy and the joint state determine each other exactly.
+
+  *Sense 2, [Chapter 26](#ch-reduced-description).* Still the full list of connected terms, and still exact. No longer taken to be the description of an organization. It is one chart of it, often uneconomical, and a representation is judged by what it predicts and not by how many orders it keeps.
+
+[history]{#g-history .gterm}
+
+: *Sense 1, [Chapter 13](#ch-forget-or-reader).* A label, written $H$, for which of several specified things happened earlier. The experimenter keeps it in a register of their own, and the system need not contain it or be able to read it.
+
+  *Sense 2, [Chapter 32](#ch-horizons).* A continuing history is the sequence of encounters whose consequences an organization carries forward along routes it uses. It can be shared, and after a division it can be inherited by more than one system.
+
+[horizon]{#g-horizon .gterm}
+
+: *Sense 1, [Chapter 28](#ch-joining-moving-matching).* Of a detector, for a stated problem: the set of questions that the permitted encounters can carry back from the detector to a source. A coupling can bring a collective difference inside it without creating the difference.
+
+  *Sense 2, [Chapter 32](#ch-horizons).* Of a subject: the extent of the continuing reading organization within which distinctions become jointly available to shape its history. Defined by joint availability and not by size. The constitutive horizon covers maintained capacities, and the encounter horizon covers what was acquired and carried forward on one occasion. A process can use two readings together and keep only their product. An archive can keep both values without either ever shaping a later choice. [Note K](#recovering-two-records) works out the difference. Horizons can nest and overlap.
+
+[identity conjecture]{#g-identity-thesis .gterm}
+: Chapter 1. Physical identity is the ontological commitment that quality is identical to some physical aspect of reality. The relational identity conjecture proposes that this aspect is physical relational organization at every scale. Physical identity together with physical exhaustiveness entails relational determination of character. Relational identity asserts constitution, and that a genuine difference of complete organization is a difference of complete character. Partial records or effective congruence do not establish congruence of the complete form.
+
+[inventory]{#g-inventory .gterm}
+: *[Chapter 1](#ch-how-many-objects).* The view that the world comes already divided into listed things, each with its properties. A list of this kind is fixed by the question it was made to answer. We start from the inventory and collect what it leaves out.
+
+[irreducible information]{#g-irreducible-information .gterm}
+: *[Chapter 4](#ch-orders).* The drop in maximum entropy when marginals of one further order are specified, with the smaller marginals fixed. The nonnegative drops sum to total correlation. Unlike a cumulant, this asks what the smaller tables leave undetermined.
+
+[leakage]{#g-leakage .gterm}
+: *[Chapter 5](#ch-where-object-ends).* The sum of the trace norms of all the connected terms that cross a line. Small leakage puts a small ceiling on the error of treating the two sides as independent. Large leakage shows nothing, because copies of one fact are counted once for every pair that straddles the line.
+
+[look-alike]{#g-look-alike .gterm}
+: *[Chapter 12](#ch-look-alikes).* Two preparations are look-alikes for a reader when the reader’s records of them match, exactly or within a stated threshold. The relation involves the reader as well as the pair. Metamers in color vision are look-alikes for the eye under one lamp.
+
+[marginal]{#g-marginal .gterm}
+: *[Chapter 2](#ch-two-cards).* What one part shows on its own: its probabilities with everything the other parts might show added over. For quantum parts the marginal is the reduced state, which answers every question about that part alone and no question that involves another part.
+
+[memory]{#g-memory .gterm}
+: *[Chapter 9](#ch-empty-memory).* A device whose later readings track its earlier inputs, as shown by a test that uses inputs the reader does not already know and compares the readings with them afterwards. A device can be a memory while holding nothing in particular, and a state with no connected terms can sit in one.
+
+[narrator]{#g-narrator .gterm}
+
+: *Sense 1, [Chapter 31](#ch-red-replacement-witness).* The physical organization through which a person gives an account of an encounter.
+
+  *Sense 2, [Chapter 33](#ch-narrator).* A role in a network of actual processes and not a place. The narrator is a reader of other readers. It speaks for an organization without encompassing it, and it has no automatic record of the distinctions it cannot make.
+
+[object]{#g-object .gterm}
+
+: *Sense 1, [Chapter 1](#ch-how-many-objects).* Whatever has a line on an inventory.
+
+  *Sense 2, [Chapter 5](#ch-where-object-ends).* A group of parts with no connected term, of any order, crossing its boundary. On this sense an object is a knot of relationships, found by measurement instead of being read off a list. It replaces the first sense. What it cannot say is what keeps the object in being or what uses it.
+
+  *Sense 3, [Chapter 8](#ch-outlives-parts).* Something that goes on being itself while its material is replaced or moved. We tried this as a definition through Part III and withdrew it, because what persists is of three separate kinds. It stays as a requirement on every later sense: an account of objects has to say what makes this flame the same as that one.
+
+  *Sense 4, [Chapter 26](#ch-reduced-description).* An organization taken at a particular scale and over a particular stretch of time, identified by the distinctions it keeps and by what they let us predict or test. Its parts may be replaced and it may depend on exchange with its surroundings. The earlier senses survive as special cases: the inventory line is the object as fixed by one question, the knot is its extent of correlation, and what persists is what it keeps.
+
+[order]{#g-order .gterm}
+: *[Chapter 4](#ch-orders).* For a connected cumulant, the number of sites in its subset. Other questions give order other meanings. How many sites must be seen together to rule out a candidate configuration? How much further information do joint probabilities at each order supply? How many inputs enter a term in an expansion of an intervention response? For fair parity signs the first three meanings agree. Four copies can have a fourth cumulant although their pair constraints determine which configurations are possible and their pair probabilities fix the full law.
+
+[organization]{#g-organization .gterm}
+
+: *Sense 1, [Chapter 1](#ch-how-many-objects).* Organization is the structure of physical relationships, including the constraints they exhibit. A constraint can limit which values occur together or govern how probabilities are distributed among them.
+
+  *Sense 2, [Chapter 16](#ch-spot-needs-supply).* The physical relationships that constitute a thing or process. Here the word is applied to patterns that persist through continuing exchange with their surroundings, so that their support includes a supply. The candle flame and the fed spot are the model cases. What an organization needs cannot be read from a picture of it.
+
+  *Sense 3, [Chapter 30](#ch-quality).* At a stated extent, a spring’s restoring relationship constrains its force at each extension. The spring has this relationship even at rest. For an embedded dynamical model we specify observables, a state, dynamics with any relevant history, and the surrounding couplings. The word includes the relationships that make a transformation available, whether or not it occurs. Weights of an ensemble, labels, coordinates and hierarchies are descriptions of an organization. Neither describing it nor observing it makes it an organization. The identity we claim is with the organization and with no description of it.
+
+[part]{#g-part .gterm}
+: *[Chapter 6](#ch-relationship-becomes-property).* Whatever a description treats as a unit that can be prepared and read on its own. The choice is ours and has to be reported. The atoms of a crystal and its modes of vibration are two choices of parts for the same matter, and they disagree about which parts are independent.
+
+[participation]{#g-participation .gterm}
+: *[Chapter 31](#ch-red-replacement-witness).* Taking part in the relationships that constitute a larger process. A participant need not be able to read the organization it takes part in, which is why silent change is possible.
+
+[persistence]{#g-persistence .gterm}
+: *[Chapter 8](#ch-outlives-parts).* Lasting through change, of which there are three kinds. Structural persistence is a pattern keeping a specified shape. Informational persistence is an earlier distinction staying readable by a specified receiver. Dynamical persistence is an effective law continuing to predict correctly after the conditions change. Each has its own test, and any one can hold without the others.
+
+[perspective]{#g-perspective .gterm}
+
+: *Sense 1, [Chapter 23](#ch-reader-recovers).* The set of differences in a source that are available through a given reader’s coupling, at a given time and a given level of noise. It has a geometry, with directions along which it is sharp and directions along which it is blind. For small disturbances and Gaussian noise that geometry is an information matrix. A perspective changes during an encounter and after it.
+
+  *Sense 2, [Chapter 27](#ch-same-knowledge).* Perspectives can be ordered. For Gaussian readers of a free vector source, one perspective contains another exactly when the difference of their information matrices is positive semidefinite. Many pairs are not ordered either way, like the sum and difference meters. For deterministic records on a common family of histories, one reader preserves all the other’s distinctions when each of its own record fibers lies inside a fiber of the other. For noisy readers, the probabilities of the different records matter too.
+
+[physical exhaustiveness conjecture]{#g-physical-exhaustiveness-conjecture .gterm}
+: *[Chapter 1](#ch-how-many-objects).* Wherever there is a physical difference, some physical relationship or constraint also differs. If the relationships and constraints match throughout, the conjecture allows no further physical difference between the two cases. An intrinsic nature that necessarily goes with a given organization is compatible with that claim. The [identity conjecture](#g-identity-thesis) addresses what gives a thing its character.
+
+[process]{#g-process .gterm}
+: *[Chapter 10](#ch-processes).* The rule by which outputs come from inputs, for every input allowed. A process has a hierarchy of its own, built from its Choi state, and a connected term in it is a relationship among the things the process does at different sites.
+
+[property]{#g-property .gterm}
+: *[Chapter 6](#ch-relationship-becomes-property).* A relationship among smaller parts, recorded as a feature of the larger part that contains them. The stiffness of a rail summarizes the relationships among its fibers that the rest of the chair responds to. The parity of a triple of signs is a property of the triple that no single sign has.
+
+[quality]{#g-quality .gterm}
+: Chapter 30. Qualitative character: what a particular thing or happening is, as the particular thing it is. For a human experience it includes what the experience is like. Physical identity identifies quality with a physical aspect; relational identity conjectures that this aspect is physical organization. Under relational identity, complete concrete character is as fine-grained as the complete physical form at the fixed extent. A shared physical feature and an equality of records at a specified reader are narrower comparisons; see [Chapter 31](#what-same-red-keeps). Particular character does not imply narrator access, human sensation or unified subjecthood.
+
+[reader]{#g-reader .gterm}
+
+: *Sense 1, [Chapter 1](#ch-how-many-objects).* Whoever or whatever ends up holding the result of a reading. Through the first three parts the reader is you, with as many detectors as you like and freedom to compare any of them.
+
+  *Sense 2, [Chapter 12](#ch-look-alikes).* A specified measurement channel: a definite physical arrangement, with a place, a coupling and a noise level, that takes a preparation and returns a record. Two readers with the same number of detectors can differ widely in what they find out. This sense replaces the first, in which the reader was whoever held the result and could compare anything with anything.
+
+  *Sense 3, [Chapter 23](#ch-reader-recovers).* A reader need not be an instrument that we attach. Any organization whose state after an encounter depends on what it met is playing the role of a reader, and a recovering reader is one that can play it again. For a given pair of source preparations, the degree of reading is how well the responses can be told apart with the specified measurement at the specified time. [Two coupled spins](#reciprocal-spin-reading) show how changing the recipient’s preparation changes the distinction available there. Measuring that distinction is itself a reading in sense 2.
+
+  *Sense 4, [Chapter 31](#ch-red-replacement-witness).* Readers can read readers. A reader placed inside a reader is one more physical organization under the same limits, and no chain of them ends in a final observer.
+
+[readership principle]{#g-readership-principle .gterm}
+: *[Chapter 1](#ch-how-many-objects).* The book proposes the following principle. Establishing that a physical organization exists is itself a reading. Its warrant comes from a physical route by which the organization, or evidence bearing on its existence, becomes available to a reader.
+
+[reading]{#g-reading .gterm}
+: *[Chapter 30](#ch-quality).* An encounter that makes some distinction among alternatives of the source available to a reader. Evidence may also reach a later reader through a stored record and an inference whose premises can be checked.
+
+[realization]{#g-realization .gterm}
+: *[Chapter 31](#ch-red-replacement-witness).* To realize a quality is simply to be the organization whose character it is. Realization is not a further property conferred on an organization. Distinguished from reading it and from participating in a larger organization that includes it.
+
+[record]{#g-record .gterm}
+: *[Chapter 1](#ch-how-many-objects).* Something left in one place by what happened, which stays, and from which what happened can later be told. The pencil mark in the notebook is the model case. Which earlier events it distinguishes depends on how the mark was made and what could have happened to it afterwards.
+
+[record fiber]{#g-record-fiber .gterm}
+: The admissible alternatives that give the same specified record. For a fully described trial the record has a definite value. A model that leaves the trial outcome random supplies a law for possible values. One can hear a single click without knowing that law. [Note M](#grounded-reading-histories).
+
+[recovering reader]{#g-recovering-reader .gterm}
+: *[Chapter 23](#ch-reader-recovers).* An organization that returns to the state it was prepared in, or close enough, after an encounter that left some differences in its surroundings available in its response. A damped oscillator is one. The fed spot is one whose shape recovers quickly and whose position hardly recovers at all.
+
+[reference]{#g-reference .gterm}
+
+: *Sense 1, [Chapter 8](#ch-outlives-parts).* A system kept out of the action so that what arrives later can be compared with it. In the spin exchange, one member of the original pair stays in place. Its correlation with the recipient gives evidence of transfer that the recipient’s final state alone could never supply.
+
+  *Sense 2, [Chapter 18](#ch-scar).* Something outside a system in relation to which a particular record is defined. To read the spot’s displacement, we need its position on the sheet. To read a phase, we need a clock. Naming the alternative histories specifies the comparison we want to make. The reference supplies a physical part of the reading.
+
+[relationship]{#g-relationship .gterm}
+
+: *Sense 1, [Chapter 2](#ch-two-cards).* Two records have a relationship when their joint results depart from what their separate chances predict.
+
+  *Sense 2, [Chapter 4](#ch-orders).* Any number of records can have a relationship. Connected terms describe relationships on specified subsets by partition subtraction. A term on a subset is not necessarily a relationship that the smaller marginal tables leave undetermined.
+
+[replacement]{#g-replacement .gterm}
+: *[Chapter 28](#ch-joining-moving-matching).* A substitute for a component that takes part in making the next record through the same interfaces. A translator can reproduce a record with resources of its own. A replacement is tested by disturbance and by what it depends on, and not by one matching output.
+
+[reset error]{#g-reset-error .gterm}
+: *[Chapter 24](#ch-recovered-or-gone).* The most that any permitted probe could reveal about a reader not being fresh, taken over the permitted histories. It separates recovering the capacity to read from losing the record of what was read. A reader can hold no trace of which history occurred and still have a large reset error.
+
+[residual]{#g-residual .gterm}
+
+: *Sense 1, [Chapter 2](#ch-two-cards).* The actual probability of each joint result minus the probability that independence would predict from the marginals. It is zero in every row exactly when the parts tell you nothing about each other.
+
+  *Sense 2, [Chapter 3](#ch-two-spins).* For states that can be read along more than one setting, the residual is the joint state minus the tensor product of the local states. It is a difference of two states and is not a state. Its entries have both signs. For two parts it is written $K_{AB}$.
+
+[restoration]{#g-restoration .gterm}
+: *[Chapter 22](#ch-freedom).* Coming through a disturbance by returning toward the form one had. The outline of a stable spot is restored.
+
+[route]{#g-route .gterm}
+: *[Chapter 8](#ch-outlives-parts).* The chain of dependences by which a later value came from an earlier one. Two routes can produce identical records. Interrupting a link and tracing the downstream change can help identify a route. To establish which route operated on a particular trial, a later reader needs surviving evidence about that trial. [Note M](#grounded-reading-histories).
+
+[scar]{#g-scar .gterm}
+: *[Chapter 18](#ch-scar).* Any measurable trace that an injury leaves behind. The scar of a cut on a fed spot, as far as our readers can find it, is the spot’s displacement, which is a relation between the spot and the sheet.
+
+[self-metamer]{#g-self-metamer .gterm}
+: *[Chapter 15](#ch-part-records-whole).* Two allowed arrangements of a system that give a reader inside the system identical records. They are look-alikes for an internal reader. Their existence follows from counting: a record with fewer states than there are alternatives must give some alternatives the same record.
+
+[state]{#g-state .gterm}
+
+: *Sense 1, [Chapter 25](#ch-state-carries).* What has to be carried forward in order to predict the next encounter. For the recovered fed spot the two coordinates of its center are a very good state. A state is a description with closure that also holds the distinctions later readings will ask about.
+
+  *Sense 2, [Chapter 26](#ch-reduced-description).* Made exact: fix a reader, the probes that can physically be applied in future, and the times of the records. Two histories are in the same predictive class if every allowed future gives the same distribution of records for both, and the state is the class. It belongs to an interface. Two things in the same state at one interface can differ physically.
+
+[subject]{#g-subject .gterm}
+: *[Chapter 32](#ch-horizons).* Proposed: the organization of a continuing history. No separate witness stands behind it, and no scale is privileged.
+
+[supervenience]{#g-supervenience .gterm}
+: *[Chapter 34](#ch-count-now).* No difference in a dependent property without a difference in its specified basis. Here the dependence thesis is nomological. The condition does not itself supply a computable law or guarantee physical access to the basis. Operational sufficiency for a specified reader can be tested by translation; it is not the same as dependence of qualitative character.
+
+[trace norm]{#g-trace-norm .gterm}
+: *[Chapter 4](#ch-orders).* The sum of the absolute values of the eigenvalues of a connected term. It is the strongest response any measurement with outcomes between −1 and +1 can give to the term. Half of it is the weight of each of the two preparations hidden in the term’s signs.
+
+[translation]{#g-translation .gterm}
+: *[Chapter 27](#ch-same-knowledge).* A process that turns one reader’s record into an imitation of another reader’s record, with no other access to the source. One translator has to serve for every history, because it is not told which occurred. Reader A knows at least what reader B knows about a set of alternatives if a translation from A to B exists with no error.
+
+[use]{#g-use .gterm}
+: *[Chapter 19](#ch-use).* A process uses a record when changing the record, with everything else held matched, changes what the process does. Correlation between a record and an outcome does not establish use. The matched intervention we rely on is the replay: the process is fed a record from another run and stays exactly as busy.
+
+[viability]{#g-viability .gterm}
+: *[Chapter 22](#ch-freedom).* Fix the set of states that satisfy the conditions a thing must stay within. Its viability is the question of which starting states have a trajectory that stays inside the set. Formation, maintenance and recovery are three different viability tests.
+
+[warrant]{#g-warrant .gterm}
+: The grounds a reader has for a claim on a particular occasion. A record can support a claim while leaving other explanations open. A test’s false-affirmation rate tells us how often that procedure accepts in cases where the claim is false. Different wirings can give the same evidence about a spring if they produce each pair of marks with the same probability on each kind of housing. In the cabinet experiment the gauges can establish their pattern of agreement while a shared switch leaves their accuracy about the spring open. [Chapter 29](#two-gauge-displays).
+
+[witness]{#g-witness .gterm}
+: *[Chapter 31](#ch-red-replacement-witness).* A further organization that reads a first one. On our claim the first has its character independently of a witness. Warrant for asserting that a particular organization exists comes through a physical reading history, which can include other readers and their records.
+:::

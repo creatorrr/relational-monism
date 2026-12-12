@@ -1,0 +1,289 @@
+## Note M · What the spring possesses and what the gauge establishes {#note-m}
+
+Two springs rest at their natural lengths. Each ruler shows zero extension and each force gauge shows zero load. Four zeroes are enough to record those readings. A question about the stiffnesses calls for a comparison across extensions. A question about how we know the stiffnesses calls for a history of the measurements, calibrations or inferences that reached the notebook. An earlier measurement can still bear on that question after the spring itself is gone. [Chapter 6](#ch-relationship-becomes-property) follows the first inquiry from a single spring to a pair with a hidden junction. [Chapter 27](#ch-same-knowledge) asks how a particular reading distinguishes the possibilities. The calculus also applies to the clock in [Chapter 10](#ch-processes), the ring register in [Chapter 15](#ch-part-records-whole), and the overlapping accounts in [Chapter 28](#ch-joining-moving-matching). [Chapter 29](#ch-spring) brings these results to the question of what can warrant an assertion of physical existence.
+
+Organization is the structure of physical relationships, including the constraints they exhibit. A constraint can limit which values occur together or fix how probabilities are distributed among possibilities. The relationships in question might involve only a few measured quantities, run across several coupled parts, or extend through an entire history. Which extent is apt, whether it has a stable boundary, and how a physical clock or a witness enters the inquiry depend on the case. The definition imposes no minimum complexity.
+
+The **[physical exhaustiveness conjecture](#g-physical-exhaustiveness-conjecture){.term}** concerns what can differ between two situations. **Wherever there is a physical difference, some physical relationship or constraint also differs.** The point at rest can conceal a difference in the force law. Even an entire force law at the outer ends of an assembly can conceal differences at an internal junction. The conjecture extends to relationships beyond the reach of any gauge. Someone who thinks a spring has an intrinsic nature could accept it, provided that nature could never differ between springs whose relationships and constraints matched throughout.
+
+Our ontological position is **physical identity**: quality is identical to some physical aspect of reality. The **[relational identity conjecture](#g-identity-thesis){.term}** proposes that this aspect is physical relational organization. On that conjecture the spring’s elastic character consists in the relationships sustaining its response to a load, and what it feels like to pull the spring consists in the physical organization of that encounter. A measurement of stiffness describes one constraint. Specifying a physical extent and testing the candidate form gives evidence for its constitution, not evidence that quality has suddenly become physical.
+
+### The allowed line and the point at rest {#spring-law}
+
+Choose the positive force direction along increasing extension. Let $x$ be extension from natural length and $F$ the restoring force. Hold fixed the particular spring, the length and force standards, and the linear elastic regime, with $k>0$ the spring’s stiffness. The permitted extensions form an interval $I$ containing zero. The description space, the admissible force and extension pairs, and the actual pair for the resting spring are
+
+::: {#eq-spring-rest .display-equation}
+$$\begin{aligned}
+\mathsf X &= I\times\mathbb R,\\
+\mathsf B_k &= \{(x,F)\in\mathsf X:F=-kx\},\\
+\omega &= (0,0).
+\end{aligned}$$ [(98)]{.eqno}
+:::
+
+The spring at rest occupies the origin. Each force line through the origin is a possible account of the four zeroes. The slope is $-k$, so $k=-dF/dx$ distinguishes one spring from another once the axes have physical units. In [Figure 12](#fig-spring-force), a one-millimetre extension gives restoring forces of minus one and minus two newtons. The steepness belongs to each spring while it is at rest. The other points on its line are possible readings under the stated conditions.
+
+Clamp either spring at its natural length and require the clamp to stay fixed. The allowed $(x,F)$ pairs of this clamped model reduce to the origin. To characterize the spring’s stiffness we must allow an imposed extension to vary. The two accounts describe different conditions.
+
+We write a *constrained description* as $\mathcal C=(\mathsf X,\mathsf B,\omega)$, with $\omega\in\mathsf B\subseteq\mathsf X$. Its entries give the candidate descriptions, the physically admissible descriptions, and the one that obtains at the stated resolution. The investigator can leave the last entry unknown. The candidate descriptions may be whole histories or probability laws. Two processes with the same set of outcomes, for example, can assign those outcomes different probabilities. A product decomposition into elementary constituents and an independently specified time are optional structures. The stand-alone essay used $\mathfrak O$ for this triple. Here $\mathcal C$ distinguishes it from the embedded organization model in [Chapter 30](#ch-quality).
+
+[Return to the two slopes on the spring graph.](#spring-ch-law)
+
+### Restricting a description and extending local accounts {#spring-extensions}
+
+Connect the springs end to end and mark the shared junction. Cover the drawing of the second spring. Its pull on the first survives. If the total extension is fixed, force balance and the stiffness of the second spring still limit the extension of the first. Physically detaching the second spring changes the force balance.
+
+An extent $U$ can be a region, a collection of quantities, or the portion of a model retained at a given resolution. Whenever a larger description determines a smaller one, let $r_{UV}:\mathsf X_U\to\mathsf X_V$ be its restriction to extent $V$. For physically meaningful comparisons $W\subseteq V\subseteq U$, we require
+
+::: {#eq-spring-restrict .display-equation}
+$$r_{UU}=\mathrm{id},\qquad r_{UW}=r_{VW}\circ r_{UV}.$$ [(99)]{.eqno}
+:::
+
+Restricting to the same extent does nothing. Hiding detail in two stages gives the same description as hiding it in one. A family of spaces and maps with these properties on a partially ordered family of extents is a *presheaf*. We have to specify which restrictions have a physical interpretation. The smaller possibilities inherited from the assembled system form $\mathsf B_{V\mid U}=r_{UV}(\mathsf B_U)$. An isolated spring can have a different admissible set.
+
+Can several local accounts all hold in one larger situation? For each extent $U_i$, let $A_i\subseteq\mathsf X_{U_i}$ contain the acceptable local readings. A single element can stand for an exact reading, an interval for its tolerance. Their compatible extensions are
+
+::: {#eq-spring-extend .display-equation}
+$$\operatorname{Ext}_U(A_1,\ldots,A_m)=
+\mathsf B_U\cap\bigcap_{i=1}^m r_{UU_i}^{-1}(A_i).$$ [(100)]{.eqno}
+:::
+
+Start with admissible larger descriptions and keep only those that pass every local test. If none remain, the proposed local accounts cannot coexist under the model. One survivor fixes the larger description at its stated resolution. Several survivors leave a distinction open there. When several coordinate descriptions name one physical situation, identify them before counting distinct realizations.
+
+Pairwise agreement on an overlap need not suffice. Give three switches signs $a,b,c\in\{-1,+1\}$. Require opposite signs on each pair. Each pair has two allowed assignments, and the neighboring requirements permit either sign at their shared switch. Yet multiplying $ab=bc=ac=-1$ requires $a^2b^2c^2=(-1)^3$. The left side equals $+1$. No global assignment satisfies all three.
+
+For exact local targets $b_i$ and distances $d_i$ on their spaces, the smallest achievable worst discrepancy is
+
+::: {#eq-spring-discrepancy .display-equation}
+$$\eta_U=\inf_{z\in\mathsf B_U}\max_i d_i\bigl(r_{UU_i}(z),b_i\bigr).$$ [(101)]{.eqno}
+:::
+
+One admissible larger description must fit all the targets. The metrics set the terms of comparison. On a nonempty compact admissible space, with continuous restrictions and continuous metrics, the minimum is attained. Zero then means exact compatibility. Without attainment, zero also allows a sequence whose discrepancies approach zero while no member fits exactly. Estimating the work or energy required to repair an apparatus needs separate physical information.
+
+[Return to the three switches and their local accounts.](#spring-ch-local)
+
+### Two overlapping Bell requirements {#spring-bell}
+
+Request the same pure Bell state $\Phi=|\Phi^+\rangle\langle\Phi^+|$, with $|\Phi^+\rangle=(|00\rangle+|11\rangle)/\sqrt2$, on both $AB$ and $BC$. The shared qubit $B$ is maximally mixed in either request. An exactly pure marginal on $AB$ forces the global state to factor across $AB\mid C$. Its $BC$ marginal would then be a product. The two requests have no common extension.
+
+Here a global candidate is a positive, unit-trace state on three qubits. A simultaneous assignment of predetermined outcomes to every measurement belongs to a different extension problem. The treatment of contextuality by Abramsky and Brandenburger gives an example of the latter \[[81](#ref-abramsky2011)\]. For the quantum marginal problem use trace distance $D(\rho,\sigma)=\tfrac12\|\rho-\sigma\|_1$, the largest difference in probability the states assign to any measurement event. With equal weight for the two targets, the minimum of the worse distance is exactly $1/4$.
+
+To prove the lower bound, put $P=\Phi_{AB}\otimes I_C$ and $Q=I_A\otimes\Phi_{BC}$. For $i=0,1$, let $u_i=|\Phi^+\rangle_{AB}|i\rangle_C$ and $w_i=|i\rangle_A|\Phi^+\rangle_{BC}$. The ranges of $P$ and $Q$ have orthonormal bases given by the $u_i$ and $w_i$ respectively. Their overlaps are $\langle u_i|w_j\rangle=\delta_{ij}/2$. On each two-dimensional span of $u_i,w_i$, the projectors therefore give
+
+::: {#eq-spring-bell-spectrum .display-equation}
+$$\begin{aligned}
+(P+Q)(u_i+w_i)&=\tfrac32(u_i+w_i),\\
+(P+Q)(u_i-w_i)&=\tfrac12(u_i-w_i).
+\end{aligned}$$ [(102)]{.eqno}
+:::
+
+The two spans are orthogonal, and $P+Q$ vanishes on the remaining four dimensions. Its largest eigenvalue is $3/2$. Every state $\rho$ satisfies $\operatorname{Tr}(\rho P)+\operatorname{Tr}(\rho Q)\leq3/2$. At least one Bell-event probability is at most $3/4$, whereas the requested pair gives that event probability one. Its trace distance from the target must be at least $1/4$.
+
+For attainment use the two unit vectors $v_i=(u_i+w_i)/\sqrt3$. In $ABC$ order they are
+
+::: {#eq-spring-bell-vectors .display-equation}
+$$\begin{aligned}
+v_0&=(2|000\rangle+|110\rangle+|011\rangle)/\sqrt6,\\
+v_1&=(|001\rangle+|100\rangle+2|111\rangle)/\sqrt6.
+\end{aligned}$$ [(103)]{.eqno}
+:::
+
+Take the equal mixture $\rho_*=(|v_0\rangle\langle v_0|+|v_1\rangle\langle v_1|)/2$. Tracing out $C$ gives diagonal entries $(5,1,1,5)/12$ in the usual two-qubit basis. The only off-diagonal entries are $1/3$ between $00$ and $11$, in both directions. Exchanging $A$ and $C$ gives the same marginal for $BC$. Both marginals are
+
+::: {#eq-spring-bell-optimum .display-equation}
+$$\tfrac34\Phi+\tfrac1{12}(I-\Phi).$$ [(104)]{.eqno}
+:::
+
+Their difference from the target has eigenvalues $-1/4,1/12,1/12,1/12$. Half the sum of the absolute values is $1/4$. This one admissible state attains the bound on both pairs. The calculation concerns these two specified targets, these overlapping pairs and this metric. Related tradeoffs appear in work on singlet monogamy \[[82](#ref-kay2009)\].
+
+[Return to the overlapping pair requests.](#spring-ch-local)
+
+### Joining two springs and eliminating the junction {#spring-composition}
+
+Suppose two devices with outer quantities $a,b$ share an interface quantity $j$. If connection requires the same $j$ on both sides, take triples $(a,j,b)$ satisfying both local constraints and any additional junction conditions. When matching the value of $j$ is the sole junction requirement, hiding it leaves the effective relation
+
+::: {#eq-spring-join .display-equation}
+$$\mathsf B_{\mathrm{eff}}=
+\{(a,b):\exists j,\ (a,j)\in\mathsf B_A,\ (j,b)\in\mathsf B_B\}.$$ [(105)]{.eqno}
+:::
+
+A pair of outer values survives if at least one possible junction value makes both sides admissible. This is relational composition. Willems used admissible behaviors, interconnection and elimination of latent variables to describe open dynamical systems whose behaviors are time trajectories \[[83](#ref-willems2007)\]. The spring example uses the operation on a static constitutive relation.
+
+For positive tensile load $f$, a spring of positive stiffness $k_i$ has extension $x_i=f/k_i$ in the linear regime. For quasistatic series loading, force balance at the junction gives a common $f$ and the extensions add. For parallel loading, the fixtures impose a common extension $x$ and the forces $f_i=k_i x$ add. Substitution gives
+
+::: {#eq-spring-stiffness .display-equation}
+$$k_{\mathrm{series}}=\frac{k_1k_2}{k_1+k_2},\qquad
+k_{\mathrm{parallel}}=k_1+k_2 .$$ [(106)]{.eqno}
+:::
+
+Two $3\,\mathrm{N/mm}$ springs therefore give $1.5\,\mathrm{N/mm}$ in series and $6\,\mathrm{N/mm}$ in parallel, as illustrated in [Figure 13](#fig-spring-join). For positive stiffnesses the parallel-to-series ratio is $(k_1+k_2)^2/(k_1k_2)\geq4$, because $(k_1-k_2)^2\geq0$. A pair of $2\,\mathrm{N/mm}$ springs in series has the same outer law as a single $1\,\mathrm{N/mm}$ spring. Access to the junction distinguishes the assemblies. Agreement at their ends in this loading regime supplies no high-frequency comparison. See also [Chapter 28](#ch-joining-moving-matching).
+
+[Return to the two springs and their hidden junction.](#spring-ch-join)
+
+### The first extent that excludes a word {#spring-support}
+
+For a finite classical register on $n$ specified sites, let $\mathsf X$ be the product of their possible values and $\varnothing\ne\mathsf B\subseteq\mathsf X$ the admissible complete words. The projection $r_S$ retains the sites in $S$. Test a word by looking at each subset of at most $k$ sites and checking that its values on that subset occur in some admissible complete word. Different subsets may have different witnesses. The surviving words form
+
+::: {#eq-spring-support-order .display-equation}
+$$\begin{aligned}
+\mathsf B^{(0)}&=\mathsf X,\\
+\mathsf B^{(k)}&=
+\bigcap_{1\leq|S|\leq k}r_S^{-1}\bigl(r_S(\mathsf B)\bigr).
+\end{aligned}$$ [(107)]{.eqno}
+:::
+
+Each new order retains the earlier tests. The last test sees the complete word, so $\mathsf B^{(n)}=\mathsf B$. Measure the exclusion at order $k$ in bits of log count. Across all orders, the successive losses telescope to a single log ratio.
+
+::: {#eq-spring-support-loss .display-equation}
+$$\begin{aligned}
+\gamma_k&=\log_2\frac{|\mathsf B^{(k-1)}|}{|\mathsf B^{(k)}|},\\
+\sum_{k=1}^n\gamma_k&=\log_2\frac{|\mathsf X|}{|\mathsf B|}.
+\end{aligned}$$ [(108)]{.eqno}
+:::
+
+The sum counts the overall narrowing of the allowed set. The individual losses tell us the sizes of the first subsets that register each narrowing. Reconstructing a finite relation from its projections is the join-decomposition problem studied by Gottlob \[[84](#ref-gottlob2012)\].
+
+For four signs with product $+1$, all sixteen words pass through order three. A missing sign can supply the required parity. At order four, eight words survive, for a loss of one bit. If an accessible fifth site records $s=ab$, two three-site constraints, $ab=s$ and $cd=s$, suffice. Eliminating $s$ restores the four-site condition on the original interface. The detectable order depends on the chosen sites.
+
+The finite settled-layout model of [Chapter 15](#ch-part-records-whole) and [Note L](#note-l) gives a less symmetric example. Six corners and six intervening notches form the ring in [Figure 36](#fig-spring-ring). A write puts a bit on every site. Each corner retains its bit. A notch with written value $W$ and neighboring corner values $L,R$ settles to $W\lor(L\land R)$. The six forbidden corner–notch–corner triples have pattern $(1,0,1)$. Any layout respecting all six exclusions settles to itself if written directly. All assignments to any single site or pair of settled sites occur.
+
+To reproduce the count, let $A(c)$ count adjacent pairs of ones in a six-bit corner word $c$, including the last-to-first pair. There are $6-A(c)$ free notches. Each such corner word contributes $2^{6-A(c)}$ settled layouts.
+
+  Adjacent occupied pairs $A$      0    1    2   3   4   5   6
+  ----------------------------- ---- ---- ---- --- --- --- ---
+  Corner words                    18   18   15   6   6   0   1
+  Layouts per corner word         64   32   16   8   4   2   1
+
+Multiply the two rows column by column and add. The result is 2,041. Equivalently, enumerate all 4,096 twelve-bit writes, apply the notch rule, and count distinct output words. The one- and two-site tests accept all 4,096 words. The three-site tests leave 2,041, which satisfy every remaining order. The whole exclusion loss is $\gamma_3=\log_2(4096/2041)\simeq1.00494$ bits. The register and reader examples come from *The Structure of Relationships*, Narrative Edition, Reader and Form, with Explainers, especially its chapter on what a part can record about its whole and its Note L. Transferring the count to a chemical field would require independent grounds for reducing that field to this register.
+
+#### Learning from an allowed pair
+
+Choosing uniformly among those 2,041 layouts and writing twelve independent fair bits before settling give the same support. Under the second preparation a settled layout has $2^{A(c)}$ preimages, since either write at a forced notch gives the same result. A corner $L=0$ lets its adjacent notch $N$ copy the notch’s own fair write, so $P(N=1\mid L=0)=1/2$. Given $L=1$, the notch stays empty only when its own write and the other corner are both zero, so $P(N=1\mid L=1)=3/4$. Every pair assignment occurs. Learning one bit changes the probabilities of the other.
+
+To compare support losses with the entropy hierarchy of [Chapter 4](#ch-orders) and [Note L](#note-l), let $p$ be any law supported on $\mathsf B$. Take $p_0$ uniform on $\mathsf X$, and let $p_k$ maximize Shannon entropy among laws on $\mathsf X$ with the same marginals as $p$ on all subsets of up to $k$ sites. Use bits, $H(p)=-\sum_x p(x)\log_2 p(x)$, with a zero-probability term contributing zero. An excluded projection has zero marginal probability under $p$. Any law with that marginal also gives zero probability to any word having that projection. Consequently $p_k$ is supported on $\mathsf B^{(k)}$. Its entropy deficit from uniform weighting on that set is $\delta_k=\log_2|\mathsf B^{(k)}|-H(p_k)\geq0$. Subtraction gives
+
+::: {#eq-spring-weighting .display-equation}
+$$H(p_{k-1})-H(p_k)=\gamma_k+\delta_k-\delta_{k-1}.$$ [(109)]{.eqno}
+:::
+
+The left side is the information fixed by adding order-$k$ marginals. On the right, $\gamma_k$ counts the new exclusions, and the change in weighting deficit can have either sign. In the ring, a pair can change the weighting while excluding no words. In uniformly weighted four-sign parity, $\delta_k=0$ at every step.
+
+A connected cumulant asks what survives subtraction of the products associated with partitions of a statistical relation. Four perfect copies of one fair sign have fourth joint cumulant $1-3=-2$. Yet their pair constraints already force all signs to agree. The order of a nonzero cumulant, the order that excludes configurations, and the order that fixes entropy through marginals answer three different questions.
+
+[Return to the corner and its neighboring notch.](#spring-ch-register)
+
+### Clocks and physical correspondences {#spring-clock}
+
+If each admissible $c$ has exactly one partner $q$, we obtain a function $q=f(c)$. To read that function as variation in time, the quantity $c$ must serve as a calibrated clock over the interval in question. The pairs alone provide neither a duration standard nor a physical ordering. On the circle $q^2+c^2=1$, a reading $c=0$ admits $q=1$ and $q=-1$. A branch mark can resolve the ambiguity. A direction around the circle and elapsed times between marks need further structure. Rovelli treats mechanics through relations among variables without a privileged independent time variable \[[85](#ref-rovelli2009)\]. To recover a clock, an order, or a rate from a particular physical organization we must show how it provides that structure.
+
+A change from millimetres to metres changes the numerical slope of a spring line. Substitution of a spring twice as stiff changes a slope as well. The force and length standards let us tell what happened. A mere bijection of the two lines would throw away the distinction.
+
+For *exact congruence* at a declared extent, use an invertible and physically interpreted correspondence $f$ of the description spaces. Require $f(\mathsf B_1)=\mathsf B_2$ and $f(\omega_1)=\omega_2$. It must preserve the stated quantity types, couplings and other relevant physical structure. When parts are also compared, translating a whole and restricting to a part must agree with restricting first and translating the part. A comparison involving probability laws or admissible interventions must preserve them as well.
+
+*Effective congruence* applies these requirements at the retained interface. The single spring and series pair in the preceding calculation pass the test at their outer ends under quasistatic linear loading. An internal probe or an experiment at a different frequency poses a further question. [Chapter 28](#ch-joining-moving-matching) applies the same care to translating records and replacing a physical organization.
+
+[Return to the clock and elapsed time.](#spring-ch-clock) · [Return to the test for physical congruence.](#spring-ch-congruence)
+
+### Which claim does the gauge reading settle? {#spring-reading}
+
+A reader is a physical organization through which a distinction about itself, another organization, or an encounter can become available. Its perspective is the structure of the distinctions available through its couplings under stated conditions. The book proposes to call an organization an object when the distinctions it keeps identify it at a scale and over an interval. We can return to a resting spring and identify it. A transient relationship can already be an organization without furnishing an object to revisit.
+
+To ask which stiffness is present, range over a family of $k$ values. At a known imposed extension $x_0$, an ideal force gauge has deterministic reading $R_{x_0}(k)=-kx_0$. At zero extension every candidate stiffness gives zero. At a fixed nonzero extension the noiseless reading distinguishes every stiffness in the family. Suppose instead the reported force may differ from its true value by at most $\varepsilon$. Each predicted record now occupies a closed interval. For two candidates these intervals are disjoint when
+
+::: {#eq-spring-force-resolution .display-equation}
+$$|x_0|\,|k_1-k_2|>2\varepsilon.$$ [(110)]{.eqno}
+:::
+
+The separation of the predicted readings must exceed the combined error widths to guarantee an unambiguous answer on every trial at this extension. The bound gives us two intervals, without assigning probabilities to the marks inside either one. If the intervals overlap, a mark outside their overlap can still identify the spring on that particular trial.
+
+In general, for alternatives $z\in\mathsf B$ and attainable deterministic record $y$, the fiber is the set of physically admissible alternatives consistent with that record. For a claim true on $E\subseteq\mathsf B$, the affirmative test is
+
+::: {#eq-spring-fiber .display-equation}
+$$\begin{aligned}
+\mathsf F_R(y)&=\{z\in\mathsf B:R(z)=y\},\\
+\varnothing&\ne\mathsf F_R(y)\subseteq E .
+\end{aligned}$$ [(111)]{.eqno}
+:::
+
+A nonempty fiber disjoint from $E$ settles the claim negatively. One that intersects $E$ and its complement leaves the issue open. This conclusion concerns one record. To determine a quantity $C$ on *every* attainable record, it must be constant on each fiber. Equivalently, $C=g\circ R$ for a function $g$ on the attained records. Pick any member of $\mathsf F_R(y)$ and define $g(y)$ to be its $C$ value. Constancy makes the choice immaterial. Conversely, this factorization assigns the same $C$ value to every alternative with the same $R$ value. [Note L](#note-l) works through the limits of such a comparison between two reader families.
+
+Once a mark settles a claim, it also settles every weaker claim. Every history left by the mark still satisfies the shorter entry. A mark that merely favors one explanation can behave differently, as the technician discovers when she asks [what made the workshop door lamp flash](#door-warrant).
+
+Consider [a lamp that can fail silently](#one-sided-gauge). Write $S=1$ for a connection in the housing and $K=1$ for a functioning gauge on this trial. The proposed wiring gives $Y=SK$. A lit lamp has just one possible pair of values, $(S,K)=(1,1)$. It settles both the connection and the gauge’s operation on this occasion. An unlit lamp allows $(0,0)$, $(0,1)$ and $(1,0)$. Its failure to light leaves open whether the housing contains a spring.
+
+Suppose the gauge works on a fraction $p$ of trials with a connection. The lit mark has probability $p$ on a connection and zero on a gap. The total-variation distance between the two record laws is $p$. At $p=1/2$ they are only halfway apart. We can take $p$ as small as we like, provided the lit mark remains attainable. Whenever it occurs, the same one pair survives. Exactness here comes from the wiring premise that a gap cannot light the lamp, even if the probability of detecting a connection is unknown.
+
+In a continuous model even an attainable exact value can have probability zero. To infer impossibility from a zero error rate, we need a physical account of the allowed readings at the gauge’s resolution. An allowed quantum measurement yields distributions of records. To compare two such readers, ask how well physically available processing of one reader’s records can reproduce the other’s record laws over the specified alternatives. The direction matters, as do the operations the apparatus can carry out. Even a valid inference on paper has to reach a physical reader through a route that implements or preserves it. See [Chapter 27](#ch-same-knowledge).
+
+[Return to the reading and the alternatives it leaves open.](#spring-ch-reading)
+
+### Establishing the existence of a connection {#spring-warrant}
+
+The proposed **[readership principle](#g-readership-principle){.term}** asks how the claimant acquired grounds for affirming the existence of a particular link. **Establishing that a physical organization exists is itself a reading. Its warrant comes from a physical route by which the organization, or evidence bearing on its existence, becomes available to a reader.**
+
+Take an opaque housing with two marked ends. An elastic connection at its natural length and an empty housing with disconnected ends can both give a zero force reading. If the model includes only connected springs of positive stiffness, every candidate has a connection before any observation. A claim to have learned of the connection from a reading requires credible alternatives in which it is absent.
+
+Suppose the calibrations and apparatus have independent checks and the only credible cases are a gap and a linear elastic link. At a nonzero extension, a reproducible response well beyond the error range for the gap can exclude the gap. If a mechanical stop or another force path could yield the same response, the reading warrants a narrower conclusion. Grounds for the alternatives, their coupling to the instrument, and the interpretation of its record are premises of the fiber calculation.
+
+Calibrate two springs at $3\,\mathrm{N/mm}$, then consult a reliable entry that a technician joined them in series. Under the stated assembly conditions we can infer the effective stiffness $1.5\,\mathrm{N/mm}$ without stretching the joined pair. [Figure 89](#fig-spring-evidence) traces the route through the calibration and connection records. Erase the connection entry and the same calibrations also allow the parallel answer of $6\,\mathrm{N/mm}$. Inspecting the junction, finding an independent build record, or making a discriminating load test could settle which calculation applies. An inspection can miss a hidden force path, a build record can fail to survive, and a load test can lack the needed resolution. Organization requires no witness. The particular claim about this assembly has a reading history, possibly involving several readers, lasting records, and an inference.
+
+Let $H$ be the grounded alternatives consistent with a record. Let $P(z,j)$ say that realization $z$ contains a connection of the kind proposed, with physical description $j$. Exact establishment of existence requires
+
+::: {#eq-spring-witness .display-equation}
+$$H\ne\varnothing,\qquad \forall z\in H\ \exists j\ P(z,j).$$ [(112)]{.eqno}
+:::
+
+This is the test in (111) for the claim “there exists a connection of the proposed kind.” Every surviving alternative must contain one. Its location or other identifying details can vary from one alternative to the next. One compatible model with a connection establishes possibility. One compatible alternative without the connection defeats a claim of exact establishment.
+
+Consider a drawing of numbered rocks joined by an edge. We can establish whether the drawn graph admits a particular extension. To apply the edge to the rocks we must say what physical relationship it represents. Two isolated rocks can have equal temperatures. Two rocks joined by a conducting path of known conductance can have different temperatures and exchange heat. A thermometer reading and a heat-flow measurement bear differently on the two claims. Relabeling the rocks or changing units while preserving their interpretation should preserve the conclusion. Invented graphs also have this representational invariance. The content of the edge and the physical route by which evidence reaches the notebook anchor the proposed correspondence. There is no theory-independent mathematical test that confers physical existence on a structure.
+
+Finally, imagine two replacements that reproduce every record of a chosen apparatus. Equality of the record fibers establishes a result about that apparatus. A claim of the same complete physical form of an encounter requires specifying the relationships whose preservation constitutes that form. Physical identity commits us to a physical account of that human quality; relational identity makes a proposal about its constitution. A claim that this replacement preserves it requires grounds for identifying the relevant form and for saying that this form was carried across. [Chapter 31](#ch-red-replacement-witness) puts that distinction to work.
+
+The first entry about the springs in [Chapter 6](#ch-relationship-becomes-property) can now be read with the grounds for each claim in view. Within the recorded conditions and the accuracy of the instruments the four zeroes establish zero measured extension and zero measured load for both springs. Both slopes remain undetermined. Recording an imposed nonzero extension, the measured force, and the calibration of their units can let tomorrow’s reader recover a relationship the spring already possessed today.
+
+#### Which history could have brought the mark? {#grounded-reading-histories .unnumbered .unlisted}
+
+Yesterday’s page could have reached the second workshop by more than one route. Suppose we allow a live message, a replay from its archive and a transcription onto a fresh page. Each can leave the same words in front of the morning reader. To distinguish those histories, the morning reader needs a check that survives the journey too.
+
+Let $G$ specify the grounds for the preparation, calibration and possible routes. Let $\mathsf{H}_G$ contain the histories admitted on those grounds. At the reader’s answer event $e$, $R_{r,e}(h)$ gives the record physically available to reader $r$ in history $h$. For the actual history $h_*$ put $y=R_{r,e}(h_*)$. The histories still possible at that reading form
+
+$$
+\mathsf{F}_{r,e}(y\mid G)=\{h\in\mathsf{H}_G:R_{r,e}(h)=y\}.
+$$
+
+A nonempty fiber contained in $E$ settles the claim within these premises. If $L$ says that the mark was written from a live measurement of this particular assembly, settling the connection and that history together requires the fiber to lie in $E\cap L$. Listing a route in the history model gives the investigator a possibility to check. Only evidence that reached the morning reader can exclude the rivals for that reader. With a stochastic preparation $\theta$ we instead speak of the law of the record across its possible histories. The law, the mark that occurred and the route that brought the mark to the bench have separate roles in the inference.
+
+Two useful set operations follow immediately. If a relay sends the deterministic message $z=f(y)$, every history giving $y$ also gives $z$. The fiber can grow as detail is dropped. If both records $y,z$ reach one reader, the surviving histories are the intersection of their two fibers. Independence is unnecessary for this intersection. On a common history space, one deterministic record can reproduce another by a mathematical translator exactly when its partition into fibers refines the other’s. That translator may take longer to run than the reader has.
+
+#### Which uncertainty could change the answer? {#claim-defeating-histories .unnumbered .unlisted}
+
+Suppose one calibration allows a little drift and another keeps the original error bound. We can carry both forward in the calculation. Let $s$ describe the source and $a$ the apparatus, including its calibration and the route taken by the record. On the available grounds $G$, admit joint histories $\mathsf H_G\subseteq\mathsf S\times\mathsf A$. The set may rule out some combinations. For a claim about the spring, let $E_S\subseteq\mathsf S$ contain the source states on which the claim is true. A reading $y$ settles it exactly when
+
+$$\varnothing\ne\mathsf F_{r,e}(y\mid G)\subseteq E_S\times\mathsf A.$$
+
+Look down the source column of the surviving pairs. Every entry must satisfy the claim. In symbols, $\pi_{\mathsf S}(\mathsf F_{r,e}(y\mid G))\subseteq E_S$, where the projection keeps just the source. The apparatus entries can differ. If either of two gauges with the silent-failure wiring could have made the affirmative mark, the person who sees it may know that the spring is connected while having no way to tell which gauge was used.
+
+For a claim represented on joint histories by $E\subseteq\mathsf H_G$, keep just the surviving histories in which it would be false. Write this set as
+
+$$\mathsf D_E(y\mid G)=\mathsf F_{r,e}(y\mid G)\cap(\mathsf H_G\setminus E).$$
+
+An attainable mark establishes $E$ exactly under $G$ when this set is empty. For the spring claim take $E=\mathsf H_G\cap(E_S\times\mathsf A)$. A loose wire that can leave the lamp dark belongs in the apparatus model but cannot defeat the conclusion from a lit lamp. A short that could light the lamp over an empty housing can. That gives the technician a reason to try a known gap. A light in that test would expose a fault in the wiring premise. This is a test in Popper’s sense because we can say beforehand which result would count against the premise. [\[116\]](#ref-popper-testing) A run of dark lamps leaves open a fault too rare to have appeared.
+
+The conclusion still depends on our grounds for the joint space. If an overlooked fault is found tomorrow, we must put it on the list and ask whether yesterday’s mark still settles the claim. For a graded test we can bound the false-affirmation rate across the credible apparatus models, including models in which a gap might occasionally light the lamp. That bound concerns the performance of the procedure. A light traced to this assembly can favor a connection even when a gap remains possible. How often would each housing light the lamp under the wirings still in question? If a switch might have reversed its indication, the technician could compare the display with a reading taken on the housing side of the switch. [Note H](#gauge-agreement-network) works through a shared fault that comparisons among the gauges can miss.
+
+Under the proposed readership principle, warrant for asserting that an organization exists requires an actual physical route carrying evidence about it. Write $W(r,e,E\mid G)$ for this warrant and $\Gamma$ for a route that actually delivered the evidence. The principle has the direction
+
+$$ W(r,e,E\mid G)\ \Longrightarrow\ \exists\Gamma\;\mathrm{Evidence}(\Gamma,E,r,e\mid G). $$
+
+A faithful copy and the original page can carry evidence about the same assembly. Establishing which page arrived would be a further reading. A live wire could carry the same mark from every housing. Tracing the wire in that case would settle the route while leaving the spring unknown. The compass needle likewise acquires a distinction about the local field without testing its own response. We could check whether its pivot sticks by turning the instrument in a known field. A scientist can read an instrument that a technician calibrated yesterday. The technician’s checks, the instrument’s response today and the surviving record can all contribute to the scientist’s grounds. The principle puts no obligation on that scientist to repeat every check before using the reading.
+
+The gauge’s chance of lighting over a connection belongs to its physical response under the specified conditions. A claim about that chance calls for evidence of its own. An endless demand for proof would arise if warrant for every claim required the same reader first to establish the reliability of its evidentiary route. The stated principle requires a route carrying relevant evidence. Extending that requirement from assertions of physical existence to all empirical claims would be a further proposal. [Return to the technician’s entry](#spring-ch-warrant).
+
+#### Evidence along a reader’s worldline {#warrant-along-reader-worldline .unnumbered .unlisted}
+
+For a claim made at a particular time, first specify the event at which the reader must give its answer. A record acquired by then has a causal history ending at or before that event. A light signal that *could* have arrived establishes only causal opportunity. A detector must have been coupled to the relevant difference, and a surviving physical channel must have carried the evidence used. A reader may also infer a fact about a remote or untested target from independently grounded preparation records, a tested law, or traces of other events. The claim warranted is the one that follows from those premises and records. A common cause may warrant an inference where no signal arrives from the target itself.
+
+If the surviving histories give different answers, extra calculation on the same record cannot choose among them with certainty. If they all give the same answer, the reader still has to recover it in time. A limit on its memory, energy or available operations can prevent the calculation. The reader must give its answer by the deadline. The technician can inspect the wiring the next morning and revise the conclusion if that inspection uncovers a way the lamp could have lit over a gap. [The reader with a deadline](#reading-deadline) separates the distinctions a register holds from those its user can recover in time.
+
+For a later answer, take the causal past of the later event on the reader’s worldline. For eventual access, ask whether a signal can reach *any* event along that worldline. In cosmology, the particle horizon concerns the reach of signals since the assumed beginning by a specified epoch. An event horizon, when the spacetime and worldline admit one, concerns eventual causal contact. Neither construction specifies a working instrument or establishes that a record survived. A difference that varies independently of every record available to one reader cannot be settled from those records alone. Another reader may be coupled to it. Under exhaustiveness, a physical difference entails a difference in some relationship or constraint. Whether any reader could register that difference is a further physical question. [\[96\]](#ref-horizons-davis) [Return to the copy in the second workshop.](#reading-and-causal-horizons)
+
+[Return to the question of what warrants an existence claim.](#spring-ch-warrant)

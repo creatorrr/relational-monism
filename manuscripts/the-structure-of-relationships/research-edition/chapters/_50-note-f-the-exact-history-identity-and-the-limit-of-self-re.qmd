@@ -1,0 +1,91 @@
+## Note F · The exact history identity and the limit of self-records {#note-f}
+
+This note proves the identity behind certainty: for two equally likely histories, the connected term between the label and the record has a norm equal to the distance between their conditional record states. It extends the identity to unequal odds and gives the counting limits on what a part can record, which are used in [Chapter 13](#ch-forget-or-reader) and [Chapter 15](#ch-part-records-whole).[]{#xloc-note-f}
+
+:::: {#x-note-f .explainer}
+::: {.unnumbered .unlisted}
+#### Note F in plain terms {#note-f-in-plain-terms .unnumbered .unlisted}
+
+Suppose two histories start at equal odds. A reader who must guess which occurred can do better than a coin toss if the histories leave different records. The trace distance between their record states gives twice the best guesser’s advantage over one half.
+
+The same distance is the norm of the connected term between the history label and the record. With unequal odds the formulas change. The counting argument below also shows how many alternatives a small register can identify. A reversible gate gives a case in which the reader acquires a distinction and later loses it while the joint system retains it.
+:::
+::::
+
+Let H be a classical bit with equal prior probabilities, and let ρ₀ and ρ₁ be the conditional states of S. The marginal of H is I/2; that of S is the average of the two conditional states. Subtract the product of the marginals to get K_H:S = Z_H⊗(ρ₀−ρ₁)/4. Because ‖Z‖₁=2, the norm is the trace distance between ρ₀ and ρ₁.
+
+A partial trace or CPTP reader cannot increase the distance. The identity still holds for the output records. On a subsystem U, all cumulants crossing between H and U vanish exactly when the two conditional states on U agree.
+
+In the expansion from [Note B](#note-b), every crossing block contains H. No two such blocks can be disjoint, which gives a tighter linear bound:
+
+::: {#eq-nf1 .display-equation}
+$$\begin{aligned}K_{H:U}&=\sum_{\varnothing\ne S\subseteq U}K_{\{H\}\cup S}\otimes\rho_{U\setminus S},\\\|K_{H:U}\|_1&\leq\sum_{\varnothing\ne S\subseteq U}\|K_{\{H\}\cup S}\|_1.\end{aligned}$$ [(72)]{.eqno}
+:::
+
+*In words.* The grouped term between a history and a reader’s whole record is the sum of the history terms with every sub-group of the record. So the certainty is at most the sum of the norms of those history terms. If a reader’s certainty is high, the history terms that reach its sites must be large at some order.
+
+The bound relates binary distance to the history terms at each order of the microscopic hierarchy. In a parity encoding, all history terms vanish on a proper subset. A reader with access to the full group can distinguish the alternatives perfectly.
+
+These statements concern a specified family of alternatives. A state cumulant without the label need not record that label. We make no priority claim for applying moment-cumulant reconstruction and binary state discrimination to self-observation in this way.
+
+For a write probability p=P(H=1), set Δ=ρ₁−ρ₀ and ρ̄=(1−p)ρ₀+pρ₁. Use Z_H=\|0⟩⟨0\|−\|1⟩⟨1\|. The subtraction gives:
+
+::: {#eq-nf2 .display-equation}
+$$\begin{aligned}K_{H:S}&=-p(1-p)Z_H\otimes\Delta,\\ \|K_{H:S}\|_1&=4p(1-p)d(\rho_0,\rho_1).\end{aligned}$$ [(73)]{.eqno}
+:::
+
+*In words.* With unequal odds the connected term between history and record is still the difference of the two conditional records, scaled by $p(1-p)$. Its norm is the trace distance between the records multiplied by $4p(1-p)$, which is 1 at even odds and falls to zero as either history becomes certain.
+
+The optimal success at this prior is the Helstrom expression
+
+::: {#eq-nf3 .display-equation}
+$$\begin{aligned}P_{\mathrm{success}}&=\tfrac12(1+\|p\rho_1-(1-p)\rho_0\|_1)\\&=\tfrac12\big(1+\|(2p-1)\bar\rho\\&\qquad\quad+2p(1-p)\Delta\|_1\big).\end{aligned}$$ [(74)]{.eqno}
+:::
+
+*In words.* This is the best achievable chance of guessing the history. The second form splits the operator inside the norm into a part that depends only on the prior and the average record, and a part proportional to the difference of the records. The norm of the difference alone, which is what certainty measures, does not fix the whole expression. That is why two readers with equal certainty could differ at the notch.
+
+The scalar norm does not determine the decision curve. At p=0 or 1 the norm is zero for every record. For 0 \< p \< 1, the operator K and the record marginal give Δ and thus the two conditional states, ρ₀=ρ̄−pΔ and ρ₁=ρ̄+(1−p)Δ. [Chapter 27](#ch-same-knowledge) and [Note H](#note-h) work out a case with equal certainties but nonzero deficiency in one direction.
+
+For M equally probable classical alternatives, let r be the number of possible records. For each record y, guess the label x with the largest conditional probability p(y\|x). The best one-shot success is (1/M)∑\_y max_x p(y\|x)≤r/M, and it is at most one.
+
+For a quantum register of dimension d, let {M_x} be any positive operator-valued measure (POVM). Use states σ_x of trace one. The bound is P_succ=(1/M)∑\_x Tr(M_xσ_x)≤(1/M)∑\_x Tr M_x=d/M. Perfect discrimination requires orthogonal supports. The Shannon inequality H(X\|Y)≥log₂M−log₂r follows from I(X:Y)≤H(Y)≤log₂r. The version for quantum accessible information uses the Holevo bound.
+
+A real-valued record with unlimited precision is not a finite-bit record. A physical model must specify noise, resolution, and storage. These bounds apply to the chosen label ensemble and record. Breuer \[[22](#ref-breuer1995)\] and Wolpert \[[23](#ref-wolpert2008)\] give broader limits on self-measurement and inference.
+
+For a fixed ensemble and a classical readout chain X→R→Y with no additional side information, data processing gives I(X:Y)≤I(X:R). Exact self-metamers have the same internal record, or the same conditional distribution of records if the reader is noisy. Approximate confusion need not be transitive: A can be close to B and B close to C without A being close to C.
+
+Rate–distortion theory gives the best tradeoff between information retention and a specified loss. For a physical benchmark, set limits on the channels, time, energy, noise, and other resources. A living or nonliving organization need not attain the optimum.
+
+### A gate that writes and unwrites a record {#reversible-register}
+
+Suppose someone has written a bit $a$ in the first register. A gate leaves that register alone and flips the second bit $b$ whenever $a=1$. Apply it twice and every pair returns to its starting position. What the second register reads on the first pass depends on how it was prepared.
+
+$$ U(a,b)=(a,a\oplus b), \qquad U^{-1}=U. $$
+
+With a blank second register, the two possible inputs $(0,0)$ and $(1,0)$ leave different records there. Its trace distance for the two histories rises from zero to one. Pass the resulting pairs $(0,0)$ and $(1,1)$ through the same gate. The second register now shows zero for either history. The first still holds the bit that lets us reverse the operation. For a source drawn with a specified prior, the change $I(a;b_{\mathrm{out}})-I(a;b_{\mathrm{in}})$ measures gain or loss of information in the second register. With a fair source it is one bit on the first pass and minus one on the second. For a source with several distinctions, the information total alone cannot tell which of them survived.
+
+[]{#transfer-to-a-fair-register}Prepare the second bit with an independent fair toss. For the controlled flip, its output is now fair under either source alternative, so the record distance stays zero. An exchange of the two bits on this same preparation gives distance one at the second register. We can read the source bit there even though the first register now holds the outcome of the toss. The reference spin in [Chapter 8](#ch-outlives-parts) lets us follow a similar transfer in which the evidence travels in a relationship between spins.
+
+A retained record raises a further question about the wait between gates. Fix the source alternatives and the permitted readout. Let $d_R(t)$ be their record distance at time $t$. A record of specified strength $d_0>0$ survives for $\tau$ after acquisition at $t_0$ if
+
+$$ \inf_{t_0\le t\le t_0+\tau} d_R(t)\ge d_0. $$
+
+Allow the ideal isolated register to sit idle and its distance stays one for as long as we choose. This reversible model permits recording and retention with no positive minimum entropy production. For a warm memory exposed to noise we would have to specify the error we can tolerate, the time it must survive and how the device is refreshed. Preparing a blank register for the next run also has a physical history. Bennett examines the role of that preparation in reversible measurement. [\[113\]](#ref-reversible-measurement)
+
+To reverse the first trial, start with the correlated output of that trial. Starting again with a blank register simply repeats the forward experiment. Can we give a reading experiment a description that survives physical time reversal? Write $\lambda$ for its preparations, couplings, readouts and the boundaries at which they apply. If $\mathsf T$ maps the physical histories of a model $\mathcal M$ to those of its reversed model, a proposed reading criterion could be tested for covariance,
+
+$$ \mathrm{Read}_{\mathcal M}(V,W;\lambda)\quad\overset{?}{\Longleftrightarrow}\quad\mathrm{Read}_{\mathsf T\mathcal M}(\mathsf T V,\mathsf T W;\mathsf T\lambda). $$
+
+The transformed conditions must put the blank register and the correlated pair at their respective reversed boundaries. Measured along the opposite traversal, the same one-bit gain is a one-bit loss. Specifying which register receives a distinction tells us where to look. Understanding why working readers ordinarily keep records of earlier events requires a history of how those registers were prepared, protected and used. Whether a single criterion describes both traversals in a noisy reader remains open. [Return to the recovering reader](#reading-in-reverse).
+
+#### When a machine learns to decline a guess {#narrator-limits-worked .unnumbered .unlisted}
+
+Consider a machine that gives a report about its own encounters. On each trial one edge of the sheet goes up by the same amount that the other goes down. Choose the side by a fresh fair toss. A difference meter directs a pointer to the high edge. The reporting device sees only the sum, always zero. Before it gets to see where the pointer ended up, ask which side the pointer will choose. If the machine has no other route from the toss, its best guess succeeds on half the trials. It could answer every time with complete confidence and do just as well as a machine that admits uncertainty. Limited access by itself predicts no particular judgment about that limit.
+
+Now mix trials on which the machine can read the difference meter with trials on which that socket is disconnected. Let it tell whether the socket is occupied. On training trials let it see its errors afterward. On fresh trials give it one point for a correct guess, take away two for a mistake, and let it pass without changing its score. Withhold the pointer position until its decision is recorded. A machine that has learned when its own evidence runs out should decline more often with the socket empty. Reconnect the meter and its guesses should improve. Compare its decisions with a prepared sequence of refusals that has the same overall frequency. If the live machine passes just as often with the socket occupied as with it empty, that result counts against this account of what it learned. No such experiment has been carried out here. What the test could establish is when a device can make good use of a judgment about its own access.
+
+#### What three theories would ask
+
+In the human case, different theories give quite different reasons to follow a distinction through those extra routes. Dehaene and Naccache’s workspace account asks when a visual distinction becomes widely available for such tasks as keeping it in mind and choosing what to do. [\[109\]](#ref-dehaene2001workspace) [Rosenthal’s higher-order account](#ref-rosenthal2026) asks whether one state represents the subject as being in another. We agree that such representation can change what someone can know about an encounter. Our conjecture gives the earlier encounter a character of its own. [Integrated information theory](#ref-oizumi2014) asks which physical whole possesses an irreducible structure of causes and effects, even in silence. Communication with a narrator could give us evidence about that structure. Measuring how freely something can be reported gives no direct measure of its irreducibility. One experiment might bear on access, on noticing, or on which parts act together. The particular intervention tells us which inference it supports.
+
+[Return to the visual experiment](#what-a-seen-trial-shows) or [to the apple and the problem of describing an encounter](#encounter-and-its-description).

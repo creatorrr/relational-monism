@@ -1,0 +1,122 @@
+## 10. A hierarchy of processes {#ch-processes}
+
+Two little displays sit side by side on the steel table. Each shows a zero. We can copy those readings faithfully into the notebook and still have no idea whether the displays are wired to change together. For that we will need another entry. What did we put into the device, and what came out when we set it going?
+
+We have two devices to try. In the first, someone tosses one fair coin. On heads both displays flip, and on tails both stay put. In the second, each display gets a toss of its own. Pick a single display in either device and its chances of ending on one are exactly even. Keep your eye on its neighbor too, and there is a result that can settle the matter on the spot. If the two zeroes become a one and a zero, they had separate tosses.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### One trial, two readings {#one-trial-two-readings .unnumbered .unlisted}
+
+  -----------------------------------------------------------------------------------------------------------------
+  Device                  Rule                                       Possible outputs for input 00
+  ----------------------- ------------------------------------------ ----------------------------------------------
+  Shared flips            One fair coin controls both flips.         00 and 11, each with probability 1/2
+
+  Independent flips       A separate fair coin controls each flip.   00, 01, 10 and 11, each with probability 1/4
+  -----------------------------------------------------------------------------------------------------------------
+
+In the lower row the left display gives one in 10 and 11. The right gives one in 01 and 11. Each gives one in two of four equally likely trials, just as it would with the shared coin. We need to know which readings belong to the same toss.
+:::
+
+The initial pair 00 allowed no uncertainty about either entry. The interesting relationship belongs to the **[process](#g-process){.term}** that takes us from the known input to the possible outputs. You can meet much the same arrangement on the tabletop itself. A tap makes several vibration sensors respond together. Each has felt the same tap. They can agree without sending messages to one another.
+
+### Keeping track of what we put in
+
+Set the shared-coin device to 01. Now the outputs are 01 on tails and 10 on heads. The two displays *differ* every time. We have gone from two signs that always agree to two signs that always disagree by changing the preparation, while leaving the device and its coin alone.
+
+A channel, as we met it in [Chapter 6](#ch-relationship-becomes-property), gives a rule for every permitted input. We could complete this particular channel’s description with two further preparations, 10 and 11. In the notebook we would keep each set of output probabilities beside the input that earned it. If we emptied all the slips into a heap, we would lose the very thing we set out to learn.
+
+### The sign that a test can miss
+
+There is a small quantum device that makes clear how much care the input column deserves. It passes a spin in state $|0\rangle$ unchanged and puts a minus sign on $|1\rangle$. Set an empty device beside it for comparison. Prepare $|0\rangle$, then $|1\rangle$, and read both outputs along Z. Every probability agrees with the empty device. Multiplying a whole state vector by minus one makes no difference to any reading.
+
+Prepare a spin in the superposition proportional to $|0\rangle+|1\rangle$. The empty device leaves the two terms adding. The other returns the superposition proportional to $|0\rangle-|1\rangle$. Here the sign falls *between* the two terms. A reading along X distinguishes the outputs with certainty. Testing the two basis states was like filling in two lines of a notebook whose remaining lines concern infinitely many possible superpositions.
+
+The reference from [Chapter 8](#ch-outlives-parts) gives us a way to write what the device does in one joint state.[]{#xloc-choi-idea}[^sor-13-1]
+
+::: {.unnumbered .unlisted .inset .definition}
+#### Let one member of a pair pass the device {#let-one-member-of-a-pair-pass-the-device .unnumbered .unlisted}
+
+Begin with a Bell pair. Send one spin along a path through the device, keep its partner, then test them together. In the phase experiment the relative minus sign changes which Bell state the pair occupies. The partner on its own looks the same either way.
+
+When a device has several inputs, give each input site one member of a maximally entangled[]{#xloc-entanglement}[^sor-13-2] pair and retain the other as its reference. The joint state of all the output sites and references is the channel’s normalized Choi operator.
+:::
+
+::: {#eq-choi .display-equation}
+$$J_{\mathcal E}=(\mathrm{id}\otimes\mathcal E)
+\left(\bigotimes_i|\Phi_i\rangle\langle\Phi_i|\right).$$ [(22)]{.eqno}
+:::
+
+In this expression the product in brackets prepares the pairs. The channel $\mathcal E$ acts on the traveling members. The identity operation on the other members leaves the references alone. For fixed dimensions and basis, the resulting state $J_{\mathcal E}$ determines how the device would act on every input. The references hold no classical list of input labels one could read off them separately. It is their joint state with the outputs that does the bookkeeping.
+
+That operator is a physical state, positive with trace one. In a channel that preserves total probability the references by themselves remain maximally mixed, a condition any proposed Choi state of such a channel has to satisfy. A laboratory can gather equivalent information using a suitable collection of separate preparations and readouts. As the number of sites grows the complete operator becomes expensive to measure or write down. We can still test particular properties of it.
+
+### Which operations belong together?
+
+Draw an oval round each reference and its matching output. The ovals now play the part that our individual spins played in [Chapter 4](#ch-orders). A connected term that reaches across two ovals tells us that what happened at those two sites has to be described jointly.
+
+[]{#fig-process}
+
+![[Figure 24.]{.figno} The hierarchy of a process. Each oval holds one input reference and the matching output. A connected term that spans several ovals records a relationship among the things the process does.](media/file23.png){fig-alt="Figure 24. The hierarchy of a process. Each oval holds one input reference and the matching output. A connected term that spans several ovals records a relationship among the things the process does."}
+
+::: {#eq-process-cumulants .display-equation}
+$$\begin{aligned}\mathcal K_{\mathrm{state}}&=\operatorname{Cum}(\rho),\\\mathcal K_{\mathrm{process}}&=\operatorname{Cum}(J_{\mathcal E}).\end{aligned}$$ [(23)]{.eqno}
+:::
+
+The partition subtraction is the same in both lines. In the first we apply it to a state $\rho$. In the second we apply it to the normalized Choi state $J_{\mathcal E}$ grouped into the ovals. If that state factors across a division of the ovals, the channel factors into independent channels on the two sides, and conversely. A crossing term therefore rules out independent processing across that line. The leakage bound from [Chapter 5](#ch-where-object-ends) carries over to the grouped state.
+
+Several quite different pieces of wiring can account for a crossing term. There was enough in the shared coin to correlate the two displays. A signal passing from one site to the other, a shared conservation rule or an interaction acting on both can also give rise to crossing terms. Try changing the input at the first display from zero to one while the second still receives zero. A fresh shared coin can still flip both, and the second display still shows a one on half the trials. A change in those chances would reveal an influence from the first input. It could travel through a third box. To find that out we would need to intercept the signal there, as we did in the relay with the three bits.
+
+Even if we have reconstructed the channel, a further question remains. How good was the particular probe we used at *distinguishing* it from a rival? Picture two boxes that accept any of $d$ symbols. One always prints zero. The other prints zero except on one special symbol, for which it prints one. Give the boxes that symbol and one test tells you for certain which box you have. With the maximally entangled input the special symbol has weight $1/d$. The resulting Choi states differ by trace distance only $1/d$.
+
+With an auxiliary reference allowed, the optimum single-use distinguishability lies between the Choi distance and $d$ times that distance, with a ceiling of one ([Note E](#note-e)). We can combine this fact with the crossing bound. Let $L_J$ be the complete crossing cumulant leakage of the grouped Choi state. Compare the actual channel with independent channels obtained from its grouped marginals. Half the diamond norm of their difference, $D_\diamond$, obeys
+
+::: {#eq-choi-leakage .display-equation}
+$$D_\diamond\leq \min\{1,\tfrac d2(e^{L_J}-1)\}.$$ [(24)]{.eqno}
+:::
+
+Small enough leakage certifies that even the best probe, with an entangled reference at its disposal, can find only a small difference from independent processing. The input dimension matters. For a large device the bound can give us little information. [Note L](#note-l) derives it.
+
+### When a reading can serve as a clock {#spring-ch-clock}
+
+The notebook records the order of our actions. First the preparation, then the coin toss, then the reading. The same three entries could have been made in a few seconds or over a leisurely afternoon. To enter a *duration* we would have to read something else.
+
+Imagine a pointer with its tip describing a circle of radius one. Its horizontal position is $c$, its height is $q$, and its face tells us $q^2+c^2=1$. A narrow window shows just $c$. When it reads zero, the tip might be at the top or bottom. A mark for which half of the circle the tip occupies lets us recover $q$ throughout that branch. We have learned to infer one reading from another.
+
+Now let the pointer pause, reverse its motion, or hurry along the same arc. The marks on the face fit all those motions equally well. To use the pointer as a clock over a chosen interval, we need to be able to order the readings and calibrate what elapsed time lies between them. Those are properties we can investigate in a particular mechanism. [Note M follows the branch choice and calibration through the equations.](#spring-clock)
+
+### What happens between the entries
+
+In the route experiment of [Chapter 8](#ch-outlives-parts), input 0 at A led to output 0 at C in both circuits. The revealing act came in between, when we set B to 1. An ordinary channel describes an input and an output. If an intervention in the middle is part of the experiment, the description must give it a place.
+
+::: {.unnumbered .unlisted .inset .definition}
+#### A slot for each possible intervention {#a-slot-for-each-possible-intervention .unnumbered .unlisted}
+
+A process tensor specifies the response to a sequence of operations. Each slot says when an operation can be made and which choices are permitted there. The consistency conditions exclude an earlier record changing in response to a later choice. To describe leaving the apparatus alone, insert the operation that represents leaving it alone. Taking a partial trace over the slot need not represent the same physical act.
+:::
+
+An interruption can also change the effect of a later intervention. Once the order, slots and allowed choices are specified, one can compute connected statistics for a suitably normalized process tensor just as for the Choi state. Their meaning depends on those physical specifications.
+
+Our six-sign box supplies a last check. Its maximally mixed starting state had no connected terms above the first order. The box could still subject several signs to the same flip. In the grouped Choi state that shared action produces crossing terms, and input–output tests identify products of signs the action preserves. We found the box’s memory by trial in the previous chapter. Now we can locate it in a description of the process even when the state at the start offers no hint that the box could remember. If we know which products survive, we have somewhere to put a message.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-9 .unnumbered .unlisted}
+
+Kept
+: Each display behaves alike in the two coin devices when inspected on its own. The pair reveals whether the flips take place together.
+: Inputs and their untouched references let us represent a channel by a Choi state. Grouping each reference with the matching output gives the process hierarchy and its exact independence criterion.
+: A crossing term may arise from common noise, a signal, a conservation rule or an interaction. The term alone cannot choose among them.
+: A branch mark settles the pointer’s height. To measure a duration, the pointer needs ordered readings and a calibration.
+: Actions between the initial and final measurements belong in the specified slots of a process tensor.
+
+Open
+: Can we store a message in a place that shared noise leaves untouched?
+: Which relationships have equations of motion we can follow while leaving others out?
+
+Words
+: New: [process](#g-process).
+:::
+
+[^sor-13-1]: *How one state can test a whole process.* Testing a device on every possible input would take forever. The trick is to feed it one half of a Bell pair and keep the other half. Because the kept half is perfectly correlated with whatever went in, the pair that comes out carries a complete record of what the device does to any input. That output state is the Choi operator, and it lets everything we know about states be applied to processes.
+
+[^sor-13-2]: *Entangled.* Two systems are entangled when their joint state cannot be described by giving each a state of its own, even allowing for shared randomness. The Bell state is the standard example. “Maximally entangled” means as strongly related in this way as two systems of that size can be.

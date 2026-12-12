@@ -1,0 +1,29 @@
+# Source note {#source-note}
+
+The kitchen and workshop scenes in this book are thought experiments. The chapter numbers and technical notes below refer to the research edition of *The Structure of Relationships*.
+
+## The workbench
+
+The spring measurements come from Chapter 6 of the research edition of *The Structure of Relationships*, especially “What the gauges show at rest” and “What one junction changes.” Chapter 29 follows the technician’s entry into the hands of the morning shift. Technical Note M distinguishes how a spring responds to a pull from what a gauge reading lets us infer about it. Chapters 1 and 30 set out the commitment to physical identity and the two conjectures about physical difference (exhaustiveness) and the constitution of character (relational identity). Chapter 30 shows what the first commitment and exhaustiveness imply together, without assuming relational identity.
+
+## The two observers
+
+Chapters 24 and 31 describe the light counter and the color-matching example. Technical Note J describes the proposed tilt experiment, including how to check a match across the region occupied by the bar. I chose the numbers in the four-lamp box to make the arithmetic easy to follow.
+
+Andrew Stockman and Andrew T. Rider explain how the lens, macular pigment and cone pigments affect estimates of a person’s sensitivity to different wavelengths of light. [“Formulae for generating standard and individual human cone spectral sensitivities,” *Color Research & Application*, 2023.](https://doi.org/10.1002/col.22879)
+
+Yuta Asano, Mark D. Fairchild and Laurent Blondé asked 58 people to judge color differences for four pairs on a four-primary display. The tilt test in Chapter 3 of this book, in which the advantage should pass from one observer to the other, is a proposed experiment. [“Observer variability experiment using a four-primary display and its relationship with physiological factors,” *21st Color and Imaging Conference*, 2013.](https://doi.org/10.2352/CIC.2013.21.1.art00030)
+
+## The look of red
+
+Chapters 1 and 30 distinguish physical identity (the author’s position that quality is identical to some physical aspect of reality) from the conjecture that this aspect is relational organization. Chapter 31 brings the distinction to the apple, the replacement eye and the witness, and separates complete character, shared physical form and the equivalence of particular readings. The two-lamp box shows how something can change while a given reading stays the same. Chapter 28 and Technical Note H work out the chain of two boxes, the shared switch and the conditions under which a physical transformation can be predicted from a record. The transformation test is an instance of closure, introduced in Chapter 11 and revisited through predictive states in Chapters 25 and 26. A form underlying familiar hue comparisons remains a candidate for investigation, not an established neural result. The switch examples are proposed apparatuses, not reports of completed trials.
+
+Frank Jackson introduced Mary and her black-and-white room in 1982. The physicalist interpretation of Mary’s first look is mine. [“Epiphenomenal Qualia,” *The Philosophical Quarterly*, 1982.](https://doi.org/10.2307/2960077)
+
+James Fong and colleagues describe their cone-targeting apparatus, the participants’ accounts of olo, and the color matches in their 2025 paper. Their Figure 3C shows the match that required adding white light to olo. [“Novel color via stimulation of individual photoreceptors at population scale,” *Science Advances*, 2025.](https://doi.org/10.1126/sciadv.adu1052)
+
+## The person at the table
+
+Chapters 32 and 33 develop the proposal that a subject is the organization of a continuing history. The workshop in “Where two readings meet” shows how to distinguish two signals that happen to be present from two signals that a reader uses together. Chapter 34 follows an instruction from a page to the reader’s hand. In this edition, the choice between “broad” and “narrow” comes after the observer has taken a look at the apple.
+
+The three outlines and the succession of readings in Chapter 5 develop the nested-reader argument in Chapter 32 and the temporal treatment of self-reading in Chapter 33. Technical Note J gives exact restriction-consistency results, a worked prediction of a plateau and a jump, and a two-step memory test. The drawings are schematics, not maps of measured brain activity. The proposed neural tests distinguish available records from the routes actually used.

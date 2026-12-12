@@ -1,0 +1,27 @@
+# Technical notes {#part-notes}
+
+These notes give the proofs, the conventions and the provenance behind the chapters. None of them is needed to follow the argument, and they can be read in any order. Each begins by saying what it is for and which chapters rely on it, and each displayed equation is followed by a sentence that says in words what it states.
+
+For the error across a cut, read [Note B](#note-b). [Note F](#note-f) works out how to tell two histories apart. [Note G](#note-g) gives the sources of the numerical results and lists the tests that have not been done. [Note J](#note-j) gives the reproduction of the blind-spot experiments, the geometry of response, the calculations for trajectories and reset, and the proposed tests of horizons.
+
+[Note L](#note-l) develops the second hierarchy of irreducible information, the new operational bounds, and the follow-up calculations of the spot’s dynamics and records.
+
+[Note M](#note-m) follows the examples back to the chapters that introduce them. To check how a junction changes the stiffness in [Chapter 6](#ch-relationship-becomes-property), see [the calculation for two joined springs](#spring-composition). The [ring count](#spring-support) separates excluded layouts from changes in the odds of an allowed layout in [Chapter 15](#ch-part-records-whole). The [Bell-pair proof](#spring-bell) gives the least discrepancy when two overlapping requirements in [Chapter 28](#ch-joining-moving-matching) cannot both be met. The note closes by tracing [what surviving calibration and connection records can establish](#spring-warrant) in [Chapter 29](#ch-spring).
+
+For the paper strip in [Chapter 32](#two-switch-traces), [the symmetry proof in Note J](#switch-trace-reflection) pairs up all the histories a covered pen could have recorded. The [four-move calculation](#switch-trace-joint) gives the odds when both traces are visible, and the [particle count](#switch-trace-reservoir) explains where the switches get their bias.
+
+In the quantum calculations we use finitely many labeled tensor factors in a fixed order unless we specify a different model. States are positive with trace one, and partial traces give their marginals. A quantum channel is completely positive and trace-preserving (CPTP). It maps an input state to an output state. A subsequent measurement can still yield a random answer. In the classical examples a channel specifies the probabilities of the possible outputs for each input.
+
+::: {.unnumbered .unlisted .inset .definition}
+#### Definition: Trace norm {#definition-trace-norm .unnumbered .unlisted}
+
+The diagonal residuals +¼ and −¼ cancel in a sum. In the trace norm their magnitudes add: ¼ and ¼ give ½.
+
+The trace norm is ‖X‖₁ = Tr√(X†X). For a Hermitian operator, add the absolute values of its eigenvalues. For a diagonal residual with more entries, you can still add the absolute differences directly. For an operator with nonzero off-diagonal entries in your measurement basis, the measured diagonal alone may not give the norm.
+:::
+
+Classical ensembles have scalar cumulants with similar rules. A field also requires a choice of observables, domains and regularization.
+
+For the two lights on the spring gauge, [Note M](#grounded-reading-histories) follows the wires back to the possible histories of the trial. [Note H](#graded-record-tests) uses those histories to ask how often a decision would go wrong. Four gauges reading a single housing pose a different problem. [Their agreements reveal the effect of a copied lead](#gauge-agreement-network) while leaving a shared reversal of every display invisible. For the question of what an instrument can establish about a replacement, [Note K](#adequate-physical-forms) explains why matching its readings can leave the interior of the replacement open.
+
+In plain-text formulas a subscript is sometimes written with an underscore, so that K_S is the connected term on the set S and ρ_A is the marginal on A.

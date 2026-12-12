@@ -1,0 +1,35 @@
+project:
+  type: default
+  render: [manuscript.qmd]
+  output-dir: _output
+
+title: "The Structure of Relationships"
+subtitle: Illustrated Introduction
+author: Diwank Tomer
+date: '2026-12-10'
+lang: en-US
+execute:
+  enabled: false
+toc: true
+toc-depth: 2
+number-sections: false
+from: markdown-smart
+
+format:
+  pdf:
+    pdf-engine: lualatex
+    documentclass: scrreprt
+    top-level-division: chapter
+    mainfont: Liberation Serif
+    fontsize: 12pt
+    linestretch: 1.27
+    geometry: [paperwidth=7in, paperheight=9.5in, hmargin=0.78in, vmargin=0.72in]
+    filters: [../typesetting/boxes.lua]
+    include-in-header:
+      - file: ../typesetting/pdf.tex
+      - file: styles/title.tex
+      - text: '\ManuscriptCover{book_art/cover.jpg}'
+  epub:
+    css: styles/reader.css
+    epub-cover-image: book_art/cover.jpg
+    html-math-method: mathml

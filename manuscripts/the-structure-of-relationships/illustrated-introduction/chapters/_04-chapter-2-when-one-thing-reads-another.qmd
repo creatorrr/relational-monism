@@ -1,0 +1,93 @@
+# Chapter 2 · When one thing reads another {#chapter-2-when-one-thing-reads-another}
+
+“Six,” I tell you. You look across at the gauge out of habit. Its pointer is resting against the zero mark. You bring your hand back to the place where it was when the springs were stretched, and for a moment you hold your fingers there, a millimeter past the pencil line. It is quite an effort to remember a force with an empty hand. What I can recall quite easily is where the pointer stood. How that pull felt in your fingers is something you’d have to tell me.
+
+Between us we can make an entry in the notebook. You give me the distance. I put down the reading I took at the dial and turn the notebook so you can see it too. “One millimeter. Six newtons.”
+
+Those two numbers sit a finger’s breadth apart on the paper. It took the whole length of the bench to bring them together. You watched the distance between the ends of the assembly grow. At my end, the steel of the hook scarcely seemed to move. I could have watched it all afternoon without getting much idea of the force. What let me call out a number was the instrument somebody had built behind that hook.
+
+::: {#plate-3 .art-plate}
+![*After the pointer falls*](plates/print/chapter2.jpg){fig-alt="A low red band stops at a black pillar and reappears higher on the right. Near the bottom a faint red imprint remains beside a short black mark." fig-pos="H" width="100%"}
+:::
+
+## The spring in the gauge
+
+Take the back off the gauge. In the simple kind I’m imagining, there’s a short, stiff spring inside. One end fastens to the body of the instrument, which is bolted to the bench. The hook pulls on the other end. Give the hook a steady pull and this end of the spring travels a little way inside the case. A narrow strip of metal travels with it. Along one edge of the strip there’s a row of small teeth.
+
+The teeth engage a small wheel. As the strip moves along the case it turns the wheel on its axle. On the front of the gauge the axle sticks through the dial with the long, thin pointer fixed to it. The movement we’d have strained to see at the hook sends the tip of that pointer through a handsome sweep across the face of the instrument. When the give in the gauge is large enough to matter, we can allow for it by measuring the distance between the two ends of the assembly itself.
+
+Ease your pull. As the little spring recovers its length, the teeth on the strip turn the wheel the other way. By the time your grip gets home the pointer is at zero. There’s no catch on this dial to hold the highest reading. If I spend those few seconds rummaging about for my pencil and look up too late, I miss it.
+
+We can put the back on the gauge and give the springs on the bench another pull. On either side of the hook a spring lengthens under load. We know how far the spring inside the gauge will travel for a given pull. That’s why we can use it to find out how hard the springs outside are pulling. Tomorrow we could take the little spring out of the instrument, lay it along the ruler and use another gauge to measure its stiffness.
+
+Imagine the dial for a moment with all the numbers rubbed off. The instrument goes on working. Give it a small pull and put a pencil tick beside the tip of the pointer. Ease off. Pull a little harder and the pointer swings past the tick. Tomorrow we could bring it back to that mark and reproduce the first pull as closely as the mechanism will allow. The mark lets us do that before we know how many newtons the pull took.
+
+To put a number beside each tick we need a few loads of known force. We can use weights if we allow for the local pull of gravity and arrange for each load to act along the gauge in its working position. With nothing on the hook we mark zero. Apply a known load gently, wait for the pointer to settle and mark its place. Take the load off. Put it on again. There’s the pointer by the tick we drew. It’s worth seeing how close it comes if we apply a heavier load first and then come down to this one.
+
+We put on the next load and mark that one too. With a well-made gear and a spring working in its linear range, equal steps in load ought to leave equally spaced ticks. The person making the marks finds out how nearly equal the gaps are. I get the use of that person’s afternoon at the bench every time I wait for the pointer and read out “six.”
+
+Now I can say how much force has reached the hook without so much as glancing at the ruler. I can’t tell how far the assembly has stretched by looking any harder at the six. To get its stiffness from the pull, I need the distance you saw at your end.
+
+::: {#equation-4 .equation aria-label="Stiffness equals holding force divided by extension. Six newtons divided by one millimeter gives six newtons per millimeter."}
+$$
+k=\frac{F_{\mathrm{hold}}}{x}=\frac{6\,\mathrm{N}}{1\,\mathrm{mm}}=6\,\mathrm{N/mm}
+$$
+:::
+
+One steady pull gives us the slope because we’ve already established that these springs follow a straight line over this part of their travel, starting at zero pull when they’re relaxed. For a spring of unknown behavior, that pair of numbers would make a very good first dot.
+
+:::: {#box-1 .reading-box}
+**At the bench · The same place on the dial**
+
+Imagine the pointer resting at three newtons, with a screen hiding the ruler. Both of our assemblies can bring it there.
+
+With the springs joined end to end, each carries the three newtons. Each gains one millimeter. The outer ends have moved two millimeters farther apart.
+
+With the springs side by side, each carries half the pull, or 1.5 newtons. At three newtons per millimeter that gives each spring half a millimeter of stretch. The distance between the outer ends grows by half a millimeter too.
+
+Someone on the dial side of the screen can call out the force correctly on both occasions. Lift the screen and they can tell how much farther apart the grips have moved. The ruler shows which assembly needed two millimeters to bring the pointer there and which needed only half a millimeter.
+::::
+
+## An entry for the morning shift
+
+Before she goes home, the technician sets this pair up for somebody on the morning shift. She undoes the two end pieces, puts one loop from each spring through the joining ring, and lays the springs end to end in a case. A handle sticks out at either end. The springs can move freely inside. All the pull from one handle to the other has to go through the wire and the ring.
+
+Before she shuts the case, she opens the notebook beside it. This page already gives the individual calibrations, three newtons per millimeter for each spring, and the stretch over which the figures hold. In the space provided she copies out the number stamped on the case. Farther down, beside “joint,” she writes “end to end.” Then she puts the cover on and goes home. Nobody has tested the pair since she fitted it in the case.
+
+Now it’s morning. You have the notebook open on the bench. You can put a hand on either handle of the case and feel the smooth metal under your fingers. The line for the stiffness of the assembled pair is empty. You can fill it in before you give the handles their first pull.
+
+The entry “end to end” tells you where to begin. The ring we watched travel along the ruler is under the cover now. One millimeter of extra length between the handles will give each of the two identical springs half a millimeter. A newton and a half will do it. You write *1.5 newtons per millimeter* beside the number of the case. The springs are still lying at their natural lengths.
+
+I could do that calculation at home on any scrap of paper. What gives you grounds for putting the answer beside the number of *this* case is a small piece of its history. The technician had the two loops in her fingers when she slipped them through the ring. She wrote the words “end to end” while the case was open. Both her entry and the joint she saw have lasted the night.
+
+One damp thumb on the fresh ink would give the morning shift a rather different start. Suppose the technician smudges the page as she closes the notebook. When you open it in the morning, you can make out the two calibrations. The number stamped on the case is easy to read. Across the line for the joint there’s a streak of gray. All you know about the connection is that she could have used either of the arrangements we gave her.
+
+Take the handles again. They feel just as they did. Inside, the wire still goes through the joining ring. If you start to pull, the ring will travel and the springs will share the stretch. On your page there are now two possible stiffnesses to choose from, 1.5 and 6 newtons per millimeter. Before the ink ran, the technician’s entry was enough to tell you which one belonged to the object under your hand.
+
+You hook one handle to the gauge and take up the other. Mark the distance between them with the springs relaxed. Slowly, add a millimeter to that distance. The pointer rises as you pull. When you stop, the tip settles at a newton and a half. You ease the grip back. You can fill in the blank. With the words “end to end” still legible you could have entered the same number before you took the handles. This time the joint had to carry a load.
+
+Since you knew she’d chosen one of those two arrangements, you can even write the missing words back in. The side-by-side pair would have given you six newtons at that distance. Now imagine having no information at all about what lies under the lid. A single spring of 1.5 newtons per millimeter would behave just like the technician’s pair over the range you’ve tried. You could spend the rest of the morning checking every mark on the ruler. If the two pull alike at every one of those marks, their internal difference will escape you every time. You could pick up a screwdriver and open the case.
+
+::: {#figure-3 .scientific-diagram}
+![*Figure 3. With the joint recorded, the morning shift can calculate the stiffness before touching the case. A smudge on the page leaves the joint intact. Measuring the pull at a known extension gives the same answer.*](book_art/ch2.png){fig-alt="Two springs, each rated at 3 N/mm, are joined end to end. One end is fixed. The other is pulled with a force of 1.5 N, increasing the assembly's length by 1 mm. Both the assembly record and the bench readings give a stiffness of 1.5 N/mm." fig-pos="H"}
+:::
+
+The joint was there all night. News of it can reach you in the morning through a pull at the handles, a look under the lid, or the words of somebody who put the spring away. With the written entry you’re counting on the joint having lasted. If somebody opened the case after the technician went home and moved a loop, she would still have given a true account of what she put away. Your hands would be on the assembly somebody made afterward.
+
+## From the other end of the hook
+
+The two loads we’ve been distinguishing are quite far apart. On a gauge with a roomy dial you can tell a newton and a half from six some way down the bench. Come closer and watch the tip while somebody tries to increase the load by the smallest amount you can see.
+
+Look at the width of the pointer where it cuts the line for a newton and a half. The tip itself covers a small part of the scale. The mechanism has a little friction too. Sometimes the pointer sticks for an instant before it moves. If somebody increases the pull by a small enough amount, you can stand there looking straight at the dial and still be in doubt whether the tip has moved.
+
+Let the technician try applying either of two nearby loads, without telling you which. She can keep a record of the one you call each time. Move the loads farther apart and, within the gauge’s working range, they’ll generally get easier to distinguish. How close they can be before you begin to miscall them depends on the spring inside the gauge, on the play between the teeth, on the length of the pointer. It even depends on the position from which you look down at the dial. To explain which changes in the pull you can see from your end of the bench, we’ve had to take the gauge apart.
+
+That’s what I have in mind when I call the gauge a *reader*. There are differences in the pull on the hook that its mechanism can register and show at the pointer. The technician is a reader too. She can hold on to the distinction between two readings after the pointer has swung back. She can write it down or come around to your end of the bench and tell you what she saw. And if she notices one day that the pointer has begun to stick, she can fetch a screwdriver and see what’s happened inside. A reader has a physical organization of its own. What it can do with a difference that reaches it depends on that organization.
+
+There’s a little experiment we can do before leaving the bench. Put two boxes on the table with a cable running from one to the other. Give the first box a sign, plus or minus, and arrange for each box to pass on the sign it receives. Each has a switch that makes it send the opposite sign instead. Let each switch do that one time in ten, independently of the other. If we start with a fair choice of signs, the far end gives us the right sign on eighty-two occasions in a hundred, on average. On one of those occasions both boxes will have got their own input wrong and the errors will have undone one another.
+
+Now run a wire from a single switch to both boxes. On nine trials in ten neither will reverse the sign. On the other trials the first will send the opposite sign and the second will send it back. Somebody checking either box at its two ends will find just the same success rate as before. Yet the far end of the cable will give the right sign on every trial. We could test the boxes all afternoon, one at a time, and miss the very thing that made the pair so reliable. We’d have to look at how the two were connected.
+
+At the kitchen table I might have said that the apple supplies the color and your eye picks it up. After a while at the bench I find myself lingering over those words, *picks it up*. Light falls on the peel and some of it comes off again whether anybody looks or not. A little of that light enters your eye. There are differences in it that your eye can register and others that escape you altogether.
+
+You’re holding the apple with its yellow patch turned toward the window. Across the patch runs the red streak you could follow when you opened your eyes. I’d like to find out how its edge became visible to you.

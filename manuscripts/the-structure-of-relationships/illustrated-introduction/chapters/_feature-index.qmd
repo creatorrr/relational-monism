@@ -1,0 +1,29 @@
+# Reader indexes {.unnumbered}
+
+## Artwork {#artwork-list}
+
+- [Before the look](#plate-1)
+- [Under tension](#plate-2)
+- [After the pointer falls](#plate-3)
+- [From the other chair](#plate-4)
+- [A hair’s breadth](#plate-5)
+- [The fleck](#plate-6)
+
+## Scientific diagrams {#illustrations}
+
+- [Figure 1. Force and extension](#figure-1)
+- [Figure 2. Springs joined end to end or side by side](#figure-2)
+- [Figure 3. Two routes to spring stiffness](#figure-3)
+- [Figure 4. Four lamps and three catches](#figure-4)
+- [Figure 5. Color matches for two observers](#figure-5)
+- [Figure 6. A color match with added white light](#figure-6)
+- [Figure 7. Two ways to say “red”](#figure-7)
+- [Figure 8. The inner, middle and outer outlines follow the same encounter at three extents. The paths they have in common are the very same physical events, not three copies.](#figure-8)
+- [Figure 9. The loop on the left unfolds into a succession of encounters on the right. The trace of one look can influence the next.](#figure-9)
+
+## Boxes {#boxes}
+
+- [At the bench · The same place on the dial](#box-1)
+- [In the light · Four lamps, three readings](#box-2)
+- [At the bench · Two lamps and three switches](#box-3)
+- [At the table · One glimpse and one word](#box-4)

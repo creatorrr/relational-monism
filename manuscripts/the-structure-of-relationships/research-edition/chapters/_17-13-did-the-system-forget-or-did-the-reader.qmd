@@ -1,0 +1,132 @@
+## 13. Did the system forget, or did the reader? {#ch-forget-or-reader}
+
+There is a peak on the tray and we would like to know who put it there. That sounds like an easy piece of history to recover. We have the notebook in which the experimenter marked every pulse. But the tray offers two routes to the same peak. Someone could have pulsed the notch itself, or pulsed the two corners on either side and let them raise the notch between them. How much of that history can a reader recover from the tray alone?
+
+Prepare two copies of the seven-peak patch and pulse the same two corners on both. On one copy give an extra pulse at the intervening notch. Label that preparation 1 in the notebook and its partner 0. Repeat at each of the six notches. There are now six pairs to test, and two quite different apparatuses with which to test them. One marks the positions of peaks. The other reads the field value in every cell.
+
+At time 50 the two maps of peak positions coincide for every pair. Yet at *each of those same notches*, the reader of the full field can identify the extra-pulse preparation with at least 90% accuracy. At time 100 both statements still hold. Follow notches 3 and 11 farther. By time 2,400 the fine reading at notch 3 no longer meets 90%. At notch 11 it does, as it does at three of the other four. The map of peaks still gives the same marks for both preparations at every notch.
+
+[]{#fig-history-count}
+
+![[Figure 29.]{.figno} How many of the six pairs each reader can still tell apart. The peak reader has lost all six by time 50. The fine-field reader holds all six to beyond time 100 and four of them at time 2,400.](media/file28.png){fig-alt="Figure 29. How many of the six pairs each reader can still tell apart. The peak reader has lost all six by time 50. The fine-field reader holds all six to beyond time 100 and four of them at time 2,400."}
+
+The peak reader did what the compression in [Chapter 6](#ch-relationship-becomes-property) did. It kept where a peak sat while leaving out how high it stood and what lay between peaks. Its map could have forgotten the pulse while the field still bore a perfectly readable trace. With a closed quantum system, information can similarly survive in degrees of freedom a particular measurement cannot reach. An open system can pass a distinction into its surroundings. To make a claim about forgetting we need to say which system, which description, and which reader we have actually tested.
+
+### How often can a reader name the right history?
+
+The numbers above are success rates for an assignment with two alternatives. There is a direct connection with the pair residual we learned to calculate in [Chapter 3](#ch-two-spins).
+
+::: {.unnumbered .unlisted .inset .worked}
+#### A record with two possible readings {#a-record-with-two-possible-readings .unnumbered .unlisted}
+
+Choose a history by a fair toss. Write its label on the back of the card and put the detector’s record on the front.
+
+  History     Probability of reading 0   Probability of reading 1
+  --------- -------------------------- --------------------------
+  0                                0.9                        0.1
+  1                                0.1                        0.9
+
+A reading of 1 occurs on nine trials in ten under history 1, and only one in ten under history 0. With equally likely histories, name the one that supplies that reading more often. Apply the same rule when the front says 0. It succeeds on 90% of trials under either history. Subtract the probabilities column by column. Each difference has magnitude 0.8. Half the sum of the magnitudes is also 0.8.
+:::
+
+We call the label a **[history](#g-history){.term}** and denote its register by $H$. The experimenter can keep that register safely away from the system. Whether any part of the system knows the label is the question to be investigated. Write $\rho_0$ and $\rho_1$ for the two conditional states of the system $S$ at the time of measurement. With equal prior chances, label and system together have state
+
+::: {#eq-history-state .display-equation}
+$$\rho_{HS}=\tfrac12|0\rangle\langle0|\otimes\rho_0
++\tfrac12|1\rangle\langle1|\otimes\rho_1.$$ [(31)]{.eqno}
+:::
+
+The first term accounts for the trials with 0 on the back, the second for those with 1. A description in which the label and system were independent would pair either label with the *same average* system state. Subtract that product of marginals from the joint state. The residual has two opposite blocks, both made from the difference of the conditional states.
+
+::: {#eq-history-norm .display-equation}
+$$\begin{gathered}K_{H:S}=\tfrac14 Z_H\otimes(\rho_0-\rho_1),\\\boxed{\|K_{H:S}\|_1=\tfrac12\|\rho_0-\rho_1\|_1.}\end{gathered}$$ [(32)]{.eqno}
+:::
+
+Here is the promised connection. The trace norm of the grouped residual between $H$ and $S$ equals the trace distance between the two conditional system states. To do the calculation for a physical reader, use the two conditional *records* it makes. Their distance is the reader’s **[certainty](#g-certainty){.term}** about this pair of histories. In the original studies you will find it under the name grouped history norm.
+
+With equal odds, the Helstrom limit on the probability of a correct guess gives
+
+::: {#eq-success .display-equation}
+$$P_{\mathrm{success}}=\frac{1+\|K_{H:S}\|_1}{2}.$$ [(33)]{.eqno}
+:::
+
+Identical records give zero certainty and leave us with even odds. Perfectly distinguishable records give certainty one. Our example, and the threshold used for the patch tests, has certainty 0.8 and 90% success. That 90% is an average over fresh trials with the two histories equally likely. It tells us how the best guessing rule fares before the card is turned over. Once a particular card is face up, we need the chances of *that reading* under each history to say what it tells us.
+
+With unequal priors the norm of the history residual is rescaled by a known factor ([Note F](#note-f)). Its value no longer directly gives the guessing advantage. Two readers can have the same conditional trace distance, hence the same rescaled norm under any prior, and still have different optimal success rates when the prior changes. The notch experiment in [Chapter 27](#ch-same-knowledge) will show this happening. With more than two possible histories we need a record law for each. As we learned from the tray bench, good performance on each pair need not make identification from an entire list easy.
+
+### Two readers, one field, two clocks of forgetting
+
+With independent Gaussian noise of standard deviation $\sigma$ in each detector, the Euclidean distance $d$ between the two mean records gives certainty $\mathrm{erf}[d/(2\sqrt{2}\,\sigma)]$. The error function[]{#xloc-erf}[^sor-17-1] increases from zero toward one as the distance becomes large relative to the noise.
+
+At time 100 the full-field certainties range from 0.810 to almost one. At time 2,400 the six in site order are about 0.768, 0.767, 1.000, 0.999, 0.999 and 1.000. The second number belongs to notch 3, the last to notch 11. For the peak reader, every one of the corresponding values is zero at both times.
+
+[]{#fig-history-norm}
+
+![[Figure 30.]{.figno} The range of certainty across the six notches for each reader. The band for the fine-field reader lies wholly above the threshold at time 100 and straddles it at time 2,400. The peak reader is at zero from time 50.](media/file29.png){fig-alt="Figure 30. The range of certainty across the six notches for each reader. The band for the fine-field reader lies wholly above the threshold at time 100 and straddles it at time 2,400. The peak reader is at zero from time 50."}
+
+The last point on the plot is the last reading taken. It gives no lifetime for the four distinctions that remained detectable there. There is a question we *can* pursue with the measurements at hand. If a distinction survives, which variables must a reader reach to find it?
+
+### Hunting for the record
+
+Start with the label in the experimenter’s notebook. We can test its relationship with one system variable, then with two together, then with a larger group.
+
+::: {#eq-history-terms .display-equation}
+$$K_{H,A},\quad K_{H,AB},\quad K_{H,ABC},\quad\ldots$$ [(34)]{.eqno}
+:::
+
+A term joining $H$ to A and B subtracts contributions assigned to smaller groups by the partition rule. It can be substantial even when the separate links from $H$ to A and to B are tiny. Reading the product may then reveal what happened. The agreement bit in [Chapter 11](#ch-two-fading-memories) was just such a record.
+
+Suppose a receiver can reach all the variables in $U$. There is exactly one block containing $H$ in each partition, since we have only one history label. Collect the terms according to which members of $U$ are in that block. Reassembling the contributions gives the full grouped residual for the receiver.
+
+::: {#eq-receiver-sum .display-equation}
+$$\begin{aligned}
+K_{H:U}&=\sum_{\varnothing\ne S\subseteq U}
+K_{\{H\}\cup S}\otimes\rho_{U\setminus S}.
+\end{aligned}$$ [(35)]{.eqno}
+:::
+
+Each nonempty subset $S$ supplies its connected term with $H$. The state of the remaining variables pads it out to the receiver’s space. Sum these contributions with their signs and then take the norm. If we took the sizes first and added those, we would charge for contributions that cancel. The resulting norm of the sum is the receiver’s certainty.
+
+A larger receiver that can reproduce all the measurements of a smaller one can always ignore its additional access. Its best certainty therefore cannot go down. There is no such monotonicity for each individual connected term. Nor must we calculate a hierarchy to score a receiver whose measurements we already know. The hierarchy’s particular service is to suggest where a receiver ought to look.
+
+For a sharp example let $H$ choose between even and odd parity of three signs. Toss the first two fairly and fix the third to obtain the required parity. Every single reading and every pair has the same distribution for either history. A reader of one or two coins has certainty zero. All three together have certainty one. The only nonzero history term joins the label to three physical signs, at order four. Now give a small circuit access to all three. It multiplies the signs and writes the product to a fresh bit. Someone with access to just that bit can name the history. The whole acquired no new information. The circuit changed where an existing distinction could be read.
+
+#### Two histories and an equilibrium state {#thermal-readings-and-history .unnumbered .unlisted}
+
+We can ask a further question of the same two histories. Imagine hiding the history label in a long, isolated chain of spins. Give one reader a single spin and another the whole chain. Both have to guess which preparation we used. A common reversible evolution preserves the trace distance between the two whole-chain states. At one spin the two preparations may eventually give indistinguishable readings. That could mean both give “up” half the time. It could equally mean both give “up” every time.
+
+Which result, if either, would tell us that the spin had *thermalised*? Suppose both preparations occupy the same narrow range of energy per spin and agree on the other relevant conserved quantities. Use the chain’s Hamiltonian to calculate the probability of “up” in an equilibrium ensemble with those constraints. At several specified late times, estimate the up frequency for *each preparation* on fresh trials. Compare each frequency with the thermal value. The two preparations can agree with each other every time and both miss it.
+
+In many large, interacting systems the *eigenstate thermalisation hypothesis* offers a reason to expect agreement with equilibrium. For an observable such as a single spin reading, individual energy eigenstates in the same narrow energy window and symmetry sector can give nearly the same thermal average. As contributions from different energies lose their phase alignment, the observable can stay near that value for most late times. Whether this happens depends on the model and the observable. An integrable chain can conserve enough additional quantities to require a different equilibrium ensemble. [\[86\]](#ref-eth)
+
+[The three-spin exchange](#a-sum-the-exchange-preserves) gave us a useful check. The sum of squared Pauli moments stayed fixed while weight shifted between pairs and triples. The sum of the sizes of their connected terms changed. Neither sum tells us whether the late up frequency matches its equilibrium value.
+
+### The reach of a five-cell window
+
+We can test reach on the tray directly. Cover the field except for a five-by-five-cell window at one outer site. At another site prepare the patch with and without a write. With twelve choices of site and a distinct site for the window, there are 132 ordered comparisons. For nearest neighbors, about nine cells apart, the certainties run from 0.972 to 0.998. At all other tested distances they reach at most 0.445. Drawing an arrow wherever certainty exceeds 0.8 gives exactly the 24 directed nearest-neighbor links.
+
+[]{#fig-reader-reach}
+
+![[Figure 31.]{.figno} Certainty about a write at one site, for a small window at another. Only nearest neighbors exceed the threshold.](media/file30.png){fig-alt="Figure 31. Certainty about a write at one site, for a small window at another. Only nearest neighbors exceed the threshold."}
+
+About the uniformly weighted bench of 2,041 layouts, a corner window gets roughly 3.8 bits and a notch window about 3.5. A window on the central seven peaks gives only about 1.9. The central peak is present in every tray, far from the writes whose outcomes vary. In this patch, placing a window near the edge can tell us more than looking at the middle.
+
+Several windows together might recover something none could report alone, the question for [Chapter 15](#ch-part-records-whole). First we will take up the opposite case. Many little windows in the magnet can give a good reading of the same direction. Does a place where you can find the memory also keep it there? And when a reader loses the ability to name the past, has it regained the ability to register whatever comes next? [Chapter 24](#ch-recovered-or-gone) gives three tests for the latter distinction.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-12 .unnumbered .unlisted}
+
+Kept
+: The maps of peaks gave identical records by time 50. At time 2,400 the full-field reader still met 90% at four of the six notches. A claim of loss needs a system, a description and a reader.
+: For equally likely binary histories the grouped history norm equals the conditional trace distance. The best possible guess succeeds with probability (1 + certainty)/2.
+: History terms help locate a record held across several variables. A process can compute a collective quantity and write it where one local reader can see it.
+
+Open
+: If a single spin reports the magnet’s past, what else helped the magnet keep that past readable?
+: How much of the whole can a part of a system record?
+
+Words
+: New: [history](#g-history), [certainty](#g-certainty).
+:::
+
+[^sor-17-1]: *The error function.* The error function, erf, converts a separation measured in units of the noise into a number between zero and one. It comes from the area under the bell curve. A separation of zero gives zero, because the two cases cannot be told apart, and large separations give values close to one.

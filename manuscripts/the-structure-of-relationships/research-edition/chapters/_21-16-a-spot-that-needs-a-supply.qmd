@@ -1,0 +1,73 @@
+## 16. A spot that needs a supply {#ch-spot-needs-supply}
+
+A flame can burn longer than the material that is burning in it. From the chair you can see both halves of this curious arrangement. Wax has melted around the wick. Some goes up the wick, turns to vapor near its tip and reacts with oxygen. Hot gas rises past the tip and leaves. If the wick goes out, you can still pick up the candle. The wax that remains has survived something the flame did not.
+
+For a closer look at those two lifetimes, we need a pattern whose incoming and outgoing material we can measure. Imagine a flat sheet with a little round place near the middle where one chemical is concentrated. The region is our **spot**. It may look as motionless as the seven-peak patch we wrote earlier. Its continued existence depends on something that picture leaves out.
+
+### Following the material
+
+The sheet contains a fuel, $u$, and a reaction product, $v$. Both diffuse. The local reaction consumes fuel and produces product, a reservoir supplies fuel, and product is continually removed. In the Gray–Scott model, every point on the sheet obeys the same two equations \[[29](#ref-pearson1993)\]. The computer represents the continuous sheet on a grid.[]{#xloc-reading-pde}[^sor-21-1]
+
+::: {#eq-gray-scott .display-equation}
+$$\begin{aligned}
+\partial_t u&=D_u\nabla^2u-uv^2+F(1-u),\\
+\partial_t v&=D_v\nabla^2v+uv^2-(F+k)v.
+\end{aligned}$$ [(37)]{.eqno}
+:::
+
+Read down the two lines at a single point. The first gives the rate at which the fuel concentration changes there. The second gives the corresponding rate for the product. The reaction term $uv^2$ has opposite signs because the reaction takes from one substance and adds to the other. Fuel can also arrive from the reservoir, and both substances can enter or leave from neighboring points. A cell at the edge obeys the same law as one at the center, although their balances may come out quite differently.
+
+::: {.unnumbered .unlisted .inset .mathbox}
+#### Reading a steady level {#reading-a-steady-level .unnumbered .unlisted}
+
+A bath can stay at the same level with the tap running and the drain open. Here there are two substances to account for. The diffusion constants $D_u,D_v$ govern spreading. In the chosen units the reservoir has concentration 1. Wherever $u$ falls below 1, $F(1-u)$ adds fuel. Product leaves at a rate proportional to $v$, with rate constant $F+k$.
+
+We can change the reservoir concentration to $u_{\mathrm{res}}$ and leave the rate $F$ alone. The new feed term is $F(u_{\mathrm{res}}-u)$. A material budget for the flame would likewise track what enters and leaves its reaction region. There fuel and oxygen arrive from different directions, and the escaping products carry energy as well as matter. Calculating those rates would take a model of combustion and gas flow.
+:::
+
+Changing settings can give a persistent single spot, a spot that vanishes or splits, or a more complicated growing pattern. We will begin with $F=0.04$ and $k=0.067$. Slight departures from roundness shrank again in the tests at this setting.
+
+### Two ways to keep time
+
+Imagine a meter that weighs the product in the spot and another that counts how much leaves per unit time. The first holds nearly steady. The second registers a flow all the while. Divide the stock by the rate of removal and you get the time required to remove an amount equal to that stock. Here removal is proportional to stock, so this *turnover time* is $1/(F+k)$, about 9.35 model time units.
+
+Now keep a different record. Is there still one spot? Five runs began with small random changes to the initial conditions. There was no further noise. At time 20,000 all five still held a single spot. We had watched each one through about 2,140 turnover times.
+
+::: {#eq-persistence-ratio .display-equation}
+$$\mathcal P=\frac{\tau_{\mathrm{org}}}{\tau_{\mathrm{turnover}}}.$$ [(38)]{.eqno}
+:::
+
+The numerator is the measured lifetime of the organization. The denominator is the material turnover time. For a stone, both times would effectively be its age and the comparison would tell us little. For the spot, even the lower limit on the numerator gives a ratio in the thousands. The calculation follows flow and form. Individual molecules carry no labels in these equations.
+
+[]{#fig-fed-spot}
+
+![[Figure 43.]{.figno} The fed spot. Fuel flows in from the reservoir and product is removed. The turnover time of the material is about 9.35 units, and the spot was watched for 20,000.](media/file42.png){fig-alt="Figure 43. The fed spot. Fuel flows in from the reservoir and product is removed. The turnover time of the material is about 9.35 units, and the spot was watched for 20,000."}
+
+To estimate a mean lifetime under continuing noise, we would first have to decide how far the shape may change and still count as one spot. The first time it passes that limit is the *first-exit time*. We would then need repeated runs under the stated noise. The five observations ending at 20,000 supply lower bounds under their actual conditions. A perfectly symmetric spot at the neighboring setting $k=0.066$ lasted longer still. In [Chapter 17](#ch-possible-responses) a small disturbance at that setting will matter.
+
+### What an interruption reveals
+
+Consider two copies of the same spot at the instant before an interruption. The copies could have indistinguishable pictures in the notebook. Feed one as before. For the other, change the reservoir. The separate supply tests included stopping the supply and cutting it to half. A complete interruption lasting five units destroyed the spot in every such trial. Restoring the reservoir did not bring the spot back. Five units is less than one turnover time.
+
+Shorter interruptions and partial reductions narrowed the question. At both settings, keeping the reservoir at 97% of its ordinary concentration sustained one spot at the stated reading time. At 96% the spot was lost. As with the small block removed from the magnet in [Chapter 14](#ch-where-is-memory), a change outside the place where we are looking changed what happened there. The block forgot its direction sooner. Here the spot itself disappeared. [Chapter 21](#ch-three-circles) measures the region from which support arrives.
+
+This is a fed **[organization](#g-organization){.term}**. Its continuing exchange with the sheet belongs in the account of what maintains it. An inventory of the spot’s outline would miss that exchange. The magnet has a physical organization too. Its direction and the flame’s burning depend on different relationships.
+
+A single image records position and shape. A hierarchy calculated over an ensemble of images describes statistics at the chosen time. To identify what maintains a spot, we label the histories of interventions and compare their consequences, as in [Chapter 13](#ch-forget-or-reader). The consequence we count matters. Five spots that stayed single gave us five survival records. To learn whether they could keep a written bit for that long, we would have to write different bits at the start and find a reading that still separated them at the end. Even if the shape recovers after a cut, the two written histories might now look alike. Next we will leave the reservoir running and remove some product from the spot itself.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-15 .unnumbered .unlisted}
+
+Kept
+: Five lightly disturbed spots at $k=0.067$ were still single after 20,000 units. Stock divided by removal rate gave a turnover time of about 9.35 units.
+: Five units without the supply destroyed the spot. In the concentration tests 97% sustained it at the reading time and 96% did not. A photograph taken just before the change would have shown no warning.
+
+Open
+: We have a lower bound from runs stopped while the spots persisted. Their mean lifetime under ongoing noise is unknown.
+: If a cut takes material from the spot, which features return? How far beyond the visible spot does its fuel come from?
+
+Words
+: Revised: [organization](#g-organization) (sense 2).
+:::
+
+[^sor-21-1]: *Reading the two equations.* Each line says how fast a concentration is changing at one point of the sheet, and lists the reasons. The symbol ∂ with a subscript t is the rate of change in time. The term with ∇² is spreading: it is positive where a point has less than its neighbors, so that material flows in. The remaining terms are the reaction, the resupply and the removal. The box after the equations goes through them one at a time.

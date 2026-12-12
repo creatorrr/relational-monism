@@ -1,0 +1,153 @@
+## 8. The object that outlives its parts {#ch-outlives-parts}
+
+In a stadium wave, everybody gets to keep their seat. Three people a little way to your left stand up, raise their arms and sit down. By then the three beside them are on their feet. A moment later the wave passes you and heads off toward the far end of the row. Follow a single spectator and you see someone stand and sit. Follow the raised arms and something has plainly traveled.
+
+[]{#fig-wave}
+
+![[Figure 19.]{.figno} The wave and the seats. The pattern moves along the row while every person stays in place. Watching one seat shows only someone standing and then sitting.](media/file18.png){fig-alt="Figure 19. The wave and the seats. The pattern moves along the row while every person stays in place. Watching one seat shows only someone standing and then sitting."}
+
+The flame on the table offers a variation. Its shape stays above the wick while fuel enters and combustion products leave. Water can pass through a whirlpool whose shape endures. A soliton, a special kind of solitary wave, can keep its form as it travels along a channel. We are used to recognizing a shape in all these circumstances. If something had been *sent* through one of them, what evidence would establish that it was received? A wave-like succession of events can also be produced by people following a timetable.
+
+First we will set up a transfer in which we know exactly what happens. Then we will ask what a receiver could tell about it.
+
+### What the single-spin detector misses
+
+Arrange three spins A, B and C in fixed places. A and B are prepared in the Bell state of [Chapter 3](#ch-two-spins). C is prepared independently in the maximally mixed state, giving the most random spin readings possible. Couple A to C so that their states gradually exchange. B takes no part in the exchange. To follow it, prepare the starting state afresh for each run. We can stop some runs early, some halfway, some at the end, and examine different sites and pairs.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### Worked example: Three stages of a SWAP {#worked-example-three-stages-of-a-swap .unnumbered .unlisted}
+
+1.  Before the exchange, select A and B for the original Bell test. They pass with certainty. C is independent of the pair.
+2.  Halfway through the exchange, examine AB in one set of trials and BC in another. Both pairs have some correlation. A joint test on all three spins can find correlations that neither pair test can find.
+3.  After the full exchange, select C and B for the original Bell test. This pair now passes with certainty. A has lost its original Bell relationship with B even though all three spins are still in place.
+:::
+
+The full exchange is the operation SWAP, written $W_{AC}$. It exchanges the states while the spins themselves stay put. Take the interaction energy proportional to this operator, with coupling constant $g$ setting the rate. At time $t$ the exchange angle is $\theta=gt$. The reversible operation[]{#xloc-unitary}[^sor-11-1] is $U=\cos\theta\,I-i\sin\theta\,W_{AC}$. At $\theta=0$ it leaves the state alone. At $\pi/2$ it exchanges the states. Between those endpoints the identity and the swap enter coherently, and a joint measurement can see effects of their interference.
+
+Suppose we keep the detector at C and read the vertical sign on every run. The results begin as fair as a coin. They stay fair through the exchange and are fair after it is finished. Nor would changing sites help. All three single-spin states remain maximally mixed. Whatever is traveling, looking at a spin by itself gives no evidence of its passage.
+
+So look in the relationships. How much of the initial AB tie is left? How much has appeared between B and C? And what is available only to a measurement involving all three? Their connected terms have the following trace norms.
+
+::: {#eq-swap-norms .display-equation}
+$$\begin{aligned}
+\|K_{AB}(t)\|_1&=\tfrac32\cos^2(gt),\\
+\|K_{BC}(t)\|_1&=\tfrac32\sin^2(gt),\\
+\|K_{ABC}(t)\|_1&=\sqrt3\,|\cos(gt)\sin(gt)|.
+\end{aligned}$$ [(19)]{.eqno}
+:::
+
+The AB term starts at $3/2$ and decreases as the square of a cosine. The BC term rises from zero to $3/2$ as the square of a sine. At every instant these two readings add to $3/2$. If we drew only those two curves, the handover would look like the passage of a fixed quantity from pair to pair. The third curve follows something a joint measurement of all three spins can detect. It reaches its highest point halfway through.
+
+[]{#fig-swap}
+
+![[Figure 20.]{.figno} The handover. The pair term between A and B falls, the pair term between B and C rises to the same height, and a three-way term appears in between and vanishes at both ends. B is never touched.](media/file19.png){fig-alt="Figure 20. The handover. The pair term between A and B falls, the pair term between B and C rises to the same height, and a three-way term appears in between and vanishes at both ends. B is never touched."}
+
+At either end, adding the sizes gives $3/2$. Halfway, the total is $(3+\sqrt3)/2$, about 2.37. The reversible operation has preserved the full state information and changed the sum of the sizes of the connected terms. There is no conserved stock of those sizes to follow from hand to hand.
+
+What if we count information in bits, as we did for the fourth card? Total correlation remains two bits throughout. At the beginning and end, smaller tables through pairs supply all two bits. Halfway, the maximum-entropy reconstruction attributes about 1.189 bits to pairs and another 0.811 to the triple. That last number answers how much uncertainty the triple removes after the pair tables are known. It need not equal the triple term’s trace norm. Treating AC as a single system gives a further invariant. Its mutual information with B stays at two bits under a reversible operation confined to AC. [Note L](#note-l) gives the calculation.
+
+### A sum the exchange preserves
+
+Try yet another account of the starting state. Read the vertical signs at A and B. Both may be positive or both negative. Their product is always $+1$, even though their individual means are zero. The average of a product measured with specified spin settings is a Pauli moment[]{#xloc-pauli}[^sor-11-2]. We could choose X at A and Z at B, for instance. Each site may be read along X, Y or Z, or left unread.
+
+If we square the moments and add those involving exactly two sites, we get the two-site sector length. The three-site sector length is formed from all products involving exactly three sites \[[10](#ref-wyderka2019)\]. For $N$ qubits the grand total over all sectors, including the trivial one, is $2^N\,\mathrm{Tr}(\rho^2)$. The trace here is the purity[]{#xloc-purity}[^sor-11-3] of the state, which a reversible operation preserves. The grand total of squared moments therefore cannot change.
+
+In our three-spin exchange all the one-site moments stay at zero. The two other nontrivial sectors share the following amount.
+
+::: {#eq-swap-sectors .display-equation}
+$$\begin{aligned}
+A_2&=3(\cos^4 gt+\sin^4 gt),\\
+A_3&=6\cos^2 gt\sin^2 gt,\\
+A_2+A_3&=3.
+\end{aligned}$$ [(20)]{.eqno}
+:::
+
+Exactly the amount that the two-site sector loses, the three-site sector gains, and the weight returns to the two-site sector at the end. It is possible to find a conserved sum by counting this way. What we chose to count matters.
+
+[]{#fig-swap-sectors}
+
+![[Figure 21.]{.figno} Two exact descriptions of the same exchange. Above, the sizes of the connected terms, whose sum changes. Below, the sector lengths, whose sum stays at 3 throughout.](media/file20.png){fig-alt="Figure 21. Two exact descriptions of the same exchange. Above, the sizes of the connected terms, whose sum changes. Below, the sector lengths, whose sum stays at 3 throughout."}
+
+A sector includes the square of every moment of that size, even one completely explained by smaller groups. The trace norm of a connected term measures what survives the connected subtraction. A pure product state and a pure entangled state have the same grand total of squared moments because both have purity one. Their distributions over sectors can be very different. As we saw in [Chapter 7](#ch-shape-of-relationship), neither measure provides a conserved substance of connected correlation moving from one place to the next.
+
+### Giving the receiver a witness
+
+At the end of our experiment the state at C is maximally mixed. A device could discard the signal from A, prepare a fresh maximally mixed spin at C, and give exactly the same local readings. We have a way to catch it. Spin B began as A’s Bell partner. By keeping B out of the exchange we made it a **[reference](#g-reference){.term}** for the signal that travels. Run the experiment once again and ask whether B and C together pass the Bell test.
+
+::: {.unnumbered .unlisted .inset .definition}
+#### Definition: Bell overlap {#definition-bell-overlap .unnumbered .unlisted}
+
+The Bell overlap is the probability that a pair passes the test for a specified Bell state. In this model the probability for B and C is (1 + 3 sin²(gt))/4.
+
+Use a separate set of eight trials for each time. At the start, the probability is 1/4, or two passes in eight trials on average. Halfway through the exchange, it is 5/8. At the end, all eight pass. A receiver that discards the input and prepares a fixed state independent of B passes with probability 1/4.
+:::
+
+At the beginning B and C are independently prepared, and the chance of a pass is one in four. As the exchanged weight $\sin^2(gt)$ rises to one, the pass probability rises to one. In particular a score above one half requires entanglement with the reference. A full exchange that preserves the Bell relationship transfers an arbitrary unknown qubit state. We can certify the transmission without knowing which state a future sender will choose.
+
+There is a question to settle *before* we score such a receiver. What may it touch? A receiver given all three spins could reverse the exchange and recover the original signal from A, without showing that C had received anything. In a longer spin chain the receiver might have to gather amplitude from several specified sites into one qubit to run the joint test. The allowed sites and the decoding operation are part of the result.
+
+Quantum states can travel along a chain of spins that stay in place \[[11](#ref-bose2003)\]. In a different physical setting, a dark-state polariton can store quantum information coherently in a collective excitation of many atoms \[[12](#ref-fleischhauer2000)\]. In either kind of arrangement a single-site detector may miss much of what is available. In simulations of 40 variations of a chain of 36 spins, a receiver reading a wave-shaped mode across the last 12 spins achieved mean Bell overlap 0.882. The best single site achieved 0.473. These are model results. To test a receiver on a device or in a numerical study, choose or train it first, then score it on fresh inputs.
+
+### Did the wave go through the middle?
+
+Back in the stadium, the first group rises, the middle group follows, then the third rises. You could have witnessed exactly that sequence if each group watched its neighbor, or if everyone had been given a schedule beforehand. This time ask the middle group to stay seated for one extra count. A third group following its cue will wait. One following the timetable will stand on time.
+
+On the table the same experiment takes two circuits. In one, A passes a bit to B, which passes it to C. In the other, A supplies separate copies to B and C. Begin with zero in both circuits. In the second trial, change B after its record has arrived and before C’s last write.
+
+  ---------------------------------------------------------------------------------------------------------------
+  Trial          Input and intervention                                   C in the relay   C with separate copies
+  -------------- --------------------------------------------------- ------------------- ------------------------
+  First          Input 0 at A, leave B alone                                           0                        0
+
+  Second         Input 0 at A, switch B to 1 before the last write                     1                        0
+  ---------------------------------------------------------------------------------------------------------------
+
+On the first trial the complete visible record at A, B and C is the same for both circuits. It tells us which bit appeared at C and leaves open how it got there. On the second trial the relay carries the changed bit to C, while the separate copy from A keeps its old value. If the wiring stayed in place between trials, the second trial gives us grounds for saying how C received the first bit too.
+
+[]{#fig-relay}
+
+![[Figure 22.]{.figno} A relay and a scheduled copy give identical records until something is changed in the middle. The change propagates in the relay and stops in the scheduled copy.](media/file21.png){fig-alt="Figure 22. A relay and a scheduled copy give identical records until something is changed in the middle. The change propagates in the relay and stops in the scheduled copy."}
+
+### Choosing what to follow
+
+It would be quite reasonable to say that the wave survived its passage along the row, that the spin chain preserved the sender’s message, and that the beam model still works for a damaged rail. What would count as losing each one?
+
+::: {.unnumbered .unlisted .inset .definition}
+#### Definition: Three types of persistence {#definition-three-types-of-persistence .unnumbered .unlisted}
+
+For **structural persistence**, specify the form to recognize. A flame can hold its shape as products leave it. A traveling wave can keep its shape at a new position, and one may also allow a relabeling of the parts.
+
+For **informational persistence**, specify the earlier distinction and who can still read it. The signal that spreads across twelve spins can keep its message without keeping its shape.
+
+For **dynamical persistence**, keep the law and try its predictions under changes of starting condition, time or perturbation. A law that predicts a beam’s sag and eventual fracture can stay accurate right through the loss of the beam.
+:::
+
+The three senses of **[persistence](#g-persistence){.term}** come apart even in a library. The shelves may keep their arrangement, a record entrusted to them may go missing, and a rule for moving records may still predict exactly where to look for the ones that remain.
+
+To compare forms we must say which shapes count as the same. To test information we must specify the earlier distinction, its **[carriers](#g-carrier){.term}**, and the receiver permitted to read them. A claim about the **[route](#g-route){.term}** asks for an intervention along the way. The complete hierarchy can tell us the state at the moment we record it. Even a perfect account of that moment leaves open how the system got there.
+
+We had proposed that an object is what persists. Before applying that idea we now have to say what we intend to follow. Keeping a distinction offers an especially good test of our care. Tomorrow’s reader can be sitting beside a perfectly working memory whose contents, viewed alone, look exactly like noise.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-7 .unnumbered .unlisted}
+
+Kept
+: The Bell relationship passes from AB to BC while each spin by itself keeps giving fair readings. In the middle a joint reading of all three spins supplies information unavailable from either pair alone.
+: The two pair norms add to 3/2 throughout this exchange. The sum including the triple rises and falls. Counting squared Pauli moments instead gives a conserved total whose distribution among orders changes.
+: An untouched reference lets the receiver test whether the sender’s state arrived. An intervention in the middle can distinguish two routes that gave identical records.
+: A flame can keep its shape, a receiver can keep a message, and a law can keep predicting even the decay of the thing it describes.
+
+Open
+: How can we tell a memory for random inputs from a device that generates fresh noise with the same frequencies?
+: If a clock makes two signs flip together, what could they keep through every ring?
+: We found a hierarchy in the relationships inside a state. What relationships might belong to a process?
+
+Words
+: New: [persistence](#g-persistence), [carrier](#g-carrier), [route](#g-route), [reference](#g-reference); revised: [object](#g-object) (sense 3).
+:::
+
+[^sor-11-1]: *Reversible operations.* In quantum physics an operation that loses no information is described by a unitary matrix, written U. Applying it and then its reverse returns the original state exactly. Here U is a blend of “do nothing”, the matrix I, and “exchange A and C”, the matrix W, in proportions set by the angle.
+
+[^sor-11-2]: *Pauli moments.* X, Y and Z, used as measurements on one spin, are called the Pauli observables after Wolfgang Pauli. A Pauli moment is the average of the product of the signs obtained when chosen spins are read along chosen axes. For N spins there are 4 to the power N such averages, counting the option of leaving a spin unread, and together they determine the state.
+
+[^sor-11-3]: *Purity.* Purity measures how definite a state is. It equals one for a state known as completely as quantum physics allows, and it is smallest for a state that is completely random. A reversible operation only rearranges the state, so it cannot change the purity.

@@ -1,0 +1,20 @@
+\setkomafont{disposition}{\rmfamily\mdseries}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begin{titlepage}
+    \thispagestyle{empty}
+    \vspace*{1.35in}
+    \noindent\begin{minipage}{.73\linewidth}
+      \hrule height .45pt
+      \vspace{.45em}
+      {\LARGE\raggedright\@title\par}
+      \vspace{1.4em}
+      {\small\@subtitle\par}
+      \vspace{1em}
+      {\normalsize\@author\par}
+      \vspace{.55em}
+      {\footnotesize\@date\par}
+    \end{minipage}
+  \end{titlepage}
+}
+\makeatother

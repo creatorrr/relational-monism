@@ -1,0 +1,77 @@
+## 14. Where is the memory, really? {#ch-where-is-memory}
+
+It is time to collect on the prediction we made when the bar magnet first came into the room. We thought that a little block left among its neighbors would keep its direction longer than an otherwise identical block cut loose. One detail matters before we begin counting. In the room we watched one arrow through a little window. In the trial that tests the cut we will count the majority inside the block. Both are ways of asking about a direction. They do not give the same evidence.
+
+In the computer magnet the arrows are spins on a square lattice[]{#xloc-lattice-model}[^sor-18-1]. Neighbors favor alignment while thermal agitation can reverse an arrow. Time is measured in sweeps. In one sweep each spin is offered, on average, one opportunity to flip, which it need not take.
+
+Begin with the intact magnet of 144 spins. Choose its original ordered direction $H$ by a fair toss. After ten sweeps, guess $H$ from the sign of a single spin. Depending on where we put the window, the guess is right 94.4% to 96.8% of the time. The certainty for a reader at that site is therefore at least 0.888 to 0.936 across the sites. Equality holds if guessing from the sign is the best use of the available reading. Two visitors could look through windows in different places and each get a good answer without interfering with the other. Zurek’s account of quantum Darwinism identifies this sort of redundancy across fragments as the mark of a fact that is objective for many observers \[[21](#ref-zurek2009)\].
+
+### What the cut changes
+
+On the drawing of the intact magnet, put a pencil line round four rows of four arrows. Imagine a second copy that agrees with the first down to the last arrow. In that copy turn off every link that crosses the pencil line. A spin just inside no longer feels its former neighbor just outside. Neither spin has moved, and neither has flipped.
+
+Anyone looking through a window at the instant of the cut sees the same sign in the two copies. Even a visitor who can count all sixteen votes sees the same majority. An important physical difference is already present, however. One block can still draw on its surroundings. In the repeated trials the isolated block loses its starting majority much sooner. A link can change what will endure before there is any change in the value we are watching.
+
+The third arrangement in [Figure 3](#fig-two-blocks) lets us test the direction of that help. Reset the block. This time a separate magnet, the donor, exerts an influence on the spins at its edge, with the influence allowed to run only from donor to block. Aligned with the original direction, the donor keeps that direction readable in the block through the full test of 400 sweeps. Start the donor the other way and it can overturn the block to match.
+
+Reversing an arrow inside the block has no effect on the donor. The computer uses the donor’s arrows to update the block and gives the donor an update rule of its own. A pair of spins evolving together in isolation obeys a different rule. [Note J shows how the same spin coupling can leave a mark on one partner and none on the other under particular preparations.](#reciprocal-spin-reading) To discover mutual support in another system we could disturb the block, look for a change in the surroundings, and test whether that change comes back to affect the block.
+
+[]{#fig-boundaries}
+
+![[Figure 32.]{.figno} Reading and support in the model magnet. The direction can be read at one small region. What keeps it steady is a much larger region, and the two need not have the same edge.](media/file31.png){fig-alt="Figure 32. Reading and support in the model magnet. The direction can be read at one small region. What keeps it steady is a much larger region, and the two need not have the same edge."}
+
+### A question the same spins forget very quickly
+
+The majority vote answered a question about the original direction. The same spins can hold a second record of their past. Give an up spin the sign plus and a down spin the sign minus. Take the product of those signs, the parity, instead of counting which sign wins.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### One reversal {#one-reversal .unnumbered .unlisted}
+
+With four plus signs the majority is positive and the product is positive. Reverse the first one. In the string − + + + the majority is still positive while the product is negative. A single reversal always flips the parity. Overturning the majority of a well-ordered large magnet takes many reversals, at a rate set by the size and the dynamics.
+:::
+
+In a 16-spin model, parity falls to the test threshold after an estimated 0.60 sweeps. The majority takes about 274. With 144 spins, parity reaches the threshold sooner still, after roughly 0.05 sweeps. The majority remained above threshold as far as the last reading at 60,000 sweeps. Increasing the size has lengthened one memory and shortened the other.
+
+There is another wrinkle in the question “What is the parity?” We ought to ask *when*. Someone who sees 143 spins can guess the last one and give the present parity correctly about 96.5% of the time. In a separate test a decoder saw all 144 spins after ten sweeps and was asked for the *initial* parity. It succeeded just 51.6% of the time. A nearly complete view is quite useful for the present-tense question. A complete view ten sweeps late supplies almost nothing for the past-tense one.
+
+[]{#source-order-and-redundant-readout}How many windows can tell the story, and how many signs carry it at the source? These are two counts we can vary separately. In [the clock experiment](#ch-empty-memory), the product of three signs survived each fast flip of a pair within the triple. With fair independent starting signs, any two left the original product completely open. Suppose we wire a device to read all three, then send its answer to a dozen lamps. Twelve visitors can now read the product from one lamp apiece. The kind of redundancy Zurek asks us to look for concerns those visitors’ access to the answer. Before any of the lamps could tell a visitor the sign, the first device had to bring three readings together. The source can keep a collective fact and its displays can each carry an ordinary copy.
+
+### Which boundary did we find?
+
+We began in [Chapter 5](#ch-where-object-ends) by drawing a line through the correlations. The exact theorem there still tells us when preparations on opposite sides are independent. It leaves us with several other lines to draw. Distant windows in our magnet may report nearly the same initial direction. That agreement alone will not tell us which neighbors stabilize which block.
+
+::: {.unnumbered .unlisted .inset .definition}
+#### Four ways to investigate a record {#four-ways-to-investigate-a-record .unnumbered .unlisted}
+
+For **correlation**, compare the connected statistics of spins or groups across the proposed cut in the specified state or process. For **readout**, state the accuracy required and find which spins a reader must reach to attain it. A single spin can report the starting direction.
+
+For **support**, change the couplings and observe whether the record endures or is restored. The isolated block and the one-way donor give such a comparison. For **function**, look for a process whose action changes when it receives a different record. The magnet tests stop short of demonstrating any such use.
+:::
+
+A **[boundary](#g-boundary){.term}** needs a qualifier. The **[extent](#g-extent){.term}** of correlation, of readout, of support and of function can differ even for the same record. The table gives an example close at hand. A sensor at one foot tells us how much of the notebook’s weight gets to that foot. The other legs and the floor help carry the notebook. To find out whether a device uses the sensor’s signal we would change the signal it receives and see what it does.
+
+Several regions may supply equally good readings. Something outside the region that maintains a record, and well beyond where the reader sits, may be necessary for its continued supply. Conversely, removing a spare part from inside may leave no immediate trace. To establish necessity, we have to compare interventions under different conditions. A single integration score for the material cannot give the boundaries of a memory, a vibration and a thermal mode that all involve overlapping parts of that material. The proposed boundary belongs with a readout, an intervention, the physical resources and the interval of time we mean.
+
+The magnet offered many places to read one fact. Next we will find a rather different arrangement on the tray. There it is one place, a notch, that can give evidence about two others.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-13 .unnumbered .unlisted}
+
+Kept
+: A single spin in the intact magnet reports the starting direction with a certainty of about 0.9. Many other windows can do as well.
+: The cut preserves the immediate readings and shortens the life of the block’s majority. A one-way donor can steady that majority or overturn it.
+: The larger magnet holds its majority longer and forgets parity sooner. Where and when we look belong to the specification of a memory test.
+: Correlation, readout, support and function each require their own investigation.
+
+Crossed out
+: *An object ends wherever no connected term crosses the line.* The exact independence theorem earned us a correlation boundary. The intervention on the magnet established why a support boundary requires different evidence.
+
+Open
+: Does a process anywhere use a reading as well as hold it?
+: Can one site carry a fact about two others? How much of its whole can a part ever record?
+
+Words
+: New: [extent](#g-extent); revised: [boundary](#g-boundary) (sense 2).
+:::
+
+[^sor-18-1]: *A lattice model.* A lattice is a regular grid of points, like the corners of the squares on graph paper. In a lattice model each point holds one simple variable, here a spin, that interacts only with its nearest neighbors. Such models leave out nearly everything about a real material and still reproduce how order appears and disappears.

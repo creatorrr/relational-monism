@@ -1,0 +1,83 @@
+## 19. Can an object use its own information? {#ch-use}
+
+Someone looking at the sheet can read the spot’s displacement and infer where it was cut. What would convince us that the spot could use its own scar? We ought to be able to say what the spot does because the record is there. In the magnet chapter we imagined wiring a detector to a switch, changing its reading and watching for a movement. We can do a more revealing version of that experiment in a device whose wiring is known. Its controller has a bit to protect and two possible places to keep it.
+
+The choice matters because the noise comes in two forms. Recall [Chapter 11](#ch-two-fading-memories). When both signs flip together, a sign read alone becomes unreliable. Their agreement can survive every shared flip. Under independent flips, an individual flip changes the agreement. Under these conditions storing the bit in one group is safer. If the surroundings can switch between kinds of noise, a well-timed move can help the bit last. The controller only needs to find out what the noise is doing. It never needs to know the value of the bit.
+
+### How to give the controller the wrong news
+
+There are three components besides the environmental switch. A sensor records its position. A controller receives the signal and selects an encoding. The bit occupies whatever storage the controller last chose. Unplugging the sensor is a tempting test. But then the controller would lose both the news of the present noise and the activity of moving the bit. If performance worsened, which loss mattered?
+
+Let the controller listen to a sensor recording from an independent run. The recorded switch changes at the same average rate. The controller can follow its usual rule, and it will move the bit just as often. What the playback has lost is the timing of the changes *in the current run*. Sometimes its reading agrees with the live switch by chance. Sometimes it recommends just the wrong storage.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### A trial in which the two signals disagree {#a-trial-in-which-the-two-signals-disagree .unnumbered .unlisted}
+
+Start a bit under shared noise. The live sensor reports that setting, sending the bit into storage by agreement. Suppose the replay, at the same instant, reports independent noise. The controller puts the bit in a single group. Its policy is working in both trials. Only one move suits the noise the bit actually encounters.
+
+Read the bit after five time units and compare it with the one originally written. Repeating the trial gives us a recovery rate. For a device with several sensors it is possible to replay just one input. Match how often it adjusts, and examine which adjustments it makes and what follows.
+:::
+
+[]{#fig-live-loop}
+
+![[Figure 47.]{.figno} The live arrangement and the replayed one. The noise switch acts on the stored bit in both. In the live arrangement the sensor tells the controller what the switch is doing now. In the replay the controller is fed a sensor record from a different run.](media/file46.png){fig-alt="Figure 47. The live arrangement and the replayed one. The noise switch acts on the stored bit in both. In the live arrangement the sensor tells the controller what the switch is doing now. In the replay the controller is fed a sensor record from a different run."}
+
+### What five units bought
+
+The table gives the recovery probabilities and their conversion into certainties using [Chapter 13](#ch-forget-or-reader). For example, $2(0.819)-1=0.638$. A tested decoder gives a lower bound on certainty. It reaches equality if the decoder is optimal.
+
+  Storage method                Correct recovery   Certainty at least
+  ----------------------------- ------------------ --------------------
+  Fixed single-group encoding   62.2%              0.244
+  Fixed agreement encoding      77.4%              0.548
+  Immediate live sensing        81.9%              0.638
+  Independent replay            68.3%              0.366
+
+[]{#fig-live-replay}
+
+![[Figure 48.]{.figno} Recovery of the bit after five time units under the four arrangements. The controller is equally active with the live sensor and with the replay.](media/file47.png){fig-alt="Figure 48. Recovery of the bit after five time units under the four arrangements. The controller is equally active with the live sensor and with the replay."}
+
+The best fixed policy recovered 77.4% of the bits. A live signal improved the rate by 4.5 percentage points. Following the replay cost 9.1 points relative to the same fixed policy. Together these make the 13.6-point difference between immediate live sensing and independent replay. The controller was equally busy in the two runs.
+
+This device **[uses](#g-use){.term}** a record. We selected the bit, sensor and policy in advance. Changing the reading under matched conditions changed both the controller’s choice and the prospect of recovering the bit. There is a quantitative limit to what the two success rates could tell us about the sensor. Assume the full replay stream has the marginal distribution of the live sensor, is independent of the exogenous environmental history, and feeds the same downstream mechanism. Under those assumptions, the relative entropy between the live and replay joint laws equals the mutual information between environment history and sensor stream. Passing the joint data through the recovery test cannot increase relative entropy. Treating the measured success rates as the probabilities in the calculation gives at least 0.0682 bits per trial about the conditions for keeping the bit. [Note L](#note-l) gives the derivation.
+
+[]{#work-alongside-replay}If we built the controller, we could put a meter on its power supply and ask how much work each policy cost per trial. Two controllers could draw the same power and put the bit in different places. We would still need to read the bit at the end. [Note L describes the work and heat measurements we could make alongside a replay.](#controller-energy-comparison)
+
+### Why watching the wires isn’t enough
+
+Record the noise switch, sensor signal, controller action and final bit. Connected statistics can join all of them. The switch sends information to the sensor and selects noise that acts directly on the stored bit. That common source can make the sensor and outcome vary together even if the controller takes no notice of the sensor. Playback breaks the route from the *present* switch to the controller’s input. It leaves the direct action of noise on the bit and the controller’s activity in place. It is the middle-seat experiment of [Chapter 8](#ch-outlives-parts), now performed on a record.
+
+In another apparatus we would have to check what might change along with the signal. Match the energy used, amount of activity, noise statistics and timing. Where possible, overwrite the sensor register or hold its value fixed while leaving every other input alone. Breaking and then restoring a connection supplies another test when two mechanisms behave alike before the break.
+
+#### Which verb will the network choose? {#network-verb-intervention .unnumbered .unlisted}
+
+A similar swap is possible inside a neural network. Imagine a language model that has just read “The key beside the old locks.” Suppose it expects *is*. Give it “The keys beside the old locks” and it favors *are*. In both trials the last word it read was *locks*. Somewhere in the computation the earlier noun has made a difference.
+
+Pause the model after *locks* and save the numbers at one position in a middle layer. Train a separate reader, a *probe*, to guess from those numbers whether the subject was singular or plural. Test it on sentences with nouns it has never seen. If it succeeds, we have found a place from which we can read the distinction. To ask what supports that reading, we can remove the directions the probe relied on, train a fresh probe of the same kind, and see how much it can recover. This removal is an *ablation*. Repeat it with the same number of randomly chosen directions to see how much any removal of that size costs. If the reading disappears, we have learned something about its support at this site for this kind of reader. Elazar and colleagues used such removals to test what readable features contribute to a model’s behavior. [\[89\]](#ref-amnesic)
+
+We can ask the model itself. Run the singular sentence again. At the chosen position, replace the candidate signal with its value from the plural run, then let the computation finish. Does *are* gain ground against *is*? Try the reverse swap, repeat it with other nouns, and use a donor sentence with a different noun but the same number as a control. This exchange of internal values is called *activation patching*. If the verb follows the donor’s number under those controls, we have evidence that the route contributes to this choice on these sentences. The exchanged values might also carry a correlated feature. If the verb stays put, the model might have another route for agreement. Which inputs we exchange and how we score the result can change what the test reveals. [\[90\]](#ref-patching)
+
+### When the reader is walking
+
+A fruit fly has a heading estimate visible to an investigator as a bump of activity in a ring of neurons in its central complex. The bump follows visual landmarks. In darkness the network continues to update its estimate from the fly’s own motion. Seeing the bump move tells the investigator what the circuit records. The question about use is what the fly will do if the estimate changes while the animal is already walking.
+
+Green and colleagues rotated the internal estimate away from its previous value by a chemogenetic intervention. The flies slowed and turned in the direction that would restore the earlier internal heading \[[30](#ref-green2019)\]. The observed turns support a model in which the fly uses the heading estimate to control its walking. Assigning knowledge of the direction to every part of the neural ring would require different evidence. We shall return to the compass after studying a recovering reader, when we can ask how a changed association between a landmark and the bump’s position persists.
+
+The controller was built to protect a bit. The fly’s behavior supplied evidence for a route already present in a living organization. Both experiments tell us how to pose a further test. Let two readers register different features of the same surroundings and feed one decision. First replace both streams with a pair recorded together on an independent trial. That keeps the two readings in step with one another while taking away their connection to the present surroundings. A loss of accuracy, with timing and other conditions held fixed, would tell us that the choice depended on fresh news from at least one reader. We could then interrupt their routes separately and test their combination. Even a device that merely adds the two live signals can use both without exhibiting a higher-order effect in its response. [Chapter 32](#ch-horizons) describes this as a proposed test of a shared history.
+
+On the chemical sheet, the open question is closer to home. A trace of a first cut might alter the spot’s response to another injury. To separate the effect of the first injury from the effect of its record we will need to find something on the sheet we can exchange between histories.
+
+::: {.unnumbered .unlisted .notebook}
+#### In the notebook {#in-the-notebook-18 .unnumbered .unlisted}
+
+Kept
+: Matched changes in a record can establish what a process uses it for. Live and replayed controllers moved the bit equally often, yet recovered it 81.9% and 68.3% of the time, respectively.
+: The switch was a common cause of the sensor reading and the bit’s fate. Playback interrupted one route while preserving the other.
+: Walking flies slowed and turned when their internal heading estimate was changed. This is observed behavior. A replayed route between two readers making a joint decision is a proposed experiment.
+
+Open
+: Does the spot use its scar? Could a record help maintain its own source, so that the source can make another reading?
+
+Words
+: New: [use](#g-use).
+:::
