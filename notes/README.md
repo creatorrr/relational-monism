@@ -19,6 +19,8 @@ Use this directory for research questions, reading notes, and decisions about ma
 
 | Date | Note | Status | Tags |
 | --- | --- | --- | --- |
+| 2026-12-11 | [Who keeps whom reading?](2026-12-11-who-keeps-whom-reading.md) | resolved | reading, subjecthood, maintenance |
+| 2026-12-11 | [Recovering the clocks behind the reported percentages](2026-12-11-clocks-and-recovery.md) | resolved | reading, evidence, memory |
 | 2026-12-11 | [Who saw the fleck?](2026-12-11-who-saw-the-fleck.md) | resolved | reading, experience, subjecthood |
 | 2026-12-11 | [When does the spot’s early position help?](2026-12-11-spot-predictions.md) | resolved | reading, gray-scott, prediction |
 | 2026-12-11 | [What does the record settle?](2026-12-11-what-the-record-settles.md) | resolved | reading, evidence, corrections |
