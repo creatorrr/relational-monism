@@ -1,0 +1,29 @@
+project:
+  type: website
+  render:
+    - index.md
+    - manuscripts/index.md
+    - papers/index.md
+
+website:
+  title: Relational Monism
+  site-url: https://creatorrr.github.io/relational-monism/
+  repo-url: https://github.com/creatorrr/relational-monism
+  navbar:
+    left:
+      - href: index.md
+        text: Home
+      - href: manuscripts/index.md
+        text: Manuscripts
+      - href: papers/index.md
+        text: Papers
+    right:
+      - icon: github
+        href: https://github.com/creatorrr/relational-monism
+        aria-label: GitHub repository
+  page-footer:
+    center: "Original site text is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+
+format:
+  html:
+    theme: cosmo

@@ -229,6 +229,12 @@ svg-inkscape/
 
 # sympy
 *.sout
+
+# Local PDF exports
+/manuscripts/*/manuscript.pdf
+/papers/*/paper.pdf
+/templates/manuscript/manuscript.pdf
+/templates/paper.pdf
 *.sympy
 sympy-plots-for-*.tex/
 
