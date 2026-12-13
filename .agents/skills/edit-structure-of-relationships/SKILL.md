@@ -1,14 +1,21 @@
 ---
 name: edit-structure-of-relationships
-description: Plan, rewrite, or review chapters of The Structure of Relationships in the author’s established popular-science voice. Use for the room narrative, placement of new material, optional mathematical depth, preservation of the four commitments, and editorial checks before building the book.
+description: Plan, revise, or review chapters of The Structure of Relationships in the author’s voice. Use for the Research Edition and Illustrated Introduction, including scene continuity, placement of mathematics, and fidelity to the book’s claims.
 ---
 
 # Edit The Structure of Relationships
 
-Read [the editorial guide](references/editorial-guide.md) before planning or drafting. It gives the approved decisions, the four exact commitments, a sample repair, the four tiers of technical detail, and a five-question chapter outline.
+Identify the [requested edition](../../../manuscripts/the-structure-of-relationships/README.md) and follow its `manuscript.qmd` to the editable chapters. Read the [book’s editorial guide](../../../manuscripts/the-structure-of-relationships/research-edition/editorial_updates/Editorial_Guide.md) for the chapter outline, worked example, and choice of technical depth.
 
-1. Identify the accepted manuscript and read its first three candle paragraphs. Read the chapter on either side of the proposed change, several chapters ahead where useful, and the relevant technical notes. Locate any earlier or later appearances of the same experiment.
-2. Plan around one question the reader can learn to answer. Name the scene that makes the question intelligible, the assertions that answer it, and the new question the last observation earns. Provide the outline for discussion when requested. When the author has authorized a book-wide draft, plan across parts and write in chapter order within each part.
-3. Give the reader time in the scene before an invitation to act or infer. Lead each step with the assertion, show what changes physically, then interpret the mathematics. Use another analogy when it earns a different part of the explanation. Make the optional math route discoverable.
-4. Preserve the arguments, caveats, evidence and provenance. Use a short box, worked box, or subject-specific appendix when it improves the reading. Link displaced details in both directions. Keep existence and warrant distinct. State the author’s conjectures affirmatively and mark what the evidence establishes at its particular scale.
-5. Read across neighboring chapter boundaries and through the prose with boxes skipped. Verify changed formulas, figures, notebooks, glossary references and note links against the accepted manuscript. Preserve the editable chapter sources. Return the requested reading artifact and disclose any material correction or unresolved source question.
+## Match the edition
+
+- **Research Edition.** Read the first three candle paragraphs for pace. Respect the [freeze decision](../../../manuscripts/the-structure-of-relationships/research-edition/editorial_updates/Freeze_Dec11.md) and keep exploratory proposals separate from the accepted text.
+- **Illustrated Introduction.** Start with the springs in the drawer. Use the [source note](../../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_08-source-note.qmd) to trace the argument and the [edition guide](../../../manuscripts/the-structure-of-relationships/illustrated-introduction/README.md) for artwork and equations.
+
+## Check the argument
+
+Use [Research Edition Chapter 1](../../../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd#four-commitments) for formal wording and status. The book defines organization and commits to physical identity. It presents physical exhaustiveness and relational identity as conjectures and readership as a proposed principle.
+
+Check usage against the [glossary](../../../manuscripts/the-structure-of-relationships/research-edition/chapters/_58-glossary.qmd). Flag differences between the accepted text and research material such as the [Mathematical Register](../../../manuscripts/the-structure-of-relationships/research-edition/editorial_updates/Mathematical_Register.md) before adopting a change. For the guide’s three-switch proposition, follow the distinction between form and record in [Chapter 31’s two lamps](../../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd#worked-example-two-lamps-three-switches) and [Note L’s calculation](../../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#eq-deterministic-fiber-deficiency).
+
+Read the neighboring chapters and trace earlier and later uses of the same experiment. Build the revision around one question the scene lets the reader answer. Read across the joins with optional material skipped, then check each calculation, caption, and return link. Follow the [writing guide](../../../guides/writing.md) for verification and report substantive corrections or unresolved source questions.
