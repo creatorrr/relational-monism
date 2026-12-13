@@ -8,7 +8,9 @@ When a disturbance reaches the chemical spot, the spot moves. Long after its out
 
 ### Bridge: from a pattern we read to a pattern that reads
 
-In the earlier experiment an array of detectors read the spot. This time there are two readings to keep track of. A change in the surroundings reaches the spot and alters its physical state. Then the detectors examine that state. We call the spot a reader insofar as its response keeps some of the possible disturbances distinguishable. We call the structure of those distinctions its perspective.
+In the earlier experiment an array of detectors read the spot. This time let us leave the detectors out for a moment. Take the spot in its usual resting condition and choose two disturbances we could apply. Would the spot respond differently to them? We can ask this for a whole family of disturbances, even on a day when we leave the spot in peace.
+
+The structure of the differences the spot can register under those conditions is its **[perspective](#g-perspective){.term}** on the disturbances. Now let one of them reach the spot. Insofar as its response distinguishes that disturbance from others, the spot itself has made a reading. If we put the detectors back, we have a second reading to account for.
 
 We can make the comparison with the same equations for the spot and the same measure of certainty we used for the array. We choose where to put the detectors and when to take a reading. The array tells *us* how much of the disturbance we can recover through those choices. To find out whether the spot itself can use the displacement, we have to follow what it does next.
 

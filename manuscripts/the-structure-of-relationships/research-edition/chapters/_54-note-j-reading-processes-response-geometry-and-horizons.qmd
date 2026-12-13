@@ -66,6 +66,30 @@ The recording instrument can change even the sign of a comparison. Suppose it re
 
 Return to [the three tests of a reader’s recovery](#three-tests).
 
+### What the pin boards can distinguish {#pin-perspectives}
+
+A deterministic example lets us specify a perspective before taking a reading. Hold the preparation $a$ of A fixed. For each allowed preparation $b$ of B, let $R_A(a,b)$ give A’s response at a stated place and time under the given coupling. The model must say where in A the response occurs. A function we can calculate from both boards might be available on neither. Group the alternatives by
+
+$$b\sim_a \tilde b \quad\Longleftrightarrow\quad R_A(a,b)=R_A(a,\tilde b).$$
+
+Each group contains the alternatives that this response leaves indistinguishable. Together the groups describe A’s perspective at this resolution. Any further quantity calculated from the response can merge groups but cannot split one. With noise we need the response laws too. Two laws can differ very slightly or give altogether disjoint ranges of readings.
+
+Let $a_i$ and $b_i$ be 1 for a pin that projects before the stroke and 0 for a recessed pin. Lock A’s pins and give the press a full stroke. Each pair moves independently of the other three. Each sliding pin offers enough resistance to load the opposite catch while it moves. Write $c_i=1$ if the catch on A bears that load and 0 otherwise. Let $b'_i$ give the final position on B by the same convention as the starting position. Then
+
+$$c_i=a_i b_i,\qquad b'_i=(1-a_i)b_i,\qquad b_i=b'_i+c_i.$$
+
+Where A projects, B’s initial bit is transferred to the load pattern on A. B’s pin ends up recessed either way. Where A is recessed, the bit stays on B. The last equality accounts for each bit once across those two sets of quantities. It says nothing about marks elsewhere in the apparatus.
+
+If $k$ of A’s pins project, their loads specify $k$ of B’s starting bits and leave $4-k$ free. That gives $2^k$ groups of $2^{4-k}$ patterns each. A counter of loaded catches distinguishes $k+1$ totals. For $a=1010$ the separate loads distinguish four cases, the count three and the locked positions one. A total of one leaves open which catch took the load.
+
+Now hold $b=1111$ fixed and vary A. Since $b'_i=1-a_i$, B keeps a complementary copy of all four bits of A. With a pin on B recessed at the start, the final position at that site would be the same for either setting on A. [Note F](#reversible-register) compares copying and transfer in two gates.
+
+The four groups and the sixteen answer different questions. To order two perspectives as in [Chapter 27](#ch-same-knowledge), compare them on a common family of histories. A technician might set B to 1111 every day and still be free to try 0111 tomorrow. If the mechanism requires all four pins to project at the start of every stroke, the first pin’s initial position no longer varies among the allowed preparations.
+
+Keep three equally spaced snapshots of the first catch, with the middle one taken while it bears a load. The sequence 0, 1, 0 looks the same from either end. We can locate the push between the two unloaded states without knowing which came first. A finer trace might show a quick rise and a slow release. Equal endpoints alone tell us too little to decide. On B, knowing that all four pins started out lets us put 1111 and 0101 in order. [The switch traces](#switch-trace-odds) ask how much of an order we can recover when the marks give us only odds.
+
+[Return to the two boards](#pin-boards) · [What survived the stroke?](#pin-evidence)
+
 ### What each spin can read about the other {#reciprocal-spin-reading}
 
 Prepare a spin $V$ pointing along $x$. A second spin $W$ can be prepared up or down along $z$. We want to know what the first can read about the second. Leave the initial state of the recipient fixed while varying the source. In a general experiment, write $\nu$ for that recipient state, $w$ for an allowed source state and $\mathcal E$ for the common joint evolution. Afterward the recipient retains

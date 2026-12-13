@@ -28,9 +28,25 @@ Consider the last syllable of a word spoken into a recording telephone. The micr
 
 Imagine putting the instrument on the object that struck the stone. We would prepare the striker the same way on each trial and ask which stones we could tell apart from its recoil. The force acts on both bodies. Which one can tell us about the other depends on what we prepared, what could vary and where we put the instrument. [With a pair of spins we can work out how one keeps a perfect record while the other keeps none.](#reciprocal-spin-reading)
 
+### Which board read the other? {#pin-boards}
+
+You may have seen a toy with several hundred pins that slide through a board. Press your hand against their ends and on the other side you can see the curve of your palm and the lengths of your fingers. Take your hand away and the pins stay where you left them.
+
+Imagine fitting two such boards face to face in a press. A single row of four pins on each board will do. Count the pairs from the same end of the table. On board A, lock the first and third pins out and the other two in. On B, start with all four out and leave them free to slide. The press stops when there is room for just one pin to project at each position. Wherever two pins project, the pin on A pushes its partner all the way in.
+
+Before we close the press, try a little change. Push in the second pin on B with your finger. What difference will that make to A? Its second pin is locked in. It will miss its partner either way. Try the same change at the first pin. Now it matters. If B’s pin is out, A’s pin must push it in. The little catch holding A’s pin will come under strain. If B’s pin is already in, the catch will go free.
+
+We can work out where A will be blind while the boards are still apart. The first and third catches can each be loaded or free, giving four patterns of strain across A. B, with all four pins ready, can take an impression of any of the sixteen patterns we might lock into A. The very shape B can copy tells us where A can register a push.
+
+Set all four pins on B out again and close the press. When we pull the boards apart, the first and third pins on B stay in. B has kept an impression of A. On A every pin is just where we locked it. Suppose the strain in the catches dies away completely. Did A read B?
+
+I would say it did, while the first and third catches bore the load. Had we tucked the first pin on B away, only the third catch would have borne a load. A reading can be as brief as that difference. Nobody need inspect the catch or put its response to use. [Note J works out what the two boards distinguish.](#pin-perspectives)
+
+If you came in now, you might well take B for the only reader. [Could you still work out which catches on A took the load?](#pin-evidence)
+
 ### Two readers of one sheet
 
-Let us give two readers access to the very same motion. Imagine a flexible sheet with a spring-loaded meter at each of two fixtures. The left and right edges can rise or fall independently by one unit. One fixture drives its meter according to the sum of the two displacements. The other drives its meter according to their difference, left minus right. Their needles settle back to zero after the pulse. For now we look while the sheet is moving.
+The two boards read one another. Let us now give two readers access to the very same motion. Imagine a flexible sheet with a spring-loaded meter at each of two fixtures. The left and right edges can rise or fall independently by one unit. One fixture drives its meter according to the sum of the two displacements. The other drives its meter according to their difference, left minus right. Their needles settle back to zero after the pulse. For now we look while the sheet is moving.
 
   ---------------------------------------------------------------------------------
   Motion of left edge   Motion of right edge   Sum meter         Difference meter
@@ -56,11 +72,13 @@ With just the sum reading of zero, what difference reading would you supply? The
 
 We have used the same sheet, the same four motions and the same instant of observation throughout. Each meter has three possible answers, because its two zeroes coincide. Which two motions coincide depends on which meter we read.
 
+Sometimes the very distinction we want disappears from *both* readings taken separately. Cover coin A in [Chapter 4](#ch-orders). We tossed A and B independently and set C to show the product of their signs. Whether A fell heads or tails, B alone gives us a fair toss. So does C alone. Bring B and C together and their agreement tells us A was heads, their disagreement that it was tails. A reading can be as small as the strain in one catch. To read this particular sign through these two windows we need a reader with access to both.
+
 []{#fig-complementary-readers}
 
 ![[Figure 61.]{.figno} Two meters on one sheet. Each distinguishes motions along one diagonal of the plane of possible motions and is blind along the other. With independent noise of equal size, the two together are equally sensitive in every direction.](media/file60.png){fig-alt="Figure 61. Two meters on one sheet. Each distinguishes motions along one diagonal of the plane of possible motions and is blind along the other. With independent noise of equal size, the two together are equally sensitive in every direction."}
 
-The sheet has two independent coordinates. Each meter reduces them to one. Its **[perspective](#g-perspective){.term}** consists of the source differences available through that coupling, at the time of the reading and with the noise it has to contend with. The sum meter alone is sharp for common motion and blind to tilt. Combine the meters with independent noise of equal size and neither direction is favored.
+The sheet has two independent coordinates. Each meter reduces them to one. We can now draw a picture of a meter’s [perspective](#g-perspective) at a given time and noise level. The sum meter alone is sharp for common motion and blind to tilt. Combine the meters with independent noise of equal size and neither direction is favored.
 
 A real reader can lose a distinction at more than one stage between an incoming pulse and a moving needle. To follow the stages separately, write $u$ for a small disturbance, $r$ for the departures of the reader’s internal state from rest, and $y$ for the physical output. Near rest the linear description is
 
@@ -145,12 +163,13 @@ Someone who keeps an early reading can consult it after the distortions fade. So
 #### In the notebook {#in-the-notebook-22 .unnumbered .unlisted}
 
 Kept
-: A perspective is the set of differences in a source available through a given reader at a given time and noise level. It has sharp directions and blind ones.
+: Even before an encounter we can work out which differences a reader could register. Its perspective depends on the alternatives, its preparation and coupling, and where, when and with what noise we compare its responses. A catch can register a push and lose the trace as soon as the load comes off.
 : From the spot’s responses to twelve weak single disturbances we predicted how well it would separate 22 new pairs at five times the strength, at three times. Mean error 0.022. All five pairs predicted to become look-alikes did.
 : The spot resolves five directions of disturbance during and just after an encounter and two once its shape has recovered. Both survivors are directions of imbalance.
 : The information weight of the directional readout grows from about 2,109 to 6,600 after the disturbance ends, while load falls from 2,643 to 39. The projected slow mode shows that the direction has largely been recorded already; the readout reveals it as faster modes decay.
 
 Open
+: The second pin on B stayed out through a complete stroke. Had its partner projected, it would have moved. Did the untouched pin itself make a reading? Would you give the same answer for the difference needle that stayed at zero while both edges rose?
 : The test used one model and one starting spot. A clean test of load alone, with equal increments at all twelve disks, has not been run.
 : When a reader has come back to rest, has it recovered its ability to read, or only lost what it read?
 : Adding responses to single sources was enough here. Where does adding fail, and what replaces it?

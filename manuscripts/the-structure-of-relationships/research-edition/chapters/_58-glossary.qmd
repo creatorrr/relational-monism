@@ -151,7 +151,7 @@ These are the words to which the book gives a meaning of its own. Several were g
 
 [perspective]{#g-perspective .gterm}
 
-: *Sense 1, [Chapter 23](#ch-reader-recovers).* The set of differences in a source that are available through a given reader’s coupling, at a given time and a given level of noise. It has a geometry, with directions along which it is sharp and directions along which it is blind. For small disturbances and Gaussian noise that geometry is an information matrix. A perspective changes during an encounter and after it.
+: *Sense 1, [Chapter 23](#ch-reader-recovers).* The structure of the differences a physical organization can register among specified alternatives through a given coupling. Specify its preparation, the part and quantity examined, the time or interval and the noise. One organization can have several perspectives, some contained in others. In the [pin press](#pin-perspectives), knowing which catches carry a load gives the count. The count alone can leave their positions open. A [pair of readings](#ch-orders) can also distinguish alternatives that neither member separates alone. A perspective can be specified before an encounter and can change during it and afterwards. It can have sharp directions and blind ones. For small disturbances and Gaussian noise its geometry is given by an information matrix.
 
   *Sense 2, [Chapter 27](#ch-same-knowledge).* Perspectives can be ordered. For Gaussian readers of a free vector source, one perspective contains another exactly when the difference of their information matrices is positive semidefinite. Many pairs are not ordered either way, like the sum and difference meters. For deterministic records on a common family of histories, one reader preserves all the other’s distinctions when each of its own record fibers lies inside a fiber of the other. For noisy readers, the probabilities of the different records matter too.
 
@@ -173,7 +173,7 @@ These are the words to which the book gives a meaning of its own. Several were g
 
   *Sense 2, [Chapter 12](#ch-look-alikes).* A specified measurement channel: a definite physical arrangement, with a place, a coupling and a noise level, that takes a preparation and returns a record. Two readers with the same number of detectors can differ widely in what they find out. This sense replaces the first, in which the reader was whoever held the result and could compare anything with anything.
 
-  *Sense 3, [Chapter 23](#ch-reader-recovers).* A reader need not be an instrument that we attach. Any organization whose state after an encounter depends on what it met is playing the role of a reader, and a recovering reader is one that can play it again. For a given pair of source preparations, the degree of reading is how well the responses can be told apart with the specified measurement at the specified time. [Two coupled spins](#reciprocal-spin-reading) show how changing the recipient’s preparation changes the distinction available there. Measuring that distinction is itself a reading in sense 2.
+  *Sense 3, [Chapter 23](#ch-reader-recovers).* An organization plays the role of a reader when its response to an encounter registers a distinction. It can do this during the encounter itself. A [recovering reader](#g-recovering-reader) returns to a condition in which it can play that role again. For a given pair of source preparations, the degree of reading is how well the responses can be told apart with the specified measurement at the specified time. [Two coupled spins](#reciprocal-spin-reading) show how changing the recipient’s preparation changes the distinction available there. Measuring that distinction is itself a reading in sense 2.
 
   *Sense 4, [Chapter 31](#ch-red-replacement-witness).* Readers can read readers. A reader placed inside a reader is one more physical organization under the same limits, and no chain of them ends in a final observer.
 
@@ -181,13 +181,13 @@ These are the words to which the book gives a meaning of its own. Several were g
 : *[Chapter 1](#ch-how-many-objects).* The book proposes the following principle. Establishing that a physical organization exists is itself a reading. Its warrant comes from a physical route by which the organization, or evidence bearing on its existence, becomes available to a reader.
 
 [reading]{#g-reading .gterm}
-: *[Chapter 30](#ch-quality).* An encounter that makes some distinction among alternatives of the source available to a reader. Evidence may also reach a later reader through a stored record and an inference whose premises can be checked.
+: *[Chapter 30](#ch-quality).* The physical registration of a distinction among alternatives in an encounter. A response can count as a reading however briefly it lasts, even if nothing else reads it or uses it. A later reader may have [evidence of the reading](#pin-evidence) through a trace of that response or through other records and a checkable inference.
 
 [realization]{#g-realization .gterm}
 : *[Chapter 31](#ch-red-replacement-witness).* To realize a quality is simply to be the organization whose character it is. Realization is not a further property conferred on an organization. Distinguished from reading it and from participating in a larger organization that includes it.
 
 [record]{#g-record .gterm}
-: *[Chapter 1](#ch-how-many-objects).* Something left in one place by what happened, which stays, and from which what happened can later be told. The pencil mark in the notebook is the model case. Which earlier events it distinguishes depends on how the mark was made and what could have happened to it afterwards.
+: *[Chapter 1](#ch-how-many-objects).* Something left in one place by what happened, which stays, and from which what happened can later be told. The pencil mark in the notebook is the model case. Which earlier events it distinguishes depends on how the mark was made and what could have happened to it afterwards. A reader can lose a distinction that another part of the apparatus retains. Someone can also [reconstruct a reading from other evidence](#pin-evidence).
 
 [record fiber]{#g-record-fiber .gterm}
 : The admissible alternatives that give the same specified record. For a fully described trial the record has a definite value. A model that leaves the trial outcome random supplies a law for possible values. One can hear a single click without knowing that law. [Note M](#grounded-reading-histories).

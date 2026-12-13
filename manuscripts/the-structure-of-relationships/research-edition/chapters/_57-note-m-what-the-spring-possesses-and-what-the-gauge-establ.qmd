@@ -185,7 +185,7 @@ For *exact congruence* at a declared extent, use an invertible and physically in
 
 ### Which claim does the gauge reading settle? {#spring-reading}
 
-A reader is a physical organization through which a distinction about itself, another organization, or an encounter can become available. Its perspective is the structure of the distinctions available through its couplings under stated conditions. The book proposes to call an organization an object when the distinctions it keeps identify it at a scale and over an interval. We can return to a resting spring and identify it. A transient relationship can already be an organization without furnishing an object to revisit.
+Fix a physical organization, its preparation and its coupling to a source. The structure of the differences it can register among the source alternatives gives its perspective at the chosen readout and time. When it registers a distinction in an encounter it acts as a reader. The distinction may concern the organization itself, another organization or their encounter. The book proposes to call an organization an object when the distinctions it keeps identify it at a scale and over an interval. We can return to a resting spring and identify it. A transient relationship can already be an organization without furnishing an object to revisit.
 
 To ask which stiffness is present, range over a family of $k$ values. At a known imposed extension $x_0$, an ideal force gauge has deterministic reading $R_{x_0}(k)=-kx_0$. At zero extension every candidate stiffness gives zero. At a fixed nonzero extension the noiseless reading distinguishes every stiffness in the family. Suppose instead the reported force may differ from its true value by at most $\varepsilon$. Each predicted record now occupies a closed interval. For two candidates these intervals are disjoint when
 
@@ -253,6 +253,14 @@ $$
 A nonempty fiber contained in $E$ settles the claim within these premises. If $L$ says that the mark was written from a live measurement of this particular assembly, settling the connection and that history together requires the fiber to lie in $E\cap L$. Listing a route in the history model gives the investigator a possibility to check. Only evidence that reached the morning reader can exclude the rivals for that reader. With a stochastic preparation $\theta$ we instead speak of the law of the record across its possible histories. The law, the mark that occurred and the route that brought the mark to the bench have separate roles in the inference.
 
 Two useful set operations follow immediately. If a relay sends the deterministic message $z=f(y)$, every history giving $y$ also gives $z$. The fiber can grow as detail is dropped. If both records $y,z$ reach one reader, the surviving histories are the intersection of their two fibers. Independence is unnecessary for this intersection. On a common history space, one deterministic record can reproduce another by a mathematical translator exactly when its partition into fibers refines the other’s. That translator may take longer to run than the reader has.
+
+#### What survived the stroke? {#pin-evidence .unnumbered .unlisted}
+
+Imagine arriving at the [pin boards](#pin-boards) after the catches have relaxed. You know the press made one full stroke with A locked. Leave A covered for a moment. The technician wrote 1 for a projecting pin and 0 for a recessed one. Her entry for B reads 1111. The pins now show 0101. You can infer that the first and third catches took the load. The entry about B alone was compatible with all sixteen load patterns. Had the technician written down both settings in advance, we could have predicted the loads before the boards met. Even the two entries together would leave open whether anyone closed the press.
+
+Now uncover A and cover the entry about B instead. A is locked at 1010. B could have started at 0111 and finished at the same 0101. The first catch would have gone free. The [pin equation](#pin-perspectives) leaves four possible load patterns. Either of the two recessed pins on B might already have been in or might have been pushed in during the stroke.
+
+Imagine fitting each catch with a strip that darkens when the catch bends. On a fresh trial we could test the difference between the routes by loading the first catch with B removed. Its strip would darken and B’s pins would stay where they were. In the original press the same contact pushed the pin and strained the catch. The pin and the preparation entry together let us infer the load. The strip would carry a trace of the strain itself.
 
 #### Which uncertainty could change the answer? {#claim-defeating-histories .unnumbered .unlisted}
 

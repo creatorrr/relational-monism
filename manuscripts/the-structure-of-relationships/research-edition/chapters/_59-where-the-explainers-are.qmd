@@ -140,6 +140,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 23. A reader that recovers {#chapter-23.-a-reader-that-recovers .unnumbered .unlisted}
 
+- [Which board read the other?](#pin-boards) (two boards in a press)
 - [Controllability and observability](#xloc-controllability) (note)
 - [Fisher information](#xloc-fisher) (note)
 :::
@@ -263,6 +264,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ### Note J · Reading processes, response geometry and horizons {#note-j-reading-processes-response-geometry-and-horizons .unnumbered .unlisted}
 
 - [Note J in plain terms](#xloc-note-j) (box in the text)
+- [What the pin boards can distinguish](#pin-perspectives) (calculation)
 - [Two switch traces](#switch-trace-odds) (symmetry proof, odds and finite reservoir)
 :::
 
@@ -292,5 +294,6 @@ The chapter notes explain the mathematics at the point where it first enters a c
 - [When local descriptions fit a whole](#matching-extents)
 - [What a reader can compute before the bell](#budgeted-decoders)
 - [Which histories fit a surviving record?](#grounded-reading-histories)
+- [What survived the stroke?](#pin-evidence)
 :::
 :::::::::::::::::::::::::::::::::::::::::
