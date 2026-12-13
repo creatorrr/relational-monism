@@ -19,6 +19,7 @@ Use this directory for research questions, reading notes, and decisions about ma
 
 | Date | Note | Status | Tags |
 | --- | --- | --- | --- |
+| 2026-12-13 | [What could have differed in a reading?](2026-12-13-what-could-have-differed.md) | open | reading, evidence, causation |
 | 2026-12-12 | [Did the gauge read the spring?](2026-12-12-did-the-gauge-read-the-spring.md) | open | reading, evidence, causation |
 | 2026-12-11 | [Who keeps whom reading?](2026-12-11-who-keeps-whom-reading.md) | resolved | reading, subjecthood, maintenance |
 | 2026-12-11 | [Recovering the clocks behind the reported percentages](2026-12-11-clocks-and-recovery.md) | resolved | reading, evidence, memory |
