@@ -40,7 +40,7 @@ We can work out where A will be blind while the boards are still apart. The firs
 
 Set all four pins on B out again and close the press. When we pull the boards apart, the first and third pins on B stay in. B has kept an impression of A. On A every pin is just where we locked it. Suppose the strain in the catches dies away completely. Did A read B?
 
-I would say it did, while the first and third catches bore the load. Had we tucked the first pin on B away, only the third catch would have borne a load. A reading can be as brief as that difference. Nobody need inspect the catch or put its response to use. [Note J works out what the two boards distinguish.](#pin-perspectives)
+I would say it did, while the first and third catches bore the load. Had we tucked the first pin on B away, only the third catch would have borne a load. A **[reading](#g-reading){.term}** can be as brief as that difference. Nobody need inspect the catch or put its response to use. [Note J works out what the two boards distinguish.](#pin-perspectives)
 
 If you came in now, you might well take B for the only reader. [Could you still work out which catches on A took the load?](#pin-evidence)
 
@@ -72,7 +72,7 @@ With just the sum reading of zero, what difference reading would you supply? The
 
 We have used the same sheet, the same four motions and the same instant of observation throughout. Each meter has three possible answers, because its two zeroes coincide. Which two motions coincide depends on which meter we read.
 
-Sometimes the very distinction we want disappears from *both* readings taken separately. Cover coin A in [Chapter 4](#ch-orders). We tossed A and B independently and set C to show the product of their signs. Whether A fell heads or tails, B alone gives us a fair toss. So does C alone. Bring B and C together and their agreement tells us A was heads, their disagreement that it was tails. A reading can be as small as the strain in one catch. To read this particular sign through these two windows we need a reader with access to both.
+[]{#pair-of-readings}Sometimes the very distinction we want disappears from *both* readings taken separately. Cover coin A in [Chapter 4](#ch-orders). We tossed A and B independently and set C to show the product of their signs. Whether A fell heads or tails, B alone gives us a fair toss. So does C alone. Bring B and C together and their agreement tells us A was heads, their disagreement that it was tails. A reading can be as small as the strain in one catch. To read this particular sign through these two windows we need a reader with access to both.
 
 []{#fig-complementary-readers}
 
@@ -175,7 +175,7 @@ Open
 : Adding responses to single sources was enough here. Where does adding fail, and what replaces it?
 
 Words
-: New: [encounter](#g-encounter), [recovering reader](#g-recovering-reader), [perspective](#g-perspective); revised: [reader](#g-reader) (sense 3).
+: New: [encounter](#g-encounter), [recovering reader](#g-recovering-reader), [reading](#g-reading), [perspective](#g-perspective); revised: [reader](#g-reader) (sense 3).
 :::
 
 [^sor-29-1]: *Controllability and observability.* These are two questions engineers ask of any system. Controllability: can the inputs we are able to apply reach every part of the system’s state? Observability: do the outputs we are able to measure reveal every part of it? A mode can fail either test, and a detector then reports nothing about it.

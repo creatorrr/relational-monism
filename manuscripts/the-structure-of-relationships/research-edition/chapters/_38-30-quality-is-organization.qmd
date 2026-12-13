@@ -189,7 +189,7 @@ Open
 : Does a quality have to be noticed by something in order to be there?
 
 Words
-: New: [quality](#g-quality), [accessible quality-space](#g-accessible-quality-space), [reading](#g-reading); revised: [organization](#g-organization) (sense 3), [encounter](#g-encounter) (sense 2).
+: New: [quality](#g-quality), [accessible quality-space](#g-accessible-quality-space); revised: [organization](#g-organization) (sense 3), [encounter](#g-encounter) (sense 2).
 :::
 
 [^sor-38-1]: *Decoherence.* A quantum system that interacts with its surroundings quickly loses the delicate features that distinguish a superposition from an ordinary mixture, because the surroundings carry the information away. This process, decoherence, is why large warm objects such as brains are described so well in everyday classical terms.
