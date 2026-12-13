@@ -1,0 +1,19 @@
+---
+title: "Four scale readings from a displaced load"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use a symmetric table with four matching supports, a vertical load, static balance and the stated geometry.
+
+## Reasoning
+
+Vertical force fixes the sum and torque fixes the split between sides. The centered eight-newton load gives four newtons to each side, while the displaced load gives two and six.
+
+## Original locations
+
+- [Research Edition, chapter 1, “If you’d like to check the four scales”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd#room-table-arithmetic)
+- [Research Edition, Note I, “What the four scales measure”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd#room-table-test)

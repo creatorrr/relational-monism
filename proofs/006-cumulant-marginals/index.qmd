@@ -1,0 +1,23 @@
+---
+title: "Every higher connected term has vanishing proper marginals"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use normalized finite-dimensional marginal states and a connected term on at least two sites.
+
+## Reasoning
+
+Trace one site out of the reconstruction. Terms with that site in a singleton reconstruct the traced state. Terms with it in a smaller nonsingleton block vanish by induction, leaving the full connected term with zero trace over that site.
+
+## Original locations
+
+- [Research Edition, Note A, equation 60](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd#eq-na1)
+- [Research Edition, chapter 3, equation 6](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_04-3-two-spins-and-the-same-subtraction.qmd#eq-connected-pair)
+
+## Mathematical dependencies
+
+- [Reconstructing a state from its connected terms](../005-partition-inversion/index.qmd)

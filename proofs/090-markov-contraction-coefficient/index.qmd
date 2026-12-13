@@ -1,0 +1,18 @@
+---
+title: "Contraction coefficients multiply along a chain"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use fixed finite stochastic kernels and total-variation distance.
+
+## Reasoning
+
+The contraction coefficient of each kernel bounds the ratio of output to input distance for every pair. Apply the two bounds successively. An arbitrary shared context needs a description of the joint transitions.
+
+## Original locations
+
+- [Research Edition, Note H](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)

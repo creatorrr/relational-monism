@@ -1,0 +1,19 @@
+---
+title: "Slow displacement under a periodic grid-pinning term"
+format: html
+---
+
+**Kind** · Model derivation
+
+## Assumptions
+
+Use a leading sinusoidal pinning force on the stated grid and a position near its stable lattice location.
+
+## Reasoning
+
+Separate variables in the reduced displacement equation. The tangent coordinate decays exponentially. This explains the proposed two-coordinate fit within the range where the single harmonic is adequate.
+
+## Original locations
+
+- [Research Edition, chapter 25, equation 49](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_31-25-find-the-state-that-carries-the-reading.qmd#eq-pinning-flow)
+- [Research Edition, Note L](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

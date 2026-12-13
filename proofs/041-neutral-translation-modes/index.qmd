@@ -1,0 +1,20 @@
+---
+title: "Translation symmetry yields a neutral linear mode"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use a translation-invariant evolution and a differentiable family of translated stationary profiles.
+
+## Reasoning
+
+Differentiate the stationary equation along the translation orbit. The profile derivative lies in the kernel of the linearized generator. With the stated hypotheses an adjoint mode projects weak forcing onto displacement.
+
+## Original locations
+
+- [Research Edition, Note I, equation 84](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd#eq-ni5)
+- [Research Edition, chapter 22, equation 42](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_27-22-the-freedom-to-remain-oneself.qmd#eq-neutral-restoring)
+- [Research Edition, Note L](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

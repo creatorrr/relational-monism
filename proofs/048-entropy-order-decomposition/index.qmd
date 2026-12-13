@@ -1,0 +1,19 @@
+---
+title: "Information added by increasing marginal order"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use maximum-entropy distributions or states subject to progressively larger marginals. The support decomposition in Note M is classical.
+
+## Reasoning
+
+Each added marginal constraint shrinks the feasible family. Differences of the maximum entropies telescope. For finite classical registers the entropy deficit can be split into support exclusion and weighting relative to uniformity on that support.
+
+## Original locations
+
+- [Research Edition, Note L, equation 92](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#eq-irreducible-order)
+- [Research Edition, Note M, equation 109](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#eq-spring-weighting)

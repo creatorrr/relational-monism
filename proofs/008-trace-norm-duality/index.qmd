@@ -1,0 +1,23 @@
+---
+title: "The largest signal of a Hermitian residual"
+format: html
+---
+
+**Kind** · Proof using a cited result
+
+## Assumptions
+
+Use Hermitian residuals and all joint observables bounded between minus and plus the identity.
+
+## Reasoning
+
+The spectral sign attains the trace-norm upper bound from operator-norm duality. For a nonzero traceless connected residual, normalize its positive and negative parts to obtain two states whose proper marginals coincide.
+
+## Original locations
+
+- [Research Edition, chapter 4, equation 10](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_05-4-relationships-have-orders.qmd#eq-spectral-split)
+- [Research Edition, Note A](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd)
+
+## Mathematical dependencies
+
+- [Every higher connected term has vanishing proper marginals](../006-cumulant-marginals/index.qmd)

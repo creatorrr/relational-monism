@@ -1,0 +1,24 @@
+---
+title: "The ring register’s possible layouts are fixed at order three"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use the twelve-site settled register and impose the six local corner–notch constraints.
+
+## Reasoning
+
+All one- and two-site assignments occur. A triple excludes a missing notch between occupied corners. Enforcing every triple constraint selects the settled support, so larger subsets add no new exclusions.
+
+## Original locations
+
+- [Research Edition, chapter 15, “What the notch can rule out”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_19-15-what-can-a-part-record-about-its-whole.qmd#spring-ch-register)
+- [Research Edition, Note L](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)
+- [Research Edition, Note M, “The first extent that excludes a word”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#spring-support)
+
+## Mathematical dependencies
+
+- [A condition on possible words differs from a condition on their probabilities](../086-support-and-weights/index.qmd)

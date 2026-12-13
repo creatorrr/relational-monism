@@ -1,0 +1,19 @@
+---
+title: "Cumulants on different supports are Hilbert–Schmidt orthogonal"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Compare connected terms extended by identities to the same tensor space. Use traceless parts for one-site terms.
+
+## Reasoning
+
+Trace over a site present in exactly one support. One operator acts as the identity there and the other has zero partial trace, so the inner product vanishes.
+
+## Original locations
+
+- [Research Edition, Note H](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)
+- [Research Edition, Note A](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd)

@@ -1,0 +1,18 @@
+---
+title: "The information added and lost when a region changes"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Compare two record supports in the same joint state. They share a common core and differ by an added and removed part.
+
+## Reasoning
+
+Expand each mutual information by the chain rule about the core. Subtracting leaves the added part’s conditional information less the removed part’s.
+
+## Original locations
+
+- [Research Edition, Note I, equation 81](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd#eq-ni2)

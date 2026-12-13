@@ -1,0 +1,21 @@
+---
+title: "Which source claims survive every explanation of a record"
+format: html
+---
+
+**Kind** · Definition and deduction
+
+## Assumptions
+
+Specify grounded preparations, apparatus calibrations and possible record routes at the reader’s answer event.
+
+## Reasoning
+
+Restrict the candidate histories to those compatible with the marks. Exact warrant within this model requires that every remaining candidate satisfy the claim. A lit lamp may meet this condition even if a dark lamp leaves several preparations possible.
+
+## Original locations
+
+- [Research Edition, Note M, “Which claim does the gauge reading settle?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#spring-reading)
+- [Research Edition, Note M, “Which history could have brought the mark?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#grounded-reading-histories)
+- [Research Edition, Note M, “Which uncertainty could change the answer?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#claim-defeating-histories)
+- [Research Edition, chapter 29, “What carried the news of the joint?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_36-29-before-we-stretch-the-spring.qmd#spring-ch-warrant)

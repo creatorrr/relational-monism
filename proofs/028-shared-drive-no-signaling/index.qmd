@@ -1,0 +1,19 @@
+---
+title: "A shared drive creates correlations without an intervention effect"
+format: html
+---
+
+**Kind** · Counterexample
+
+## Assumptions
+
+Two devices flip their respective bits using the same independent fair coin.
+
+## Reasoning
+
+The joint output is correlated on fixed inputs. Changing just the left input leaves the right marginal law invariant, so this output dependence does not identify a left-to-right effect.
+
+## Original locations
+
+- [Research Edition, Note E](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_49-note-e-process-boundaries-and-reference-assisted-tests.qmd)
+- [Research Edition, chapter 10, equation 23](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_13-10-a-hierarchy-of-processes.qmd#eq-process-cumulants)

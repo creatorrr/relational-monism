@@ -1,0 +1,20 @@
+---
+title: "Reading a joint observable through a local output"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use a known unitary coupling and the specified local output measurement.
+
+## Reasoning
+
+Pull the local observable backwards through the unitary. A controlled-NOT sends the appropriate local X measurement back to a joint XX observable, distinguishing two Bell preparations with equal local marginals.
+
+## Original locations
+
+- [Research Edition, Note K](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd)
+- [Research Edition, chapter 8](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_11-8-the-object-that-outlives-its-parts.qmd)
+- [Research Edition, Note E](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_49-note-e-process-boundaries-and-reference-assisted-tests.qmd)

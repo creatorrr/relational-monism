@@ -1,0 +1,19 @@
+---
+title: "Eliminating coordinates introduces memory"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Split a linear evolution into retained and discarded coordinates.
+
+## Reasoning
+
+Solve the discarded subsystem with its initial condition and substitute its solution into the retained equation. The extra terms carry initial memory and a history integral.
+
+## Original locations
+
+- [Research Edition, Note D, equation 70](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd#eq-nd6)
+- [Research Edition, chapter 11](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_14-11-when-two-fading-memories-remember-something-together.qmd)

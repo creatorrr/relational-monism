@@ -1,0 +1,24 @@
+---
+title: "Optimal binary guessing from trace distance"
+format: html
+---
+
+**Kind** · Cited result and application
+
+## Assumptions
+
+Discuss specified record states for a binary decision, with the stated priors and measurement class.
+
+## Reasoning
+
+The optimal unrestricted measurement distinguishes the positive and negative parts of the weighted state difference. At equal priors its accuracy is one half plus half the trace distance.
+
+## Original locations
+
+- [Research Edition, chapter 13, equation 33](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_17-13-did-the-system-forget-or-did-the-reader.qmd#eq-success)
+- [Research Edition, Note F, equation 73](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd#eq-nf2)
+
+## Mathematical dependencies
+
+- [Distance between conditional records as a history cumulant](../032-history-label-certainty/index.qmd)
+- [The largest signal of a Hermitian residual](../008-trace-norm-duality/index.qmd)

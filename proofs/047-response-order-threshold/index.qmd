@@ -1,0 +1,19 @@
+---
+title: "A cubic response can have a linear threshold rule"
+format: html
+---
+
+**Kind** · Counterexample
+
+## Assumptions
+
+Use the Boolean notch rule with direct write W and neighboring writes L and R.
+
+## Reasoning
+
+In ordinary multilinear form the rule has a cubic term. For binary inputs the same output equals the threshold test 2W + L + R ≥ 2, separating response expansion order from the resources of a threshold decoder.
+
+## Original locations
+
+- [Research Edition, chapter 15](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_19-15-what-can-a-part-record-about-its-whole.qmd)
+- [Research Edition, Note L](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

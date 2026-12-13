@@ -1,0 +1,20 @@
+---
+title: "How much target variation remains after a record"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use deterministic record and target readouts of a finite realization family, with a stated prior for entropy.
+
+## Reasoning
+
+Conditional entropy measures residual target uncertainty under the prior. The same target may be determined on one record fiber and vary on another, so uniform inference requires all relevant fibers to be checked.
+
+## Original locations
+
+- [Research Edition, Note L, equation 95](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#eq-hidden-variation)
+- [Research Edition, Note L, equation 96](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#eq-hidden-variation-bound)
+- [Research Edition, chapter 31](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)

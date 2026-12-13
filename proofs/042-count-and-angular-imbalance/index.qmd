@@ -1,0 +1,19 @@
+---
+title: "Neighbor count and directional imbalance transform differently"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use angular samples at equal radius with the specified source weights.
+
+## Reasoning
+
+The zeroth angular moment counts sources. The first transforms by a phase under rotation and gives a directional vector, so equal counts can produce different translations.
+
+## Original locations
+
+- [Research Edition, chapter 22, equation 40](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_27-22-the-freedom-to-remain-oneself.qmd#eq-count-imbalance)
+- [Research Edition, Note I](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)

@@ -347,3 +347,9 @@ auto/*
 /experiments/**/.quarto/
 /experiments/**/__pycache__/
 /experiments/**/.ipynb_checkpoints/
+
+# Local proof renders and build artifacts
+/proofs/*/index.html
+/proofs/*/index_files/
+/proofs/**/.quarto/
+/proofs/formal/.lake/

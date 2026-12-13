@@ -1,0 +1,19 @@
+---
+title: "Replay preserves the sensor marginal and changes the joint law"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+The environment history is exogenous, and replay uses an independent sensor stream from the same marginal law.
+
+## Reasoning
+
+The divergence from the live joint law to the product of marginals is mutual information. Processing through the same controller and ignoring internal variables can only reduce this distinguishability.
+
+## Original locations
+
+- [Research Edition, Note L, equation 93](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#eq-sensor-information)
+- [Research Edition, chapter 19](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_24-19-can-an-object-use-its-own-information.qmd)

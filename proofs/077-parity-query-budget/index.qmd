@@ -1,0 +1,19 @@
+---
+title: "Parity remains fair with one card unread"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use independent fair signs and an adaptive reader whose only access is a strict sub-full query budget. The circuit comparison additionally assumes fixed wiring and fan-in two.
+
+## Reasoning
+
+For every final transcript, flip an unread sign. The transcript remains the same and parity reverses. Thus the optimal guessing probability is one half. In the circuit model, after d ticks one output can depend on at most 2ᵈ input signs.
+
+## Original locations
+
+- [Research Edition, chapter 27, “The reader with a deadline”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd#reading-deadline)
+- [Research Edition, Note L, “The cost of recovering a parity”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#reading-budget-note)

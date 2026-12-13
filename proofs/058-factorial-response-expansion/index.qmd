@@ -1,0 +1,19 @@
+---
+title: "Expanding nonlinear responses in products of fair signs"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use independent fair sign interventions and measure errors in fixed covariance units.
+
+## Reasoning
+
+The products of subsets of signs form an orthonormal basis. Projection gives response coefficients and Parseval gives residual energy by order. Higher-order coefficients are signed factorial contrasts in this ensemble.
+
+## Original locations
+
+- [Research Edition, Note J, equation 89](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#eq-nj5)
+- [Research Edition, Note J, equation 90](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#eq-nj6)

@@ -1,0 +1,19 @@
+---
+title: "Which routes can deliver a record by an answer event"
+format: html
+---
+
+**Kind** · Conditional argument
+
+## Assumptions
+
+Specify the reader’s event, accessible records and allowed causal propagation.
+
+## Reasoning
+
+A record available by the deadline must have a route to that event. Moving the answer event changes the histories that can be discriminated through newly available records. The argument concerns access under the stated causal model.
+
+## Original locations
+
+- [Research Edition, Note M, “Evidence along a reader’s worldline”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#warrant-along-reader-worldline)
+- [Research Edition, chapter 32](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_40-32-whose-history-is-it.qmd)

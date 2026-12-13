@@ -1,0 +1,19 @@
+---
+title: "A condition on possible words differs from a condition on their probabilities"
+format: html
+---
+
+**Kind** · Definition and deduction
+
+## Assumptions
+
+Fix a finite product alphabet and the admissible words from a particular model.
+
+## Reasoning
+
+Project the admissible words to smaller sites and intersect the lifted constraints. Larger orders can exclude more words. Once the support is fixed, changing weights can still change marginal laws without excluding another word.
+
+## Original locations
+
+- [Research Edition, Note M, “The first extent that excludes a word”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#spring-support)
+- [Research Edition, Note M, equation 109](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#eq-spring-weighting)

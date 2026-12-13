@@ -1,0 +1,19 @@
+---
+title: "When a physical transformation acts on a record"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Fix a record map and an allowed transformation on physical states.
+
+## Reasoning
+
+A deterministic induced record map exists exactly when initially indistinguishable inputs remain indistinguishable after the transformation. Define the induced map using any member of each fiber. Reversible equivalence adds preservation in the other direction.
+
+## Original locations
+
+- [Research Edition, chapter 28, “Which changes can travel through a reading?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_35-28-joining-moving-and-matching-organizations.qmd#transforms-of-readings)
+- [Research Edition, Note H, “When a physical transformation induces a record transformation”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#induced-record-transforms)

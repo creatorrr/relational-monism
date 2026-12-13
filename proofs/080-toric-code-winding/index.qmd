@@ -1,0 +1,19 @@
+---
+title: "Which edge sets can reveal a toric-code sector"
+format: html
+---
+
+**Kind** · Proof using a cited result
+
+## Assumptions
+
+Use the described toric code, ground space and support restrictions.
+
+## Reasoning
+
+Operators supported on fewer edges than a shortest winding loop either have zero projection in the code or act there as scalars. A noncontractible loop at the required length can distinguish a logical sector.
+
+## Original locations
+
+- [Research Edition, Note L, “What seven edges can reveal”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#toric-sector-derivation)
+- [Research Edition, chapter 26](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_32-26-a-test-for-a-reduced-description.qmd)

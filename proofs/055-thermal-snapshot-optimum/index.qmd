@@ -1,0 +1,20 @@
+---
+title: "The best relaxation time for a delayed snapshot"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use the linear overdamped thermal model, a fixed pulse duration and a positive delay before reading.
+
+## Reasoning
+
+The two history-dependent means separate during the pulse and decay afterward against constant variance. Differentiate their separation with respect to inverse relaxation time to obtain the optimum.
+
+## Original locations
+
+- [Research Edition, chapter 24, equation 47](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd#eq-thermal-separation)
+- [Research Edition, chapter 24, equation 48](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd#eq-best-tau)
+- [Research Edition, Note J, equation 86](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#eq-nj2)

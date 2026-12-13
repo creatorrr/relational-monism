@@ -1,0 +1,23 @@
+---
+title: "A nested larger state retains differences in its restriction"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use fixed nested extents and consistent restriction of the same two prepared states.
+
+## Reasoning
+
+Trace-distance contraction under restriction orders the distinguishability available to the full states. Coarse records add a further restriction. Shared events at two extents are counted once in each state.
+
+## Original locations
+
+- [Research Edition, Note J, “Nested readers: consistency, marginal contributions and boundaries”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#nested-readership)
+- [Research Edition, chapter 32, “Three outlines of the same morning”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_40-32-whose-history-is-it.qmd#three-outlines)
+
+## Mathematical dependencies
+
+- [Coarsening cannot increase distinguishability](../030-trace-distance-contracts/index.qmd)

@@ -1,0 +1,23 @@
+---
+title: "Product channels through the Choi representation"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use normalized maximally entangled reference inputs and a fixed grouping of input–output blocks.
+
+## Reasoning
+
+A product channel has a product Choi state. In the reverse direction the inverse Choi map and the input-reference marginal constraints give product channel factors.
+
+## Original locations
+
+- [Research Edition, chapter 10, equation 22](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_13-10-a-hierarchy-of-processes.qmd#eq-choi)
+- [Research Edition, Note E](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_49-note-e-process-boundaries-and-reference-assisted-tests.qmd)
+
+## Mathematical dependencies
+
+- [A cut with zero crossing cumulants factors the state](../009-product-factorization/index.qmd)

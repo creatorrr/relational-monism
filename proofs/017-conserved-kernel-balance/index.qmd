@@ -1,0 +1,18 @@
+---
+title: "A balance equation for a conserved density correlation"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use a density with a local continuity equation and evaluate an equal-time connected pair correlation.
+
+## Reasoning
+
+Differentiate at each point in turn and substitute the continuity equation. The resulting terms are divergences of current–density correlations, one for each endpoint.
+
+## Original locations
+
+- [Research Edition, chapter 7, equation 18](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_09-7-the-shape-of-a-relationship.qmd#eq-kernel-transport)

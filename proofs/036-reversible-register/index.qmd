@@ -1,0 +1,18 @@
+---
+title: "Writing and uncomputing a record"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+The source and register undergo the specified reversible gate with the register initialized in a known state.
+
+## Reasoning
+
+Forward evolution creates a correlation. Inverting that evolution starts from the correlated output and restores the initial register. A fresh blank register is a separate forward preparation.
+
+## Original locations
+
+- [Research Edition, Note F, “A gate that writes and unwrites a record”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd#reversible-register)

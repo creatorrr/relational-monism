@@ -1,0 +1,19 @@
+---
+title: "Pair and triple terms during a partial swap"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Begin with a Bell pair and a maximally mixed receiver, using the specified three-qubit partial swap.
+
+## Reasoning
+
+Expand the conjugation using the identity and swap. Partial traces give the squared cosine and sine pair weights, and the mixed commutator gives the three-site term.
+
+## Original locations
+
+- [Research Edition, chapter 8, equation 19](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_11-8-the-object-that-outlives-its-parts.qmd#eq-swap-norms)
+- [Research Edition, Note E, equation 71](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_49-note-e-process-boundaries-and-reference-assisted-tests.qmd#eq-ne1)

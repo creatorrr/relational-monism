@@ -1,0 +1,18 @@
+---
+title: "A finite bipartite unitary with no signaling in one direction is local"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Allow arbitrary inputs to a bipartite finite-dimensional unitary and require that one output be independent of the other input.
+
+## Reasoning
+
+In the Heisenberg description the corresponding local observable algebra maps into itself. Dimension forces equality, and an inner automorphism gives a local unitary. After removing it, the remaining unitary commutes with that local algebra and acts on the other factor.
+
+## Original locations
+
+- [Research Edition, Note J](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

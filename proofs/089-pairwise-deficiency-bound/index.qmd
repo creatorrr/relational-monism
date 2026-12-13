@@ -1,0 +1,19 @@
+---
+title: "Pairwise separation bounds the error of any translator"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Compare conditional record laws from two histories, with a bound on the worst translation error.
+
+## Reasoning
+
+Translate the two source laws and apply contraction. Each translated law is at most the translation error from its target. The triangle inequality gives half the positive gap in pairwise separations as a lower bound.
+
+## Original locations
+
+- [Research Edition, Note H](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)
+- [Research Edition, chapter 27, equation 53](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd#eq-deficiency-bound)

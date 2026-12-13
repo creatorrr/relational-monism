@@ -1,0 +1,27 @@
+---
+title: "Six distances and orientation determine four-tip rigid fit"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use four labeled noncoplanar points in Euclidean three-space and permit translations and proper rotations.
+
+## Reasoning
+
+Align the first three points. The squared-distance differences locate the projection of the fourth into their plane, and its remaining distance fixes unsigned height. The determinant sign selects the side. This is a rigid-point model with exact distances.
+
+## Original locations
+
+- [Research Edition, chapter 30, four-tip-jig](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_38-30-quality-is-organization.qmd#four-tip-jig)
+- [Research Edition, Note K, “When do the four marked tips fit?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd#jig-fit-proof)
+
+## Related experiment
+
+[Worked example](../../experiments/066-four-tip-jigs/index.qmd)
+
+## Formal proof
+
+The Lean lemma assumes the first three tips have already been aligned. It proves that the last three distances and the side of the plane determine the fourth point. The original proof in Note K supplies the rigid alignment of the first three tips. [Lean source](../formal/RelationalProofs/FourTipJig.lean)

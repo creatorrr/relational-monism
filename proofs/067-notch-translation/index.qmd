@@ -1,0 +1,27 @@
+---
+title: "Minimum worst-case error of the notch translator"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+A translator sees only whether the notch is occupied. Each of its two inputs can be mapped to any real-valued probability law on the three target outputs. Compare the two history-conditioned laws by total variation.
+
+## Reasoning
+
+Under history one the probability of “definite one” must be at least 3/4 minus the worst error. Under history zero the same occupied input appears with probability 1/4 and the target never says “definite one.” This forces error at least 3/20. An empty input maps to “definite zero,” and an occupied input maps to “definite one” with probability 3/5 and “unknown” with probability 2/5, attaining 3/20 in both histories.
+
+## Original locations
+
+- [Research Edition, chapter 27, “Can one witness supply the other’s record?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd#notch-translation-main)
+- [Research Edition, Note L, “The price of an error at the notch”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#notch-scoring-proof)
+
+## Related experiment
+
+[Worked example](../../experiments/056-notch-translation/index.qmd)
+
+## Formal proof
+
+[RelationalProofs.Notch.optimal](../formal/RelationalProofs/NotchTranslator.lean) proves that there is a stochastic translator whose worst error is $3/20$ and that every other admissible translator has error at least as large. The input alphabet is Boolean. Both rows of the translator are arbitrary nonnegative real triples with total mass one. The proof checks the lower bound and the attaining bag separately using total variation on the three outputs.

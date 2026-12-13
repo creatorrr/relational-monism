@@ -1,0 +1,20 @@
+---
+title: "Predictive equivalence depends on permitted interventions"
+format: html
+---
+
+**Kind** · Definition and deduction
+
+## Assumptions
+
+Fix the reader, test horizon and family of allowed future interventions.
+
+## Reasoning
+
+Histories equivalent under all such future record laws can be identified for that prediction task. A broader protocol family tests more distinctions and may refine the classes.
+
+## Original locations
+
+- [Research Edition, Note K](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd)
+- [Research Edition, Note J, “Feedback as successive encounters”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#temporal-readership)
+- [Research Edition, chapter 26](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_32-26-a-test-for-a-reduced-description.qmd)

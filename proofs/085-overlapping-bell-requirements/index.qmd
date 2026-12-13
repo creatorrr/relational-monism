@@ -1,0 +1,18 @@
+---
+title: "Two overlapping Bell qualities have minimax fidelity three quarters"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use three qubits with desired Bell states on AB and BC, optimizing the smaller Bell overlap over joint states.
+
+## Reasoning
+
+The sum of the two Bell projectors has top eigenvalue 3/2, which bounds the smaller expectation by 3/4. The stated symmetric eigenvectors supply a joint state attaining both overlap values simultaneously.
+
+## Original locations
+
+- [Research Edition, Note M, “Two overlapping Bell requirements”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#spring-bell)

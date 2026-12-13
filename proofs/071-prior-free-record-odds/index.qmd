@@ -1,0 +1,18 @@
+---
+title: "Bounds on the evidence carried by a gauge mark"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Condition on a specified mark under grounded alternatives for a connection or gap, including apparatus uncertainty.
+
+## Reasoning
+
+Extremal mark likelihoods across the two families bound its likelihood ratio. Posterior odds still depend on a prior; the explicit bound separates the contribution of the mark from the prior odds.
+
+## Original locations
+
+- [Research Edition, Note H, “What one mark adds to the odds”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#prior-free-reading)

@@ -1,0 +1,23 @@
+---
+title: "Local matches need to agree under restriction"
+format: html
+---
+
+**Kind** · Definition and deduction
+
+## Assumptions
+
+Use a family of nested description spaces with specified restriction maps.
+
+## Reasoning
+
+For the comparisons to be coherent, matching then restricting must equal restricting then matching. A collection of matches at separate extents need not satisfy this condition.
+
+## Original locations
+
+- [Research Edition, Note K, “Can the local matches fit together?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd#matching-extents)
+- [Research Edition, Note M, “Restricting a description and extending local accounts”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#spring-extensions)
+
+## Mathematical dependencies
+
+- [Local restrictions and joint physical compatibility](../084-admissible-extension/index.qmd)

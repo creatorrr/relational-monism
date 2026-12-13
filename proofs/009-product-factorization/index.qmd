@@ -1,0 +1,23 @@
+---
+title: "A cut with zero crossing cumulants factors the state"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Partition the sites into two groups, using the full connected hierarchy at this resolution.
+
+## Reasoning
+
+With every crossing term zero the partition sum separates into the two marginal states. A product state gives the converse because the log generating expression splits across the cut. The hypergraph components yield the finest such factorization.
+
+## Original locations
+
+- [Research Edition, chapter 5, equation 11](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_07-5-where-does-an-object-end.qmd#eq-leakage)
+- [Research Edition, Note B, equation 62](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_46-note-b-boundaries-and-their-quantitative-error.qmd#eq-nb1)
+
+## Mathematical dependencies
+
+- [Reconstructing a state from its connected terms](../005-partition-inversion/index.qmd)

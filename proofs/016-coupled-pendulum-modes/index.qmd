@@ -1,0 +1,19 @@
+---
+title: "Common and changing-gap modes of two pendulums"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Assume identical pendulums with small planar oscillations and a spring relaxed at equilibrium.
+
+## Reasoning
+
+Use the mean displacement and the difference. The common mode leaves the spring length unchanged to first order, while the difference mode adds the spring restoring force.
+
+## Original locations
+
+- [Research Edition, chapter 6, “Worked example: Two coupled pendulums”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd#worked-example-two-coupled-pendulums)
+- [Research Edition, Note D](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd)

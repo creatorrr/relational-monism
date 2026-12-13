@@ -1,0 +1,20 @@
+---
+title: "Joint switch records distinguish the direction of time"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use a stationary step process on the square of switch states with fixed positive and negative step probabilities.
+
+## Reasoning
+
+Reflection preserves each visible single-switch trace and reverses the hidden orientation. The joint trace counts the two directions separately, giving a likelihood ratio of 81 in the example.
+
+## Original locations
+
+- [Research Edition, Note J, “Which end of the switch trace came first?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#switch-trace-odds)
+- [Research Edition, Note J, “Why the covered strip leaves the odds even”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#switch-trace-reflection)
+- [Research Edition, Note J, “Why lifting the card gives odds of 81 to 1”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#switch-trace-joint)

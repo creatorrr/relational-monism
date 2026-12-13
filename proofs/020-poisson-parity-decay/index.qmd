@@ -1,0 +1,19 @@
+---
+title: "Which Poisson clocks erase a parity"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Independent Poisson clocks flip fixed subsets of sites. The encoded bit is a product of selected signs.
+
+## Reasoning
+
+A clock reverses the encoded bit only when it flips an odd number of selected sites. The sum of those rates determines the odd-flip probability and hence the recovery curve.
+
+## Original locations
+
+- [Research Edition, chapter 9, equation 21](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_12-9-an-empty-memory-is-still-a-memory.qmd#eq-parity-decay)
+- [Research Edition, chapter 11](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_14-11-when-two-fading-memories-remember-something-together.qmd)

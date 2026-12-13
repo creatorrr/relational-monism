@@ -1,0 +1,20 @@
+---
+title: "Parity can be hidden from all proper marginals"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Two fair independent signs and their product encode a fixed parity. The opposite parity is encoded by reversing one sign.
+
+## Reasoning
+
+Each proper marginal sums over a remaining sign and is the same for both preparations. Observing all three yields the parity exactly. This is a statement about the specified fair preparations.
+
+## Original locations
+
+- [Research Edition, chapter 4, equation 7](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_05-4-relationships-have-orders.qmd#eq-triple-cumulant)
+- [Research Edition, chapter 6, equation 16](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd#eq-hidden-triples)
+- [Research Edition, Note J](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

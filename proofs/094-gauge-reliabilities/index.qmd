@@ -1,0 +1,18 @@
+---
+title: "Recover gauge accuracies from three pair products"
+format: html
+---
+
+**Kind** · Proof using a cited result
+
+## Assumptions
+
+Each displayed sign is the true sign times a locally independent error with the same reliability for both true signs. Assume nonzero pair products and one calibrated orientation.
+
+## Reasoning
+
+The shared true sign squares away in a pair product. Divide the product of two pair moments by the third to recover a squared reliability. One oriented gauge selects the common sign of the solution.
+
+## Original locations
+
+- [Research Edition, Note H, “What can the gauges learn from one another?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#gauge-agreement-network)

@@ -1,0 +1,19 @@
+---
+title: "A time-integrated bound for imperfect closure"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Compare a fixed compression of the full evolution with an effective evolution from the same compressed initial state. The effective propagator contracts trace norm.
+
+## Reasoning
+
+Subtract the evolution equations. Variation of constants bounds the error by the integral of the defect norm. Exact intertwining makes the defect zero.
+
+## Original locations
+
+- [Research Edition, chapter 11, equation 27](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_14-11-when-two-fading-memories-remember-something-together.qmd#eq-closure)
+- [Research Edition, Note D, equation 69](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd#eq-nd5)

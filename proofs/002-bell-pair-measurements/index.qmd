@@ -1,0 +1,22 @@
+---
+title: "Matching Z records and different X records"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Compare the Bell state with an equal mixture of its two Z-basis components. Both dials use the same Pauli axis.
+
+## Reasoning
+
+The two preparations agree under Z measurements. The Bell state is an eigenvector of both XX and YY with opposite eigenvalues, while the mixture assigns even odds to the two products on those axes.
+
+## Original locations
+
+- [Research Edition, chapter 3, equation 1](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_04-3-two-spins-and-the-same-subtraction.qmd#eq-bell)
+
+## Related experiment
+
+[Worked example](../../experiments/007-two-spin-cumulant/index.qmd)

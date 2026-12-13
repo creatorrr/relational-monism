@@ -1,0 +1,24 @@
+---
+title: "Separate channels transform each cumulant locally"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Apply fixed, separate, trace-preserving completely positive maps to the sites.
+
+## Reasoning
+
+Trace preservation lets transformed marginals be obtained by transforming the old ones locally. Substitute in the partition formula and use contraction on Hermitian inputs.
+
+## Original locations
+
+- [Research Edition, chapter 6, equation 15](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd#eq-contraction)
+- [Research Edition, Note C](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_47-note-c-change-of-scale-and-soft-masks.qmd)
+
+## Mathematical dependencies
+
+- [Reconstructing a state from its connected terms](../005-partition-inversion/index.qmd)
+- [Coarsening cannot increase distinguishability](../030-trace-distance-contracts/index.qmd)

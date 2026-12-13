@@ -1,0 +1,19 @@
+---
+title: "The sum of Pauli sector lengths measures purity"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Expand a finite qubit state in the orthogonal Pauli basis and group coefficients by support size.
+
+## Reasoning
+
+The squared Hilbert–Schmidt norm is the sum of the squared normalized coefficients. Closed unitary dynamics preserve this norm even as individual sector lengths change.
+
+## Original locations
+
+- [Research Edition, Note H](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)
+- [Research Edition, chapter 8, equation 20](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_11-8-the-object-that-outlives-its-parts.qmd#eq-swap-sectors)

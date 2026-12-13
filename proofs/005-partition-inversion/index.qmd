@@ -1,0 +1,19 @@
+---
+title: "Reconstructing a state from its connected terms"
+format: html
+---
+
+**Kind** · Proof using a cited result
+
+## Assumptions
+
+The state is finite and indexed by a fixed set of sites. Define the connected terms by partition inversion.
+
+## Reasoning
+
+Möbius inversion on the partition lattice inverts the partition sum. The generating function obtains the connected terms for distinct source labels by logarithmic differentiation at zero.
+
+## Original locations
+
+- [Research Edition, chapter 4, equation 9](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_05-4-relationships-have-orders.qmd#eq-reconstruct)
+- [Research Edition, Note A, equation 61](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd#eq-na2)

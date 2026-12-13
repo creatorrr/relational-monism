@@ -1,0 +1,23 @@
+---
+title: "Pair interactions couple a marginal to one more site"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use a Hamiltonian composed of single-site and pair terms at a fixed partition.
+
+## Reasoning
+
+Terms outside the selected region vanish on taking the partial trace of their commutator. Internal terms act directly and crossing terms retain one additional site.
+
+## Original locations
+
+- [Research Edition, Note D, equation 66](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd#eq-nd2)
+- [Research Edition, chapter 10](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_13-10-a-hierarchy-of-processes.qmd)
+
+## Mathematical dependencies
+
+- [Differentiating the connected hierarchy](../021-differentiated-cumulants/index.qmd)

@@ -1,0 +1,20 @@
+---
+title: "Feed, reaction and removal in the spot model"
+format: html
+---
+
+**Kind** · Model derivation
+
+## Assumptions
+
+Use the specified Gray–Scott equations and declared boundary conditions.
+
+## Reasoning
+
+Separate diffusion, reaction and supply in each balance. Integrating over the full periodic sheet removes boundary flux. A local budget retains the surface term and gives a different region of influence.
+
+## Original locations
+
+- [Research Edition, chapter 16, equation 37](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_21-16-a-spot-that-needs-a-supply.qmd#eq-gray-scott)
+- [Research Edition, chapter 21](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_26-21-three-circles-around-a-spot.qmd)
+- [Research Edition, Note I](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)

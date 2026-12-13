@@ -1,0 +1,23 @@
+---
+title: "Bounding the error of dropping a boundary"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Compare a state with the product of its two marginals. Define leakage as the sum of all crossing trace norms.
+
+## Reasoning
+
+Cancel partitions within the two sides and group the remainder by disjoint crossing blocks. Bound the trace norm termwise, then bound the disjoint sum by the product over all crossing blocks and use one plus x bounded by exp x.
+
+## Original locations
+
+- [Research Edition, chapter 5, equation 12](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_07-5-where-does-an-object-end.qmd#eq-leakage-bound)
+- [Research Edition, Note B, equation 63](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_46-note-b-boundaries-and-their-quantitative-error.qmd#eq-nb2)
+
+## Mathematical dependencies
+
+- [A cut with zero crossing cumulants factors the state](../009-product-factorization/index.qmd)

@@ -1,0 +1,19 @@
+---
+title: "When opening the housing minimizes expected rework"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use the stated posterior, fixed inspection cost and rework cost paid only for proceeding over a gap.
+
+## Reasoning
+
+Compare expected rework (one minus the connection probability times the rework cost) with the fixed inspection charge. The threshold is one minus their cost ratio.
+
+## Original locations
+
+- [Research Edition, Note H, “When is it worth opening the housing?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#inspection-threshold)
+- [Research Edition, chapter 29, “Is one green light enough to sign?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_36-29-before-we-stretch-the-spring.qmd#signing-at-two-benches)

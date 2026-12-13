@@ -1,0 +1,19 @@
+---
+title: "Differentiating the connected hierarchy"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Let finite-dimensional state dynamics be differentiable and the partition formula use a fixed set of sites.
+
+## Reasoning
+
+Differentiate every factor in each tensor product. Each term substitutes a marginal of the underlying state derivative for one factor.
+
+## Original locations
+
+- [Research Edition, chapter 11, equation 25](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_14-11-when-two-fading-memories-remember-something-together.qmd#eq-hierarchy-dynamics)
+- [Research Edition, Note D, equation 65](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd#eq-nd1)

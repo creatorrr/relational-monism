@@ -1,0 +1,19 @@
+---
+title: "Translating an event test with controlled error"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Translate a record channel with a uniform total-variation error bound across all grounded histories.
+
+## Reasoning
+
+Apply the target’s decision rule to the translated output. Total variation bounds the change of both acceptance probabilities and hence bounds error under every history. Sequential relay errors add under the corresponding uniform bounds.
+
+## Original locations
+
+- [Research Edition, chapter 27, equation 53](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd#eq-deficiency-bound)
+- [Research Edition, Note H, “How often would the gauge give the wrong answer?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#graded-record-tests)

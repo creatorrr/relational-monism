@@ -1,0 +1,24 @@
+---
+title: "Multiplicative attenuation under local replacement"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Each site keeps its input with a fixed weight or replaces it by a fixed state.
+
+## Reasoning
+
+In the channel expansion, any replacement on a higher connected term contributes a partial trace and vanishes. The sole surviving term acquires the product of retention weights.
+
+## Original locations
+
+- [Research Edition, chapter 5, equation 13](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_07-5-where-does-an-object-end.qmd#eq-soft-mask)
+- [Research Edition, Note C](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_47-note-c-change-of-scale-and-soft-masks.qmd)
+
+## Mathematical dependencies
+
+- [Separate channels transform each cumulant locally](../013-local-channel-contraction/index.qmd)
+- [Every higher connected term has vanishing proper marginals](../006-cumulant-marginals/index.qmd)

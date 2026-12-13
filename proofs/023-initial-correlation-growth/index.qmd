@@ -1,0 +1,24 @@
+---
+title: "Which part of an interaction creates a pair term initially"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+The initial two-site state is a product and the evolution is Hamiltonian.
+
+## Reasoning
+
+Differentiate the product subtraction and remove the two mean-field contributions. The commutator of the remainder with the chosen preparation gives the initial connected derivative.
+
+## Original locations
+
+- [Research Edition, Note D, equation 67](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd#eq-nd3)
+- [Research Edition, Note J, “What each spin can read about the other”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#reciprocal-spin-reading)
+
+## Mathematical dependencies
+
+- [Pair interactions couple a marginal to one more site](../022-hamiltonian-marginal-hierarchy/index.qmd)
+- [Subtracting the product of two marginals](../003-pair-connected-residual/index.qmd)

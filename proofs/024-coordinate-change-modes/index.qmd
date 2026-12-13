@@ -1,0 +1,19 @@
+---
+title: "Decay modes under a change of full coordinates"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use an invertible differentiable full coordinate change on the independent tangent space.
+
+## Reasoning
+
+At a stationary state the derivative of the coordinate Jacobian contributes nothing to the linearization, leaving similarity. Along a moving reference solution it contributes the term from the time derivative of the Jacobian.
+
+## Original locations
+
+- [Research Edition, chapter 11, equation 26](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_14-11-when-two-fading-memories-remember-something-together.qmd#eq-similarity)
+- [Research Edition, Note D, equation 68](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd#eq-nd4)

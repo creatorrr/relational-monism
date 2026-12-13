@@ -1,0 +1,19 @@
+---
+title: "Recovering a later readout from signed history terms"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use the specified fair sign ensemble for the history and receiver record.
+
+## Reasoning
+
+Expand conditional responses in sign products. The terms depend on the ensemble and recover the chosen response when the full expansion is retained.
+
+## Original locations
+
+- [Research Edition, chapter 13, equation 35](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_17-13-did-the-system-forget-or-did-the-reader.qmd#eq-receiver-sum)
+- [Research Edition, Note F](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd)

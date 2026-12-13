@@ -1,0 +1,23 @@
+---
+title: "Subtracting the product of two marginals"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Work with the density operator of two fixed sites.
+
+## Reasoning
+
+Subtract the tensor product of the marginal states. Tracing out either site cancels the two terms because a normalized marginal has trace one.
+
+## Original locations
+
+- [Research Edition, chapter 3, equation 6](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_04-3-two-spins-and-the-same-subtraction.qmd#eq-connected-pair)
+- [Research Edition, Note A](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd)
+
+## Related experiment
+
+[Worked example](../../experiments/007-two-spin-cumulant/index.qmd)

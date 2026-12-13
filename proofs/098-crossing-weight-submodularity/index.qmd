@@ -1,0 +1,19 @@
+---
+title: "Crossing leakage is a submodular set function"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Fix a nonnegative weight for each hyperedge. A cut counts the edge exactly when sites lie on both sides.
+
+## Reasoning
+
+The increment from adding one site is positive when it is the first member of its edge, zero at intermediate membership and negative when it completes it. This diminishing increment proves submodularity for each indicator and hence their weighted sum.
+
+## Original locations
+
+- [Research Edition, Note H, equation 77](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#eq-nh3)
+- [Research Edition, Note B, equation 63](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_46-note-b-boundaries-and-their-quantitative-error.qmd#eq-nb2)

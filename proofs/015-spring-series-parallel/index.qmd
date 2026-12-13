@@ -1,0 +1,28 @@
+---
+title: "Effective stiffness of springs in series and parallel"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+The springs have positive stiffness and stay in the linear, quasistatic regime.
+
+## Reasoning
+
+The series junction imposes a common force and adds extensions. The parallel fixtures impose a common extension and add forces. Elimination gives the two effective laws. Their ratio is at least four by the nonnegativity of the squared stiffness difference.
+
+## Original locations
+
+- [Research Edition, chapter 6, “What one junction changes”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd#spring-ch-join)
+- [Research Edition, Note M, equation 106](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#eq-spring-stiffness)
+- [Illustrated Introduction, chapter 1](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_03-chapter-1-a-spring-before-anyone-pulls-it.qmd)
+
+## Related experiment
+
+[Worked example](../../experiments/012-spring-series-parallel/index.qmd)
+
+## Formal proof
+
+The Lean module proves the series and parallel force laws for the stated linear model. It also proves that parallel stiffness is at least four times series stiffness when both component stiffnesses are positive. [Lean source](../formal/RelationalProofs/SpringStiffness.lean)

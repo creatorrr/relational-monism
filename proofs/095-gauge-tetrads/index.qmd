@@ -1,0 +1,20 @@
+---
+title: "A common reversal can pass the fourth-gauge check"
+format: html
+---
+
+**Kind** · Counterexample
+
+## Assumptions
+
+Compare independent gauges with displays that share an independent reversal. The full-law counterexample uses a fair hidden source sign.
+
+## Reasoning
+
+The three products over disjoint gauge pairs are equal under the factorization model. A common reversal cancels in every pair, preserving these tetrads. With a fair independent reversal the complete display string contains no information about the actual source sign.
+
+## Original locations
+
+- [Research Edition, Note H, “What can the gauges learn from one another?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#gauge-agreement-network)
+- [Research Edition, Note H](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)
+- [Research Edition, chapter 29, “Who calibrates the gauge?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_36-29-before-we-stretch-the-spring.qmd#shared-gauge-setting)

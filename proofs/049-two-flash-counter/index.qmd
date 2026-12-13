@@ -1,0 +1,19 @@
+---
+title: "A second flash separates first flashes with matching counts"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use two independently activated sites that stay unavailable once triggered. Swap the activation probabilities for the first flash.
+
+## Reasoning
+
+The single-flash count is unchanged by swapping sites. A common second flash combines with the hidden availability pattern differently under the two histories. The final count gives optimal accuracy 52% at equal prior odds in the worked model.
+
+## Original locations
+
+- [Research Edition, chapter 24, “Two flashes and one counter”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd#two-flashes-one-counter)
+- [Research Edition, Note J, “The counter behind the two flashes”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#flash-counts)

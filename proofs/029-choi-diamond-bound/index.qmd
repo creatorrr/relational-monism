@@ -1,0 +1,19 @@
+---
+title: "Bounding channel error from normalized Choi distance"
+format: html
+---
+
+**Kind** · Proof using a cited result
+
+## Assumptions
+
+Compare two finite-dimensional CPTP channels with the same input dimension and consistently normalized Choi states.
+
+## Reasoning
+
+The maximally entangled probe gives the lower bound. The upper bound scales the Choi distance by the input dimension to control optimization over all input probes.
+
+## Original locations
+
+- [Research Edition, chapter 10, equation 24](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_13-10-a-hierarchy-of-processes.qmd#eq-choi-leakage)
+- [Research Edition, Note L](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

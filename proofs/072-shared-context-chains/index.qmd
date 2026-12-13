@@ -1,0 +1,19 @@
+---
+title: "When two reversal errors cancel in a chain"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use two binary reversal stages with specified marginal error rates and an arbitrary admissible joint law.
+
+## Reasoning
+
+The final sign is wrong exactly when one stage reverses it. Inclusion–exclusion expresses this probability using the coincidence probability. Its possible values are bounded by the two marginal rates.
+
+## Original locations
+
+- [Research Edition, chapter 28, “Two boxes and one switch”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_35-28-joining-moving-and-matching-organizations.qmd#coupled-reading-chains)
+- [Research Edition, Note H, “Composing readers with a shared context”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#composing-with-context)

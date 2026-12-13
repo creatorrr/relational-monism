@@ -1,0 +1,22 @@
+---
+title: "Counting independent coordinates by subset"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+For each finite-dimensional site, choose a traceless Hermitian basis plus the identity. Count independent real coordinates in normalized states.
+
+## Reasoning
+
+Expand the product of the local dimensions as a sum over subsets. The all-identity term is fixed by normalization, leaving the local traceless basis products as coordinates. Positivity constrains which coordinates are physical.
+
+## Original locations
+
+- [Research Edition, Note A, equation 60](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd#eq-na1)
+
+## Mathematical dependencies
+
+- [Every higher connected term has vanishing proper marginals](../006-cumulant-marginals/index.qmd)

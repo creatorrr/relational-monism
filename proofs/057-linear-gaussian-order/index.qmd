@@ -1,0 +1,24 @@
+---
+title: "Ordering linear Gaussian readers by their information matrices"
+format: html
+---
+
+**Kind** · Cited result and application
+
+## Assumptions
+
+Compare linear Gaussian experiments over an unrestricted common vector parameter, with known positive definite noise covariance.
+
+## Reasoning
+
+Whitening puts both readers in common noise units. The cited comparison theorem uses positive-semidefinite order of the whitened information matrices. A dominated reader can be generated using a linear map and added noise.
+
+## Original locations
+
+- [Research Edition, chapter 23, equation 44](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_29-23-a-reader-that-recovers.qmd#eq-fisher)
+- [Research Edition, chapter 27, equation 55](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd#eq-loewner)
+- [Research Edition, Note J, equation 88](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#eq-nj4)
+
+## Mathematical dependencies
+
+- [Binary certainty for equal-covariance Gaussian records](../034-gaussian-reader-distance/index.qmd)

@@ -1,0 +1,19 @@
+---
+title: "Conservation in a moving region"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Track a density with a specified transport law, production rate and moving boundary.
+
+## Reasoning
+
+Differentiate the integral over the moving region, combine transport across the boundary with its own motion, and retain production inside the region separately.
+
+## Original locations
+
+- [Research Edition, Note I, equation 80](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd#eq-ni1)
+- [Research Edition, chapter 21](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_26-21-three-circles-around-a-spot.qmd)

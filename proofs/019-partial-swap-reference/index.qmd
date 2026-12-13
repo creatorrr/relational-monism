@@ -1,0 +1,19 @@
+---
+title: "Bell overlap as a reference-assisted transfer test"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+The prepared reference is a Bell partner and the test uses the same input and output dimensions.
+
+## Reasoning
+
+The receiver–reference state is a mixture of the Bell state and the maximally mixed state. Pauli-pair expectations recover Bell overlap, with the specified entanglement threshold.
+
+## Original locations
+
+- [Research Edition, chapter 8, equation 20](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_11-8-the-object-that-outlives-its-parts.qmd#eq-swap-sectors)
+- [Research Edition, Note E](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_49-note-e-process-boundaries-and-reference-assisted-tests.qmd)

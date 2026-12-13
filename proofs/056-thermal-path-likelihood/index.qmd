@@ -1,0 +1,19 @@
+---
+title: "The full thermal path retains forcing differences"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Observe the continuous path and initial position with known model parameters, for two deterministic forcing histories.
+
+## Reasoning
+
+Subtract the known spring drift to recover a Gaussian drift experiment. The squared force difference integrated against inverse thermal noise gives the path information, independent of spring stiffness under these assumptions.
+
+## Original locations
+
+- [Research Edition, Note J, equation 87](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#eq-nj3)
+- [Research Edition, chapter 24, equation 47](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd#eq-thermal-separation)

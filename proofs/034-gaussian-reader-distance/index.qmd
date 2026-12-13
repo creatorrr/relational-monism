@@ -1,0 +1,23 @@
+---
+title: "Binary certainty for equal-covariance Gaussian records"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+The histories have equal prior odds and the records have a common positive definite covariance.
+
+## Reasoning
+
+Whiten the records and project onto the mean difference. The resulting one-dimensional threshold test gives certainty as an error function of the separation in noise units.
+
+## Original locations
+
+- [Research Edition, Note G](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
+- [Research Edition, Note J, equation 88](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#eq-nj4)
+
+## Mathematical dependencies
+
+- [Optimal binary guessing from trace distance](../033-binary-discrimination/index.qmd)

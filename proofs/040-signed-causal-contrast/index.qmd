@@ -1,0 +1,19 @@
+---
+title: "Signed connected terms as intervention contrasts"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use independently randomized fair interventions and the specified coding of the binary outcomes.
+
+## Reasoning
+
+A centered sign product weights the intervention cells by alternating signs. This gives the corresponding averaged factorial contrast with its normalization and preserves the sign of the effect.
+
+## Original locations
+
+- [Research Edition, Note I, equation 82](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd#eq-ni3)
+- [Research Edition, chapter 20](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_25-20-can-an-organization-need-its-own-observations.qmd)

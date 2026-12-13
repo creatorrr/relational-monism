@@ -1,0 +1,18 @@
+---
+title: "The odds of copying after two heads"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+A fair toss is copied twice or two fair tosses are taken independently. The methods have equal prior odds.
+
+## Reasoning
+
+Each card has the same marginal in both cases. Two heads have likelihood one half under copying and one quarter under independent tosses. Bayes’ rule gives posterior odds two to one for copying.
+
+## Original locations
+
+- [Research Edition, chapter 2, “Keeping the two letters together”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_03-2-two-cards-and-what-neither-one-holds.qmd#keeping-the-two-letters-together)

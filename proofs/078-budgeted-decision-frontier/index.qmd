@@ -1,0 +1,18 @@
+---
+title: "Decision guarantees depend on the permitted decoder"
+format: html
+---
+
+**Kind** · Definition and deduction
+
+## Assumptions
+
+Fix the admissible decoder family, including runtime, inputs and access constraints.
+
+## Reasoning
+
+Associate each permitted decoder with its false-positive and false-negative errors. The attainable error region determines optimal performance across losses and priors. Restrictions on decoders can remove points attainable by unrestricted maps.
+
+## Original locations
+
+- [Research Edition, Note L, “Which translator can reach the output in time?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#budgeted-decoders)

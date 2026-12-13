@@ -1,0 +1,20 @@
+---
+title: "Reconstructing a source response by subset inclusion–exclusion"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Index the response by the finite set of active sources relative to the empty-source run.
+
+## Reasoning
+
+Use alternating sums over subsets to obtain anchored coefficients. Summing every coefficient within a source set reconstructs its response. Truncating the sum is a model approximation tested on withheld inputs.
+
+## Original locations
+
+- [Research Edition, chapter 25, equation 49](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_31-25-find-the-state-that-carries-the-reading.qmd#eq-pinning-flow)
+- [Research Edition, Note K](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd)
+- [Research Edition, chapter 26](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_32-26-a-test-for-a-reduced-description.qmd)

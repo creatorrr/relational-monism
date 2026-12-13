@@ -1,0 +1,19 @@
+---
+title: "How a common probe relates to restoration"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Compare conditional responses after different histories, and compare each with the same rested reference, under a fixed family of probes.
+
+## Reasoning
+
+The triangle inequality bounds pairwise probe distances by twice the worst distance to rest. Equal responses across histories leave open whether both have returned to the rested reference.
+
+## Original locations
+
+- [Research Edition, chapter 24, equation 46](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd#eq-reset-error)
+- [Research Edition, Note J, equation 85](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#eq-nj1)

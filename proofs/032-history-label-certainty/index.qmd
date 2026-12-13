@@ -1,0 +1,19 @@
+---
+title: "Distance between conditional records as a history cumulant"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use a classical two-valued history label and the associated conditional record states.
+
+## Reasoning
+
+Subtract the product of label and record marginals. For fair labels the signed blocks have opposite signs and the normalization yields trace distance. Unequal priors introduce the explicit prior factor in Note F.
+
+## Original locations
+
+- [Research Edition, chapter 13, equation 32](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_17-13-did-the-system-forget-or-did-the-reader.qmd#eq-history-norm)
+- [Research Edition, Note F, equation 72](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd#eq-nf1)

@@ -1,0 +1,19 @@
+---
+title: "Connected terms after grouping sites"
+format: html
+---
+
+**Kind** · Proof using a cited result
+
+## Assumptions
+
+Group the same finite sites by a fixed partition.
+
+## Reasoning
+
+Substitute the old partition reconstruction into the grouped cumulant. Inversion cancels partitions that fail to connect the new groups. The remaining join condition is the operator form of the product-cumulant formula cited in Note C.
+
+## Original locations
+
+- [Research Edition, chapter 6, equation 14](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd#eq-grouping)
+- [Research Edition, Note C, equation 64](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_47-note-c-change-of-scale-and-soft-masks.qmd#eq-nc1)

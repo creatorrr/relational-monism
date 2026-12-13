@@ -1,0 +1,19 @@
+---
+title: "What a relay or a second independent gauge adds"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+For a pure relay, use a fixed kernel from the first record. For the separate-gauge bounds, require conditional independence of binary decisions given each preparation.
+
+## Reasoning
+
+A randomized decoder holding the first record can simulate a relay, so receiving the copy as well preserves its attainable error pairs. Two independent affirmations multiply false-positive probabilities, while either missed affirmation can cause a false negative.
+
+## Original locations
+
+- [Research Edition, Note H, “How often would the gauge give the wrong answer?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#graded-record-tests)
+- [Research Edition, chapter 29, “Did the second display get a fresh reading?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_36-29-before-we-stretch-the-spring.qmd#two-gauge-displays)

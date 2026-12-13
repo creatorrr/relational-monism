@@ -1,0 +1,19 @@
+---
+title: "Independent parallel record comparisons add relative entropy"
+format: html
+---
+
+**Kind** · Cited result and application
+
+## Assumptions
+
+Use product record laws in both compared preparations.
+
+## Reasoning
+
+Factor the ratio of the product laws, take logs, and integrate each term against its own marginal. A shared context changes the joint law and calls for a separate calculation.
+
+## Original locations
+
+- [Research Edition, chapter 28, equation 56](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_35-28-joining-moving-and-matching-organizations.qmd#eq-parallel)
+- [Research Edition, Note H](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)

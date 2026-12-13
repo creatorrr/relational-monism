@@ -1,0 +1,19 @@
+---
+title: "How many alternatives a small record can name"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+The alternatives are uniformly likely. Bound the number of possible states of a classical record or the dimension of a quantum record as specified.
+
+## Reasoning
+
+Sum the optimal contribution from each available record outcome. A record alphabet of size r can certify at most r of M equally likely alternatives in the counting bound. The quantum version bounds POVM contributions by their traces.
+
+## Original locations
+
+- [Research Edition, chapter 15, equation 36](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_19-15-what-can-a-part-record-about-its-whole.qmd#eq-reference-budget)
+- [Research Edition, Note F](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd)

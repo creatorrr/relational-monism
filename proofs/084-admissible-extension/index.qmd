@@ -1,0 +1,19 @@
+---
+title: "Local restrictions and joint physical compatibility"
+format: html
+---
+
+**Kind** · Definition and deduction
+
+## Assumptions
+
+Use specified restriction maps from candidate joint realizations to local descriptions.
+
+## Reasoning
+
+A joint extension exists exactly when one admissible realization satisfies all the local constraints together. When the intersection is empty, a minimax discrepancy quantifies the nearest simultaneous match under the chosen distances.
+
+## Original locations
+
+- [Research Edition, Note M, “Restricting a description and extending local accounts”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#spring-extensions)
+- [Research Edition, Note K, “Can the local matches fit together?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd#matching-extents)

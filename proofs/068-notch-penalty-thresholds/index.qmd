@@ -1,0 +1,20 @@
+---
+title: "Optimal choices with a penalty for a wrong notch guess"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Use fair history odds, the given costs for mistakes and passes, and the two recorded laws.
+
+## Reasoning
+
+For each record maximize the conditional score of reporting zero, reporting one or passing. The notch-only reader’s occupied cell gives an additional threshold at penalty four; the piecewise difference follows by summing over records.
+
+## Original locations
+
+- [Research Edition, Note L, “The price of an error at the notch”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd#notch-scoring-proof)
+- [Research Edition, Note H](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)
+- [Research Edition, chapter 27, “Can one witness supply the other’s record?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd#notch-translation-main)

@@ -1,0 +1,19 @@
+---
+title: "Fuel depletion far from a spot"
+format: html
+---
+
+**Kind** · Model derivation
+
+## Assumptions
+
+Assume a stationary isolated radial profile and neglect the reaction term in the distant fuel equation.
+
+## Reasoning
+
+Linearizing for the fuel deficit gives a screened diffusion equation with length √(Dᵤ/F). The decaying radial solution in two dimensions is proportional to a modified Bessel function.
+
+## Original locations
+
+- [Research Edition, Note I](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)
+- [Research Edition, chapter 21](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_26-21-three-circles-around-a-spot.qmd)

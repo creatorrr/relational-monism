@@ -1,0 +1,19 @@
+---
+title: "The two local information shares sum to twice the reference entropy"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+The reference and both parts together form a pure state.
+
+## Reasoning
+
+Expand the two mutual informations. Purity identifies each joint entropy with the complementary single-system entropy, canceling the local terms and leaving twice the reference entropy.
+
+## Original locations
+
+- [Research Edition, chapter 15, equation 36](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_19-15-what-can-a-part-record-about-its-whole.qmd#eq-reference-budget)
+- [Research Edition, Note L](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

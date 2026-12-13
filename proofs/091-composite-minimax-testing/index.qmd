@@ -1,0 +1,18 @@
+---
+title: "Least separated mixtures determine composite testing error"
+format: html
+---
+
+**Kind** · Proof using a cited result
+
+## Assumptions
+
+Use finite preparation and record spaces and allow all randomized decisions. Score the sum of worst errors inside and outside the claim.
+
+## Reasoning
+
+Replace each preparation family by its convex hull without changing the worst error of any fixed rule. Minimax interchanges the optimizations. For a fixed pair of mixtures, the optimal pointwise decision gives one minus their total-variation distance.
+
+## Original locations
+
+- [Research Edition, Note H, “How often would the gauge give the wrong answer?”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#graded-record-tests)

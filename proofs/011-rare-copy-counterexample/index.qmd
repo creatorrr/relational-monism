@@ -1,0 +1,19 @@
+---
+title: "Large leakage can overstate separation error"
+format: html
+---
+
+**Kind** · Counterexample
+
+## Assumptions
+
+Use many identical copies of a rare bit.
+
+## Reasoning
+
+Repeated copies count the same dependence in many different crossing subsets. Their aggregate leakage can grow even when the rare outcome gives a small trace-distance penalty.
+
+## Original locations
+
+- [Research Edition, chapter 5, equation 12](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_07-5-where-does-an-object-end.qmd#eq-leakage-bound)
+- [Research Edition, Note B, equation 63](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_46-note-b-boundaries-and-their-quantitative-error.qmd#eq-nb2)

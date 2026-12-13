@@ -1,0 +1,18 @@
+---
+title: "A contrast that cancels shared brightness changes"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Compare two locations at two times with the stated linear display intensities.
+
+## Reasoning
+
+The difference of spatial differences cancels a brightness increment common to one frame and one common to a location across both frames. The cancellation is an algebraic property of the stimulus.
+
+## Original locations
+
+- [Research Edition, Note J, “Three questions about two patches”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#patch-records)

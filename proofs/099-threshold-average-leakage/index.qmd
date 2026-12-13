@@ -1,0 +1,18 @@
+---
+title: "Soft membership leakage is a sum of ranges"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+Threshold fixed site memberships over the unit interval to make a family of sharp cuts. Use fixed nonnegative edge weights.
+
+## Reasoning
+
+An edge crosses exactly across an interval between its smallest and largest memberships. Integrating its indicator gives that range. Each range is a maximum of pairwise linear differences and is convex.
+
+## Original locations
+
+- [Research Edition, Note H, equation 78](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd#eq-nh4)

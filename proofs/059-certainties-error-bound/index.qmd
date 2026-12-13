@@ -1,0 +1,24 @@
+---
+title: "How a mean-response residual changes predicted certainty"
+format: html
+---
+
+**Kind** · Proof
+
+## Assumptions
+
+Use equal-prior Gaussian readouts with a fixed common covariance, and deterministic conditional means.
+
+## Reasoning
+
+The reverse triangle inequality bounds the change in separation by the two residual norms. The Gaussian certainty function has bounded derivative, giving the stated additive error.
+
+## Original locations
+
+- [Research Edition, Note J, equation 91](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#eq-nj7)
+- [Research Edition, chapter 23, equation 45](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_29-23-a-reader-that-recovers.qmd#eq-certainty-from-j)
+
+## Mathematical dependencies
+
+- [Binary certainty for equal-covariance Gaussian records](../034-gaussian-reader-distance/index.qmd)
+- [Expanding nonlinear responses in products of fair signs](../058-factorial-response-expansion/index.qmd)

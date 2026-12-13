@@ -1,0 +1,19 @@
+---
+title: "Coarsening cannot increase distinguishability"
+format: html
+---
+
+**Kind** · Cited result and application
+
+## Assumptions
+
+A fixed CPTP channel processes either of the two possible record states.
+
+## Reasoning
+
+Apply trace-distance contraction to the two conditional states. Classical coarsening is the corresponding stochastic special case.
+
+## Original locations
+
+- [Research Edition, chapter 12, equation 29](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_16-12-two-different-worlds-that-look-the-same.qmd#eq-data-processing)
+- [Research Edition, Note E](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_49-note-e-process-boundaries-and-reference-assisted-tests.qmd)

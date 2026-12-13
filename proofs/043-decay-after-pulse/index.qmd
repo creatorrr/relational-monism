@@ -1,0 +1,19 @@
+---
+title: "Displacement after a finite pulse with a restoring rate"
+format: html
+---
+
+**Kind** · Derivation
+
+## Assumptions
+
+A scalar displacement has linear restoration and receives a rectangular forcing pulse.
+
+## Reasoning
+
+Solve the inhomogeneous first-order equation over the pulse and then decay the endpoint under the homogeneous equation. The zero-rate limit gives a neutral displacement.
+
+## Original locations
+
+- [Research Edition, chapter 22, equation 42](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_27-22-the-freedom-to-remain-oneself.qmd#eq-neutral-restoring)
+- [Research Edition, Note I](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)
