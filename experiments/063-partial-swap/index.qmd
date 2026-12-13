@@ -1,0 +1,21 @@
+---
+title: "Follow information through a partial swap"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported and worked calculation
+
+## Setup and comparison
+
+Vary the partial swap and compare single-spin and joint records, including the moment sectors retained by the exchange.
+
+## Result or prediction
+
+A conserved joint form and a changing accessible readout can coexist. Note G reports a check against moment formulas.
+
+## Original locations
+
+- [Research Edition, 28. Joining, moving and matching organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_35-28-joining-moving-and-matching-organizations.qmd)
+- [Research Edition, Note H · Comparing and composing organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)

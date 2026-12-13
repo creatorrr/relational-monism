@@ -1,0 +1,21 @@
+---
+title: "Forecast the late spot on sixty held-out preparations"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Fit a polynomial propagation map from the measured time-300 center using the 299 patterns with up to three sources. Compare it with direct sums of single, pair and triple corrections. Evaluate both on sixty withheld four-source patterns.
+
+## Result or prediction
+
+The reported mean errors were 0.0008 cells given a measured early center and 0.0125 cells given source terms through triples. The two predictors receive different inputs. The original held-out fields are unavailable.
+
+## Original locations
+
+- [Research Edition, Chapter 25, “Two ways to predict the late center”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_31-25-find-the-state-that-carries-the-reading.qmd)
+- [Research Edition, Note L](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

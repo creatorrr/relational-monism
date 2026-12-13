@@ -1,0 +1,42 @@
+---
+title: "Two boxes and one switch"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Executable lab
+
+## Setup and comparison
+
+Vary each box’s error rate and the correlation between their reversals. Compare independent errors with coupled errors at the same marginals.
+
+## Result or prediction
+
+The end-to-end error depends on the probability of exactly one reversal.
+
+## Reproducible check
+
+```{python}
+from fractions import Fraction as F
+
+a = b = F(1, 10)
+for name, together, expected in [
+    ("Independent", a * b, F(82, 100)),
+    ("Always together", min(a, b), F(1)),
+    ("Never together", max(0, a + b - 1), F(80, 100)),
+]:
+    correct = 1 - a - b + 2 * together
+    assert correct == expected
+    print(f"{name}: {float(correct):.0%} correct")
+```
+
+[Open the interactive demo](../_sources/Readership_Lab.html#chain).
+
+## Original locations
+
+- [Research Edition, 28. Joining, moving and matching organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_35-28-joining-moving-and-matching-organizations.qmd)
+- [Research Edition, Note H · Comparing and composing organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)
+- [Research Edition, Readership Lab (chain)](../../manuscripts/the-structure-of-relationships/research-edition/Readership_Lab.html#chain)
+- [Illustrated Introduction, Readership Lab (chain)](../../manuscripts/the-structure-of-relationships/illustrated-introduction/Readership_Lab.html#chain)

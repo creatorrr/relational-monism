@@ -1,0 +1,36 @@
+---
+title: "Move a pair along the ruler"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked calculation
+
+## Setup and comparison
+
+Record the same pair component at several separations. Compare two exponential components on an identical separation scale.
+
+## Result or prediction
+
+At one correlation length each component has fallen to e⁻¹ of its initial value. The characteristic length belongs to a specified component.
+
+## Reproducible check
+
+```{python}
+from math import exp, isclose
+
+def normalized_correlation(separation, length):
+    return exp(-separation / length)
+
+for length in (2, 6):
+    assert isclose(normalized_correlation(length, length), 1 / exp(1))
+    print(f"Length {length} gives {normalized_correlation(length, length):.2%} at its own scale.")
+```
+
+## Original locations
+
+- [Research Edition, 7. The shape of a relationship](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_09-7-the-shape-of-a-relationship.qmd)
+- [Research Edition, Note C · Change of scale and soft masks](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_47-note-c-change-of-scale-and-soft-masks.qmd)
+- [Research Edition, Note D · Dynamics, modes and reduced prediction](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd)

@@ -1,0 +1,21 @@
+---
+title: "Separate the common swing from the changing gap"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Couple identical pendulums with a spring at its natural length when the bobs hang vertically. Use small planar displacements and compare equal-direction and opposite-direction releases.
+
+## Result or prediction
+
+The common swing leaves the spring length unchanged to first order. Changing the gap engages its restoring force and gives a different frequency. The model assumes small motions and identical bobs.
+
+## Original locations
+
+- [Research Edition, 6. When a relationship becomes a property](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd)
+- [Research Edition, Note D · Dynamics, modes and reduced prediction](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd)

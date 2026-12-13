@@ -1,0 +1,21 @@
+---
+title: "Replace a visual process while keeping its verbal answer"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Philosophical case
+
+## Setup and comparison
+
+Hold the selected report fixed while considering a replacement whose potential comparisons, internal history, or nearby readouts might differ.
+
+## Result or prediction
+
+Equivalence for the report leaves open which physical form was preserved.
+
+## Original locations
+
+- [Research Edition, 31. Red, a replacement, and the witness](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)
+- [Illustrated Introduction, Chapter 4 · Where the red lives](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_06-chapter-4-where-the-red-lives.qmd)

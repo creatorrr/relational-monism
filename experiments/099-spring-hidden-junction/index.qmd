@@ -1,0 +1,20 @@
+---
+title: "Compare an internal junction with the same outer stiffness"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Compare a single spring of one newton per millimeter with two springs of two newtons per millimeter connected in series. First measure only the slow end-to-end response. Then allow access to the internal joint or vary the oscillation frequency.
+
+## Result or prediction
+
+The static end laws coincide. An internal probe can observe the joint in the series arrangement. Static agreement alone leaves the dynamic response undecided.
+
+## Original locations
+
+- [Research Edition, 6. When a relationship becomes a property](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd)

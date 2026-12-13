@@ -8,3 +8,6 @@ dependencies = [
 
 [tool.uv]
 package = false
+
+[dependency-groups]
+experiments = ["ipykernel", "nbclient", "pyyaml", "numpy", "scipy"]

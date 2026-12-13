@@ -1,0 +1,21 @@
+---
+title: "Compare detector selection on new field histories"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Fix calibration and resource budgets, choose candidate detectors by cumulants and by simpler scores, and test once on held-out continuous-field histories.
+
+## Result or prediction
+
+This tests whether the hierarchy improves prediction on new field runs. Exact register ties do not settle the field question.
+
+## Original locations
+
+- [Research Edition, 27. When do two readers know the same thing?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

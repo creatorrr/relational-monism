@@ -1,0 +1,56 @@
+---
+title: "Refine the mesh under the same spot"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Independent rebuild
+
+## Setup and comparison
+
+Use h=1, 0.5 and 0.25 with a common physical sheet and projected pulse geometry. Compare time-step and spacing controls.
+
+## Result or prediction
+
+Shape and load response converge within a few percent. The slow pinning rate at h=1 nearly vanishes under refinement.
+
+## Reproducible check
+
+```{python}
+from pathlib import Path
+import json
+
+records = json.loads(Path("../_sources/Gray-Scott_spot_refinement/step2.json").read_text())
+for key in ("h=1.0,dt=1.0", "h=0.5,dt=0.4", "h=0.25,dt=0.1"):
+    record = records[key]
+    translation = abs(record["eigs"][0][0])
+    if key.startswith("h=1.0"):
+        assert 9e-5 < translation < 1e-4
+    else:
+        assert translation < 1e-10
+    assert 3.7 < record["r_half"] < 4.0
+    print(f"{key}: half-height radius {record['r_half']:.3f}, translation rate magnitude {translation:.2g}")
+```
+
+## Full run
+
+From the repository root, copy the inputs into a temporary directory. Run the commands in order, with the stated dependencies. The scripts can take several minutes or longer.
+
+```sh
+run_dir=$(mktemp -d)
+cp -R experiments/_sources/Gray-Scott_spot_refinement/. "$run_dir/"
+experiment_python=$(mise exec -- uv run --locked --group experiments python -c "import sys; print(sys.executable)")
+cd "$run_dir"
+"$experiment_python" step1.py
+"$experiment_python" step2.py
+```
+
+## Original locations
+
+Start with Note L, “Refining the sheet beneath the spot”.
+
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)
+- [Gray Scott Refinement](../../manuscripts/the-structure-of-relationships/research-edition/editorial_updates/Gray_Scott_Refinement.md)
+- [Original Gray–Scott archive (`Gray-Scott_spot_refinement/step1.py`, `Gray-Scott_spot_refinement/step2.py`)](../../manuscripts/the-structure-of-relationships/research-edition/research_sources/Gray-Scott_spot_refinement.zip)

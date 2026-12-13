@@ -340,3 +340,10 @@ auto/*
 # option is specified. Footnotes are the stored in a file with suffix Notes.bib.
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
+
+# Local experiment renders and Python caches
+/experiments/*/index.html
+/experiments/*/index_files/
+/experiments/**/.quarto/
+/experiments/**/__pycache__/
+/experiments/**/.ipynb_checkpoints/

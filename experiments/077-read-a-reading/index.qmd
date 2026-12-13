@@ -1,0 +1,39 @@
+---
+title: "Read a reading later"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Executable lab
+
+## Setup and comparison
+
+Hold opposite memories from earlier encounters in two boxes. Compare a common immediate report with a probe that makes the stored sign available later.
+
+## Result or prediction
+
+The same report can conceal different memories. A later read can bring the difference into a new record without writing it.
+
+## Reproducible check
+
+```{python}
+memories = (1, -1)
+def read(memory, recall):
+    return memory if recall else 1
+
+immediate = tuple(read(memory, recall=False) for memory in memories)
+later = tuple(read(memory, recall=True) for memory in memories)
+assert immediate == (1, 1) and later == (1, -1)
+print(f"Present readings: {immediate}. After recall: {later}.")
+```
+
+[Open the interactive demo](../_sources/Readership_Lab.html#history).
+
+## Original locations
+
+- [Research Edition, 33. The narrator is one of the readers](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_41-33-the-narrator-is-one-of-the-readers.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)
+- [Research Edition, Readership Lab (history)](../../manuscripts/the-structure-of-relationships/research-edition/Readership_Lab.html#history)
+- [Illustrated Introduction, Readership Lab (history)](../../manuscripts/the-structure-of-relationships/illustrated-introduction/Readership_Lab.html#history)

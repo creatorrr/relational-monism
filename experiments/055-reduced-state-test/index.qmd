@@ -1,0 +1,22 @@
+---
+title: "Test a reduced reading on fresh histories"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Worked protocol
+
+## Setup and comparison
+
+Fit the candidate state or expansion on calibration histories. Compare held-out errors and ask whether a new probe’s record can be predicted within the noise budget.
+
+## Result or prediction
+
+A useful reduced description has to preserve predictions for the requested next encounter and tolerance.
+
+## Original locations
+
+- [Research Edition, 26. A test for a reduced description](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_32-26-a-test-for-a-reduced-description.qmd)
+- [Research Edition, Note K · Physical forms, predictive states and accessible observables](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd)
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

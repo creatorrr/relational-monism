@@ -1,0 +1,20 @@
+---
+title: "Ask for a different detail after the look"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Let the observer see the apple before the question chooses a broad or narrow feature. Compare what each answer preserves.
+
+## Result or prediction
+
+The participant’s answer, remembered encounter, and shared account can carry different information.
+
+## Original locations
+
+- [Illustrated Introduction, Chapter 5 · The person who says “I saw it”](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_07-chapter-5-the-person-who-says-i-saw-it.qmd)

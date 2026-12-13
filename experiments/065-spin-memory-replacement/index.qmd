@@ -1,0 +1,34 @@
+---
+title: "Two memories light the same lamp"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked example
+
+## Setup and comparison
+
+Replace one spin with a memory stored in two-spin agreement. At first read only the stored plus sign, then reverse every spin.
+
+## Result or prediction
+
+The same output lights the lamp initially. All-spin reversal distinguishes the physical encodings.
+
+## Reproducible check
+
+```{python}
+single, pair = 1, (1, 1)
+read_pair = lambda signs: signs[0] * signs[1]
+assert single == read_pair(pair)
+assert -single == -1
+assert read_pair(tuple(-sign for sign in pair)) == 1
+print("Before reversal both outputs are +1. After reversal they are −1 and +1.")
+```
+
+## Original locations
+
+- [Research Edition, 30. Quality is organization](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_38-30-quality-is-organization.qmd)
+- [Research Edition, Note K · Physical forms, predictive states and accessible observables](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd)
+- [Research Edition, Note M · What the spring possesses and what the gauge establishes](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd)

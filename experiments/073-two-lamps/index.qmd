@@ -1,0 +1,20 @@
+---
+title: "Change a form without changing one lamp"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked example
+
+## Setup and comparison
+
+Use two lamps to compare distinct features of the same preparation. Apply the specified change, first watching one lamp and then the other.
+
+## Result or prediction
+
+A change can leave one lamp unchanged while changing the other, illustrating equivalence relative to a readout.
+
+## Original locations
+
+- [Research Edition, 31. Red, a replacement, and the witness](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)

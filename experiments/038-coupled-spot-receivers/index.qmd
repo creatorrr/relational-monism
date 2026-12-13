@@ -1,0 +1,22 @@
+---
+title: "Use a neighboring spot as a live receiver"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Compare a focal spot receiving feedback from its actual neighbor with one receiving an independent replay. Hold the intervention and supply fixed.
+
+## Result or prediction
+
+Test whether a live external route improves recovery beyond what a replay or matching geometry provides.
+
+## Original locations
+
+- [Research Edition, 19. Can an object use its own information?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_24-19-can-an-object-use-its-own-information.qmd)
+- [Research Edition, 20. Can an organization need its own observations?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_25-20-can-an-organization-need-its-own-observations.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

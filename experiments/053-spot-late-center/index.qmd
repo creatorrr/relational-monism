@@ -1,0 +1,54 @@
+---
+title: "Forecast late position from early position"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Independent reconstruction
+
+## Setup and comparison
+
+Compare a direct third-order forecast with a forecast using an estimated or measured early center. Vary spatial and temporal grid steps and hold out four-disk patterns.
+
+## Result or prediction
+
+An accurately measured center helps in the documented comparisons. The estimated early center helps on the coarse grid and loses that advantage under refinement.
+
+## Reproducible check
+
+```{python}
+from itertools import combinations
+
+import numpy as np
+
+# Reported mean errors from the tracked independent comparison.
+# The simulation and fitting code is runnable via the full command below.
+coarse = np.array([0.010620, 0.001218, 0.000812])
+fine = np.array([0.000217, 0.000233, 0.000029])
+assert coarse[2] < coarse[1] < coarse[0]
+assert fine[2] < fine[0] < fine[1]
+patterns = [pattern for order in range(5) for pattern in combinations(range(12), order)]
+assert sum(len(pattern) == 4 for pattern in patterns) == 495
+print("Estimated center helps on the coarse grid. Measured center helps on both grids.")
+```
+
+## Full run
+
+From the repository root, copy the inputs into a temporary directory. Run the commands in order, with the stated dependencies. The scripts can take several minutes or longer.
+
+```sh
+run_dir=$(mktemp -d)
+cp -R experiments/_sources/Gray-Scott_spot_refinement/. "$run_dir/"
+experiment_python=$(mise exec -- uv run --locked --group experiments python -c "import sys; print(sys.executable)")
+cd "$run_dir"
+"$experiment_python" spot_forecasts.py
+```
+
+## Original locations
+
+- [Research Edition, 25. Find the state that carries the reading](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_31-25-find-the-state-that-carries-the-reading.qmd)
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)
+- [When does the spot’s early position help?](../../notes/2026-12-11-spot-predictions.md)
+- [Original Gray–Scott archive (model and resting field)](../../manuscripts/the-structure-of-relationships/research-edition/research_sources/Gray-Scott_spot_refinement.zip)

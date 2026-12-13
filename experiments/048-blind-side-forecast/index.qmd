@@ -1,0 +1,24 @@
+---
+title: "Predict which disturbances a late reader will confuse"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Use weak single-disk pulses to calibrate the local response. Compare held-out stronger combinations using the same detector noise and fixed reading times.
+
+## Result or prediction
+
+All five predicted very low-certainty late comparisons remained below 0.1 in the reported rerun. The calibration arrays and original simulator named in Notes J and K are missing.
+
+## Original locations
+
+Start with Note J, “Reproduction of the blind-spot experiments”.
+
+- [Research Edition, 23. A reader that recovers](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_29-23-a-reader-that-recovers.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)
+- [Research Edition, Note K · Physical forms, predictive states and accessible observables](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd)

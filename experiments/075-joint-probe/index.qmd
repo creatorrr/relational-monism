@@ -1,0 +1,23 @@
+---
+title: "Make the next probe depend on both readings"
+format: html
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Proposed and worked model
+
+## Setup and comparison
+
+Give two readers independent signs. Match initial archives, then compare a device that uses their product to select its next probe with one that leaves the records separate.
+
+## Result or prediction
+
+Changing either input can change the joint probe while the initial marginal records agree.
+
+## Original locations
+
+- [Research Edition, 32. Whose history is it?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_40-32-whose-history-is-it.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)
+- [Research Edition, 33. The narrator is one of the readers](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_41-33-the-narrator-is-one-of-the-readers.qmd)
+- [Illustrated Introduction, Chapter 5 · The person who says “I saw it”](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_07-chapter-5-the-person-who-says-i-saw-it.qmd)

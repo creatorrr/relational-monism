@@ -1,0 +1,22 @@
+---
+title: "Mary’s first encounter with red"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Philosophical case
+
+## Setup and comparison
+
+Give Mary a complete third-person description of color vision and compare that preparation with seeing red for the first time.
+
+## Result or prediction
+
+The manuscript distinguishes acquiring an encounter from acquiring or stating a description. It cites Frank Jackson’s original case.
+
+## Original locations
+
+- [Research Edition, 31. Red, a replacement, and the witness](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)
+- [Illustrated Introduction, Chapter 4 · Where the red lives](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_06-chapter-4-where-the-red-lives.qmd)
+- [Jackson, 1982](https://doi.org/10.2307/2960077)

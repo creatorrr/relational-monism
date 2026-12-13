@@ -1,0 +1,23 @@
+---
+title: "Write a center and its six neighbors"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+At each spacing enumerate all 128 write words in a seven-site register. Score the center separately by write, neighbor count, and arrangement.
+
+## Result or prediction
+
+The reported readout depends on crowding and configuration. Center-written conditioned terms differ from equal-time output correlations. The original fed_words.csv is missing.
+
+## Original locations
+
+- [Research Edition, 20. Can an organization need its own observations?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_25-20-can-an-organization-need-its-own-observations.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
+- [Research Edition, Note I · Boundaries, intervention effects and changes that persist](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

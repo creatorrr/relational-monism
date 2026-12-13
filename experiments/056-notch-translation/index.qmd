@@ -1,0 +1,42 @@
+---
+title: "Translate a local notch record in both directions"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Reconstruction
+
+## Setup and comparison
+
+Compare the notch-only readout with the readout that also sees both neighboring corners. Try to simulate the three-outcome record using only the notch and an independent draw.
+
+## Result or prediction
+
+The best translator from the notch-only record has worst-case total-variation error 0.15. The reverse translation is exact.
+
+## Reproducible check
+
+```{python}
+from fractions import Fraction as F
+
+notch_only = [(F(3, 4), F(1, 4)), (F(0), F(1))]
+joint = [(F(3, 4), F(0), F(1, 4)), (F(0), F(3, 4), F(1, 4))]
+translated = [(empty, occupied * F(3, 5), occupied * F(2, 5))
+              for empty, occupied in notch_only]
+assert [(zero, one + unknown) for zero, one, unknown in joint] == notch_only
+errors = [sum(abs(x - y) for x, y in zip(a, b)) / 2 for a, b in zip(joint, translated)]
+assert errors == [F(3, 20)] * 2
+print(f"Notch to joint translator error: {float(max(errors)):.2f}")
+print("Joint to notch translator error: 0")
+```
+
+![Directed translation between notch records (Research Edition, Figure 79)](file78.png)
+
+## Original locations
+
+- [Research Edition, 27. When do two readers know the same thing?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
+- [Research Edition, Note H · Comparing and composing organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)
+- [Directed translation between notch records (Research Edition, Figure 79)](../../manuscripts/the-structure-of-relationships/research-edition/media/file78.png)

@@ -1,0 +1,21 @@
+---
+title: "Where does the cost of a cut fall?"
+format: html
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked calculation
+
+## Setup and comparison
+
+Compare the joint law with a reconstruction that treats opposite sides of a candidate cut independently. Move the cut and vary the retained records.
+
+## Result or prediction
+
+The omitted crossing terms depend on the chosen partition. A useful boundary is relative to the quantities the description must retain.
+
+## Original locations
+
+- [Research Edition, 5. Where does an object end?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_07-5-where-does-an-object-end.qmd)
+- [Research Edition, Note B · Boundaries and their quantitative error](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_46-note-b-boundaries-and-their-quantitative-error.qmd)

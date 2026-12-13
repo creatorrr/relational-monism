@@ -1,0 +1,21 @@
+---
+title: "Test which hue comparisons survive a swap"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Specify a finite stimulus set, acclimation, and comparison task before testing a candidate hue remapping on fresh comparisons.
+
+## Result or prediction
+
+Preserved response laws establish equivalence for the selected comparisons. The manuscript leaves the character of the full encounter open.
+
+## Original locations
+
+- [Research Edition, 31. Red, a replacement, and the witness](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

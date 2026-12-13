@@ -1,0 +1,21 @@
+---
+title: "Twenty records of one event"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked example
+
+## Setup and comparison
+
+Compare several fragments that register the same source with parts that must be read together to recover a joint sign.
+
+## Result or prediction
+
+Redundant copies and distributed joint information lead to different conclusions about what one fragment can establish.
+
+## Original locations
+
+- [Research Edition, 5. Where does an object end?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_07-5-where-does-an-object-end.qmd)
+- [Research Edition, Note F · The exact history identity and the limit of self-records](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd)

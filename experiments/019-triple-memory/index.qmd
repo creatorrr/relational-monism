@@ -1,0 +1,49 @@
+---
+title: "Read a parity memory under flip clocks"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Reconstruction
+
+## Setup and comparison
+
+Compare a prepared triple and a wired triple under the specified Poisson clocks. Read the original sign at time five. Add a clock and compare the agreement of two wired triples.
+
+## Result or prediction
+
+Only clocks that flip an odd number of selected sites degrade the parity. The wired triple reaches about 87.04% in the original schedule.
+
+## Reproducible check
+
+```{python}
+from math import exp, isclose
+
+wired = ({1, 2, 4}, {3, 5, 6})
+from itertools import combinations
+clocks = [(set(pair), 1.0) for group in wired for pair in combinations(sorted(group), 2)]
+clocks += [({site}, 0.01) for site in range(1, 7)]
+
+def recovery(sites, schedule):
+    rate = sum(rate for flipped, rate in schedule if len(sites & flipped) % 2)
+    return (1 + exp(-10 * rate)) / 2
+
+extra_clock = clocks + [({3, 4}, 0.25)]
+cases = [
+    ("Prepared triple", {1, 2, 3}, clocks, 0.5),
+    ("Wired triple", wired[0], clocks, 0.8704),
+    ("Wired triple with extra clock", wired[0], extra_clock, 0.5304),
+    ("Agreement", wired[0] | wired[1], extra_clock, 0.7744),
+]
+for name, sites, schedule, expected in cases:
+    probability = recovery(sites, schedule)
+    assert isclose(probability, expected, abs_tol=0.00005)
+    print(f"{name}: {probability:.2%}")
+```
+
+## Original locations
+
+- [Research Edition, 9. An empty memory is still a memory](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_12-9-an-empty-memory-is-still-a-memory.qmd)
+- [Recovering the clocks behind the reported percentages](../../notes/2026-12-11-clocks-and-recovery.md)

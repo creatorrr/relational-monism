@@ -1,0 +1,22 @@
+---
+title: "What can the morning shift learn from the gauges?"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Compare a witnessed test, a copied display, a smudged junction entry and a gauge that can fail silently. Track which preparations each record rules out.
+
+## Result or prediction
+
+A known calibration and an independent route can establish a connection. A matching display can carry only the original report.
+
+## Original locations
+
+- [Research Edition, 29. Before we stretch the spring](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_36-29-before-we-stretch-the-spring.qmd)
+- [Research Edition, Note M · What the spring possesses and what the gauge establishes](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd)
+- [Illustrated Introduction, Chapter 2 · When one thing reads another](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_04-chapter-2-when-one-thing-reads-another.qmd)

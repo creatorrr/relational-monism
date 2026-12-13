@@ -1,0 +1,33 @@
+---
+title: "Compare thermal snapshots with time paths"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Worked calculation
+
+## Setup and comparison
+
+For a thermal reader, compare a current state with a time series under matched preparation and specified observation noise.
+
+## Result or prediction
+
+The ideal full-path accuracy is about 0.92135 under the stated unit forces, friction and duration. The original sampled comparison used 04_thermal_reader.py, which is absent from the checkout. The cell checks the analytical path calculation.
+
+## Reproducible check
+
+```{python}
+from math import erf, isclose, sqrt
+
+force_gap, pulse_duration, friction, thermal_energy = 2, 1, 1, 0.25
+information = force_gap**2 * pulse_duration / (2 * friction * thermal_energy)
+success = (1 + erf(sqrt(information) / (2 * sqrt(2)))) / 2
+assert information == 8 and isclose(success, 0.92135, abs_tol=0.000005)
+print(f"Ideal continuous-path accuracy: {success:.5f}")
+```
+
+## Original locations
+
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

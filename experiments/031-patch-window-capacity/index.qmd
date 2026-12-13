@@ -1,0 +1,38 @@
+---
+title: "What can eleven sites say about twelve?"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Reconstruction
+
+## Setup and comparison
+
+Use a uniform prior over distinct settled layouts. Drop one corner, count the surviving record classes, and compare each with the possible whole layouts.
+
+## Result or prediction
+
+There are 1,268 records. Of those, 495 resolve one layout and 773 leave two possible layouts.
+
+## Reproducible check
+
+```{python}
+from collections import Counter
+from itertools import product
+
+layouts = [
+    word for word in product((0, 1), repeat=12)
+    if all(word[i] or not (word[i - 1] and word[(i + 1) % 12]) for i in range(1, 12, 2))
+]
+records = Counter(layout[1:] for layout in layouts)
+multiplicities = Counter(records.values())
+assert multiplicities == {1: 495, 2: 773}
+print(f"{len(records):,} records. Whole-layout guessing succeeds {len(records) / len(layouts):.2%}.")
+```
+
+## Original locations
+
+- [Research Edition, 15. What can a part record about its whole?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_19-15-what-can-a-part-record-about-its-whole.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

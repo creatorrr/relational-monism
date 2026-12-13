@@ -1,0 +1,21 @@
+---
+title: "Trace net production and fuel replenishment"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Sum reaction and flow on concentric rings and compare half-height, production and replenishment radii.
+
+## Result or prediction
+
+The visible edge is about 3.9 cells. The production ring and the 99% replenishment radius of about 17 cells describe different budgets.
+
+## Original locations
+
+- [Research Edition, 21. Three circles around a spot](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_26-21-three-circles-around-a-spot.qmd)
+- [Research Edition, Note I · Boundaries, intervention effects and changes that persist](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)

@@ -1,0 +1,24 @@
+---
+title: "Read the majority of a cut or donor-fed block"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Compare a four-by-four block with its links intact, severed, or supplied with one-way coupling from an ordered donor. Track majority over sweeps.
+
+## Result or prediction
+
+The cut block loses its starting majority sooner. A donor of matching sign preserves the reading over the reported 400 sweeps and an opposite donor can reverse it.
+
+![Three model magnets with different boundary couplings (Research Edition, Figure 3)](file2.png)
+
+## Original locations
+
+- [Research Edition, 14. Where is the memory, really?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_18-14-where-is-the-memory-really.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
+- [Three model magnets with different boundary couplings (Research Edition, Figure 3)](../../manuscripts/the-structure-of-relationships/research-edition/media/file2.png)

@@ -1,0 +1,41 @@
+---
+title: "Three signs whose pairs reveal nothing"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Exact example
+
+## Setup and comparison
+
+Prepare two independent fair signs and use their product as a third. Compare reading three signs with reading any pair. For the opposing preparation reverse the third sign.
+
+## Result or prediction
+
+All individual and pair laws agree across preparations. The product of all three recovers the preparation exactly.
+
+## Reproducible check
+
+```{python}
+from collections import Counter
+from itertools import combinations, product
+
+def preparation(parity):
+    return [(a, b, parity * a * b) for a, b in product((-1, 1), repeat=2)]
+
+positive, negative = preparation(1), preparation(-1)
+for size in (1, 2):
+    for sites in combinations(range(3), size):
+        marginal = lambda rows: Counter(tuple(row[i] for i in sites) for row in rows)
+        assert marginal(positive) == marginal(negative)
+print("All one- and two-site marginals agree.")
+print("The three-site product is +1 in one preparation and −1 in the other.")
+```
+
+## Original locations
+
+- [Research Edition, 2. Two cards, and what neither one holds](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_03-2-two-cards-and-what-neither-one-holds.qmd)
+- [Research Edition, 4. Relationships have orders](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_05-4-relationships-have-orders.qmd)
+- [Research Edition, 5. Where does an object end?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_07-5-where-does-an-object-end.qmd)

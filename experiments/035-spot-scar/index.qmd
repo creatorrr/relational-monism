@@ -1,0 +1,24 @@
+---
+title: "Separate an old cut from the spot’s final position"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation and independent rebuild
+
+## Setup and comparison
+
+Compare cut histories in a fixed frame, after alignment, and against an uncut spot started at a matched center. Run the same recovery and probe schedule on controls.
+
+## Result or prediction
+
+The matched-center comparisons lose most of the ideal reader’s certainty. The classifier success rates and ideal pairwise certainty are different measures.
+
+## Original locations
+
+Start with Chapter 18, “Starting a control at the final position”.
+
+- [Research Edition, 18. A scar that needs an external reference](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_23-18-a-scar-that-needs-an-external-reference.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

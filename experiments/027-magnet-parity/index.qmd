@@ -1,0 +1,20 @@
+---
+title: "Read the magnet’s old and current parity"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Worked model
+
+## Setup and comparison
+
+Compare guessing the starting parity after dynamics with inferring the current parity from almost the entire magnet.
+
+## Result or prediction
+
+The two questions have different answers. One unknown current spin can matter even when local alignment is strong.
+
+## Original locations
+
+- [Research Edition, 14. Where is the memory, really?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_18-14-where-is-the-memory-really.qmd)

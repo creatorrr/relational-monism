@@ -1,0 +1,21 @@
+---
+title: "Track a spot’s lost reading in an accumulated field"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Accumulate removal into a passive sediment variable without feeding back into the spot. Compare late product fields and accumulated residue across pulse and control histories.
+
+## Result or prediction
+
+Similar late product fields can coexist with different accumulated sediment. No detector-noise model for sediment is specified.
+
+## Original locations
+
+- [Research Edition, 25. Find the state that carries the reading](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_31-25-find-the-state-that-carries-the-reading.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

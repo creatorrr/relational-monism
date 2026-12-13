@@ -1,0 +1,21 @@
+---
+title: "Test a spare gate after loss of a reading"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Separate the initial fault and first repair from the test of a spare route. Compare matched actions with the spare gate available or disconnected.
+
+## Result or prediction
+
+A functional spare should preserve later responses only when the needed signal can reach it.
+
+## Original locations
+
+- [Research Edition, 20. Can an organization need its own observations?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_25-20-can-an-organization-need-its-own-observations.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

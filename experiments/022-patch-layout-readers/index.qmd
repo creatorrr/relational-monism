@@ -1,0 +1,21 @@
+---
+title: "How many settled trays can the reader distinguish?"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Prepare settled Swift–Hohenberg layouts and compare full, cross and other restricted readouts under fixed noise and priors.
+
+## Result or prediction
+
+The 2,041 layouts need not remain distinguishable to every window. The pairwise-list and mutual-information scores answer different questions.
+
+## Original locations
+
+- [Research Edition, 12. Two different worlds that look the same](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_16-12-two-different-worlds-that-look-the-same.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

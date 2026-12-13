@@ -1,0 +1,21 @@
+---
+title: "Reconstruct parity and majority lifetimes in a small magnet"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Independent reconstruction
+
+## Setup and comparison
+
+Evolve a periodic four-by-four Ising distribution at temperature two. Compare normalized parity covariance with majority sign agreement, starting each at the documented sweep.
+
+## Result or prediction
+
+The reconstruction crosses 1/e near 0.504 and 255.93 sweeps using different sampling intervals. It recovers the separation in timescales while leaving the original estimates unresolved.
+
+## Original locations
+
+- [Research Edition, 14. Where is the memory, really?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_18-14-where-is-the-memory-really.qmd)
+- [Recovering the clocks behind the reported percentages](../../notes/2026-12-11-clocks-and-recovery.md)

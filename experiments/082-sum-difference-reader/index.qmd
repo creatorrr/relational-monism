@@ -1,0 +1,35 @@
+---
+title: "Vary access to the difference between two signals"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Worked calculation
+
+## Setup and comparison
+
+Combine two inputs as a sum and as a difference scaled by gain c, then add independent unit Gaussian noise.
+
+## Result or prediction
+
+The sum remains visible as the difference channel closes. The Fisher information along the difference direction vanishes when c is zero.
+
+## Reproducible check
+
+```{python}
+import numpy as np
+
+for gain in (1, 0.5, 0):
+    response = np.array([[1, 1], [gain, -gain]])
+    eigenvalues = np.linalg.eigvalsh(response.T @ response)
+    np.testing.assert_allclose(eigenvalues, [2 * gain**2, 2])
+    print(f"Gain {gain}: information eigenvalues {eigenvalues}")
+```
+
+## Original locations
+
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)
+- [Research Edition, 31. Red, a replacement, and the witness](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)
+- [Research Edition, 32. Whose history is it?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_40-32-whose-history-is-it.qmd)

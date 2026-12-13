@@ -1,0 +1,20 @@
+---
+title: "Distinguish a traveling pulse from two taps"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Observe accelerometers at both ends, then tap the near end at newly chosen times and compare the far detector at the expected delay.
+
+## Result or prediction
+
+A delayed response to a controlled tap supports a route through the table if alternate routes are controlled.
+
+## Original locations
+
+- [Research Edition, 7. The shape of a relationship](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_09-7-the-shape-of-a-relationship.qmd)

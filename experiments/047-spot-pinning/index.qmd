@@ -1,0 +1,22 @@
+---
+title: "Pin a moving spot or move a pinned one"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Restrict translation or force it while controlling deformation and the supply. Compare neutral and restoring perturbations.
+
+## Result or prediction
+
+Displacement can persist after shape relaxation. Notes I and L qualify the grid’s effect on slow translation.
+
+## Original locations
+
+- [Research Edition, 22. The freedom to remain oneself](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_27-22-the-freedom-to-remain-oneself.qmd)
+- [Research Edition, Note I · Boundaries, intervention effects and changes that persist](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

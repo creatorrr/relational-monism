@@ -1,0 +1,21 @@
+---
+title: "Classify blind pairs using only the source patterns"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Predict whether late certainty falls below 0.1 on 41 equal-moment pairs. Compare weak linear calibration, a direct singles-and-pairs estimate and an early-center estimate followed by propagation. Omit the test patterns from the propagation fit.
+
+## Result or prediction
+
+The reported classifications were 31/41, 33/41 and 40/41. Source calibration terms can recur as constituents of a test pattern. The original individual pair fields are unavailable.
+
+## Original locations
+
+- [Research Edition, Chapter 25, “Two ways to predict the late center”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_31-25-find-the-state-that-carries-the-reading.qmd)
+- [Research Edition, Note L](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

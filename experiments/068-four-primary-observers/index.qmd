@@ -1,0 +1,22 @@
+---
+title: "Compare color judgments on a four-primary display"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Published study
+
+## Setup and comparison
+
+Use the four display pairs and compare judgments across the 58 observers described in the source note.
+
+## Result or prediction
+
+The cited Asano, Fairchild and Blondé study measures observer variability. The manuscript’s proposed crossover is a separate trial.
+
+## Original locations
+
+- [Research Edition, 31. Red, a replacement, and the witness](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)
+- [Illustrated Introduction, Chapter 3 · The physical shape of a viewpoint](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_05-chapter-3-the-physical-shape-of-a-viewpoint.qmd)
+- [Asano, Fairchild and Blondé, 2013](https://doi.org/10.2352/CIC.2013.21.1.art00030)

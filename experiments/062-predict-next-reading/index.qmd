@@ -1,0 +1,43 @@
+---
+title: "Can the next reading be predicted?"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Executable lab
+
+## Setup and comparison
+
+Prepare two sign pairs with the same visible left sign, then swap or flip the signs with the right window hidden or exposed.
+
+## Result or prediction
+
+A swap can separate preparations that previously looked identical to the left reader. The available initial record determines closure.
+
+## Reproducible check
+
+```{python}
+preparations = [(1, 1), (1, -1)]
+assert len({left for left, right in preparations}) == 1
+operations = {
+    "Swap": lambda left, right: right,
+    "Reverse both": lambda left, right: -left,
+    "Reverse right only": lambda left, right: left,
+}
+outcomes = {name: {operation(*state) for state in preparations}
+            for name, operation in operations.items()}
+assert outcomes == {"Swap": {1, -1}, "Reverse both": {-1}, "Reverse right only": {1}}
+for name, values in outcomes.items():
+    print(f"{name}: possible next left readings {sorted(values)}")
+```
+
+[Open the interactive demo](../_sources/Readership_Lab.html#transforms).
+
+## Original locations
+
+- [Research Edition, 28. Joining, moving and matching organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_35-28-joining-moving-and-matching-organizations.qmd)
+- [Research Edition, Note H · Comparing and composing organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)
+- [Research Edition, Readership Lab (transforms)](../../manuscripts/the-structure-of-relationships/research-edition/Readership_Lab.html#transforms)
+- [Illustrated Introduction, Readership Lab (transforms)](../../manuscripts/the-structure-of-relationships/illustrated-introduction/Readership_Lab.html#transforms)

@@ -1,0 +1,21 @@
+---
+title: "Choose the visual question after a brief presentation"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Specify whole and partial report queries, randomize post-display cues, and compare both tasks at matched whole-report performance.
+
+## Result or prediction
+
+Different cue costs can reveal which distinctions remain available. The proposal calls for held-out conditions.
+
+## Original locations
+
+- [Research Edition, 32. Whose history is it?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_40-32-whose-history-is-it.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

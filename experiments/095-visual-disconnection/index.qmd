@@ -1,0 +1,21 @@
+---
+title: "Disconnect the difference meter"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked model
+
+## Setup and comparison
+
+Compare an untilted and a freely tilting sheet with equal sum signals. Disconnect the difference meter from the reporting route and compare its surviving reports.
+
+## Result or prediction
+
+The report can stay invariant in both worlds. Restoring a route responsive to tilt supplies a control for a difference hidden from the reporting route.
+
+## Original locations
+
+- [Chapter 33, “Two drawings of a house”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_41-33-the-narrator-is-one-of-the-readers.qmd)
+- [Note J, “No privileged horizon”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

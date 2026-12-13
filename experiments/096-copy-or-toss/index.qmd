@@ -1,0 +1,34 @@
+---
+title: "Tell a copied toss from two independent tosses"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Exact example
+
+## Setup and comparison
+
+Record the two cards from each trial on the same line. Compare a fair toss copied twice with two independently tossed cards. Also compare each card’s marginal counts.
+
+## Result or prediction
+
+Both cards are fair under either preparation. A disagreement rules out copying under the stated model. With equal prior odds, two heads give a posterior probability of two thirds for copying.
+
+## Reproducible check
+
+```{python}
+from fractions import Fraction as F
+
+copied = {"HH": F(1, 2), "HT": 0, "TH": 0, "TT": F(1, 2)}
+separate = dict.fromkeys(copied, F(1, 4))
+assert all(sum(law[key] for key in law if key[column] == "H") == F(1, 2)
+           for law in (copied, separate) for column in range(2))
+assert copied["HH"] / (copied["HH"] + separate["HH"]) == F(2, 3)
+print("One-card marginals agree; two heads favor copying at 2 to 1.")
+```
+
+## Original locations
+
+- [Research Edition, 2. Two cards, and what neither one holds](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_03-2-two-cards-and-what-neither-one-holds.qmd)

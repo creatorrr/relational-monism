@@ -1,0 +1,22 @@
+---
+title: "A single pulse and two flanking pulses"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Disturb a fed spot on one side, or at positions sixty degrees to either side. Read the field after the same recovery time, with an opposite-side perturbation as a contrasting comparison.
+
+## Result or prediction
+
+The later detector can have trouble separating the first two histories while still distinguishing opposite directions. This motivates the calibrated blind-side test.
+
+## Original locations
+
+- [Research Edition, 2. Two cards, and what neither one holds](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_03-2-two-cards-and-what-neither-one-holds.qmd)
+- [Research Edition, 23. A reader that recovers](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_29-23-a-reader-that-recovers.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

@@ -1,0 +1,45 @@
+---
+title: "Read the first flash with a later probe"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked model
+
+## Setup and comparison
+
+Present two flashes with controllable timing and compare current counter readings, a pooled reading, and an untreated control.
+
+## Result or prediction
+
+A recovered response can still carry a history-dependent effect readable through the second pulse.
+
+## Reproducible check
+
+```{python}
+from fractions import Fraction as F
+from math import prod
+
+a = (F(2, 5), F(3, 5))
+b = a[::-1]
+
+def count_law(*flashes):
+    ready = [prod(1 - probability for probability in site) for site in zip(*flashes)]
+    zero = prod(ready)
+    two = prod(1 - probability for probability in ready)
+    return zero, 1 - zero - two, two
+
+assert count_law(a) == count_law(b) == (F("0.24"), F("0.52"), F("0.24"))
+accuracy = sum(map(max, zip(count_law(a, a), count_law(b, a)))) / 2
+assert accuracy == F("0.52")
+print(f"First flash indistinguishable by count. After the probe: {float(accuracy):.0%} correct.")
+```
+
+## Original locations
+
+Start with Note J, “The counter behind the two flashes”.
+
+- [Research Edition, 24. Has the reader recovered, or has the reading gone?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

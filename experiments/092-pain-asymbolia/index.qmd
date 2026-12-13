@@ -1,0 +1,22 @@
+---
+title: "Compare sensation, withdrawal and aversion"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Published case reports
+
+## Setup and comparison
+
+The clinical reports cited in Chapter 33 compare the ability to discriminate stimuli with protective and emotional responses. Their readouts distinguish sensory discrimination from behavior indicating aversion.
+
+## Result or prediction
+
+The reports describe preserved basic sensation alongside reduced withdrawal or emotional response. The manuscript uses that dissociation to motivate a question about surviving routes and leaves the experience of the participants open.
+
+## Original locations
+
+- [Chapter 33, “Two drawings of a house”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_41-33-the-narrator-is-one-of-the-readers.qmd)
+- [Rubins and Friedman, 1948](https://doi.org/10.1001/archneurpsyc.1948.02310060007002)
+- [Berthier, Starkstein and Leiguarda, 1988](https://doi.org/10.1002/ana.410240109)

@@ -1,0 +1,5 @@
+# Experiment sources
+
+- [Readership Lab](Readership_Lab.html) is a byte-for-byte copy of the standalone companion published with both the [Research Edition](../../manuscripts/the-structure-of-relationships/research-edition/Readership_Lab.html) and the [Illustrated Introduction](../../manuscripts/the-structure-of-relationships/illustrated-introduction/Readership_Lab.html).
+- The [Gray–Scott files](Gray-Scott_spot_refinement/) preserve the paths, source code, saved fields and results in the [refinement archive](../../manuscripts/the-structure-of-relationships/research-edition/research_sources/Gray-Scott_spot_refinement.zip). The original archive README records the model, run order and limits. The additional [forecast script](Gray-Scott_spot_refinement/spot_forecasts.py) comes from the reference calculation in [When does the spot’s early position help?](../../notes/2026-12-11-spot-predictions.md)
+- Copied figures carry their original locations and captions in their experiment entries. The catalog prose follows the repository’s [CC BY-SA 4.0 notice](../../README.md#license). Copied materials retain any terms that apply at their original locations.

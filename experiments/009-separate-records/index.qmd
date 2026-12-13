@@ -1,0 +1,22 @@
+---
+title: "A sheet between the coins"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked example
+
+## Setup and comparison
+
+Assign the record of each coin to a separate part. Compare what each part gets with what a later joint read can recover.
+
+## Result or prediction
+
+A joint distinction can be available from combined records even when each separate marginal lacks it.
+
+## Original locations
+
+- [Research Edition, 4. Relationships have orders](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_05-4-relationships-have-orders.qmd)
+- [Research Edition, 15. What can a part record about its whole?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_19-15-what-can-a-part-record-about-its-whole.qmd)
+- [Research Edition, Note F · The exact history identity and the limit of self-records](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd)

@@ -1,0 +1,24 @@
+---
+title: "Exchange the gaps left by two cut histories"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Assign each first cut’s resulting separation to the pair with the other history, then apply identical second cuts. Match grid phase and check shape deformation.
+
+## Result or prediction
+
+Compare survival conditional on assigned gap and original history. Fix timings so natural separation drift does not dominate.
+
+## Original locations
+
+Start with Note G, “Controls for exchanging the gaps between two pairs”.
+
+- [Research Edition, 20. Can an organization need its own observations?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_25-20-can-an-organization-need-its-own-observations.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
+- [Research Edition, Note H · Comparing and composing organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)

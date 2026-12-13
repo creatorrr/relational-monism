@@ -1,0 +1,42 @@
+---
+title: "Enumerate the twelve-site patch register"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Reconstruction
+
+## Setup and comparison
+
+Enumerate all twelve-bit writes. Leave the six even corner sites fixed and set each notch when it or both neighbors were written.
+
+## Result or prediction
+
+The map has 2,041 fixed words and distinct outputs. Its relationship terms depend on whether writes or distinct outcomes are uniformly weighted. The field-run CSV is missing.
+
+## Reproducible check
+
+```{python}
+from itertools import product
+
+words = list(product((0, 1), repeat=12))
+def settled(word):
+    return tuple(
+        word[i] if i % 2 == 0 else word[i] or (word[i - 1] and word[(i + 1) % 12])
+        for i in range(12)
+    )
+
+outputs = {settled(word) for word in words}
+fixed = sum(settled(word) == word for word in words)
+assert fixed == len(outputs) == 2041
+print(f"{len(words):,} writes, {len(outputs):,} distinct layouts, {fixed:,} fixed words.")
+```
+
+## Original locations
+
+Start with Note G, “Cumulant calculations on the saved registers”.
+
+- [Research Edition, 15. What can a part record about its whole?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_19-15-what-can-a-part-record-about-its-whole.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

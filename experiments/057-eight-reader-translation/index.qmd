@@ -1,0 +1,22 @@
+---
+title: "Compare directed loss among eight field readers"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported analysis
+
+## Setup and comparison
+
+Use directional translations between the reported field readers and compare the worst-pair error with aggregate loss.
+
+## Result or prediction
+
+Directional losses can differ. The code and arrays for individual pairs are missing, so the reported near-saturation cannot be rerun here.
+
+## Original locations
+
+- [Research Edition, 27. When do two readers know the same thing?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
+- [Research Edition, Note H · Comparing and composing organizations](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_52-note-h-comparing-and-composing-organizations.qmd)

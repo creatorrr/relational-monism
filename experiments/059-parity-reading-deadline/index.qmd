@@ -1,0 +1,35 @@
+---
+title: "Read parity with one card still covered"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Exact example
+
+## Setup and comparison
+
+Give a reader of 100 independent fair cards only 99 ticks to reveal a card. Allow each choice to depend on all earlier cards.
+
+## Result or prediction
+
+For every record, two equally likely deals differ on the unseen card and give opposite answers.
+
+## Reproducible check
+
+```{python}
+from itertools import product
+from math import prod
+
+# The visible prefix is arbitrary. The unseen card can complete either parity.
+for prefix in product((-1, 1), repeat=5):
+    alternatives = [prod(prefix) * unseen for unseen in (-1, 1)]
+    assert set(alternatives) == {-1, 1}
+print("Every prefix has exactly one completion of each parity.")
+```
+
+## Original locations
+
+- [Research Edition, 27. When do two readers know the same thing?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd)
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

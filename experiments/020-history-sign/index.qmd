@@ -1,0 +1,21 @@
+---
+title: "A history difference missed by a snapshot"
+format: html
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked model
+
+## Setup and comparison
+
+Give two processes matching snapshots and compare records that include an intervention or time order.
+
+## Result or prediction
+
+Agreement on the state marginals leaves history terms undecided.
+
+## Original locations
+
+- [Research Edition, 10. A hierarchy of processes](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_13-10-a-hierarchy-of-processes.qmd)
+- [Research Edition, Note F · The exact history identity and the limit of self-records](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_50-note-f-the-exact-history-identity-and-the-limit-of-self-re.qmd)

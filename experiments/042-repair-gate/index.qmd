@@ -1,0 +1,20 @@
+---
+title: "Can a reader preserve its ability to read?"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Let a device use a reading to select a repair, then replace the reading with an independent replay and match the number of repair actions.
+
+## Result or prediction
+
+Test with fresh inputs after repair. Success under live control and failure under replay would implicate use of the reading.
+
+## Original locations
+
+- [Research Edition, 20. Can an organization need its own observations?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_25-20-can-an-organization-need-its-own-observations.qmd)

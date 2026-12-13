@@ -1,0 +1,23 @@
+---
+title: "What changes when the magnet’s boundary is cut?"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported design
+
+## Setup and comparison
+
+Start two ordered arrays alike. Sever only the links crossing the boundary of one square block, then read the same single spin before and after an equal wait.
+
+## Result or prediction
+
+Compare recovery of the original direction over trials. The manipulation leaves the starting spin configurations unchanged. Note G separates this design from the simulated majority readout.
+
+## Original locations
+
+Start with Note G, “Testing the block in the magnet”.
+
+- [Research Edition, 1. How many objects are in the room?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

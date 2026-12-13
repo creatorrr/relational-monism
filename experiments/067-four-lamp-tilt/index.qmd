@@ -1,0 +1,24 @@
+---
+title: "Exchange which observer can see the bar"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Mix four primaries to find a matched setting for one observer and a visible boundary for another. Change the relative settings to try to exchange that advantage.
+
+## Result or prediction
+
+A match must hold across the region occupied by the bar. The source gives worked numbers and distinguishes the proposed crossover from published display measurements.
+
+## Original locations
+
+Start with Note J, “Which visitor could read the bar?”.
+
+- [Research Edition, 31. Red, a replacement, and the witness](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)
+- [Illustrated Introduction, Chapter 3 · The physical shape of a viewpoint](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_05-chapter-3-the-physical-shape-of-a-viewpoint.qmd)

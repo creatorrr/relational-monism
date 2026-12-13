@@ -1,0 +1,20 @@
+---
+title: "Change the strength of all twelve source pulses"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Apply the twelve source disks together. Keep timing and the prepared spot fixed while varying the supply lowering and reading spot survival.
+
+## Result or prediction
+
+The spot survives the tested 0.1 lowering and disappears at the tested lowerings of 0.2 and above. The observations bracket a change under this protocol, with the exact threshold unresolved. The original 02_followups.py is missing.
+
+## Original locations
+
+- [Note J, “Reproduction of the blind-spot experiments”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

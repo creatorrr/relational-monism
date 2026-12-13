@@ -1,0 +1,22 @@
+---
+title: "Recover the original magnet direction from a single spin"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Start the 144-spin magnet in a uniformly ordered direction chosen by a fair toss. Read a single spin after the given number of sweeps.
+
+## Result or prediction
+
+Recovery of the original direction is a different readout from block majority and present parity. The note gives a partial independent check.
+
+## Original locations
+
+- [Research Edition, 14. Where is the memory, really?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_18-14-where-is-the-memory-really.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
+- [Recovering the clocks behind the reported percentages](../../notes/2026-12-11-clocks-and-recovery.md)

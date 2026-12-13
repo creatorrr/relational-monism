@@ -1,0 +1,21 @@
+---
+title: "Test recovery and retained history with fresh probes"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+After a reader’s response recovers, vary the delay and compare responses to a fresh probe under matched present stimuli and different earlier histories.
+
+## Result or prediction
+
+Equal baseline performance can coexist with a difference revealed by the probe. The result is a proposed diagnostic of retained history.
+
+## Original locations
+
+- [Research Edition, 24. Has the reader recovered, or has the reading gone?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

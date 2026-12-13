@@ -1,0 +1,21 @@
+---
+title: "Read nonlinear terms in a six-source response"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Enumerate 64 pulse combinations under a fixed readout. Decompose their response by order and compare nonlinear residuals in noise units.
+
+## Result or prediction
+
+The decomposition checks where a linear forecast loses accuracy. The original follow-up program 02_followups.py is missing.
+
+## Original locations
+
+- [Research Edition, 24. Has the reader recovered, or has the reading gone?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

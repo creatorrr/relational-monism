@@ -1,0 +1,22 @@
+---
+title: "Match a cone-targeted color"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Published study
+
+## Setup and comparison
+
+In the study cited by the manuscript, compare the color from targeted photoreceptor stimulation with mixtures available to the matching apparatus.
+
+## Result or prediction
+
+Fong and colleagues report a match that required adding white to olo. The manuscript cites their Figure 3C.
+
+## Original locations
+
+- [Research Edition, 31. Red, a replacement, and the witness](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_39-31-red-a-replacement-and-the-witness.qmd)
+- [Illustrated Introduction, Chapter 4 · Where the red lives](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_06-chapter-4-where-the-red-lives.qmd)
+- [Fong et al., 2025, Figure 3C](https://doi.org/10.1126/sciadv.adu1052)

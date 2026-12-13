@@ -1,0 +1,21 @@
+---
+title: "Build a wall or reduce fuel in one ring"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Restrict diffusion at a circular wall or reduce the reservoir in an annulus. Compare existence and remaining mass with an unperturbed control.
+
+## Result or prediction
+
+The reported minimum surviving dish lies between radii six and seven. Reservoir reductions at different radii have quite different effects.
+
+## Original locations
+
+- [Research Edition, 21. Three circles around a spot](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_26-21-three-circles-around-a-spot.qmd)
+- [Research Edition, Note I · Boundaries, intervention effects and changes that persist](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)

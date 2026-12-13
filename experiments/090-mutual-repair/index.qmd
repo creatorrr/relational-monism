@@ -1,0 +1,52 @@
+---
+title: "Replay one repair address in a two-reader bench"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Exact reconstruction
+
+## Setup and comparison
+
+Compare self-repair with mutual repair for two rounds. Replace only A’s first address with an independent recording, holding the pulse budget fixed.
+
+## Result or prediction
+
+A’s round-two success is one half for self-repair and three quarters for mutual repair. The common gate passes both rounds with probability one half in either wiring.
+
+## Reproducible check
+
+```{python}
+from fractions import Fraction
+from itertools import product
+
+def trial(bits, mutual):
+    alive = [True, True]
+    outcomes = []
+    for round_number in range(2):
+        damage = bits[2 * round_number:2 * round_number + 2]
+        addresses = bits[4 + 2 * round_number:6 + 2 * round_number]
+        previous = alive.copy()
+        for sender in range(2):
+            target = 1 - sender if mutual else sender
+            replay = not previous[sender] or (round_number == 0 and sender == 0)
+            address = addresses[sender] if replay else damage[target]
+            alive[target] = previous[target] and address == damage[target]
+        outcomes.extend(alive)
+    return (*outcomes, all(outcomes))
+
+for mutual, expected in [
+    (False, (Fraction(1, 2), 1, Fraction(1, 2), 1, Fraction(1, 2))),
+    (True, (1, Fraction(1, 2), Fraction(3, 4), Fraction(1, 2), Fraction(1, 2))),
+]:
+    rows = [trial(bits, mutual) for bits in product((0, 1), repeat=8)]
+    fractions = tuple(Fraction(sum(column), len(rows)) for column in zip(*rows))
+    assert fractions == expected
+    print(("Mutual repair" if mutual else "Self-repair"), [str(value) for value in fractions])
+```
+
+## Original locations
+
+- [Who keeps whom reading?](../../notes/2026-12-11-who-keeps-whom-reading.md)

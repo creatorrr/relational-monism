@@ -1,0 +1,21 @@
+---
+title: "Read a hidden change after the meter settles"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Worked model
+
+## Setup and comparison
+
+Drive the toy meter with the same pulse and compare the delay at which the visible deflection returns within tolerance with the delay at which altered sensitivity can be read by a probe.
+
+## Result or prediction
+
+The visible deflection returns within the model tolerance after 2.65 seconds. A probe can detect a different recovery clock, so the resting appearance and the available sensitivity answer different questions.
+
+## Original locations
+
+- [Chapter 24, “A meter that tires”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd)
+- [Note J, “Recovery, history and reset”](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

@@ -1,0 +1,21 @@
+---
+title: "Forget an extra pulse at different rates"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Add a write pulse and compare the resulting peak maps and noisy continuous fields against the corresponding unpulsed histories.
+
+## Result or prediction
+
+Peak positions coincide by time 50. At time 2,400, four of six full-field comparisons still meet the 90% criterion. The original who_wrote_it.txt is missing.
+
+## Original locations
+
+- [Research Edition, 13. Did the system forget, or did the reader?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_17-13-did-the-system-forget-or-did-the-reader.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

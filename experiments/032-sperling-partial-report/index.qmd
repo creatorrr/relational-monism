@@ -1,0 +1,22 @@
+---
+title: "Use a later cue to report one row"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Published study
+
+## Setup and comparison
+
+Briefly show a letter array and use a post-display tone to indicate the requested row. Compare partial report with the whole-array report.
+
+## Result or prediction
+
+Sperling’s Experiment 3 reports 76% correct for requested material in the cited twelve-symbol condition. The interpretation of the unreported material remains open.
+
+## Original locations
+
+- [Research Edition, 15. What can a part record about its whole?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_19-15-what-can-a-part-record-about-its-whole.qmd)
+- [Research Edition, Sources](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_60-sources.qmd)
+- [Sperling, 1960, Experiment 3](https://doi.org/10.1037/h0093759)

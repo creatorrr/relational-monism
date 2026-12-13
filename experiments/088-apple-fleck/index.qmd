@@ -1,0 +1,22 @@
+---
+title: "Find the fleck from two sides of the table"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Let one person see the fleck while the stem occludes it from the other. Have the first direct how the second turns the fruit.
+
+## Result or prediction
+
+The pair can use the fleck before both participants can see it. Covering the first view would test the pair’s dependence on that route.
+
+## Original locations
+
+- [Illustrated Introduction, Chapter 5 · The person who says “I saw it”](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_07-chapter-5-the-person-who-says-i-saw-it.qmd)
+- [Who saw the fleck?](../../notes/2026-12-11-who-saw-the-fleck.md)
+- [Who keeps whom reading?](../../notes/2026-12-11-who-keeps-whom-reading.md)

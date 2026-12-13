@@ -1,0 +1,21 @@
+---
+title: "Transfer a spin signal and give it a witness"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Worked model
+
+## Setup and comparison
+
+Compare the local signal during exchange with the conserved pair quantity. Give the receiver a reference to test which distinctions transfer.
+
+## Result or prediction
+
+A time series at one spin can miss a jointly stored quantity. The accessible transfer depends on what the receiver and reference are allowed to read.
+
+## Original locations
+
+- [Research Edition, 8. The object that outlives its parts](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_11-8-the-object-that-outlives-its-parts.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

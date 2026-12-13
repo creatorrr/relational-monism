@@ -1,0 +1,41 @@
+---
+title: "Predict stiffness from the joining ring"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Compare the same two calibrated springs connected in series and in parallel. Hold the end-to-end displacement fixed and compare the force at the handles.
+
+## Result or prediction
+
+Series compliance adds and parallel stiffness adds. The junction determines the response before anyone applies the test pull.
+
+## Reproducible check
+
+```{python}
+from fractions import Fraction
+
+stiffness = (Fraction(3), Fraction(3))  # newtons per millimeter
+series = 1 / sum(1 / k for k in stiffness)
+parallel = sum(stiffness)
+assert (series, parallel) == (Fraction(3, 2), 6)
+print(f"Stiffness in series: {series} N/mm")
+print(f"Stiffness in parallel: {parallel} N/mm")
+```
+
+![Springs in series and parallel (Illustrated Introduction, Figure 2)](ch1_series_parallel.png)
+
+## Original locations
+
+Start with Chapter 6, “What one junction changes”.
+
+- [Research Edition, 6. When a relationship becomes a property](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd)
+- [Research Edition, Note M · What the spring possesses and what the gauge establishes](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd)
+- [Illustrated Introduction, Chapter 1 · A spring before anyone pulls it](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_03-chapter-1-a-spring-before-anyone-pulls-it.qmd)
+- [Springs in series and parallel (Illustrated Introduction, Figure 2)](../../manuscripts/the-structure-of-relationships/illustrated-introduction/book_art/ch1_series_parallel.png)

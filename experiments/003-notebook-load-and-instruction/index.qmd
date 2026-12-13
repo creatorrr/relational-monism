@@ -1,0 +1,21 @@
+---
+title: "A notebook’s weight and its instruction"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked example
+
+## Setup and comparison
+
+Trace the closed notebook’s weight to the legs. Leave a written instruction and compare the worker who reads the page with one who has no access to it.
+
+## Result or prediction
+
+Weight propagates through mechanical support. The content of the inscription affects the worker through a different route.
+
+## Original locations
+
+- [Research Edition, 1. How many objects are in the room?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd)
+- [Research Edition, 34. How many objects can you count now?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_42-34-how-many-objects-can-you-count-now.qmd)

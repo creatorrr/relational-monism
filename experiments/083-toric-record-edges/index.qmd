@@ -1,0 +1,20 @@
+---
+title: "Test how many edges reveal a stored sector"
+format: html
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked calculation
+
+## Setup and comparison
+
+Limit a reader to specified local edges of the encoding, then expand to a support that can carry a logical distinction.
+
+## Result or prediction
+
+The accessible encoded distinction depends on the arrangement of the support as well as its size.
+
+## Original locations
+
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

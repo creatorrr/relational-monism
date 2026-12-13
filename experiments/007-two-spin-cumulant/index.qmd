@@ -1,0 +1,47 @@
+---
+title: "What subtraction leaves in a pair of spins"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked calculation
+
+## Setup and comparison
+
+Prepare the Bell state and compare it with an equal mixture of the two Z-aligned pairs. Turn both dials together through Z, X and Y, using fresh pairs on each setting.
+
+## Result or prediction
+
+Both preparations give matching Z signs. The Bell pair always agrees on X and always disagrees on Y, while the mixture agrees half the time on either setting. Each Bell marginal is fair. Subtracting their product isolates the joint dependence.
+
+## Reproducible check
+
+```{python}
+import numpy as np
+
+bell = np.array([1, 0, 0, 1]) / np.sqrt(2)
+joint = np.outer(bell, bell)
+indexed = joint.reshape(2, 2, 2, 2)
+left = np.trace(indexed, axis1=1, axis2=3)
+right = np.trace(indexed, axis1=0, axis2=2)
+np.testing.assert_allclose(left, np.eye(2) / 2)
+np.testing.assert_allclose(right, np.eye(2) / 2)
+connected = joint - np.kron(left, right)
+z = np.diag([1, -1])
+np.testing.assert_allclose(np.trace(connected @ np.kron(z, z)), 1)
+x = np.array([[0, 1], [1, 0]])
+y = np.array([[0, -1j], [1j, 0]])
+mixture = np.diag([0.5, 0, 0, 0.5])
+for axis, bell_mean, mixture_mean in [(z, 1, 1), (x, 1, 0), (y, -1, 0)]:
+    measurement = np.kron(axis, axis)
+    np.testing.assert_allclose(np.trace(joint @ measurement), bell_mean)
+    np.testing.assert_allclose(np.trace(mixture @ measurement), mixture_mean)
+print("Bell correlations Z, X, Y: +1, +1, −1. Mixture: +1, 0, 0.")
+```
+
+## Original locations
+
+- [Research Edition, 3. Two spins, and the same subtraction](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_04-3-two-spins-and-the-same-subtraction.qmd)
+- [Research Edition, Note A · The partition algebra and what it retains](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd)

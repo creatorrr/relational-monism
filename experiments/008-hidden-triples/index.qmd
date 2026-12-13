@@ -1,0 +1,41 @@
+---
+title: "Find a joint signal hidden from pair measurements"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported and reconstructed calculations
+
+## Setup and comparison
+
+Compare preparations with the same smaller marginals and a difference in a higher-order sign product. Rank candidate measurements by order.
+
+## Result or prediction
+
+A detector of the relevant higher-order term can separate cases that the matched pair data leave open. Note G names the embedded reproduce.py and distinguishes the earlier checks from the available evidence.
+
+## Reproducible check
+
+```{python}
+from collections import Counter
+from itertools import combinations, product
+
+def preparation(parity):
+    return [(a, b, parity * a * b) for a, b in product((-1, 1), repeat=2)]
+
+positive, negative = preparation(1), preparation(-1)
+for size in (1, 2):
+    for sites in combinations(range(3), size):
+        marginal = lambda rows: Counter(tuple(row[i] for i in sites) for row in rows)
+        assert marginal(positive) == marginal(negative)
+print("All one- and two-site marginals agree.")
+print("The three-site product is +1 in one preparation and −1 in the other.")
+```
+
+## Original locations
+
+- [Research Edition, 4. Relationships have orders](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_05-4-relationships-have-orders.qmd)
+- [Research Edition, Note A · The partition algebra and what it retains](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

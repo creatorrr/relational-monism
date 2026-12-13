@@ -1,0 +1,38 @@
+---
+title: "Move the notebook across four scales"
+format: html
+jupyter: python3
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Subtract the empty-table readings on four matching scales. Move an 8 N load 25 cm to the right across a one-meter span and compare the scale totals after it settles.
+
+## Result or prediction
+
+The center loads the left and right pairs with 4 N each. After the move the left carries 2 N and the right 6 N. Their sum cannot distinguish the positions.
+
+## Reproducible check
+
+```{python}
+from fractions import Fraction as F
+
+def pair_loads(weight, distance_from_left, span):
+    right = weight * distance_from_left / span
+    return weight - right, right
+
+assert pair_loads(8, F(1, 2), 1) == (4, 4)
+assert pair_loads(8, F(3, 4), 1) == (2, 6)
+print("Centered: 4 N per pair. After the move: 2 N left, 6 N right.")
+```
+
+## Original locations
+
+Start with Note I, “What the four scales measure”.
+
+- [Research Edition, 1. How many objects are in the room?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd)
+- [Research Edition, Note I · Boundaries, intervention effects and changes that persist](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)

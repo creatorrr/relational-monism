@@ -1,0 +1,21 @@
+---
+title: "Measure how far a write reaches"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Apply local writes in the field model. Compare target windows of a fixed size near and far from the write, using equal-prior Gaussian discrimination.
+
+## Result or prediction
+
+The reported 24 nearest-neighbor links are much stronger than the other links. This scores specified channels rather than a full-field hierarchy.
+
+## Original locations
+
+- [Research Edition, 13. Did the system forget, or did the reader?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_17-13-did-the-system-forget-or-did-the-reader.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

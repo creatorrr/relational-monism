@@ -1,0 +1,46 @@
+---
+title: "Give the controller live or replayed news"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Reconstruction
+
+## Setup and comparison
+
+Compare fixed policies, a live controller, and a controller given an independently replayed signal with matched switching activity.
+
+## Result or prediction
+
+At five units the four reported rates are 62.2%, 77.4%, 81.9% and 68.3%. The replay control tests the value of timely sensing.
+
+## Reproducible check
+
+```{python}
+import numpy as np
+from scipy.linalg import expm
+
+switch = np.array([[-1, 1], [1, -1]])
+identity = np.eye(2)
+two_switches = np.kron(switch, identity) + np.kron(identity, switch)
+
+policies = [
+    ("Single group", switch, [0.06, 0.56], 0.62193),
+    ("Agreement", switch, [0.12, 0.12], 0.77441),
+    ("Live", switch, [0.06, 0.12], 0.81946),
+    ("Replay", two_switches, [0.06, 0.12, 0.56, 0.12], 0.68266),
+]
+for label, generator, rates, expected in policies:
+    survival = (expm(5 * (generator - np.diag(rates))) @ np.ones(len(rates))).mean()
+    recovery = (1 + survival) / 2
+    assert np.isclose(recovery, expected, atol=0.000005)
+    print(f"{label}: {recovery:.3%}")
+```
+
+## Original locations
+
+- [Research Edition, 19. Can an object use its own information?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_24-19-can-an-object-use-its-own-information.qmd)
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)
+- [Recovering the clocks behind the reported percentages](../../notes/2026-12-11-clocks-and-recovery.md)

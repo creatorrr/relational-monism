@@ -1,0 +1,22 @@
+---
+title: "Distinguish a live answer from an independent replay"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Give two routes the same initial answer about an event. Change the upstream event or interrupt a relevant route after matching outputs.
+
+## Result or prediction
+
+A live route can respond to the intervention while the independently prepared answer stays fixed.
+
+## Original locations
+
+- [Research Edition, 33. The narrator is one of the readers](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_41-33-the-narrator-is-one-of-the-readers.qmd)
+- [Research Edition, 32. Whose history is it?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_40-32-whose-history-is-it.qmd)
+- [Illustrated Introduction, Chapter 5 · The person who says “I saw it”](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_07-chapter-5-the-person-who-says-i-saw-it.qmd)

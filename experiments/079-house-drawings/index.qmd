@@ -1,0 +1,22 @@
+---
+title: "Compare two drawings of a house"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Published study and replication
+
+## Setup and comparison
+
+Show paired line drawings of houses, one with flames on its left side. Ask for a sameness judgment and then ask which house the participant would prefer to live in.
+
+## Result or prediction
+
+In the original report, the participant judged the drawings identical but repeatedly preferred the house without flames. One of 54 stroke survivors met the preregistered criterion in a later replication. Shading also influenced choices, limiting what the preferences establish about recognizing flames.
+
+## Original locations
+
+- [Research Edition, 33. The narrator is one of the readers](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_41-33-the-narrator-is-one-of-the-readers.qmd)
+- [Marshall and Halligan, 1988](https://doi.org/10.1038/336766a0)
+- [Moore et al., registered replication, 2025](https://doi.org/10.1016/j.cortex.2025.05.005)

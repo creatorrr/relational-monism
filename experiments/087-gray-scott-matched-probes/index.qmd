@@ -1,0 +1,55 @@
+---
+title: "Probe matched centers across two meshes"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Independent rebuild
+
+## Setup and comparison
+
+Compare one strong side pulse at time 2,000 with a shifted resting spot and an unshifted control. Use the three specified probe geometries and delays.
+
+## Result or prediction
+
+Maximum matched certainty is about 0.0002 at h=1 and 0.000003 at h=0.5. The unshifted control remains distinguishable.
+
+## Reproducible check
+
+```{python}
+from pathlib import Path
+import json
+
+records = json.loads(Path("../_sources/Gray-Scott_spot_refinement/step3.json").read_text())
+for spacing, bound in [("h=1.0", 2.1e-4), ("h=0.5", 3.2e-6)]:
+    record = records[spacing]
+    probes = [values for name, values in record.items() if "@" in name]
+    assert len(probes) == 9
+    assert abs(record["centre_mismatch"]) < 1e-8
+    assert max(values[0] for values in probes) < bound
+    assert min(values[1] for values in probes) > 0.6
+    print(f"{spacing}: matched certainty ≤ {bound:.2g}; unshifted certainty > 0.6")
+```
+
+## Full run
+
+From the repository root, copy the inputs into a temporary directory. This run uses the archived resting field and imports the source geometry from step2.py.
+
+```sh
+run_dir=$(mktemp -d)
+cp -R experiments/_sources/Gray-Scott_spot_refinement/. "$run_dir/"
+experiment_python=$(mise exec -- uv run --locked --group experiments python -c "import sys; print(sys.executable)")
+cd "$run_dir"
+"$experiment_python" step3.py
+```
+
+## Original locations
+
+Start with Note L, “Refining the sheet beneath the spot”, matched-center tests.
+
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)
+- [Research Edition, 18. A scar that needs an external reference](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_23-18-a-scar-that-needs-an-external-reference.qmd)
+- [Gray Scott Refinement](../../manuscripts/the-structure-of-relationships/research-edition/editorial_updates/Gray_Scott_Refinement.md)
+- [Original Gray–Scott archive (`step3.py`, `step2.py`, and `rest_h1.npz`)](../../manuscripts/the-structure-of-relationships/research-edition/research_sources/Gray-Scott_spot_refinement.zip)

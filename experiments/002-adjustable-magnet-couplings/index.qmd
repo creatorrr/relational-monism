@@ -1,0 +1,21 @@
+---
+title: "Change the couplings around a fixed probe"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Keep a physical probe fixed in an adjustable assembly and vary only the couplings across the edge of the probed region.
+
+## Result or prediction
+
+Compare how long readings remain reliable. The manuscript reports results for a computer model and proposes this physical application.
+
+## Original locations
+
+- [Research Edition, 1. How many objects are in the room?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

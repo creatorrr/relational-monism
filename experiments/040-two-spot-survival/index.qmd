@@ -1,0 +1,21 @@
+---
+title: "Can an established neighbor change survival?"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported pilot
+
+## Setup and comparison
+
+Compare otherwise matched cuts near a focal spot with and without an established second spot, reading survival at a fixed delay.
+
+## Result or prediction
+
+The pilot reports a local survival effect. This provides the motivating observation for the gap-exchange design.
+
+## Original locations
+
+- [Research Edition, 20. Can an organization need its own observations?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_25-20-can-an-organization-need-its-own-observations.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

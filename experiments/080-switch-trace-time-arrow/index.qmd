@@ -1,0 +1,20 @@
+---
+title: "Which end of the recorded switch trace came first?"
+format: html
+---
+
+**Kind** · Thought and computational
+
+**Evidence** · Worked calculation
+
+## Setup and comparison
+
+Compare directional odds with a strip covered and then uncovered. Hold the observed trace fixed while changing which joint record can be read.
+
+## Result or prediction
+
+The covered trace gives even odds. The full joint trace in the worked case gives odds of 81 to 1.
+
+## Original locations
+
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

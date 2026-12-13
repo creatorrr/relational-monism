@@ -1,0 +1,47 @@
+---
+title: "Compare 330 three-site notch readouts"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Reconstruction
+
+## Setup and comparison
+
+For each target notch choose two of the remaining eleven sites. Count conditional record laws under fair writes and compare accuracy with whether both true neighbors are observed.
+
+## Result or prediction
+
+All 330 reach 87.5% under fair priors. Only six retain both true neighbors and permit exact translation to the three-outcome record.
+
+## Reproducible check
+
+```{python}
+from collections import Counter
+from itertools import combinations, product
+
+words = list(product((0, 1), repeat=12))
+scores = []
+for notch in range(1, 12, 2):
+    neighbors = {notch - 1, (notch + 1) % 12}
+    output = [word[notch] or all(word[site] for site in neighbors) for word in words]
+    for extra in combinations([site for site in range(12) if site != notch], 2):
+        counts = Counter((value, word[extra[0]], word[extra[1]], word[notch])
+                         for word, value in zip(words, output))
+        correct = sum(max(counts[(*record, 0)], counts[(*record, 1)])
+                      for record in product((0, 1), repeat=3))
+        scores.append((correct / len(words), set(extra) == neighbors))
+assert len(scores) == 330
+assert {accuracy for accuracy, _ in scores} == {0.875}
+assert sum(contains_neighbors for _, contains_neighbors in scores) == 6
+print("330 readers at 87.5% accuracy; six retain the two true neighbors.")
+```
+
+## Original locations
+
+Start with Note G, “The directed comparison of readers”.
+
+- [Research Edition, 27. When do two readers know the same thing?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)

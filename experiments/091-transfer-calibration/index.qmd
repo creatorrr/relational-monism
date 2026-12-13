@@ -1,0 +1,20 @@
+---
+title: "Does calibration transfer between views?"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Compare one person with two views against two people with one view each. Learn an offset in one view then test the untouched view individually before coordination can resume.
+
+## Result or prediction
+
+Transfer to a new alignment judgment would support shared calibration. The design controls for a shared movement strategy.
+
+## Original locations
+
+- [Who keeps whom reading?](../../notes/2026-12-11-who-keeps-whom-reading.md)

@@ -1,0 +1,22 @@
+---
+title: "Test whether local jig matches share one fit"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Use four marked tips. Try to satisfy the subsets of a proposed match, then use one common alignment across all tips.
+
+## Result or prediction
+
+Checking local matches separately leaves open whether they can coexist in one physical arrangement.
+
+## Original locations
+
+- [Research Edition, 30. Quality is organization](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_38-30-quality-is-organization.qmd)
+- [Research Edition, Note K · Physical forms, predictive states and accessible observables](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_55-note-k-physical-forms-predictive-states-and-accessible-obs.qmd)
+- [Research Edition, Note M · What the spring possesses and what the gauge establishes](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd)

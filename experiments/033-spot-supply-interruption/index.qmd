@@ -1,0 +1,21 @@
+---
+title: "Turn off the spot’s supply"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Reduce or interrupt the reservoir and compare the final spot with the continuously fed control. Vary interruption length and concentration.
+
+## Result or prediction
+
+Five time units without supply destroyed the spot in the reported protocol. The tests bracketed a change between 96% and 97% supply.
+
+## Original locations
+
+- [Research Edition, 16. A spot that needs a supply](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_21-16-a-spot-that-needs-a-supply.qmd)
+- [Research Edition, Note I · Boundaries, intervention effects and changes that persist](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)

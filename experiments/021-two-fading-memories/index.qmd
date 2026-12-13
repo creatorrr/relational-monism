@@ -1,0 +1,39 @@
+---
+title: "Read agreement after the individual signs fade"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Worked model
+
+## Setup and comparison
+
+Compare the two individual memories and their agreement after the extra clock. Test whether a reduced set updates under the same dynamics.
+
+## Result or prediction
+
+Agreement retains about 77.44% recovery in the documented example even though the single triple with the extra clock is near chance.
+
+## Reproducible check
+
+```{python}
+from math import exp, isclose
+
+extra_clock_rate = 0.25
+individual_rate = 0.03 + extra_clock_rate
+agreement_rate = 2 * 0.03
+for name, rate, expected in [
+    ("Single triple", individual_rate, 0.5304),
+    ("Two-triple agreement", agreement_rate, 0.7744),
+]:
+    recovery = (1 + exp(-10 * rate)) / 2
+    assert isclose(recovery, expected, abs_tol=0.00005)
+    print(f"{name}: {recovery:.2%}")
+```
+
+## Original locations
+
+- [Research Edition, 11. When two fading memories remember something together](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_14-11-when-two-fading-memories-remember-something-together.qmd)
+- [Research Edition, Note D · Dynamics, modes and reduced prediction](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_48-note-d-dynamics-modes-and-reduced-prediction.qmd)

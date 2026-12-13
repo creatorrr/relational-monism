@@ -1,0 +1,21 @@
+---
+title: "Recover a spot history with a second ring pulse"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Take two histories with similar snapshots and apply a matching second ring pulse at different delays, testing against no probe.
+
+## Result or prediction
+
+An early probe can make a prior difference more visible. At the reported start time 800 the certainties round alike.
+
+## Original locations
+
+- [Research Edition, 24. Has the reader recovered, or has the reading gone?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_30-24-has-the-reader-recovered-or-has-the-reading-gone.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)

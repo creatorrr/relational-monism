@@ -1,0 +1,21 @@
+---
+title: "Stagger the formation of neighbors"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Vary neighbor count, placement, and delay. Keep the central preparation fixed and measure early central mass and displacement.
+
+## Result or prediction
+
+Mass can be similar for equal counts while a displacement records where the neighbors were. Delay changes what the new write encounters.
+
+## Original locations
+
+- [Research Edition, 22. The freedom to remain oneself](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_27-22-the-freedom-to-remain-oneself.qmd)
+- [Research Edition, Note I · Boundaries, intervention effects and changes that persist](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)

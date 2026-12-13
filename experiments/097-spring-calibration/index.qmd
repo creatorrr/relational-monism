@@ -1,0 +1,21 @@
+---
+title: "Measure stiffness away from the resting point"
+format: html
+---
+
+**Kind** · Physical
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Use the same force and length standards for two springs. Compare the readings at rest and after known displacements within the linear range.
+
+## Result or prediction
+
+Both forces vanish at rest. The book’s example gives slopes of one and two newtons per millimeter. A measurement away from rest distinguishes those slopes.
+
+## Original locations
+
+- [Research Edition, 6. When a relationship becomes a property](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd)
+- [Illustrated Introduction, Chapter 1 · A spring before anyone pulls it](../../manuscripts/the-structure-of-relationships/illustrated-introduction/chapters/_03-chapter-1-a-spring-before-anyone-pulls-it.qmd)

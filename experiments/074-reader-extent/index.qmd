@@ -1,0 +1,48 @@
+---
+title: "Scan the extent of a masked reader"
+format: html
+jupyter: python3
+---
+
+**Kind** · Computational
+
+**Evidence** · Executable lab
+
+## Setup and comparison
+
+Mask a fair sign with an independent sign. Compare nested readouts as independent registers and the actual mask are added.
+
+## Result or prediction
+
+Independent additions leave the guess at chance. Adding the mask supplies the route for recovery and produces a jump.
+
+## Reproducible check
+
+```{python}
+from itertools import product
+
+histories = list(product((-1, 1), repeat=4))
+for extent, expected in enumerate([0.5, 0.5, 1, 1], 1):
+    records = {}
+    for source, mask, unrelated, extra in histories:
+        key = (source * mask, unrelated, mask, extra)[:extent]
+        bins = records.setdefault(key, {-1: 0, 1: 0})
+        bins[source] += 1
+    accuracy = sum(max(counts.values()) for counts in records.values()) / len(histories)
+    assert accuracy == expected
+    print(f"R{extent - 1}: {accuracy:.0%} recovery with a clean mask")
+```
+
+[Open the interactive demo](../_sources/Readership_Lab.html#extent).
+
+![Three extents of one encounter (Research Edition, Figure 102)](nested-readers.png)
+
+## Original locations
+
+Start with Note J, “Nested readers: consistency, marginal contributions and boundaries”.
+
+- [Research Edition, 32. Whose history is it?](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_40-32-whose-history-is-it.qmd)
+- [Research Edition, Note J · Reading processes, response geometry and horizons](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd)
+- [Research Edition, Readership Lab (extent)](../../manuscripts/the-structure-of-relationships/research-edition/Readership_Lab.html#extent)
+- [Illustrated Introduction, Readership Lab (extent)](../../manuscripts/the-structure-of-relationships/illustrated-introduction/Readership_Lab.html#extent)
+- [Three extents of one encounter (Research Edition, Figure 102)](../../manuscripts/the-structure-of-relationships/research-edition/media/nested-readers.png)

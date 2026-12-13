@@ -1,0 +1,21 @@
+---
+title: "Cut one side or break a ring around a spot"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Apply directional and ring-shaped supply reductions or vary the locations where another spot can form. Score survival and recovery relative to an undisturbed field.
+
+## Result or prediction
+
+An equal-looking perturbation of the snapshot can have different effects depending on its location and the boundary it crosses.
+
+## Original locations
+
+- [Research Edition, 17. The shape of possible responses](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_22-17-the-shape-of-possible-responses.qmd)
+- [Research Edition, Note I · Boundaries, intervention effects and changes that persist](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_53-note-i-boundaries-intervention-effects-and-changes-that-pe.qmd)

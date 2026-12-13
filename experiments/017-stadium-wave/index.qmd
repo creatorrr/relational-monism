@@ -1,0 +1,20 @@
+---
+title: "Follow a stadium wave through seated spectators"
+format: html
+---
+
+**Kind** · Thought
+
+**Evidence** · Worked demonstration
+
+## Setup and comparison
+
+Track the peak of the wave and the positions of individual spectators with two separate readouts.
+
+## Result or prediction
+
+The pattern moves while the spectators stay in their places.
+
+## Original locations
+
+- [Research Edition, 8. The object that outlives its parts](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_11-8-the-object-that-outlives-its-parts.qmd)

@@ -1,0 +1,20 @@
+---
+title: "Measure how long a wandering spot could keep one bit"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Proposed
+
+## Setup and comparison
+
+Prepare equal displacements on opposite sides of an origin. Vary the noise or read timing and compare to a fixed reference.
+
+## Result or prediction
+
+Recovery should depend on displacement relative to the accumulated wandering. The source provides a proposed protocol.
+
+## Original locations
+
+- [Research Edition, Note L · Two hierarchies, physical limits and the spot’s slow dynamics](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_56-note-l-two-hierarchies-physical-limits-and-the-spot-s-slow.qmd)

@@ -1,0 +1,21 @@
+---
+title: "Forecast neighboring agreement with a compressed spin chain"
+format: html
+---
+
+**Kind** · Computational
+
+**Evidence** · Reported simulation
+
+## Setup and comparison
+
+Choose a cut in the model chain and retain two bits. Compare predicted later agreement at the original and altered field strengths on test preparations.
+
+## Result or prediction
+
+The forecast is conditional on the partition, time and field strength. The original embedded script is described in Note G.
+
+## Original locations
+
+- [Research Edition, 6. When a relationship becomes a property](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd)
+- [Research Edition, Note G · Notes on the numerical examples](../../manuscripts/the-structure-of-relationships/research-edition/chapters/_51-note-g-notes-on-the-numerical-examples.qmd)
