@@ -10,6 +10,7 @@ Use this directory for research questions, reading notes, and decisions about ma
 
 ## Writing practices
 
+- For a thought experiment, [name the asking reader, order the encounters and trace the memories](../guides/thought-experiments.md). The guide gives the mathematical form of each question.
 - Give each note one question, finding, or decision. Start with the takeaway so it is easy to scan later.
 - Link to the relevant chapter, paper, feedback file, or earlier note. For outside sources, record enough detail to find the passage again, such as a page, section, DOI, or URL.
 - Distinguish source claims, your interpretation, and open questions. When resolving a note, record the outcome and link to the change if there was one.
@@ -19,6 +20,7 @@ Use this directory for research questions, reading notes, and decisions about ma
 
 | Date | Note | Status | Tags |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Did the first pin on B read the second pin on A?](2026-12-14-did-the-first-pin-read-the-second.md) | open | reading, evidence, memory |
 | 2026-12-13 | [Must a physical part be independently accessible?](2026-12-13-must-a-part-be-accessible.md) | resolved | parts, reading, causation |
 | 2026-12-13 | [What could have differed in a reading?](2026-12-13-what-could-have-differed.md) | open | reading, evidence, causation |
 | 2026-12-12 | [Did the gauge read the spring?](2026-12-12-did-the-gauge-read-the-spring.md) | open | reading, evidence, causation |
