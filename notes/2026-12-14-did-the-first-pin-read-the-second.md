@@ -122,6 +122,24 @@ The equation follows by testing $x=0$ and $x=1$. Suppose a second record $w=g(z)
 
 In the comparison press $k(z)=1-z=v$. The second pin tells the inspector which way to read the first. A reader need only recover the net reversal. Many different routes can still fit the answer.
 
+## Which relation does the reference select?
+
+A dial makes the role of the later setting visible. Follow a technician, two pointers $P,Q$, a marker $K$, a detent and a mechanical follower over $[0,3]$ on a dial numbered 0, 1, 2. Use arithmetic modulo three. At 0 the detent fixes $j$ and the follower holds $K=P-j$ as the technician sets the two pointers independently. Two contacts and a gate $[2,3]$ sample the settled positions at 2. The gate sends an ON pulse if either pointer matches $K$ and an OFF pulse otherwise. A lamp $[2,4]$ starts blank and retains the result from 3. An inspector $[3,4]$ knows the preparation rule, copies the lamp at 3 and keeps it until her answer at 4.
+
+Let $d=P-Q$. The two conditions $P=K$ and $Q=K$ mean $j=0$ and $j=d$ respectively. This gives the following table.
+
+| Detent | $d=0$ | $d=1$ | $d=2$ |
+|---|---|---|---|
+| $j=0$ | On | On | On |
+| $j=1$ | Off | On | Off |
+| $j=2$ | Off | Off | On |
+
+Lock $j=1$. All nine pointer pairs remain possible. The apparatus answers exactly whether $d=1$. A match with a moving physical reference selects a distinction about the relation between the pointers. The answer can be exact without a separate register containing their difference.
+
+Now admit only $d\in\{1,2\}$ and draw $j$ fairly from $\{1,2\}$ independently of $d$ on each trial. At either fixed detent every reversal flips the lamp. Over the admitted trials the lamp alone is equally likely to light for either offset. A second store $[0,4]$ copying the detent at 0 and delivering it at 4 would let the inspector recover $d$ perfectly. If the detent instead stays fixed but unknown across two strokes, an inspector retaining both lights can already tell whether the offsets agreed. Use two copies of the schedule shifted by four ticks, with the detent held over $[0,8]$ and inspector memory over $[3,8]$.
+
+Even “remove the offset” needs a physical operation. Disconnect the follower and hold $K=2$ over $[0,3]$. Starting from $(P,Q)=(0,2)$, return $P$ to 2 on one fresh preparation or $Q$ to 0 on another. Both moves restore equality. Only the second extinguishes the lamp. The contact window opens only after settling. An inspector with just the original light cannot tell whether the original offset was made by advancing $P$ from $(2,2)$ or retreating $Q$ from $(0,0)$. A copy of the starting positions, written at 0 and kept to 4, would separate those histories.
+
 ## What remains open
 
 The [three questions][guide] separate a physical influence, the distinction registered and the warrant available to an investigator. With the independent setter I would credit $B_1$ with reading **whether the two samples agreed**. For each fixed $z$ it distinguishes the two earlier $x$ values. Over the full set of preparations $B_1$ alone leaves $x$ open. [Note M][histories] explains what the joint record settles.

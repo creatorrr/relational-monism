@@ -2,6 +2,8 @@
 
 **Start with [Q01](#q01-parts-and-extents).** Give two descriptions of the same pair of pendulums. Can we change which quantities count as parts and still say exactly what the hand on the left bob can do? Take the answer to the [pin press][handoff] before deciding whether the pin that stayed still read anything.
 
+**Current question, 14 December.** [Q05](#q05-a-reading-on-this-occasion) asks what would count as exercising a capacity on a particular trial. The [press][silent] and [camera][camera] leave one choice especially clear. If a working apparatus checks for a signal and none arrives, which distinction has it read?
+
 This is a working agenda for *The Structure of Relationships*, opened 13 December 2026. [Chapter 1][commitments] gives the standing claims. Physical identity is a commitment. Physical exhaustiveness and relational identity are conjectures. Readership is a proposed principle. The tests below are proposals unless a linked source gives the result.
 
 ## Priorities
@@ -30,7 +32,7 @@ Keep the IDs stable when priorities change. Give each investigation a [dated not
 
 ### Q01. Parts and extents
 
-The [working decision on independent access](2026-12-13-must-a-part-be-accessible.md) separates picking out a unit, reaching it with an instrument and testing what it contributes. Which groupings count as physical units remains open.
+The [working decision on independent access](2026-12-13-must-a-part-be-accessible.md) separates picking out a unit, reaching it with an instrument and testing what it contributes. A [graph of elementary moves](2026-12-13-must-a-part-be-accessible.md#which-parts-can-the-elementary-moves-reveal) can pick out coordinates in a special case, even when observing every other move hides them. Which groupings count as physical units remains open.
 
 [Note M][restrictions] already gives descriptions over extents and maps that restrict a larger account to a smaller one. Hiding the second spring on a drawing leaves its pull on the first intact. Unhooking it changes the assembly. The maps tell us how restrictions compose once we have chosen them. What makes a choice physically meaningful?
 
@@ -44,11 +46,15 @@ For the [spring at rest][spring], the point $(0,0)$ fits every stiffness. The al
 
 Try the [jammed pin][press-test]. List what fits the assembly, what an operator can vary independently and what the technician’s evidence leaves open. A preparation repeated by habit and one enforced by the apparatus can give identical notebooks. Which alternatives should decide whether a reading occurred?
 
+[Moving a reference](2026-12-14-did-the-first-pin-read-the-second.md#which-relation-does-the-reference-select) changes what the apparatus tests. Distinguish the allowed preparations, the source question, the physical operation pairing two trials and the weights of those trials. Giving a later inspector the reference can change the verdict available to that inspector without changing the encounter.
+
 ### Q03. Physical relationships
 
 The [relationship entry][relationship] starts from statistics of records. [Organization][organization] also includes the unloaded spring’s force law. Give a criterion that admits the slope and explains why a predicate invented for a particular choice of coordinates might fail. Distinguish the spring’s behavior from the equation we use to describe it. State what would defeat the criterion.
 
 Take two chains of signs with fixed sites and no connection between chains. For comparisons that preserve each neighboring product, there are four choices of sign flips. We can flip either chain, both or neither. If the comparison must also preserve agreement between one site on each chain, we can flip both chains or leave both alone. What physical fact would justify including that comparison? Try adding a shared reference and say what it changes.
+
+A [proposed description of reading][silent] treats it as a relationship among physical relationships. Which features of the encounter would distinguish such a relationship from an agreement that no part has compared?
 
 ### Q04. Physical equivalence
 
@@ -66,13 +72,17 @@ A [perspective][perspective] can be specified before an encounter. A [reading][r
 
 Give one rule for the free pin, the jammed pin and the idle press. Apply it to the difference needle at zero. Then compare the sensor, comparator and lamp in the [three gauges][gauge]. A disconnected lamp and a saturated live one can agree even on how the lamp would have responded under either housing.
 
-In those models, choose a grouping of apparatus settings before the independent choice of housing. Among green lights over real springs, at least 98 in 99 come from groups where green is more probable over a spring than over a gap. The bound holds for each grouping separately. A given green can change category when the grouping changes. Which apparatus settings should we hold fixed when asking what else could have happened on this trial? Does the answer concern the apparatus or the information available to a later reader?
+In those models, choose a grouping of apparatus settings before the independent choice of housing. Among green lights over real springs, at least 98 in 99 come from groups where green is more probable over a spring than over a gap. The bound holds for each grouping separately. It also holds [at every stage of one investigation](2026-12-12-did-the-gauge-read-the-spring.md#keeping-the-earlier-answers) when the reader keeps every previous answer about the settings. A given green can change category when the grouping changes. Which apparatus settings should we hold fixed when asking what else could have happened on this trial? Does the answer concern the apparatus or the information available to a later reader?
+
+In the [failure-line test](2026-12-14-when-has-a-relationship-been-read.md#a-wire-used-only-on-failed-trials), two arrangements have identical live histories at the pin and the same discrimination distance. Only one makes the unchanged pin conclusive evidence of a live recess. In the [camera][camera], an actual optical encounter can distinguish presence while missing position. Even [complete replay tests][replay] leave open which input a circuit consulted on one trial.
 
 ### Q06. Direction of acquisition
 
 [Note F][gate] gives a reversible gate that can write or unwrite a record. In [Chapter 9][clocks] we write the starting signs on paper and later score the memory against that sheet. Which end did we privilege in setting up the comparison? Try the same question on the catch’s load sequence $0,1,0$ and on [a strip of switches with a calibrated bias][switches].
 
 Loss of a distinction alone cannot orient the record. For a sharper test, replace each input with a fresh biased bit of law $\pi$. This channel sends a uniform input to a biased output. Yet under stationary preparation the two successive values have joint law $\pi(x)\pi(y)$, unchanged on reversal. Look for the extra evidence in the preparation, supply, surroundings or surviving records. Distinguish what a reader can tell about direction from what physically singles out one end.
+
+A [request that can come early](2026-12-14-can-the-calibration-wait.md#a-request-that-can-come-early) separates the time assigned by the analyst from the timing evidence available to the reader. The example assumes a direction for memory and asks what the reader can tell within it.
 
 ### Q07. Readings inside a whole
 
@@ -86,15 +96,19 @@ Consider three signs drawn uniformly subject to $abc=+1$. Changing the product t
 
 Compare gradual replacement with [copying one working machine into two][fork]. Then try merging their records after their histories diverge. Track the four [extents of a record][extents] separately, covering correlation, readout, support and function. Which changes leave a continuing object, two successors or only an archive? Check the proposed criterion against the [fourth sense of object][object].
 
+The [two exposures](2026-12-14-what-did-the-camera-read.md#the-two-exposures) separate a dark port at the second exposure from the same emitter having remained installed since the first. What establishes continuity when the earlier record can be replaced?
+
 ### Q09. Warrant and provenance
 
 [Note M][evidence] requires an actual route carrying evidence. Earlier calibration can contribute to today’s grounds. The scientist need not repeat every check. The remaining question is what makes the delivered evidence bear on this claim, at this reader’s deadline.
 
 Use [the lucky green][gauge]. Compare evidence for the connection, evidence that its sensor supplied this mark and evidence that the lamp depended on the sensor on this trial. Remove an independent preparation record, then a trace of the sensor itself. Which conclusions survive? Distinguish exact establishment from graded support. Can the readership principle be derived under explicit physical assumptions? State what follows from the channel law and what requires a premise about this individual route. The principle gives no promise that every physical distinction is readable.
 
+In the [camera][camera] a prior encounter, a mechanical constraint and a delivered check can each contribute differently to an existence claim. At the [meeting](2026-12-14-what-can-a-comparison-establish.md#a-disagreement-that-identifies-the-apparatus) two incomplete accounts jointly identify a fault. If their trial pairing is wrong, the same inference can be uniquely wrong. A test of [dependence by replay][replay] also has limits as evidence of a particular path.
+
 ### Q10. Quantum readings
 
-In [two visits to one qubit](2026-12-14-what-can-two-visits-reveal.md), a probe distinguishes two operations perfectly while leaving the final pair unchanged. Preserving one intermediate correlation forbids any advantage. Which changes can a readout introduce while still testing the original encounter?
+In [two visits to one qubit](2026-12-14-what-can-two-visits-reveal.md), a probe distinguishes two operations perfectly while leaving the final pair unchanged. Preserving one intermediate correlation forbids any advantage. Which changes can a readout introduce while still testing the original encounter? Compare the [bound on intermediate disturbance](2026-12-14-intermediate-disturbance.md) with [two classical shutters](2026-12-14-what-can-two-visits-reveal.md#two-shutters-and-a-changed-address), where the tested distributions survive a change to every trial.
 
 In [the reversible indicator](2026-12-14-can-the-calibration-wait.md), an inspector who must make a classical record before learning the measurement basis can answer without error on at most half the trials. Keeping the qubit until the basis arrives lets her answer every time.
 
@@ -131,6 +145,9 @@ Allow replies to depend on one another. Over bits, $a=1-b$ and $b=a$ leave no hi
 
 Return when a model specifies repeated encounters, the choices available independently at each one, how fresh registers are supplied and what the environment retains. The single exchange imposes opposite blanks by hand. It gives no account of how a workshop keeps its records through repeated use. [Chapter 32’s red and blue currents][chamber] run opposite ways through a partition while both mixtures relax toward uniformity.
 
+[silent]: 2026-12-14-when-has-a-relationship-been-read.md
+[camera]: 2026-12-14-what-did-the-camera-read.md
+[replay]: 2026-12-14-what-can-a-comparison-establish.md#what-replay-cannot-establish
 [handoff]: 2026-12-13-what-could-have-differed.md
 [commitments]: ../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd#four-commitments
 [register]: ../manuscripts/the-structure-of-relationships/research-edition/editorial_updates/Mathematical_Register.md#ii-research-problems-that-remain

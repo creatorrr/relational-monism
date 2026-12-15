@@ -22,6 +22,9 @@ For the current priorities in *The Structure of Relationships*, start with the [
 
 | Date | Note | Status | Tags |
 | --- | --- | --- | --- |
+| 2026-12-14 | [When has a relationship been read?](2026-12-14-when-has-a-relationship-been-read.md) | open | reading, evidence, causation |
+| 2026-12-14 | [What did the camera read when the port was dark?](2026-12-14-what-did-the-camera-read.md) | open | reading, evidence, memory |
+| 2026-12-14 | [What can a comparison establish about its inputs?](2026-12-14-what-can-a-comparison-establish.md) | resolved | reading, evidence, memory |
 | 2026-12-14 | [Can the calibration wait?](2026-12-14-can-the-calibration-wait.md) | resolved | reading, memory, quantum |
 | 2026-12-14 | [How much must the two-visit probe disturb?](2026-12-14-intermediate-disturbance.md) | resolved | reading, memory, quantum |
 | 2026-12-14 | [What can two visits to the same reader reveal?](2026-12-14-what-can-two-visits-reveal.md) | open | reading, memory, quantum |

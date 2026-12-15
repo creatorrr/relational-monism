@@ -38,6 +38,20 @@ Two memories matter here. Replacing $u$ by a fresh independent fair bit between 
 
 In the earlier version with $A_2$ left alone, $z=x$. Then $B_1$ is constant and $B_2$ keeps $1-x$. The two contributions cancel at the first pin only.
 
+## Two shutters and a changed address
+
+Can a visitor keep the observed statistics intact while changing every trial? Consider two concealed shutters, a pointer and a display register over $[0,3]$. A preparer $[0,1]$ draws three independent fair bits at 0, the shutter values $r_0,r_1$ and the address $i$. At 1 the display shows $(i,r_i)$. An investigator $[1,3]$ knows the mechanism, sees only the display and retains this first pair. At 2 a source and gate $[2,3]$ take a fresh independent fair bit $x$, consult the shutter opposite the current address $j$ and overwrite the display with $c=x\oplus r_{1-j}$. The investigator sees $c$ at 3 and must recover $x$.
+
+Leave the display alone and $j=i$. The mask is the unseen, independent shutter. Even the two visits together give no advantage. Instead use a switch and fresh fair coin over $[1,2]$ after the first copy and before the gate. Reverse the address and replace the displayed shutter value with the coin. Now $j=1-i$ and $c=x\oplus r_i$. The retained bit gives the answer exactly.
+
+For either fixed $x$, three checks would pass in both arrangements.
+
+- The displayed pair immediately before the gate consists of two independent fair bits.
+- The joint law of that pair and $c$ is uniform on all eight triples.
+- The final law of $(c,r_0,r_1)$ agrees because the gate's address is still uniform and independent of the shutters.
+
+What fails is the earlier relationship to the shutters. Immediately before the gate the displayed bit used to match its addressed shutter every time. It now matches half the time. An extra latch $[1,3]$ copying the address just before the gate would let the investigator compare it at 3 with the address retained from 1. That check would reveal a reversal on every modified trial. The investigator's memory of the original bit is also absent from the three checks. A preservation claim has to name the records, times and surrounding relationships it covers.
+
 ## A qubit and a distant partner
 
 The question is which of two operations a source performed. The choice $x$ is classical. The apparatus has calibrated axes. No information about $x$ enters through the controls of the measuring device.

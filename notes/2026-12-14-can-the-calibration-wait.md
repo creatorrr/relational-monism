@@ -83,7 +83,7 @@ $$
 
 The first calculation lets the delivery time select the measurement. The second asks what the inspector can do when that time is unavailable at the receiving gate. Exchanging the names of the two deliveries leaves both results unchanged. Bringing a clock bit to the gate changes what the inspector can do.
 
-**Proposed clarification of the [three questions][guide].** Exhibit one procedure the reader can carry out from the first encounter to the answer. At each choice, identify the records and physical controls available at that point. If two stages leave the reader in the same accessible condition, the procedure must work under both. A later record can guide a later operation. It cannot select an earlier one.
+**A consequence for the [three questions][guide].** Exhibit one procedure the reader can carry out from the first encounter to the answer. At each choice, identify the records and physical controls available at that point. If two stages leave the reader in the same accessible condition, the procedure must work under both. A later record can guide a later operation. It cannot select an earlier one.
 
 ## Two questions for one record
 
@@ -156,6 +156,24 @@ The vector of separate maxima can lie outside the attainable region $\mathcal R_
 Once all evidence has arrived, two classical bits suffice to preserve both scores for this fixed binary question. Save the best guess and a flag saying whether the other answer is impossible. This summary can discard the odds and the evidence of which route supplied the mark. It also comes too late to help the inspector choose how to measure.
 
 This leaves [a separate question][occasion] about the original lamp on a particular stroke. Reversing the lever with the switch locked would change the colour. With the switch redrawn each time, the colour alone gives no evidence of the position. Did the lamp read the lever position on that stroke, or only its relation to the wiring?
+
+## A request that can come early
+
+When we mark the deadline on a diagram, it is easy to credit a reader with information the apparatus never delivered. Here is an entirely classical example.
+
+Follow a sealed housing, controller, latch and scheduler over $[0,5]$. At 0 the controller resets the latch to dark and selects a spring or a gap with equal chances. At 4 the gap lights the latch and the spring leaves it dark. The latch keeps its value until 5. Independently, the scheduler sends a single unmarked request at $e=2$ with probability $a$ or at $e=5$ otherwise, with $0<a<1$.
+
+An inspector $[0,e]$ knows the rule. She sees the latch only on the request, has no clock or other cue to elapsed time and must answer immediately. A second version adds a clock bit $[0,5]$, initially zero and set to one at 4. A copy delivered with the request tells her whether the test has run. Neither version gets a second look.
+
+| Record with the timing bit | Spring | Gap |
+|---|---:|---:|
+| Early, dark | $a$ | $a$ |
+| Late, dark | $1-a$ | $0$ |
+| Late, bright | $0$ | $1-a$ |
+
+Without the timing bit the two dark rows merge. Even if we know the actual query came at 5, a gap at 2 remains possible for the first inspector seeing dark. Only bright settles anything for her. The second inspector can answer on either late result.
+
+The fraction answerable without error rises from $(1-a)/2$ to $1-a$. The best forced guess succeeds with probability $1-a/2$ in both versions. Without the bit, guess spring on dark. With it, answer every late request correctly and guess on the early ones. The timing bit changes the warrant of a particular answer while leaving average guessing accuracy alone.
 
 ## Sources and related notes
 

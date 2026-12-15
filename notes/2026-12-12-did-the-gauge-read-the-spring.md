@@ -86,6 +86,25 @@ $$
 
 Giving a reader all 99 flags together would identify the setting exactly. Asking whether each flag **separately** makes green favor a spring is a different experiment.
 
+## Keeping the earlier answers
+
+Suppose an investigator asks about the flags one at a time and keeps every answer. **Among greens over real springs at least 98 in 99 still favor a spring at every stage of one such investigation**, even if the next question depends on the earlier replies.
+
+The gauge, housing selector and lamp operate over $[0,1]$. At 0 an archive $[0,n+1]$ stores the setting $U$ before the independent choice of housing. At 1 the investigator $[1,n+1]$ copies the light and trial label. She knows the calibration and the flag rules. At each of $2,\ldots,n+1$ she can ask for a function of that trial's $U$. Her memory keeps the light, the ordered questions and their replies. She knows the setting law and can compare the chances of green within the remaining group at each step, answering by $n+1$. She has no other access to $X$.
+
+Fix a strategy for green, the same for both housings. Imagine applying its questions to every possible $U$, including the settings where the lamp would have been dark. This gives a tree of groups defined on the original settings. Each retained answer refines the grouping. Write $\nu_x(C)=P(U\in C,Y=1\mid X=x)$. Because the setting weights agree under both housings, green ceases to favor a spring in a group $C$ precisely when $\nu_1(C)\leq\nu_0(C)$. Mark the first such group along each path. These first groups are disjoint. Every later group inside a marked one already has a first failure.
+
+Let $B$ be their union. Summing only over the first marked groups gives
+
+$$
+P(U\in B\mid X=1,Y=1)
+=\frac{\sum_C\nu_1(C)}{p_1}
+\leq\frac{\sum_C\nu_0(C)}{p_1}
+\leq\frac{p_0}{p_1}=\frac1{99}.
+$$
+
+In the selector example, a first negative flag excludes 100 for the rest of the investigation. Throwing away earlier answers would let each successive flag make a different green neutral. Keeping them changes the guarantee. It still permits a single green to go from favorable to neutral and back again. This bound concerns the evidence in one accumulating record. It leaves the physical route of that green open.
+
 ## What belongs to the apparatus?
 
 Imagine one technician computing the flag tomorrow from an archive that was sealed during the trial. Another wires that same flag to a second lamp visible during the trial. The conditional probabilities agree. Only the second arrangement made that bit available at the bench in time. The selector followed the same rule in both arrangements.

@@ -8,6 +8,8 @@ Name the reader asking the question and the organization whose response is in qu
 
 Write $r$ for the asking reader, $I_r$ for the interval over which we follow it, $e\in I_r$ for the answer event and $G$ for its grounds. Say how earlier checks became available to it. Give the procedures $\mathcal D_{r,e}(\mathbf b)$ it can run by $e$ with resources $\mathbf b$. State the standard of warrant, such as exact establishment or support at a stated error rate.
 
+**How does the reader recognize the occasion for its answer?** A time on the diagram may be unknown to the reader. Identify any clock, trigger or guarantee it can use. Give [one procedure][procedure] from first encounter to answer. At each choice name the evidence and controls then available. At two stages the reader cannot tell apart, use the same decision rule, including any randomization. A later calibration can guide a later operation. It cannot select an earlier one.
+
 For a source $A$ and a possible reader $B$, specify
 
 $$
@@ -18,7 +20,7 @@ Here $h$ is a history, $q$ the source quantity over $J_A$ and $s$ the response e
 
 ## 2. Who met whom, where and in what order?
 
-Give each participating organization $O_i$ its extent and interval $I_i$. Include the preparer, controls, shared supports, carriers, stores and the asking reader wherever they can affect the answer. List each interaction with its participants, location or interface, time and physical action. For a local encounter write
+Give each participating organization $O_i$ its extent and interval $I_i$. A variant may inherit an explicit schedule if it identifies every change, including any extension of a reader’s interval. Include the preparer, controls, shared supports, carriers, stores and the asking reader wherever they can affect the answer. List each interaction with its participants, location or interface, time and physical action. For a local encounter write
 
 $$
 k=(P_k,\ell_k,J_k,\Phi_k),\qquad
@@ -31,9 +33,13 @@ For a comparison, identify the source change, its site and time, the controls he
 
 Specify the allowed pairs of histories $\mathcal C$ and which pairs an experimenter can actually prepare. For $(h,h')\in\mathcal C$ with $q(h)\ne q(h')$, check whether $s(h)\ne s(h')$ in a deterministic model. Say whether this holds for one pair, every pair or the pair relevant to this trial. Trace the route.
 
+**Which physical change presents the alternative, and which interruption tests the route?** For a proposed route, distinguish the actual encounter from a test of the apparatus. In a deterministic model with $h_*$ the actual trial, $h'$ a paired change at the source and $h_c$ a specified interruption at the original setting, compare $s(h_*)$ with $s(h')$ and separately with $s(h_c)$. Say what was interrupted, where and when, and which other responses could change. These [two comparisons][cuts] can disagree. A [replay at a port][replay] can test dependence there while leaving the order of actual encounters open. If the apparatus cannot realize the test, say which assumptions would be required to give the comparison a meaning.
+
 ## 3. What wrote each memory and what survived?
 
 Trace each relevant memory, including the asker’s. Give its starting state, what wrote it and when, what survived each delay, and what was copied, overwritten, erased or read out. Identify the trial to which each record belongs. Include rival histories that end in the same state. If no memory enters, say which response is examined during the encounter.
+
+**What lets the reader assign the records to the same object and trial?** Trace the labels, clock alignment, continuity checks or physical constraints that justify a pairing. If several assignments survive, include them in the histories. For accounts held separately, say when and how they meet. [Two accurate accounts][meeting] can support a false diagnosis when paired incorrectly.
 
 For a deterministic classical store, give the initial state $m_0$ and trace the updates
 
@@ -64,12 +70,25 @@ $$
 
 Here $\bot$ means withholding judgment. Use $0$ for a negative answer. Distinguish a rule the reader could run from one it actually ran. When an answer fails, give two surviving histories with different answers or identify the operation the reader lacks.
 
+If the occasion itself is uncertain, let $\Omega_G$ contain the allowed pairs $(h,e)$ of histories and answer events. Include any available timing signal in $R_r(h,e)$. For a claim $E$ about such pairs use
+
+$$
+\varnothing\ne\{(h,e)\in\Omega_G:R_r(h,e)=y\}\subseteq E.
+$$
+
+The same procedure must work across these pairs. With one known event this reduces to the earlier test. See [a request that can come early][clock].
+
 With noise, give the record laws under the alternatives. For a binary decision with laws $P_0$ and $P_1$, report the error probabilities $P_0(\delta=1)$ and $P_1(\delta=0)$ and any chance of withholding. For support from a particular mark, compare how likely that mark is under the alternatives.
 
 For quantum experiments specify the instruments and the records of the chosen protocol. A joint history assigning outcomes to incompatible unperformed measurements would require an additional premise.
 
 See [the reader with a deadline][deadline], [responses in the pin press][press] and [a worked example with two pins][example].
 
+[procedure]: ../notes/2026-12-14-can-the-calibration-wait.md#one-procedure-through-the-whole-encounter
+[cuts]: ../notes/2026-12-14-what-did-the-camera-read.md#two-comparisons-for-one-response
+[replay]: ../notes/2026-12-14-what-can-a-comparison-establish.md#what-replay-cannot-establish
+[meeting]: ../notes/2026-12-14-what-can-a-comparison-establish.md#a-disagreement-that-identifies-the-apparatus
+[clock]: ../notes/2026-12-14-can-the-calibration-wait.md#a-request-that-can-come-early
 [histories]: ../manuscripts/the-structure-of-relationships/research-edition/chapters/_57-note-m-what-the-spring-possesses-and-what-the-gauge-establ.qmd#grounded-reading-histories
 [deadline]: ../manuscripts/the-structure-of-relationships/research-edition/chapters/_34-27-when-do-two-readers-know-the-same-thing.qmd#reading-deadline
 [press]: ../manuscripts/the-structure-of-relationships/research-edition/chapters/_54-note-j-reading-processes-response-geometry-and-horizons.qmd#pin-perspectives

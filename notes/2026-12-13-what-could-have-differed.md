@@ -9,6 +9,8 @@ tags: [reading, evidence, causation]
 
 **Handoff for the original thread, 13 December 2026.** Start with [what survives a change of parts](open-questions.md#q01-parts-and-extents). Then bring the answer back to the pin that stayed still. The [research agenda](open-questions.md#priorities) tracks the wider questions and their priorities. Take one at a time, starting with ordinary physical cases that could force a revision.
 
+**Follow-up, 14 December.** The [working decision on parts](2026-12-13-must-a-part-be-accessible.md) separates being a part from having independent access. The [untouched pin](2026-12-14-when-has-a-relationship-been-read.md) now has a test that distinguishes local response from exact evidence. The [camera](2026-12-14-what-did-the-camera-read.md) and the [meeting after the trial](2026-12-14-what-can-a-comparison-establish.md) take up the remaining question about a silent encounter.
+
 ## One apparatus, two choices of parts
 
 In [Chapter 6](../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd#worked-example-two-coupled-pendulums), two identical pendulums hang from a support with a light spring between the bobs. For small motions we can describe the positions by the displacements $x_L,x_R$ or the normal coordinates $u=(x_L+x_R)/2$ and $v=(x_L-x_R)/2$. We can recover both displacements from $u,v$. Now limit the apparatus to one handle on the left bob. The right bob is held at zero until release. Which of the following preparations can we actually make?

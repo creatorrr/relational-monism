@@ -53,6 +53,19 @@ The suggestion in *How does a part belong, and how is it picked out?* (13 Decemb
 
 Neither test settles how the parts interact. Give two bits independent setters and allow every pair. Apply the reversible operation $(a,b)\mapsto(a,a\oplus b)$. Independent fair inputs give independent fair outputs, since this merely permutes the four equally likely pairs. Prepare $b=0$ and the second bit copies the first perfectly. The same registers support separate adjustment before the gate and a reading across the cut during operation. Configuration, statistical dependence and coupling require separate tests.
 
+## Which parts can the elementary moves reveal?
+
+Suppose we know exactly which states of a finite apparatus are one elementary change apart. Join those pairs by edges. In one special case the graph itself picks out coordinates. Assume every combination of coordinate values occurs and two states are adjacent exactly when they differ in one coordinate. Each coordinate has at least two values. This is a Hamming graph. See Wilfried Imrich and Sandi Klavžar, [*On the Complexity of Recognizing Hamming Graphs and Related Classes of Graphs*, §3.1, p. 213][hamming].
+
+Group edges in the same triangle and opposite edges of every square with no diagonal. Continue joining groups with a common edge. A triangle changes only one coordinate. A square without a diagonal alternates between two. These rules therefore never merge distinct directions. They also find every edge in a direction. At fixed values of the other coordinates the edges form a complete graph, linked by triangles or consisting of one edge. Changing one other coordinate links corresponding edges by a square. Delete one direction. The remaining connected components are exactly the value classes of that coordinate. This recovers the coordinates up to relabeling. It grants no separate control over them.
+
+**What if we can see every state but only at fixed ticks?** Consider a four-position register, drive and clock over $[0,2n]$. Label the positions $00,01,10,11$. At each integer step the drive makes one fresh random choice. An investigator $[0,2n]$ has both move diagrams in memory. Can she tell by $2n$ which drive is installed? She can prepare any position at 0, copy the entire position at every even tick and choose a new start after each copy. She retains all choices and replies until $2n$. No record of an intermediate move reaches her.
+
+- One drive moves to either neighbor on the square, each with probability one half. Exactly one digit changes.
+- The other stays put or moves directly to the opposite corner, each with probability one half. Its only edges between distinct positions are the two diagonals.
+
+After two steps either drive leaves the register at the starting corner or its opposite with equal chances. The exact two-step laws agree at every start, so even adaptive choices at even ticks give the same record laws. A single view at 1 with the starting position retained separates the designs perfectly. Only the first graph supplies the square's two coordinate directions. The example limits what one sampling schedule can establish about elementary changes. The graph test is a sufficient way to identify candidate parts in a particular model. Changing the clock resolution can change our evidence for those parts without removing anything from the apparatus.
+
 ## Which parts contribute to a reading?
 
 Fix a finite list of candidate parts, a reader, source alternatives, permitted operations, accuracy and deadline. Let $\mathcal R_O(S)$ be the tasks the reader can perform with access to the responses of $S$ in the intact organization $O$. Assume additional access can be ignored.
@@ -91,6 +104,7 @@ Let $O^{[-i]}$ denote the apparatus after a specified intervention disabling a c
 
 **Return to the [untouched pin][handoff].** A completed stroke can be evidence the technician already has. Requiring completion of every alternative stroke can exclude the very obstruction that reveals what the jammed pin does. Which histories should decide whether the pin itself made a reading?
 
+[hamming]: https://www.mathe2.uni-bayreuth.de/axel/papers/klavzar%3Aon_the_complexity_of_recognizing_hamming_graphs.pdf#page=5
 [part]: ../manuscripts/the-structure-of-relationships/research-edition/chapters/_58-glossary.qmd#g-part
 [modes]: ../manuscripts/the-structure-of-relationships/research-edition/chapters/_08-6-when-a-relationship-becomes-a-property.qmd#worked-example-two-coupled-pendulums
 [embedded]: ../manuscripts/the-structure-of-relationships/research-edition/chapters/_38-30-quality-is-organization.qmd#eq-organization
