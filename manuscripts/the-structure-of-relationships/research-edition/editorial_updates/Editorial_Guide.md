@@ -77,6 +77,16 @@ Use exhaustiveness when comparing two physical cases. Use physical identity when
 
 The two springs give the distinction between existence and warrant a place to stand. Smudging the record changes what tomorrow's reader can establish. The joint inside the case can still carry the same load. Likewise, a person can undergo an encounter whose relationships never all reach a spoken report. Follow the route by which evidence reaches a reader whenever a passage claims someone knows. Give the position and conjectures reasons, objections, and consequences. State the author’s commitments directly rather than spreading uncertainty about a particular physical candidate to the ontology. Do not mistake a philosophical assertion for a theorem or an empirical result. A calculation about springs can support part of an argument whose full reach still needs a philosophical defense. Preserve the agreed three-switch proposition and its distinction between a form and its reader.
 
+## Rules of consideration and grammar
+
+The three rules of consideration are an independent methodological thread of the book. Introduce them in the room in Chapter 1, test them against the parity coins in Chapter 4, and return to them in Chapter 34 when the visitor is free to reject all four claims. They are not a fifth ontological conjecture or a corollary of readership. The [thought-experiment guide](../../../../guides/thought-experiments.md) supplies the detailed protocol.
+
+For a disputed assertion, specify the organizations and their interaction points; the reader, its available degrees of freedom and grounds; and the full spatiotemporal extent of the reading. For a possible reading or a rival account of warrant, state the proposal without assuming the verdict.
+
+In revision, inspect grammar for assumptions of individuation, additional relata, agency, order and direction. Try rewriting the claim without the contested verbs or adverbs, in terms of relationships and constraints at specified extents. Check which proposed distinctions are physical, which descriptive, which grammatical, and which available to the reader. Restore ordinary verbs where the physical account or an explicit premise supports them. Use “is” for an asserted identity; a relation between two descriptions is not by itself a relation between two things. The constraint $abc=+1$ does not by itself assign any of the three signs the role of an input or output. A particular preparation can.
+
+Do not turn this precaution into an argument against every rival ontology. A grammatical restatement does not establish identity or exclude a physical or nonphysical distinction. The method must remain usable by a reader who rejects the book's commitments.
+
 ## Use the guide on the next revision
 
 - **Plan across the book.** Scan the new material, recurring room examples, several chapters ahead, and the relevant notes. Parallel planning is useful across parts. Outline the promise, assertions in order, examples and their jobs, mathematical representation, optional detail, and the handoff. Discuss the outline with the author when they ask for that stage. Once drafting is authorized, write chapter by chapter.

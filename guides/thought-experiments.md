@@ -2,6 +2,20 @@
 
 Before giving a verdict, answer these three questions. A short example may need only a sentence for each. If the setup leaves something decisive unspecified, show how two ways of filling it in change the answer.
 
+## Rules of consideration
+
+The following rules apply to any situation and its proposed consequences, not only thought experiments about physical reading:
+
+1. Specify the organizations involved and their point(s) of interaction.
+2. Specify the reader, its available degrees of freedom and available warrants.
+3. Specify the full spatiotemporal extent of the reading under consideration.
+
+These are methodological rules, independent of physical identity, physical exhaustiveness, relational identity and the readership principle. When testing whether there was a reading, specify the candidate rather than presupposing a reading. When testing readership, allow proposed non-reading warrants to be stated and assessed; do not rule them out by definition.
+
+**Grammar check.** Distinguish physical structure, descriptive structure, grammatical structure and epistemic structure. Inspect nouns for assumed individuation, verbs for assumed actors, relata, agency or direction, and adverbs for assumed time, order or manner. Try a provisional formulation as quantities, constraints, extents and stated alternatives, without the contested verb or modifier. An oriented mathematical representation is not necessarily an oriented physical relationship. Restore any direction, separate entity, causal relation or temporal order for which the situation supplies grounds, or mark it as a premise of the proposed account. The absence of grounds for a distinction in the stated comparison is not a proof that no such distinction exists.
+
+See the [manuscript's introduction of the rules](../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd#rules-of-consideration) and [the parity example](../manuscripts/the-structure-of-relationships/research-edition/chapters/_05-4-relationships-have-orders.qmd#parity-and-grammar). The detailed protocol below is a way to apply the rules to a physical reading, not a definition that settles the readership principle.
+
 ## 1. Who asks, over what interval, and what can they warrant?
 
 Name the reader asking the question and the organization whose response is in question. They may coincide. Say what claim the first can assess, from what grounds and records, with what operations, and by when. Keep the time of the alleged reading separate from the time of the answer.

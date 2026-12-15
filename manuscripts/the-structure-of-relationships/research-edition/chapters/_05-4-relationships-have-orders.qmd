@@ -29,6 +29,14 @@ Now suppose the person at C makes the total product *negative*. If you can see +
 
 If the person preparing the coins chose their rule with a fair toss, a reader of any two coins can do no better than guess which rule they used. Someone who sees all three can settle it in one trial by multiplying the signs. The same trick works down a long row. Toss all but the last coin independently and set the last to fix the product. As long as even one coin remains covered, the visible chances are the same for the two rules.
 
+### Which coin determines which? {#parity-and-grammar}
+
+We have described a preparation in which A and B are tossed first. A visitor who arrives after the preparation can write the rule as $c=ab$. The visitor could equally write $a=bc$ or $b=ac$. All three are the same constraint, $abc=+1$. Nothing in that constraint singles out a coin as the agent or the recipient of an action.
+
+Apply our [three rules of consideration](#rules-of-consideration). The coins, the preparer, the hand and the visitor are the organizations here. During preparation, the preparer inspects two coins and sets the third. During inspection, light from the exposed faces reaches the visitor's eyes. The visitor has access to A and C, not to the covered face of B. The reader who knows the rule has a further ground, perhaps an earlier instruction retained in memory. That reader's relevant extent includes the instruction, the interval of retention and this inspection. The rule alone does not specify any of these encounters or their order.
+
+There is a difference between the statement that A and B were used in setting C and the statement that their product equals C. The former needs the history of the preparation; the latter is a relation among the three signs. If we replace the verb “determines” with the constraint itself, we can see what extra facts we would need to put a direction back into the sentence.
+
 The pair residuals we learned to write in [Chapter 2](#ch-two-cards) are all zero here. Yet three independent tosses give +++ a chance of 1/8 and our positive-product rule gives it 1/4. We can write down the departure. The question is what we would have to subtract if there were also some agreement between the pairs.
 
 ### What has already been counted?

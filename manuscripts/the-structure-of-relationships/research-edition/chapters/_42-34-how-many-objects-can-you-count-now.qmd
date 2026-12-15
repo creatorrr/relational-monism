@@ -64,6 +64,16 @@ Bring a candidate physical correlate to the table even if you doubt the dependen
 
 This difference matters when the questions get personal. Could someone physically identical to you go through life without experience? Could a machine give every answer you would give, by consulting answers prepared yesterday? The first asks what follows from our conjecture. The second invites us to change an input on the bench. [The reader’s guide follows that distinction through seven familiar questions](#seven-questions-about-quality).
 
+### What remains if we disagree {#method-without-the-conjectures}
+
+There were [three rules in the first chapter](#rules-of-consideration) which the visitor need not have accepted any of our philosophical claims to use. Name the organizations and their points of interaction. Name the reader, its available degrees of freedom and its grounds. Give the reading its full extent in space and time. Even a visitor who doubts the readership principle can ask whether there is another kind of warrant, and what grounds there are for saying so.
+
+We might return to the apple to examine a rival to physical identity or relational identity. Before saying that an organization *produces* its quality, ask what two things the sentence names, and what physical or other relation is proposed between them. Before saying that a thing *possesses* a nature beyond its relationships, ask what distinction is at issue, apart from a difference between descriptions. If the visitor and I cannot specify that distinction yet, the difficulty is ours as well as theirs. An unfinished objection is no proof of my conjecture.
+
+The same precaution served us with the coins. The product of three signs is positive; no direction of determination occurs in that statement. We had grounds for a direction in our account of the preparation. Those grounds were another part of the situation, not a consequence of the way we wrote the equation. We should be at least as careful when the nouns are a person, a quality and a knowledge of it.
+
+These are rules for our inquiry, not further conjectures about what exists. The visitor is free to propose other entities, relationships, kinds of warrant or grounds for a distinction. The method asks us to make the proposal explicit rather than to settle it by the choice of a noun or verb. If our four claims fail, these questions remain useful, including for finding out where the claims failed.
+
 ### The page you turn
 
 There is one more reading to make. The first line of the notebook says “Turn to page three.” You can take your eyes off the words while your fingers separate the leaves. For a moment the instruction has to remain available somewhere else. Page three lies open in front of you.
