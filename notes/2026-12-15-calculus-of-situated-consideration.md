@@ -333,6 +333,8 @@ The immediate program is to apply this to ordinary finite models first (the two 
 
 The [companion note][stress] makes the corresponding audit of the conjectures explicit. No absence of a distinguishing record is evidence of ontological identity without further premises. No failure of a rival to specify its distinction establishes that the rival is false.
 
+For the detailed application of the method to the four claims themselves, see [Where the four claims stand after situated consideration](2026-12-15-conjecture-audit-after-situated-consideration.md). It separates semantic, operational and ontological equivalence, gives conditional countermodels and derives the exact failure-line comparison. It records the remaining author-level question about the scope of complete character and identifies the two clauses of readership as separate obligations.
+
 ## References and links
 
 - J. A. Goguen and R. M. Burstall, *Institutions: Abstract Model Theory for Specification and Programming* (1992), [author/institute report and summary][institutions].

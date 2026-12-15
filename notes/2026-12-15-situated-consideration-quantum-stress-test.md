@@ -217,6 +217,8 @@ when comparing states with that correspondence; preserve the other explicitly se
 
 ## 9. Audit of the four claims, one at a time
 
+The [follow-up conjecture audit](2026-12-15-conjecture-audit-after-situated-consideration.md) expands this section: physical versus descriptive relationships, the distinction between concrete and phenomenal character, the criterion of constitutive extent, the two clauses of readership and the failure-line calculation, conditional logical dependencies, and the inferential hazard of treating epistemic indistinguishability as ontological identity. It does not change the four claims or the hypotheses of the quantum results.
+
 Use a fixed family of candidate situations, declared laws, target extent and comparison conditions. Let $O(h),P(h),Q(h)$ denote descriptions or proposed equivalence classes of the complete organization, physical constitution and qualitative character, respectively. They are labels of descriptions, not assumed three distinct things or physical quantities. Equal signs in what follows stand for matching under declared correspondences, not numerical identity of separately located occurrences. The comparison criteria must not be set by the conjecture under test. Write $\ker O$ for the equivalence relation $O(h)=O(h')$.
 
 Chapter 1 states physical identity (PI) as a commitment, physical exhaustiveness (PE) and relational identity (RI) as conjectures, and readership (RP) as a proposed principle. Preserve their original statements. The following tests are interpretations and obligations, not adopted revisions.
