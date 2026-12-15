@@ -2,6 +2,8 @@
 
 Use this directory for research questions, reading notes, and decisions about manuscripts or papers. Keep the source material where it belongs and link to it from the note.
 
+For the current priorities in *The Structure of Relationships*, start with the [open research questions](open-questions.md). The agenda tracks questions across investigations. The [index](#index) tracks the status of each dated note.
+
 ## Start a note
 
 1. Copy [the template](_template.md) to `YYYY-MM-DD-short-slug.md`. Use the creation date and keep the filename stable so links survive edits.
@@ -20,8 +22,12 @@ Use this directory for research questions, reading notes, and decisions about ma
 
 | Date | Note | Status | Tags |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Can the calibration wait?](2026-12-14-can-the-calibration-wait.md) | resolved | reading, memory, quantum |
+| 2026-12-14 | [How much must the two-visit probe disturb?](2026-12-14-intermediate-disturbance.md) | resolved | reading, memory, quantum |
+| 2026-12-14 | [What can two visits to the same reader reveal?](2026-12-14-what-can-two-visits-reveal.md) | open | reading, memory, quantum |
 | 2026-12-14 | [Did the first pin on B read the second pin on A?](2026-12-14-did-the-first-pin-read-the-second.md) | open | reading, evidence, memory |
 | 2026-12-13 | [Must a physical part be independently accessible?](2026-12-13-must-a-part-be-accessible.md) | resolved | parts, reading, causation |
+| 2026-12-13 | [How does a part belong, and how is it picked out?](2026-12-13-belonging-and-picking-out.md) | open | reading, parts, maintenance |
 | 2026-12-13 | [What could have differed in a reading?](2026-12-13-what-could-have-differed.md) | open | reading, evidence, causation |
 | 2026-12-12 | [Did the gauge read the spring?](2026-12-12-did-the-gauge-read-the-spring.md) | open | reading, evidence, causation |
 | 2026-12-11 | [Who keeps whom reading?](2026-12-11-who-keeps-whom-reading.md) | resolved | reading, subjecthood, maintenance |
