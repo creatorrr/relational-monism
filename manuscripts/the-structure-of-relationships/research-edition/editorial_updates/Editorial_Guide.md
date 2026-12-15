@@ -87,6 +87,8 @@ In revision, inspect grammar for assumptions of individuation, additional relata
 
 Do not turn this precaution into an argument against every rival ontology. A grammatical restatement does not establish identity or exclude a physical or nonphysical distinction. The method must remain usable by a reader who rejects the book's commitments.
 
+The [calculus of situated consideration](../../../../notes/2026-12-15-calculus-of-situated-consideration.md) and its [quantum/AQFT stress test](../../../../notes/2026-12-15-situated-consideration-quantum-stress-test.md) are detailed working notes for this thread. They distinguish semantic recoverability, physically available protocols and warrant; audit the grammar of mathematical maps and products; and track open questions about organizational equivalence and the scope of complete character. The conditional mathematical results do not establish any of the four claims. Do not change their status or wording in response to an open obligation without the author's decision.
+
 ## Use the guide on the next revision
 
 - **Plan across the book.** Scan the new material, recurring room examples, several chapters ahead, and the relevant notes. Parallel planning is useful across parts. Outline the promise, assertions in order, examples and their jobs, mathematical representation, optional detail, and the handoff. Discuss the outline with the author when they ask for that stage. Once drafting is authorized, write chapter by chapter.

@@ -16,6 +16,8 @@ These are methodological rules, independent of physical identity, physical exhau
 
 See the [manuscript's introduction of the rules](../manuscripts/the-structure-of-relationships/research-edition/chapters/_02-1-how-many-objects-are-in-the-room.qmd#rules-of-consideration) and [the parity example](../manuscripts/the-structure-of-relationships/research-edition/chapters/_05-4-relationships-have-orders.qmd#parity-and-grammar). The detailed protocol below is a way to apply the rules to a physical reading, not a definition that settles the readership principle.
 
+For the proposed general mathematical framework, see the [calculus of situated consideration](../notes/2026-12-15-calculus-of-situated-consideration.md). Its exact results concern recoverability from specified descriptions, not necessarily physically available readings. The [quantum/AQFT stress test](../notes/2026-12-15-situated-consideration-quantum-stress-test.md) separates local algebra, actual probe coupling, feasible protocols, record laws and state disturbance; it also audits the four philosophical claims. Do not presume tensor factorization, simultaneous definite incompatible outcomes, or that a compatible joint constraint is an actual encounter. Apply the grammar check to mathematical notation (arrows, products, equality and quantifier order) as well.
+
 ## 1. Who asks, over what interval, and what can they warrant?
 
 Name the reader asking the question and the organization whose response is in question. They may coincide. Say what claim the first can assess, from what grounds and records, with what operations, and by when. Keep the time of the alleged reading separate from the time of the answer.

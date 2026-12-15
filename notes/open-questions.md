@@ -6,6 +6,8 @@
 
 This is a working agenda for *The Structure of Relationships*, opened 13 December 2026. [Chapter 1][commitments] gives the standing claims. Physical identity is a commitment. Physical exhaustiveness and relational identity are conjectures. Readership is a proposed principle. The tests below are proposals unless a linked source gives the result.
 
+**Methodological thread, 15 December (proposal).** The [calculus of situated consideration](2026-12-15-calculus-of-situated-consideration.md) formalizes the author's three rules independently of the four claims. The [quantum and AQFT stress test](2026-12-15-situated-consideration-quantum-stress-test.md) gives conditional results, counterexamples and explicit remaining obligations for Q01–Q11, especially the criterion of physical equivalence (Q04), exact versus statistical warrant (Q09–Q10), and the meaning of complete character and dependence between the claims (Q11). This does not resolve or reorder those questions.
+
 ## Priorities
 
 The order is provisional. “Uses” points to earlier questions whose provisional answers can guide a test. Start the quantum work alongside the ordinary examples so that a rule about classical records never silently becomes a rule about all of physics.
