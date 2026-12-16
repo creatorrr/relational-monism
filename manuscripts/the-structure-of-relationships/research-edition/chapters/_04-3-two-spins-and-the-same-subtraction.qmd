@@ -80,7 +80,7 @@ Suppose one lab prepares a hundred qubits as fifty separate Bell pairs. Another 
 
 On the card page one column gave the actual chances for the pair, another what we would expect from separate fair tosses. We could subtract them because they listed the same four joint results. We had made the independent column ourselves by multiplying the two marginals, each of which had only two entries.
 
-To make the corresponding column for spins, take the reduced states at A and B and imagine independently preparing a spin in each. The joint density operator for this preparation is their tensor product[]{#xloc-tensor-product}[^sor-04-6], written ⊗. It has the same size as the actual joint state, and either spin alone still gives all the same readings as before. For cards this operation was just the multiplication of the marginals. For any number of parts, the difference between the state we have and the product of its separate local states is the residual.
+To make the corresponding column for spins, take the reduced states at A and B and imagine independently preparing a spin in each. The joint density operator for this preparation is their tensor product[]{#xloc-tensor-product}[^sor-04-6], written $\otimes$. It has the same size as the actual joint state, and either spin alone still gives all the same readings as before. For cards this operation was just the multiplication of the marginals. For any number of parts, the difference between the state we have and the product of its separate local states is the residual.
 
 ::: {#eq-residual .display-equation}
 $$\Delta\rho=\rho-\bigotimes_i\rho_i.$$ [(4)]{.eqno}
@@ -125,7 +125,7 @@ Words
 
 [^sor-04-1]: *A Bell state.* Either spin of a Bell pair gives a fair sign along any axis. For the state in [(1)](#eq-bell) the signs agree along X or Z and are opposite along Y. On a common axis halfway between X and Y, all four pairs of signs occur with probability one quarter. The state takes its name from John Bell, who showed that the full pattern of correlations for independently chosen settings cannot be reproduced by local instructions fixed in advance and independent of those choices.
 
-[^sor-04-2]: *The bracket notation.* The symbol \|0⟩ is a label and nothing more, read “ket zero”. It names a state the way a tag names a jar. Two labels written together, as in \|00⟩, name the state of two spins: the first is in state 0 and so is the second.
+[^sor-04-2]: *The bracket notation.* The symbol $|0\rangle$ is a label and nothing more, read “ket zero”. It names a state the way a tag names a jar. Two labels written together, as in $|00\rangle$, name the state of two spins: the first is in state 0 and so is the second.
 
 [^sor-04-3]: *A superposition is not a coin toss.* A superposition is one definite state that happens to be written as a sum of two cases. A coin toss between the same two cases is a different preparation. One setting of the detectors cannot tell them apart, and the paragraph that follows shows the setting that can.
 
@@ -133,7 +133,7 @@ Words
 
 [^sor-04-5]: *The GHZ state.* A GHZ state, named after Greenberger, Horne and Zeilinger, is the many-spin relative of the Bell state: a superposition of “all up” and “all down”. Measured along Z, every spin gives the same result as every other. Its special feature is that the superposition belongs to the whole group. Any smaller group, examined alone, shows only the matching that a shared coin toss would give.
 
-[^sor-04-6]: *The symbol ⊗.* The symbol ⊗ builds the description of a combined system from descriptions of its parts. For probabilities it amounts to the familiar rule for independent things: multiply every entry of one table by every entry of the other, so that two tables of two entries give a table of four. Here it builds the state the pair would have if its members were unrelated, so that this can be subtracted from the state the pair does have.
+[^sor-04-6]: *The symbol $\otimes$.* The symbol $\otimes$ builds the description of a combined system from descriptions of its parts. For probabilities it amounts to the familiar rule for independent things: multiply every entry of one table by every entry of the other, so that two tables of two entries give a table of four. Here it builds the state the pair would have if its members were unrelated, so that this can be subtracted from the state the pair does have.
 
 [^sor-04-7]: *An observable.* An observable is a recipe that assigns a number to each possible result of a measurement, for instance +1 for “up” and −1 for “down”. In the mathematics it is a matrix. Its average value in a given state is what a long run of measurements would report.
 

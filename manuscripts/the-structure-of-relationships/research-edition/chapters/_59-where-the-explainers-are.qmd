@@ -24,7 +24,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 - [Matrices, and why a state is one](#xloc-matrix) (box in the text)
 - [A bit, and why logarithms appear](#xloc-bit) (note)
 - [The GHZ state](#xloc-ghz) (note)
-- [The symbol ⊗](#xloc-tensor-product) (note)
+- [The symbol $\otimes$](#xloc-tensor-product) (note)
 - [An observable](#xloc-observable) (note)
 - [The trace, Tr](#xloc-trace) (note)
 :::
@@ -63,7 +63,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 
 - [Critical point](#xloc-critical-point) (note)
 - [Power law](#xloc-power-law) (note)
-- [Reading ∂ and ∇](#xloc-partial-derivative) (note)
+- [Reading $\partial$ and $\nabla$](#xloc-partial-derivative) (note)
 - [Pseudo-density matrix](#xloc-pseudo-density) (note)
 :::
 

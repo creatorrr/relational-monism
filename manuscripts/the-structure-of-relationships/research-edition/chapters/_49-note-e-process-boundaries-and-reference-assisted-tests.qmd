@@ -27,7 +27,7 @@ $$
 
 The test identifies an effect at the far end. A relay between the two devices could carry it. To attribute a *direct* encounter we have to say which carriers the model includes and identify the coupling that operated during the trial. In the [Hamiltonian description of Note D](#eq-nd2), that means a genuine pair term between the specified sites. In an open apparatus, an account of the drive and intermediate carriers can be essential to that attribution.
 
-For the three-qubit partial swap, set c=cos(gt) and s=sin(gt). Let W exchange A and C. With ρ(0)=\|Φ⁺⟩⟨Φ⁺\|\_{AB}⊗I_C/2 and U=cI−isW, expand Uρ(0)U†. Each one-site marginal stays maximally mixed and A and C stay independent. The pair residuals are c²K_AB(0) and s²K_BC(T), where T=π/(2g).
+For the three-qubit partial swap, set c=cos(gt) and s=sin(gt). Let W exchange A and C. With $\rho(0)=|\Phi^+\rangle\langle\Phi^+|_{AB}\otimes I_C/2$ and U=cI−isW, expand Uρ(0)U†. Each one-site marginal stays maximally mixed and A and C stay independent. The pair residuals are c²K_AB(0) and s²K_BC(T), where T=π/(2g).
 
 The three-site residual is:
 
@@ -37,6 +37,6 @@ $$\begin{aligned}&K_{ABC}(t)\\&\quad=-ics[W_{AC},K_{AB}(0)\otimes I_C/2].\end{al
 
 *In words.* While the state is being handed from A to C, a three-part term appears. Its size is proportional to the product of a cosine and a sine, so it is zero before the swap starts and after it finishes and largest halfway. The relationship with the reference is never absent during the transfer. It passes through a stage in which all three parts hold it.
 
-The trace norms are 3c²/2, 3s²/2, and √3\|cs\|. The three-site term vanishes at the endpoints and is nonzero halfway through. The joint state of the receiver and the reference is s²\|Φ⁺⟩⟨Φ⁺\|+c²I/4, with Bell overlap (1+3s²)/4.
+The trace norms are 3c²/2, 3s²/2, and √3\|cs\|. The three-site term vanishes at the endpoints and is nonzero halfway through. The joint state of the receiver and the reference is $s^2|\Phi^+\rangle\langle\Phi^+|+c^2 I/4$, with Bell overlap (1+3s²)/4.
 
-To measure the overlap, use the three Pauli-pair expectation values: (1+⟨XX⟩−⟨YY⟩+⟨ZZ⟩)/4. A fixed replacement gives 1/4. A value above 1/2 certifies entanglement with the reference. An overlap of one with this Choi probe certifies perfect transfer in the ideal model with equal input and output dimensions. Specify the accessible receiver and test time in advance.
+To measure the overlap, use the three Pauli-pair expectation values: $(1+\langle XX\rangle-\langle YY\rangle+\langle ZZ\rangle)/4$. A fixed replacement gives 1/4. A value above 1/2 certifies entanglement with the reference. An overlap of one with this Choi probe certifies perfect transfer in the ideal model with equal input and output dimensions. Specify the accessible receiver and test time in advance.

@@ -77,7 +77,7 @@ The product on three displays stores one classical bit. Replace the six displays
 
 A Pauli X operation exchanges the two Z-axis signs. Compare a device that applies X flips directly with one that first dephases the state in the Z basis. Z dephasing removes the relative phase between different Z states and leaves the Z probabilities unchanged. The two devices agree on Z parity tests. An X-axis superposition can give different results.
 
-For one wired triple, compare the states \|+++⟩\_X and \|−−−⟩\_X. A single X operation multiplies the first state by $+1$ and the second by $-1$. A pair applies those factors twice, so it leaves both states and any superposition of them unchanged. A single slow flip, by contrast, changes the relative phase between the two components.
+For one wired triple, compare the states $|{+}{+}{+}\rangle_X$ and $|{-}{-}{-}\rangle_X$. A single X operation multiplies the first state by $+1$ and the second by $-1$. A pair applies those factors twice, so it leaves both states and any superposition of them unchanged. A single slow flip, by contrast, changes the relative phase between the two components.
 :::
 
 The maker can now tell the buyer how long a sign stayed readable under the disturbances we tried. To promise a lifetime for a relative phase on the same sites, the maker needs a test sensitive to that phase.

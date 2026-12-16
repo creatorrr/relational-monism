@@ -55,13 +55,13 @@ At p=1/5, the difference reaches 3/20, the full deficiency. At p=1/2, the poster
 
 For each reader, subtract the expected binary posterior entropy from one bit to get mutual information. For general p, the norm of the history term is 3p(1−p) for both readers. Even the entire norm curve cannot specify the binary statistical experiment. The record marginal and the signed grouped operator can, as in [Note F](#note-f).
 
-For the Gaussian bench with independent detectors, d(D)=2Φ(D/(2σ))−1. For two multivariate normals with common positive definite covariance Σ, use the Mahalanobis separation in place of D/σ. It is √((m₁−m₀)ᵀΣ⁻¹(m₁−m₀)). Projection onto the likelihood-ratio direction gives the formula. If blocks are conditionally independent, add the squared separations. If the errors are correlated, use the joint covariance.
+For the Gaussian bench with independent detectors, d(D)=2Φ(D/(2σ))−1. For two multivariate normals with common positive definite covariance Σ, use the Mahalanobis separation in place of D/σ. It is $\sqrt{(m_1-m_0)^\mathsf{T}\Sigma^{-1}(m_1-m_0)}$. Projection onto the likelihood-ratio direction gives the formula. If blocks are conditionally independent, add the squared separations. If the errors are correlated, use the joint covariance.
 
 For row separation 0.116 and σ=0.05, d=0.7539512. Adding a detector with separation 1.08 gives a distance of one to the reported precision. Half the difference is 0.1230244, a lower bound on the full forward deficiency. The larger detector set includes the smaller set, so the reverse error is exactly zero.
 
 The review gives the eight-reader directional loss fractions. The arrays and the program that calculates these fractions are not in the archive.
 
-For a classical Markov kernel E, define η(E)=sup\_{p≠q}d(Ep,Eq)/d(p,q). The coefficient is in \[0, 1\]. Apply the bound for each kernel in sequence to get η(F∘E)≤η(F)η(E). The same bound applies to the certainty for the Markov chain H→A→B→C with equal history priors. There must be no extra path from H to B or C.
+For a classical Markov kernel E, define η(E)=sup\_{p≠q}d(Ep,Eq)/d(p,q). The coefficient is in \[0, 1\]. Apply the bound for each kernel in sequence to get $\eta(F\circ E)\leq\eta(F)\eta(E)$. The same bound applies to the certainty for the Markov chain H→A→B→C with equal history priors. There must be no extra path from H to B or C.
 
 Use pairs of density matrices to define the quantum CPTP contraction coefficient. It gives the corresponding bound for the specified single-system channels. If the reader can access references or side information, include them at its interface.
 
@@ -270,7 +270,7 @@ With all orders and strictly positive weights, D_K = \[∑\_S α\_\|S\| ‖K_S�
 
 The Hilbert–Schmidt metric compares structures and has no general data-processing inequality. For example, use p=(1/2,1/2,0,0) and q=(0,0,1/2,1/2). Combine outcomes one and two, then outcomes three and four. The squared Euclidean distance increases from 1 to 2. Trace distance and operational deficiency have different guarantees.
 
-Consider connected cumulants of orders at least two on different supports S and T. Extend each operator by identities on the other sites and trace over a site in S∖T or T∖S. One operator has zero partial trace there, so the Hilbert–Schmidt inner product is zero.
+Consider connected cumulants of orders at least two on different supports S and T. Extend each operator by identities on the other sites and trace over a site in $S\setminus T$ or $T\setminus S$. One operator has zero partial trace there, so the Hilbert–Schmidt inner product is zero.
 
 Including the traceless part of each one-site operator gives an orthogonal grading into products of local spaces of traceless Hermitian operators. The identity is the zeroth sector. On the same support, two nonzero operators have signed cosine Tr(KL)/(‖K‖₂‖L‖₂). For example, GHZ± have equal proper marginals and opposite triple coherence cumulants.
 
@@ -290,7 +290,7 @@ Moving the apparatus and object together can keep external relations that change
 
 ### Compatibility, boundaries and mixtures
 
-Let P=Z_AZ_BZ_C and Q=Z_CZ_DZ_E be commuting parity constraints. For \|a\|,\|b\|≤1, the state (I+aP+bQ+abPQ)/32 is positive. Its eigenvalues are (1+ap)(1+bq)/32 for p,q∈{±1}. The only possible nonzero connected terms above order one occur on ABC, CDE, and ABDE. Their coefficients in the normalized Pauli representation are a, b, and ab.
+Let P=Z_AZ_BZ_C and Q=Z_CZ_DZ_E be commuting parity constraints. For \|a\|,\|b\|≤1, the state (I+aP+bQ+abPQ)/32 is positive. Its eigenvalues are (1+ap)(1+bq)/32 for $p,q\in\{\pm1\}$. The only possible nonzero connected terms above order one occur on ABC, CDE, and ABDE. Their coefficients in the normalized Pauli representation are a, b, and ab.
 
 No partition into two disjoint nonzero smaller cumulants contributes to these supports. In the exact case a=b=1, the joint preparation has a fourth-order relationship that neither constraint alone has. The construction gives a compatible preparation for these constraints, without specifying a general method for combining marginals. For the dynamics of connected devices, use channel or comb composition \[[47](#ref-chiribella2009)\].
 
@@ -302,9 +302,9 @@ $$\begin{aligned}&L(A\cup B)+L(A\cap B)\\&\quad\leq L(A)+L(B).\end{aligned}$$ [(
 
 *In words.* Leakage is submodular. Merging two regions, and separately taking their overlap, never gives more total leakage than the two regions had. One consequence is used in [Chapter 28](#ch-joining-moving-matching): the leakage of a union of disjoint regions is at most the sum of their leakages.
 
-For disjoint A and B, L(A)+L(B)−L(A∪B) is nonnegative. An edge that meets both sets but not the exterior contributes twice its weight. An edge that meets all three contributes once, and the other edges cancel. These weights compare the structures without specifying dynamics for joining them.
+For disjoint A and B, $L(A)+L(B)-L(A\cup B)$ is nonnegative. An edge that meets both sets but not the exterior contributes twice its weight. An edge that meets all three contributes once, and the other edges cancel. These weights compare the structures without specifying dynamics for joining them.
 
-Block mutual information across the cut is I(A:Aᶜ)=S(A)+S(Aᶜ)−S(V). Strong subadditivity makes it another symmetric submodular function. Compare it with leakage when different sites contain copies of the same fact. For μ_i∈\[0, 1\], the threshold sets A_θ={i:μ_i≥θ} give this continuous relaxation:
+Block mutual information across the cut is I(A:Aᶜ)=S(A)+S(Aᶜ)−S(V). Strong subadditivity makes it another symmetric submodular function. Compare it with leakage when different sites contain copies of the same fact. For $\mu_i\in[0,1]$, the threshold sets A_θ={i:μ_i≥θ} give this continuous relaxation:
 
 ::: {#eq-nh4 .display-equation}
 $$\begin{aligned}&\int_0^1 L(A_\theta)\,d\theta\\&\quad=\sum_S w(S)(\max_{i\in S}\mu_i-\min_{i\in S}\mu_i).\end{aligned}$$ [(78)]{.eqno}
@@ -316,7 +316,7 @@ The edge crosses the cut between its smallest and largest membership values. The
 
 With fixed weights, convex constraints and penalties give a convex boundary optimization. Add a constraint to exclude a constant mask. This average over thresholds is distinct from the physical forgetting channel in [Chapter 5](#ch-where-object-ends).
 
-Consider the mixture ρ(p)=pρ⁰+(1−p)ρ¹. Expand the pair cumulant by adding and subtracting the conditional products. Set Δρ_i=ρ_i⁰−ρ_i¹:
+Consider the mixture $\rho(p)=p\rho^0+(1-p)\rho^1$. Expand the pair cumulant by adding and subtracting the conditional products. Set $\Delta\rho_i=\rho_i^0-\rho_i^1$:
 
 ::: {#eq-nh5 .display-equation}
 $$\begin{aligned}K_{AB}(p)={}&pK_{AB}^0+(1-p)K_{AB}^1\\&+p(1-p)\Delta\rho_A\otimes\Delta\rho_B.\end{aligned}$$ [(79)]{.eqno}
@@ -324,7 +324,7 @@ $$\begin{aligned}K_{AB}(p)={}&pK_{AB}^0+(1-p)K_{AB}^1\\&+p(1-p)\Delta\rho_A\otim
 
 *In words.* The connected term of a mixture is the mixture of the connected terms plus one more piece. The extra piece is present whenever the two preparations differ on both sides, and it is produced by our not knowing which preparation was made. It is the term that makes a mixture of unrelated product states look correlated.
 
-For the product preparations \|00⟩ and \|11⟩, the norm of the mixture cumulant is 4p(1−p). Instead mix two fair ensembles, one with perfectly matching signs and one with perfectly opposite signs. Their separate norms are one, but the norm of an equal mixture is zero. In general the connected norm is neither convex nor concave.
+For the product preparations $|00\rangle$ and $|11\rangle$, the norm of the mixture cumulant is 4p(1−p). Instead mix two fair ensembles, one with perfectly matching signs and one with perfectly opposite signs. Their separate norms are one, but the norm of an equal mixture is zero. In general the connected norm is neither convex nor concave.
 
 The term from the conditional means is the operator form of total covariance. At higher order, the law of total cumulance separates conditional terms from relationships between conditional statistics. A partial trace of a history cumulant over H gives zero, so it cannot give the term from the conditional means.
 
@@ -400,9 +400,9 @@ A useful test is to hold the local error rates fixed while switching the physica
 
 ### When a physical transformation induces a record transformation {#induced-record-transforms}
 
-This is the finite deterministic form of the closure condition in [Chapter 11](#can-a-single-column-keep-itself-up-to-date), expressed for a physical record. Let X be a specified set of admissible physical preparations, R:X→Y a deterministic record map and T:X→X a physical transformation. There is a map t:R(X)→R(X) with R∘T=t∘R if and only if R(x)=R(x′) implies R(Tx)=R(Tx′) for all x,x′ in X. Necessity follows by substitution. For sufficiency choose any x in each fiber R⁻¹(y) and define t(y)=R(Tx); the condition makes the choice immaterial. The induced map is unique on R(X). This is a property of a fixed reader, domain and transformation, not of T alone.
+This is the finite deterministic form of the closure condition in [Chapter 11](#can-a-single-column-keep-itself-up-to-date), expressed for a physical record. Let X be a specified set of admissible physical preparations, R:X→Y a deterministic record map and T:X→X a physical transformation. There is a map t:R(X)→R(X) with $R\circ T=t\circ R$ if and only if R(x)=R(x′) implies R(Tx)=R(Tx′) for all x,x′ in X. Necessity follows by substitution. For sufficiency choose any x in each fiber $R^{-1}(y)$ and define t(y)=R(Tx); the condition makes the choice immaterial. The induced map is unique on R(X). This is a property of a fixed reader, domain and transformation, not of T alone.
 
-If T and U each induce t and u, then T∘U induces t∘u. If T and its physical inverse both induce maps, their induced maps are inverse on R(X). For a group of admissible transformations the induced maps form a group action whenever every group member satisfies the fiber condition. For a specified set of transformations the condition may hold only on a smaller family of preparations. The two signs (a,b), a record of a and a swap (a,b)↦(b,a) give a counterexample: (1,1) and (1,−1) have the same initial record and different final records. Retaining both signs repairs the failure. The coarsest stable refinement of R's fibers (the largest equivalence relation contained in the original equality-of-record relation and stable under the allowed transformations) is constructed as follows. Let M be the monoid generated by the specified total transformations of X, including the identity. Identify x and x′ exactly when R(Tx)=R(Tx′) for every T in M. This is an equivalence relation, since equality is one for each T. It refines the initial record by taking T to be the identity. It is stable: if x and x′ agree in this sense and U is an allowed transformation, then R(TUx)=R(TUx′) for every T, since TU belongs to M. Conversely, if any stable equivalence refines the initial record, related x and x′ remain related under every T and hence give equal R(Tx) and R(Tx′). Every such equivalence is therefore contained in the one just constructed. The quotient by this largest relation retains exactly the distinctions needed for closure under M. For finite X it can be found by repeatedly splitting record classes whose members move to different classes under an allowed generator, until no split remains. It may require every original distinction, and the statement does not guarantee efficient physical access to them. This is the deterministic, freely composable case of the future-reading equivalence in [Chapter 26](#a-state-for-the-next-encounter). No equivalence to the full stochastic or adaptive-intervention problem is claimed.
+If T and U each induce t and u, then $T\circ U$ induces $t\circ u$. If T and its physical inverse both induce maps, their induced maps are inverse on R(X). For a group of admissible transformations the induced maps form a group action whenever every group member satisfies the fiber condition. For a specified set of transformations the condition may hold only on a smaller family of preparations. The two signs (a,b), a record of a and a swap $(a,b)\mapsto(b,a)$ give a counterexample: (1,1) and (1,−1) have the same initial record and different final records. Retaining both signs repairs the failure. The coarsest stable refinement of R's fibers (the largest equivalence relation contained in the original equality-of-record relation and stable under the allowed transformations) is constructed as follows. Let M be the monoid generated by the specified total transformations of X, including the identity. Identify x and x′ exactly when R(Tx)=R(Tx′) for every T in M. This is an equivalence relation, since equality is one for each T. It refines the initial record by taking T to be the identity. It is stable: if x and x′ agree in this sense and U is an allowed transformation, then R(TUx)=R(TUx′) for every T, since TU belongs to M. Conversely, if any stable equivalence refines the initial record, related x and x′ remain related under every T and hence give equal R(Tx) and R(Tx′). Every such equivalence is therefore contained in the one just constructed. The quotient by this largest relation retains exactly the distinctions needed for closure under M. For finite X it can be found by repeatedly splitting record classes whose members move to different classes under an allowed generator, until no split remains. It may require every original distinction, and the statement does not guarantee efficient physical access to them. This is the deterministic, freely composable case of the future-reading equivalence in [Chapter 26](#a-state-for-the-next-encounter). No equivalence to the full stochastic or adaptive-intervention problem is claimed.
 
 For statistical records write Pₓ for the initial and Qₓ for the transformed record distributions. Seek a single physical stochastic kernel K with supₓ D(KPₓ,Qₓ)≤ε, where D is total variation distance. Contraction and the triangle inequality imply
 

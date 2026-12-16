@@ -92,6 +92,6 @@ Open
 
 [^sor-09-2]: *Power law.* A quantity follows a power law if doubling the distance always multiplies it by the same factor, whatever the distance was to begin with. Exponential decay has a built-in yardstick, the distance over which it falls by a fixed fraction. A power law has none, which is why no single length describes it.
 
-[^sor-09-3]: *Reading ∂ and ∇.* The symbol ∂ with a subscript t means “the rate at which this changes in time at a fixed place”. The symbol ∇ followed by a dot, applied to a flow, means “the net amount flowing out of a small region around a point”. The equation is bookkeeping: whatever the correlation loses at a place has flowed away from it, and whatever it gains has flowed in.
+[^sor-09-3]: *Reading $\partial$ and $\nabla$.* The symbol $\partial$ with a subscript t means “the rate at which this changes in time at a fixed place”. The symbol $\nabla$ followed by a dot, applied to a flow, means “the net amount flowing out of a small region around a point”. The equation is bookkeeping: whatever the correlation loses at a place has flowed away from it, and whatever it gains has flowed in.
 
 [^sor-09-4]: *Pseudo-density matrix.* An ordinary density matrix describes several systems at one time. A pseudo-density matrix uses the same format for one system at several times, and is filled in from the correlations between earlier and later measurements. It can have negative eigenvalues, which an ordinary state cannot, and that is a sign that the correlations run through time.

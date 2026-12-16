@@ -70,4 +70,4 @@ Words
 : Revised: [organization](#g-organization) (sense 2).
 :::
 
-[^sor-21-1]: *Reading the two equations.* Each line says how fast a concentration is changing at one point of the sheet, and lists the reasons. The symbol ∂ with a subscript t is the rate of change in time. The term with ∇² is spreading: it is positive where a point has less than its neighbors, so that material flows in. The remaining terms are the reaction, the resupply and the removal. The box after the equations goes through them one at a time.
+[^sor-21-1]: *Reading the two equations.* Each line says how fast a concentration is changing at one point of the sheet, and lists the reasons. The symbol $\partial$ with a subscript t is the rate of change in time. The term with $\nabla^2$ is spreading: it is positive where a point has less than its neighbors, so that material flows in. The remaining terms are the reaction, the resupply and the removal. The box after the equations goes through them one at a time.

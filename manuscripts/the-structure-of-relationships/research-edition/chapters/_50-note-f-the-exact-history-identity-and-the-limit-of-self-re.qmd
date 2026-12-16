@@ -12,7 +12,7 @@ The same distance is the norm of the connected term between the history label an
 :::
 ::::
 
-Let H be a classical bit with equal prior probabilities, and let ρ₀ and ρ₁ be the conditional states of S. The marginal of H is I/2; that of S is the average of the two conditional states. Subtract the product of the marginals to get K_H:S = Z_H⊗(ρ₀−ρ₁)/4. Because ‖Z‖₁=2, the norm is the trace distance between ρ₀ and ρ₁.
+Let H be a classical bit with equal prior probabilities, and let ρ₀ and ρ₁ be the conditional states of S. The marginal of H is I/2; that of S is the average of the two conditional states. Subtract the product of the marginals to get $K_{H:S}=Z_H\otimes(\rho_0-\rho_1)/4$. Because ‖Z‖₁=2, the norm is the trace distance between ρ₀ and ρ₁.
 
 A partial trace or CPTP reader cannot increase the distance. The identity still holds for the output records. On a subsystem U, all cumulants crossing between H and U vanish exactly when the two conditional states on U agree.
 
@@ -28,7 +28,7 @@ The bound relates binary distance to the history terms at each order of the micr
 
 These statements concern a specified family of alternatives. A state cumulant without the label need not record that label. We make no priority claim for applying moment-cumulant reconstruction and binary state discrimination to self-observation in this way.
 
-For a write probability p=P(H=1), set Δ=ρ₁−ρ₀ and ρ̄=(1−p)ρ₀+pρ₁. Use Z_H=\|0⟩⟨0\|−\|1⟩⟨1\|. The subtraction gives:
+For a write probability p=P(H=1), set Δ=ρ₁−ρ₀ and ρ̄=(1−p)ρ₀+pρ₁. Use $Z_H=|0\rangle\langle0|-|1\rangle\langle1|$. The subtraction gives:
 
 ::: {#eq-nf2 .display-equation}
 $$\begin{aligned}K_{H:S}&=-p(1-p)Z_H\otimes\Delta,\\ \|K_{H:S}\|_1&=4p(1-p)d(\rho_0,\rho_1).\end{aligned}$$ [(73)]{.eqno}

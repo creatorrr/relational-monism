@@ -24,7 +24,7 @@ $$K^{(\mathcal P)}_{B_1,\ldots,B_m}=
 
 The join condition keeps a term only if the blocks of π and P together connect all the new groups. Substitute the moment reconstruction into the grouped definition. Partition inversion cancels the terms that fail the join condition. This is the operator form of the Leonov–Shiryaev product-cumulant formula \[[5](#ref-burchardt2020)\]. [Chapter 6](#ch-relationship-becomes-property) gives the three-site case.
 
-If each block has its own CPTP map, trace preservation gives consistent marginals of the transformed state. Substituting these marginals in the partition formula gives K′\_S = (⊗Eᵢ)K_S. The tensor product of CPTP maps is CPTP and cannot increase the trace norm of the Hermitian input K_S.
+If each block has its own CPTP map, trace preservation gives consistent marginals of the transformed state. Substituting these marginals in the partition formula gives $K'_S=(\bigotimes_{i\in S}E_i)K_S$. The tensor product of CPTP maps is CPTP and cannot increase the trace norm of the Hermitian input K_S.
 
 Define the local replacement channel Eᵢ(X) = μᵢX + (1−μᵢ)Tr(X)τᵢ, where τᵢ is fixed. For a cumulant with two or more sites, the replacement term is zero because the partial trace is zero. Thus K′\_S = (∏μᵢ)K_S. Each one-site state changes according to its own channel.
 

@@ -49,7 +49,7 @@ This checks the discrete rule at the beginning and recorded end of each trial. T
 
 The script `analysis_data/cumulant_checks.py` reconstructs the documented twelve-site map and examines the saved measurements of the reader and the fed register. The files `results.json`, `summary.txt`, and the transformed reach CSV give the exact conventions and results.
 
-Use a consistent code for binary signs sᵢ ∈ {−1,+1}, for example the +1 eigenstate for the sign +1. The scalar cumulant κ_S of distinct sites gives the diagonal operator K_S = 2\^{−\|S\|}κ_S∏ Zᵢ, so ‖K_S‖₁ = \|κ_S\|. For two or three distinct variables, subtract the mean from each sign and average the product to get the cumulant.
+Use a consistent code for binary signs $s_i\in\{-1,+1\}$, for example the +1 eigenstate for the sign +1. The scalar cumulant κ_S of distinct sites gives the diagonal operator $K_S=2^{-|S|}\kappa_S\prod_{i\in S}Z_i$, so ‖K_S‖₁ = \|κ_S\|. For two or three distinct variables, subtract the mean from each sign and average the product to get the cumulant.
 
 The script also calculates the certainty from conditional probabilities or Gaussian binary discrimination. It gives operator cumulants for a diagonal model rather than a tomographic reconstruction of the full continuous fields.
 
@@ -57,9 +57,9 @@ Label the twelve patch sites 0 through 11 in ring order, with even labels for th
 
 Give the independent fair inputs equal weight. The twelve rim pair terms and the six largest triple terms each have value +0.25 in the +1 occupied convention. Weight the distinct output layouts equally instead: six adjacent-corner pairs rank first at −0.1484818449, followed by twelve rim pairs at +0.1321061310. The analysis checks these values independently on the field-run CSV.
 
-In the uniform output ensemble, the counts above threshold 10⁻⁹ are 66, 220, and 495 at orders two, three, and four. Those are all the terms at these orders. Both the ranking and the count of nonzero terms therefore depend on the ensemble.
+In the uniform output ensemble, the counts above threshold $10^{-9}$ are 66, 220, and 495 at orders two, three, and four. Those are all the terms at these orders. Both the ranking and the count of nonzero terms therefore depend on the ensemble.
 
-The original review code uses the opposite sign convention: +1 for empty and −1 for occupied. Local sign reversals leave the trace norms unchanged. For the uniform input ensemble, the exact reconstruction gives these counts above the threshold 10⁻⁹:
+The original review code uses the opposite sign convention: +1 for empty and −1 for occupied. Local sign reversals leave the trace norms unchanged. For the uniform input ensemble, the exact reconstruction gives these counts above the threshold $10^{-9}$:
 
   Order     Nonzero terms   Possible terms   Largest norm
   ------- --------------- ---------------- --------------
@@ -127,7 +127,7 @@ The twelve-site register is a binary reduction of a 128-by-128 Swift–Hohenberg
 
 The sheet in the fed model is a 96-by-96 periodic grid with F=0.04, D_u=0.2, D_v=0.1. The initial plan specified k=0.066, a settling time of 4,000 units, the cuts, and a reading at 2,000 units. The later tests used k=0.067, longer readings, a revised measure of mass, a finer radial scan, and writes on seven sites. The symmetry and scar controls also came after the initial plan.
 
-The weak-pulse map, the threshold of 0.25 on an empty sheet, and the finer scan show a radial response. This protocol found no discrete writable sites. At k=0.066 a perfectly symmetric trajectory continues through 80,000 units. The uneven cut and random perturbations of 10⁻⁴ show an asymmetry that increases slowly. At k=0.067 the five spots with initial perturbations each stay single through 20,000 units.
+The weak-pulse map, the threshold of 0.25 on an empty sheet, and the finer scan show a radial response. This protocol found no discrete writable sites. At k=0.066 a perfectly symmetric trajectory continues through 80,000 units. The uneven cut and random perturbations of $10^{-4}$ show an asymmetry that increases slowly. At k=0.067 the five spots with initial perturbations each stay single through 20,000 units.
 
 The turnover time 1/(F+k) is the inventory divided by the removal flux. It neither counts replaced molecules nor measures a stochastic lifetime. For lifetime under continuous noise, use a separate distribution of first-exit times.
 
@@ -137,10 +137,10 @@ The balanced test used 120 surviving trials with equal numbers of center and sid
 
 For the position-matched control, place an uncut spot at the position of the healed spot. Let both evolve for another 2,000 units, then compare their fields. The corrected `scar-readers.txt` gives σ = 0.0141 for detector noise. It gives a rounded separation of 0.0361 for the 90% threshold. Use the Gaussian binary reader with equal covariances and the rounded inputs from the report:
 
-  Comparison                     Field distance           Certainty
-  ------------------------- ------------------- -------------------
-  After alignment                 0.0093–0.0488       0.2584–0.9165
-  After position matching     2.8×10⁻⁵–3.9×10⁻⁴   0.000792–0.011034
+  Comparison                         Field distance           Certainty
+  ------------------------- ----------------------- -------------------
+  After alignment                     0.0093–0.0488       0.2584–0.9165
+  After position matching      2.8×10^−5^–3.9×10^−4^  0.000792–0.011034
 
 The norm ranges reproduce the rounded values from the independent review. They give ideal discrimination for each pair rather than classifier performance. The ranges also do not show that the fields are equal. Consult the longer position-pinning test before applying the result to a continuum sheet.
 

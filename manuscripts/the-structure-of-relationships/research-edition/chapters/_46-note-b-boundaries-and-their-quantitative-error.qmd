@@ -14,7 +14,7 @@ If their total size, the leakage, is small, then treating the sides as independe
 
 Divide V into A and B. Let C(A,B) contain the subsets that meet both parts. If all their K_S are zero, reconstruction gives a product state. For a product state, the generating expression factors before you calculate its logarithm, so all terms that cross the cut are zero. The connected components of the hypergraph are therefore the blocks of the finest product factorization.
 
-In ρ−ρ_A⊗ρ_B, the partitions with no crossing blocks cancel. Group the others by their exact family F of disjoint crossing blocks, with union U_F. The sum over partitions that stay on each side reconstructs the corresponding marginal. Use the scalar one for an empty marginal:
+In $\rho-\rho_A\otimes\rho_B$, the partitions with no crossing blocks cancel. Group the others by their exact family F of disjoint crossing blocks, with union U_F. The sum over partitions that stay on each side reconstructs the corresponding marginal. Use the scalar one for an empty marginal:
 
 ::: {#eq-nb1 .display-equation}
 $$\begin{aligned}\rho-\rho_A\otimes\rho_B=\sum_{\mathcal F}&\left(\bigotimes_{S\in\mathcal F}K_S\right)\\ &\otimes\rho_{A\setminus U_{\mathcal F}}\otimes\rho_{B\setminus U_{\mathcal F}}.\end{aligned}$$ [(62)]{.eqno}

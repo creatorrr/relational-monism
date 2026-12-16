@@ -94,7 +94,7 @@ The disk was centered eight units to the right. The local supply was lowered by 
 
   Center at time 2,000                               −0.22068851            −0.24136059            −0.23928190
 
-  Translation eigenvalue, per unit time             −9.79 × 10⁻⁵          −6.88 × 10⁻¹²          −2.66 × 10⁻¹³
+  Translation eigenvalue, per unit time           −9.79 × 10^−5^        −6.88 × 10^−12^        −2.66 × 10^−13^
 
   Two elongation rates, per unit time       −0.003738, −0.003886   −0.005960, −0.005961   −0.006496, −0.006496
 
