@@ -26,7 +26,7 @@ On the sixty unseen patterns, the predictor given the early center misses the la
 
 []{#fig-state-or-orders}
 
-![[Figure 71.]{.figno} Three results on the state that carries the reading. The certainty computed from the gap between centers matches the certainty from the full fields. On sixty unseen four-source patterns, carrying the measured early center forward beats a third-order expansion. And on the forty-one equal-moment pairs the same idea classifies best.](media/file70.png){fig-alt="Figure 71. Three results on the state that carries the reading. The certainty computed from the gap between centers matches the certainty from the full fields. On sixty unseen four-source patterns, carrying the measured early center forward beats a third-order expansion. And on the forty-one equal-moment pairs the same idea classifies best."}
+![[Figure 71.]{.figno} Three results on the state that carries the reading. The certainty computed from the gap between centers matches the certainty from the full fields. On sixty unseen four-source patterns, carrying the measured early center forward beats a third-order expansion. And on the forty-one equal-moment pairs the same idea classifies best.](media/file70.png){fig-alt="A scatterplot compares displacement with full-field certainty. In the prediction bars the error drops sharply on measuring the early center."}
 
 The second observer had a head start. They saw enough of the new trial to measure its center. Can we start both predictions from the sources? Estimate the early center using only calibrated singles and pairs and propagate it through the position map. Give the direct prediction of the *late* center the same order of source terms. Include the weak field calibration of [Chapter 23](#ch-reader-recovers) for comparison. On each of the forty-one equal-moment pairs, predict whether certainty will be below 0.1 at time 2,000.
 
@@ -72,7 +72,7 @@ The exponential slowly reduces the displacement within a cell. The slope came fr
 
 []{#fig-lattice-and-memory}
 
-![[Figure 72.]{.figno} The map of the center is the slow flow of the lattice. A one-eigenvalue approximation is almost as accurate as the polynomial. The position record continues to fade on a much longer clock than the shape.](media/file71.png){fig-alt="Figure 72. The map of the center is the slow flow of the lattice. A one-eigenvalue approximation is almost as accurate as the polynomial. The position record continues to fade on a much longer clock than the shape."}
+![[Figure 72.]{.figno} The map of the center is the slow flow of the lattice. A one-eigenvalue approximation is almost as accurate as the polynomial. The position record continues to fade on a much longer clock than the shape.](media/file71.png){fig-alt="Horizontal bars compare late-position errors. The slow loss of position below follows almost the same path in the grid calculation and its fitted law."}
 
 The table compares the sinusoidal law with a flow measured by translating the resting spot itself, and with the polynomial fitted earlier. All three flow methods receive the measured early position. The direct subset expansion receives a source pattern. To compare predictions made from source information alone use the preceding table, bearing in mind the different calibration budgets even there.
 
@@ -98,7 +98,7 @@ In [Chapter 23](#ch-reader-recovers) we saw the directional mode acquire its rec
 
 For a given reader and a given family of possible future encounters, a **[state](#g-state){.term}** is what we have to carry forward to predict what happens in those encounters. Evidence that position predicts a late center is a start. We can do better by producing the same center in different ways and exposing the results to a new disturbance.
 
-For a previous edition we ventured that the center would suffice for weak encounters after recovery. We have since tried it. Give one spot a pulse from a single disk on the left. Make another by translating a settled spot 0.35077 cells without a pulse. Give a third two disks sixty degrees to either side, at a lowering of 0.10221. Adjust the preparations until at 2,000 all three centers read +0.325508 cells. The product-field certainties against the first history are then at most 0.0005.
+We can test the center again by giving the recovered spot a fresh, weak disturbance. Give one spot a pulse from a single disk on the left. Make another by translating a settled spot 0.35077 cells without a pulse. Give a third two disks sixty degrees to either side, at a lowering of 0.10221. Adjust the preparations until at 2,000 all three centers read +0.325508 cells. The product-field certainties against the first history are then at most 0.0005.
 
 Now try a fresh disk above, a ring or a disk at thirty degrees. Read the product field a hundred, three hundred and a thousand units after each new pulse begins. The largest certainty reported between the matched histories is 0.0003. A comparison with an unmoved control, using the same tests, yields about 0.83 to 0.96. The probes were quite capable of revealing a difference in position when one was there.
 
@@ -116,7 +116,7 @@ By recovery the ring-pulsed spot has drawn 49.43 fewer units of fuel from the re
 
 []{#fig-read-forget-export}
 
-![[Figure 73.]{.figno} The spot forgets and the sediment remembers. Above, the certainty from the product field falls to zero while the difference in accumulated sediment stays. Below, a left pulse and a right pulse remain distinguishable through the position of the spot long after the aligned fields agree.](media/file72.png){fig-alt="Figure 73. The spot forgets and the sediment remembers. Above, the certainty from the product field falls to zero while the difference in accumulated sediment stays. Below, a left pulse and a right pulse remain distinguishable through the position of the spot long after the aligned fields agree."}
+![[Figure 73.]{.figno} The spot forgets and the sediment remembers. Above, the certainty from the product field falls to zero while the difference in accumulated sediment stays. Below, a left pulse and a right pulse remain distinguishable through the position of the spot long after the aligned fields agree.](media/file72.png){fig-alt="After a ring pulse the field distinction fades while the sediment difference persists. The side-pulse comparison retains position much longer."}
 
 We designed the sediment to keep whatever came its way. For actual surroundings we would have to find out where such a trace could be kept and how anyone could read it. The calculation establishes that the encounter can still have a physical consequence after its record has vanished at the interface we first tested.
 
@@ -130,7 +130,7 @@ Instead let the two meters report to a device that selects the next edge to test
 
 Each encounter offers a perspective through the differences that reach a response or a record. It can also enter a history through the changes it makes to a later encounter. Jakob von Uexküll called an animal’s world as constituted through what that animal can perceive and do its *Umwelt* \[[39](#ref-uexkull1934)\]. The spot calculations give a quantitative treatment of one small aspect of that idea for a chemical pattern.
 
-If the experimenter compares the entries, the records meet in the experimenter. If both guide the device’s choice, they meet in the device. How far does the organization they now belong to extend? I’ll come back to that in the final part. First I owe a verdict on the wager that sent us looking for higher-order terms when the center of the spot was already in view.
+If the experimenter compares the entries, the records meet in the experimenter. If both guide the device’s choice, they meet in the device. How far does the organization they now belong to extend? I’ll come back to that in the final part.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-24 .unnumbered .unlisted}
@@ -145,7 +145,7 @@ Kept
 Open
 : The matched-center bet has passed for three histories and three weak probes on this grid. The remaining tests are wider families of disturbances, other readers and mesh refinement.
 : The two-reader replay test has not been run.
-: We needed the effect of triples even to estimate the early center. What, then, did the success of two coordinates cost the working position of [Chapter 4](#ch-orders)?
+: On the finer grids, what does the early center buy us if we have to predict it too?
 
 Words
 : New: [state](#g-state).

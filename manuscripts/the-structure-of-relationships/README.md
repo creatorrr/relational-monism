@@ -7,6 +7,8 @@
 
 Edit the chapter files included by each edition’s `manuscript.qmd`. The accepted pre-migration sources and tools are in [commit `dd61278`](https://github.com/creatorrr/relational-monism/tree/dd61278/manuscripts/the-structure-of-relationships). Both editions have an `exports/imported/` folder with the original PDF and EPUB, copied byte for byte under the new filenames. New builds write to `exports/`. The imported copies retain their original edition titles internally.
 
+The [v1.2.0 revision record](research-edition/editorial_updates/Revision_v1.2.0.md) summarizes changes to both editions. See the [agreed scope](research-edition/editorial_updates/Scope_v1.2.0.md) and the [numerical source record](research-edition/research_sources/README.md) for the claims and their evidence.
+
 ## Import provenance
 
 These were the latest source and rendered exports for each variant by modification time in iCloud Drive Downloads. Times are Pacific.
@@ -20,7 +22,7 @@ The imported EPUBs match the bundled copies. The Illustrated Introduction uses t
 
 ## Local renders and versioned releases
 
-Install Liberation Serif and `rsvg-convert`. On macOS they are available via Homebrew (`brew install --cask font-liberation` and `brew install librsvg`), and on Ubuntu via `fonts-liberation` and `librsvg2-bin`. On Nix, use `liberation_ttf` and `librsvg` in your environment. Then run from the repository root:
+Install Liberation Serif, Liberation Sans and `rsvg-convert`. On macOS they are available via Homebrew (`brew install --cask font-liberation` and `brew install librsvg`), and on Ubuntu via `fonts-liberation` and `librsvg2-bin`. On Nix, use `liberation_ttf` and `librsvg` in your environment. Then run from the repository root:
 
 ```sh
 mise install
@@ -29,6 +31,8 @@ mise run manuscript:render
 ```
 
 Local runs write four preview files to `exports/` in this manuscript directory. The task accepts `MANUSCRIPT_VERSION` and `MANUSCRIPT_OUTPUT_DIR` to set the filename suffix and output directory.
+
+The render task runs `tools/prepare_epub.py` through `uv` with a pinned version of `lxml`. It splits the Research Edition’s technical notes into individual reading units, updates navigation in both books and checks internal links. If `oxipng` is installed, the task also compresses the PNGs losslessly. Rendering an EPUB in Quarto alone skips this step.
 
 The [Manuscript release workflow](../../.github/workflows/manuscript-release.yml) uses the same mise task to render a PDF and EPUB for the Research Edition and Illustrated Introduction. Run it manually from GitHub Actions to get a preview artifact named `manuscript-renders`.
 

@@ -33,7 +33,7 @@ To recover A’s chance of showing H, cover the second letter and add the first 
 
 []{#fig-two-cards}
 
-![[Figure 4.]{.figno} The subtraction as a picture. Each small table gives the probability of every joint result. The table for copies minus the table for independent tosses leaves the residual, whose entries have both signs and add to zero.](media/file3.png){fig-alt="Figure 4. The subtraction as a picture. Each small table gives the probability of every joint result. The table for copies minus the table for independent tosses leaves the residual, whose entries have both signs and add to zero."}
+![[Figure 4.]{.figno} The subtraction as a picture. Each small table gives the probability of every joint result. The table for copies minus the table for independent tosses leaves the residual, whose entries have both signs and add to zero.](media/file3.png){fig-alt="The copy table puts half on each diagonal square. Subtracting a quarter in every square leaves positive quarters along the diagonal and negative quarters elsewhere."}
 
 ### How many observations?
 
@@ -43,11 +43,7 @@ A hundred copies of one measurement give us one observation. In [Chapter 5](#ch-
 
 ### A page to leave open
 
-Ink can keep a record for years. Where would you look for one in something that recovers its shape after a disturbance? In [Chapter 16](#ch-spot-needs-supply) we grow a spot on a simulated sheet where two chemicals react. Here are a few readings I’d like to keep on this page until we get there.
-
-On one trial we disturb the spot weakly on one side. On another we touch it in two places, sixty degrees to either side of the first. Together the two touches push the spot in the same net direction as the single touch. They also change its shape differently. Soon afterwards a detector can tell the two treatments apart about 79% of the time. After the spot recovers it scores 50.4%, about what we would expect from guessing.
-
-We might write in the margin that the spot has forgotten the disturbance. But at that same late time, if the choice is between a disturbance on one side and one on the *opposite* side, the detector is right 99.7% of the time. In [Chapter 23](#ch-reader-recovers) weak calibration pulses applied beforehand predict most of this pattern before any of the test trials has run.
+Ink can keep a record for years. Where would you look for one in something that recovers its shape after a disturbance? In [Chapter 16](#ch-spot-needs-supply) we grow a spot on a simulated sheet where two chemicals react. Suppose we touch it once on one side. In a second trial we touch it twice, sixty degrees to either side of the first mark. We can arrange for the pushes to have the same net direction while the two patterns of touches change the shape differently. When the spot has recovered, could we still tell which trial we witnessed? [Chapter 23](#ch-reader-recovers) puts a detector to work on that question.
 
 What survived the wait? Could we find it in a small patch, in the shape of the spot or in where it sat on the sheet?
 

@@ -18,7 +18,7 @@ Of the twenty three-neighbor arrangements, six put all three next to one another
 
 []{#fig-three-neighbors}
 
-![[Figure 54.]{.figno} Three ways of placing three neighbors. Only when the three are consecutive does the center still read as occupied at time 4,000.](media/file53.png){fig-alt="Figure 54. Three ways of placing three neighbors. Only when the three are consecutive does the center still read as occupied at time 4,000."}
+![[Figure 54.]{.figno} Three ways of placing three neighbors. Only when the three are consecutive does the center still read as occupied at time 4,000.](media/file53.png){fig-alt="Six arrangements with three neighbors in a row retain the center. The twelve split arrangements and two alternating ones all lose it."}
 
 ### The difference a delay makes
 
@@ -55,7 +55,7 @@ For $p=0$ one extra neighbor is harmless. At $p=1$ the center is already lost wi
 
 []{#fig-crowding-prior}
 
-![[Figure 55.]{.figno} The average effect of one extra write on the center, as a function of how likely the other five sites are to be written. The response table does not change along the curve.](media/file54.png){fig-alt="Figure 55. The average effect of one extra write on the center, as a function of how likely the other five sites are to be written. The response table does not change along the curve."}
+![[Figure 55.]{.figno} The average effect of one extra write on the center, as a function of how likely the other five sites are to be written. The response table does not change along the curve.](media/file54.png){fig-alt="The mean effect is zero at either endpoint and most negative near the middle, with a marked drop of 31.25 percentage points at equal odds."}
 
 An arrow in a diagram of influences is often such an average. Its size can change while the underlying system stays the same. [Note I](#note-i) derives this curve and the relation between signed connected terms and averaged effects of independently randomized writes. Taking the norm of a term removes the sign that distinguishes help from harm.
 
@@ -67,7 +67,7 @@ Left free, a center facing three consecutive neighbors moved away from them. By 
 
 []{#fig-mobility-tests}
 
-![[Figure 56.]{.figno} Interventions on the position of the center. With three consecutive neighbors, a free center survives and a pinned one is lost. With two and one, an untouched center is lost and one moved a single cell away is rescued.](media/file55.png){fig-alt="Figure 56. Interventions on the position of the center. With three consecutive neighbors, a free center survives and a pinned one is lost. With two and one, an untouched center is lost and one moved a single cell away is rescued."}
+![[Figure 56.]{.figno} Interventions on the position of the center. With three consecutive neighbors, a free center survives and a pinned one is lost. With two and one, an untouched center is lost and one moved a single cell away is rescued.](media/file55.png){fig-alt="Pinning the center costs it survival with three neighboring writes together. Imposed motion rescues it in the other arrangement."}
 
 The controls give a physical role to position in these runs. A pin acts on a physical field and can also disturb reaction and transport around it. A stronger test would prescribe several matched trajectories during pinning. We have not made that test. The spot follows the equations of the medium. It can retreat because the medium can support it a little farther over. A wall, lattice or defect could remove that possibility.
 
@@ -92,7 +92,7 @@ Think of a reader who returns to the healed spot after a long absence and finds 
 
 []{#fig-neutral-record}
 
-![[Figure 57.]{.figno} The same temporary disturbance acting on a neutral coordinate, a weakly restored one and a strongly restored one. These are exact solutions of the illustrative linear model and are not fitted to the spot.](media/file56.png){fig-alt="Figure 57. The same temporary disturbance acting on a neutral coordinate, a weakly restored one and a strongly restored one. These are exact solutions of the illustrative linear model and are not fitted to the spot."}
+![[Figure 57.]{.figno} The same temporary disturbance acting on a neutral coordinate, a weakly restored one and a strongly restored one. These are exact solutions of the illustrative linear model and are not fitted to the spot.](media/file56.png){fig-alt="During the disturbance the three displacements rise. Afterward one stays flat, one decays slowly and the third returns rapidly toward zero."}
 
 In the formation runs, across arrangements with the same neighbor count the central mass at time 100 agreed to within 1%. The displacement at that time was away from the crowd, 0.13 to 0.14 cells per unit length of its imbalance vector. Around a round pattern in a uniform medium, a disturbance equal in every direction can alter mass but cannot choose a direction of motion. An opposite-side difference can couple to translation, and a disturbance varying twice around the circle can excite elongation. Symmetry restricts possible small responses. Their amplitudes and the survival of a forming spot still require calculation or measurement. [Note I](#note-i) gives the response-function approach. The 0.13 to 0.14 coefficient for crowding was measured. Its forward calculation for competing strong writes remains open. The later weak-shade calculation in [Chapter 23](#ch-reader-recovers) concerns a distinct intervention.
 
@@ -114,7 +114,7 @@ A fixed reader could lose the spot entirely when it crossed four cells. A tracki
 
 []{#fig-survival-memory-readout}
 
-![[Figure 58.]{.figno} One displacement with three consequences. It lets the spot persist, it encodes the disturbance in relation to a reference, and it can carry the spot out of a fixed reader’s window. The last panel illustrates a possible later crossing and is not a measured trajectory.](media/file57.png){fig-alt="Figure 58. One displacement with three consequences. It lets the spot persist, it encodes the disturbance in relation to a reference, and it can carry the spot out of a fixed reader’s window. The last panel illustrates a possible later crossing and is not a measured trajectory."}
+![[Figure 58.]{.figno} One displacement with three consequences. It lets the spot persist, it encodes the disturbance in relation to a reference, and it can carry the spot out of a fixed reader’s window. The last panel illustrates a possible later crossing and is not a measured trajectory.](media/file57.png){fig-alt="A circle shifts away from a cut, first within the reader’s dashed range and then across its edge."}
 
 ### What has survived the change?
 

@@ -1,158 +1,280 @@
 ## 31. Red, a replacement, and the witness {#ch-red-replacement-witness}
 
-The apple is still next to the magnet. Look at it for a moment. I’ll wait before I ask its color.
+The apple is still next to the magnet. Turn it a little and you’ll find a thin streak of yellow running up through the red. Hold the point of your pencil just where the streak runs out.
 
-By the time you say “red,” you’ve already seen it. Your answer tells me something about the quiet interval we just spent together. I can look for myself or ask you to match the color. I can even say “red” back to you. I can’t give you that first look again.
+From my chair I can see your fingers, the blunt end of the pencil and a good deal of the apple. The apple itself is in my way. To see what brought your hand to a stop I’ll have to come round the table.
 
-I’ll call the physical organization through which you give that account the **[narrator](#g-narrator){.term}**. It may overlap with the visual reader, the parts of eye and brain involved in seeing the apple by reflected light. I don’t know how to draw those boundaries on an anatomical map. I’ll start by asking when a difference in one process can matter to the other.
+What it’s like for you to see the red consists in the physical relationships that make up that seeing. Change the form of the seeing itself and you change something about what it’s like, even if the change escapes every means you have of noticing it.
 
-### What makes it the red you saw?
+Which relationships make up the seeing? Suppose I changed a molecule in your visual cortex while you looked at the apple. I could point to the place on a map, tell you what the molecule did there and even show you how it helped you guide the pencil. Would that entitle me to say I’d changed something about the look of the apple?
 
-A visual process can have a character of its own. Another process can acquire a trace from it and make the word available for speech. Each is physical, and the record has its own character, much as a photograph has its own organization quite apart from the magnet it depicts. The two processes may jointly take part in a continuing activity. Your visual encounter can help to guide that activity in ways that the speaking part of you can never recover. The three coins gave us a whole with a relationship that vanished from all the separate accounts of its parts. That possibility has not ceased because the object on the table is an apple.
+You can put the pencil down. I’ll want you to find that spot again.
 
-To **[realize](#g-realization){.term}** a quality is to be the organization whose character it is. To [read](#g-reading){.term} it is to acquire distinctions about it through a physical interaction. **[Participation](#g-participation){.term}** in a larger encounter depends on taking part in the relationships that constitute it. You could alter a relationship that participates in seeing without altering what reaches the narrator. You could also alter a finer component and preserve exactly the collective form it helps to make. The two-spin memory did that when both signs reversed together.
+### The first look
+
+[]{#mary-first-look}Frank Jackson imagined a scientist, Mary, who has learned all the physical facts about color vision in a black-and-white room. She knows what happens when someone looks at a ripe tomato, all the way from the light entering the eye to the answer “red.” She has never seen red. Open the door and let her see our apple. What has she learned? [\[102\]](#ref-mary-jackson)
+
+Give her a moment before we ask. She can follow the streak of yellow with her eyes. There’s a stretch of red on either side of it, and the two stretches meet near the spot you marked with your pencil. There’s a great deal to see even in a first look. The eye moves. What has just reached it helps to shape its next movement. Mary can see a difference across the peel before she’s ever had occasion to ask whether the apple looks the way it did yesterday.
+
+When she turns away we can offer her a tray of colored chips and ask her to pick one to match the apple. Perhaps tomorrow she’ll recognize the color at once. Laurence Nemirow and David Lewis emphasized the abilities she can gain, including the ability to imagine a color. Earl Conee distinguished knowing about a quality from being acquainted with it. [\[127\]](#ref-nemirow1990) [\[128\]](#ref-lewis1988) [\[129\]](#ref-conee1994)
+
+My answer to Jackson begins while Mary is still looking. The physical account she brought to the door could be complete and the encounter she’s having now could still be the first of its kind in her life. She now knows the character of seeing red by seeing it. I take her to be acquainted with the very thing her books described. Her new way of knowing it gives me no reason to add a further fact about what happened to the person who saw the tomato yesterday.
+
+Suppose we’d found a way of bringing about that organization of seeing in Mary inside the room. She could have had her first look there. I’d date it from the day the preparation worked, even if she’d understood how to do it years before.
+
+She saw the streak. She remembers where it ended. She can tell me.
+
+I’ve begun all three sentences with the same word. How far through Mary would I have to follow the effects of the light to get to the end of each sentence?
+
+I’ll call the physical organization through which Mary gives me her account of the look the **[narrator](#g-narrator){.term}**. It can share a good deal of its machinery with the seeing. Block’s distinction between phenomenal and access consciousness bears on what a look makes available for further use [\[64\]](#ref-block1995).
+
+To **[realize](#g-realization){.term}** a quality is to be the organization whose character it is. To [read](#g-reading){.term} it is to acquire distinctions about it through a physical interaction. The seeing, the guidance of the pencil and the telling can all [participate](#g-participation){.term} in a larger encounter. A **[witness](#g-witness){.term}** is a further organization that reads the first. You can be a witness to something you did a moment ago.
 
 []{#fig-realize-read-participate}
 
-![[Figure 95.]{.figno} Three physical relationships. A local organization has its own character. A reading process acquires distinctions about it. A coupled whole has collective relationships of its own. The narration is not outside the whole.](media/file91.png){fig-alt="Figure 95. Three physical relationships. A local organization has its own character. A reading process acquires distinctions about it. A coupled whole has collective relationships of its own. The narration is not outside the whole."}
+![[Figure 95.]{.figno} The visual and narrating processes can both take part in a larger encounter. What they do together can depend on relationships that neither records alone.](media/file91.png){fig-alt="A local triangle, an arrow to a reporting reader and a larger outline containing both show three ways of tracing the same event."}
 
-[]{#mary-first-look}Frank Jackson imagined a scientist, Mary, who studies color vision in a black-and-white room. Grant her the entire physical account of what happens when a person looks at a ripe tomato. She can follow the light into the eye and the activity onward to a spoken answer. She has never seen red. Now somebody opens the door and brings her our apple. What has happened that could not happen while she was reading? [\[102\]](#ref-mary-jackson)
+### The third visitor {#third-visitor}
 
-If Mary looks away, she now has something she may later remember, *this* look of the apple. If we offer her two patches, she can try to pick the one that matches it. These are three things worth keeping apart while she is still at the table. She came with information about an encounter of this kind. One such encounter has now occurred in her. It can give her capacities she had no opportunity to exercise in the room. How well she can recognize or name a color on first sight is a question we could ask her. The occurrence of the encounter is already new before she answers.
+A third visitor joins [the two who watched us try the jigs](#evidence-identity-alternatives). She agrees that the whole character of seeing red consists in physical relationships. She thinks she could specify them exactly and leave out a great deal of what happens in the visual cortex, including some of the work that goes into seeing.
 
-The [drawing of the load-bearing triangle](#the-triangle-that-bears-a-load) could tell Mary where a force would go. To make it bear a load somebody had to build it and put a weight on it. Similarly, Mary’s account may be complete on its own terms while the light from the apple does something her reading never did. Jackson asks whether she has discovered a fact the complete physical account left out. We hold that the first encounter gives her a new way to know the character that account describes. The fact that she is seeing it *now* is new as well. Neither gain, by itself, establishes a further fact about redness beyond the physical organization. A critic can still ask why this particular organization has this particular character. Our conjecture identifies the organization with the character. We still owe an account of which organization it is.
+“Suppose I could replace a little piece of the machinery,” she says. “You could tell the old piece from the new as soon as you looked inside. I say I could keep everything about the way the apple looks to Mary.”
 
-Suppose a replacement eye delivers exactly the same records to the narrator throughout a stated set of tests. That gives us a result about the substitute at the interface tested. To find out whether it preserves the visual encounter, we have to trace the relationships constituting that encounter, including any that never reach an explicit report. When you say “the red I saw,” the speaking process has acquired access to part of a history. Its place in that history gives us no reason to give it priority over the visual process or over a larger organization in which both participate. Which relationships constitute familiar human redness remains to be discovered. [Chapter 32](#ch-horizons) will ask how the encounter belongs to a continuing person.
+“The same shade of red?”
 
-### One lamp can miss something that another lamp keeps
+“Everything. You can have the shade, the fine edge where it meets the yellow, the way the curve of the apple carries the streak out of sight. Go on as long as you like.”
 
-We can arrange a change too small for one reader without having to make it small at all. Set two switches up and make a lamp light whenever their positions agree. Switch them both down. Both positions have changed and the lamp is still lit. From entries taken only at the lamp, somebody who came later could never tell which trial was which. Touch a switch and the distinction is there to be found. The lamp received the agreement. It never received the individual position.
+I’d like her to put her proposal on paper. She draws a line down the middle of a page. On the left she describes Mary’s first look with the original circuit in place. On the right she makes the substitution just before that look. Keep Mary’s previous history the same up to the intervention, the apple in its stand and the lamp at the same setting. Allow the eyes and the rest of the visual system to respond. Follow the same interval, from the arrival of the light until a shutter cuts it off.
 
-This differs from forgetting. In [Chapter 25](#ch-state-carries) the recovering field held an accessible record of a ring pulse. Later one could scarcely distinguish the pulsed field from the control, while the sediment held an effect of the disturbance. A difference had been readable, then had ceased to be readable there, and had left a consequence elsewhere. At the lamp it never had to be lost or exported. A count of information alone will not tell the two stories apart. Equally likely instructions to turn left and right carry the same number of bits and lead to opposite movements.
+We can run one of the two trials. A meter on the visitor’s side of the table records which circuit ran. She keeps the reading to herself. Grant her that the replacement leaves Mary with exactly the records she would otherwise have had for comparison. Even her dispositions to notice a change are preserved. The visitor can tell us which circuit ran. Mary has one look at the apple.
 
-Add a third switch and a second lamp. The first lamp follows the agreement of the left and middle switches. The new lamp follows the agreement of the middle and right switches. Call the three signs $a,b,c$. The form we will follow is the first agreement, $C=ab$. The record we will compare with it is the second lamp’s agreement, $R=bc$. We are looking at settled readings. The apparatus can have currents and transients beyond what either of these two readouts registers.
+Where does the comparison take place?
+
+On the visitor’s page, where the descriptions lie side by side. Even a perfect memory on Mary’s part would contain no trace of the look she would have had on that occasion with the other circuit.
+
+David Chalmers puts a switch within reach of the experimenter. Keep the fine-grained causal organization fixed, including all the ways attention, memory and judgment depend on one another. Imagine the appearance dancing from red to blue and back as the experimenter changes circuits, while the person remains quite unable to notice. Chalmers takes the implausibility of this consequence as a reason to expect experience to be invariant under replacements preserving that organization. [\[55\]](#ref-chalmers1996)
+
+“I could do without the meter,” the visitor says. “I could do without Mary’s answer. Give me the two circuits and let me show you what stays the same.”
+
+Suppose she can. She’s shown that a particular form survives the substitution. She also claims that this form constitutes the *whole look*. I’d like to see her earn the word *whole*. Let’s try it first where we can inspect every connection.
+
+### What two lamps can tell us
+
+There are three switches on a board. A white mark at one end of each slot tells us which way counts as up. Call the settings $a,b,c$ from left to right, with signs $+1$ for up and $-1$ for down. The first lamp lights when the left and middle settings agree. The second lights when the middle and right agree.
+
+The visitor can inspect the wiring and try all eight settings. Then I put up a screen so she can see only the lamps. On each trial I set the switches behind the screen and ring a bell when they’ve settled. She enters the pair of readings on the line for that trial. All she gets from each lamp is lit or dark.
 
 ::: {.unnumbered .unlisted .inset .worked}
-#### Worked example: Two lamps, three switches {#worked-example-two-lamps-three-switches .unnumbered .unlisted}
+#### Two lamps, three switches {#worked-example-two-lamps-three-switches .unnumbered .unlisted}
 
-Begin each trial with all three switches up. Both lamps are lit. Make the indicated change and look at the two lamps after they settle. Try to predict the readings before uncovering the last two columns.
+Start each trial with all three up. Call the first agreement the form we want to know, $C=ab$. Give a reader only the second lamp’s record, $R=bc$. Cover the middle column and see how much of it you can restore from the last one.
 
-  Flip from all up    First lamp: $ab$   Second lamp: $bc$
-  ------------------ ------------------ -------------------
-  All three                 Lit                 Lit
-  Left only                 Dark                Lit
-  Middle only               Dark               Dark
-  Right only                Lit                Dark
+| Reverse from all up | First lamp $ab$ | Second lamp $bc$ |
+|:--------------------|:---------------:|:----------------:|
+| All three           | Lit             | Lit              |
+| Left only           | Dark            | Lit              |
+| Middle only         | Dark            | Dark             |
+| Right only          | Lit             | Dark             |
 
-Every row changes at least one switch. The middle switch changes both agreements. The left switch changes the first without changing the second; the right does the reverse. The second lamp does not contain a record of everything that happened to the first.
+An exact recovery rule $C=f(R)$ exists if every preparation giving the same $R$ gives the same $C$. The first two rows defeat it. To ask whether the form settles the record, cover the last column. The first and last rows defeat $R=g(C)$. When both rules exist the columns make exactly the same distinctions.
+
+One reading can settle a particular question even when no rule works for every reading. Which preparations remain possible matters, as it did at [the notch](#ch-same-knowledge). A reader also needs the means to carry out the rule. [Note L](#lamp-variation) gives the exact errors with unrestricted translation and the bound for noisy records.
 :::
 
-[]{#fig-three-switches}
-
-![[Figure 96.]{.figno} Two physically implemented agreement readouts share the middle switch. The four changes from all up show the two agreements preserved together, changed together, and each changed alone. The diagram compares the settled binary readings.](media/file92.png){fig-alt="Figure 96. Two physically implemented agreement readouts share the middle switch. The four changes from all up show the two agreements preserved together, changed together, and each changed alone. The diagram compares the settled binary readings."}
+Here the organization we’re following is the first agreement. All we keep of the reader is the settled state of the second lamp.
 
 **A transformation can preserve the organization while changing its reader, preserve its reader while changing the organization, or change both.**
 
-Both may also be preserved at the scale in question. When the first agreement changes and the second lamp misses it, the second lamp is still doing exactly the work for which it was wired. A different switch can change the second reading while leaving the first agreement intact. What changed in the form and what changed in one record require separate checks. The lamps give us two settled outputs. Establishing a correspondence of entire reading organizations would require the stronger comparisons from [Chapter 28](#ch-joining-moving-matching).
+Try the right, left and middle switches in turn, starting afresh each time. Reversing all three preserves both.
 
-### Reading the table in both directions
+The field in [Chapter 25](#ch-state-carries) once carried a readable record of a ring pulse. As the record faded we could still find a consequence in the sediment. Our second lamp, lit throughout the reversal of the left switch, never received the news.
 
-Let $C(x)$ be the form of interest in physical realization $x$, and let $R(x)$ be its record. Cover the column headed “form.” Can the record always tell us what is underneath? It can if every realization giving a particular $R$ gives the same $C$. On the attained records there is then a function $f$ for which $C=f\circ R$. Now cover the record column instead. When every realization giving the same $C$ gives the same $R$, we have $R=g\circ C$. If both tests succeed, the columns make exactly the same distinctions. If only the first succeeds, the record can distinguish more than the form. If only the second succeeds, it preserves some of the form’s distinctions. In the two-lamp example each column can miss a change kept by the other.
+Now let the visitor use both lamps. Call her record $F=(ab,bc)$. She can tell me whether the two *outside* switches agree, although I’ve given her no lamp for that pair. If both lamps are dark, for instance, the outside switches both disagree with the middle one. They agree with each other.
 
-This is the deterministic case of a question we asked about noisy bench readers in [Chapter 27](#ch-same-knowledge). A single reading may already settle a claim when every physically credible realization that could have yielded that reading makes the claim true. Determining the form from every possible reading takes the stronger factorization just given. The load on the sealed housing showed why both tests depend on which alternatives the apparatus and its calibration give us grounds to consider. Even when a function exists on paper, the reader may have no physically available way to carry it out. For finite classical records with unrestricted processing, exact reproduction of the deterministic target from the record is equivalent to zero directed deficiency. The noisy case requires the conditional record laws, not just the set of possible record values. [Note L](#note-l) works out a bound on the variation of a form hidden from a reader and the exact translation error for the two lamps.
+She can do much better. I ask her to work out all the settings that could have given her latest entry. She puts the middle switch up in her drawing. The first lamp tells her which way to draw the left one, the second which way to draw the right. Then she starts again with the middle switch down. Every switch in the second drawing points the other way.
 
-We could manufacture an impressive agreement by assigning the same constant number to every switch arrangement. The agreement variables are worth following because their actual wiring gives them a law and lets a change reach a lamp. That is how a candidate physical form earns its place in [Chapter 30](#ch-quality). An enlarged set of preparations can expose a failed correspondence that the first table concealed. An experiment in color makes that dependence on preparation unusually vivid.
+She’s finished. There were only two ways to draw the middle switch. **The two lamps settle every question about the settings whose answer survives turning all three switches over.**
+
+### The third lamp {#third-lamp}
+
+I lift the edge of the screen. There’s one more lamp on the board, wired to light when an even number of switches point down. Count zero as even. Its sign is $G=abc$.
+
+With all three switches up, all three lamps are lit. Turn all the switches down. The two lamps the visitor has been watching stay lit. The third goes dark.
+
+[]{#fig-three-switches}
+
+![[Figure 96.]{.figno} Each row gives the visitor’s two drawings for one pair of readings. The third lamp picks out the drawing that fits the board.](media/three-lamps.svg){fig-alt="For lit-lit, lit-dark, dark-lit and dark-dark, the third lamp lights at up up up, down down up, up down down and down up down respectively. Reversing all three switches in each row turns off the third lamp."}
+
+The white marks stayed where they were. Turn the entire board round, marks and all, and every switch still points the same way relative to its mark. To change the third reading I have to change a physical relationship. Remember [the four tips on the jig](#four-tip-jig). The six distances settled every question about its rigid shape that survived a mirror reflection. The sockets on the bench could ask a question the calipers left open.
+
+The visitor proposes [a test from Chapter 28](#ch-joining-moving-matching). I’ll tell her which settings I’m going to exchange and which switches I’ll reverse behind the screen. Can she predict the next pair of readings from the present pair?
+
+Try exchanging the left and middle settings. The first lamp still has the same pair to compare. The second will now say whether the old outside settings agreed, which she already knows. In signs, writing $u=ab$ and $v=bc$, the new pair is $(u,uv)$.
+
+In fact, her two drawings will stay exact reversals through any common sequence of exchanges and flips. They’ll always predict the same pair of readings. We say the pair *closes* under these operations. Someone watching the third lamp alone can also keep an exact account. Exchanging settings leaves its sign alone and reversing any one switch changes it. [Note L proves that these are the only two nontrivial ways of grouping the eight settings that close under all 48 operations.](#closed-switch-forms)
+
+I cover the third lamp again. Both of hers are lit.
+
+“I’m going to *set* the left switch up, whichever way it’s pointing. What will your lamps say?”
+
+“The second will stay lit. I can’t tell you about the first.”
+
+I set the switch up and ring the bell. The first lamp has gone dark.
+
+“You had all three down,” she says.
+
+It takes me a moment. I’ve just wiped out the setting of the left switch and she can tell me what it was.
+
+With the left switch up, the first lamp tells her which way the middle switch points. That one hasn’t moved. She goes back a line in her notebook and picks the drawing with the middle switch down. The trick works for all eight settings.
+
+Before I touched the board she could tell me exactly which prediction she couldn’t make. Afterward she could tell me how all three switches had stood, with the third lamp covered all the while. I had to give her a new operation. She had to keep the old reading.
+
+### Which change can the look survive?
+
+“Did you need your third lamp,” she asks me, “to settle a single question about which switches agreed?”
+
+“No.”
+
+“Then what do you need your molecule for?”
+
+I’ve shown her a difference she knew about when she walked in. I owe her grounds for counting that molecular relationship among those that constitute the look. To earn her word *whole*, she owes me grounds for thinking that every relationship constituting the look survives the replacement.
+
+Draw an outline round Mary’s visual cortex and follow it for the duration of the look. A genuine change in the organization of that stretch of cortical activity changes its concrete character. The two arrangements can share a physical form, as our two switch settings shared the agreements. What they share has the same character in both.
+
+“Then the whole question,” she says, “is how much of what you’ve put inside that outline belongs to the seeing.”
+
+I go back to the board and draw a loop round the three switches. It’s exactly the outline I’d draw for the agreements, exactly the one I’d draw for the third lamp. I’ve settled which switches to include and left open which relationships I mean.
+
+Suppose I identify the look with the entire cortical organization I outlined, down to the disputed molecular relationship. The visitor establishes that her smaller set of relationships constitutes everything about the look and survives a change in that molecule. What would I give up?
+
+I’d cross out my outline. I’d keep the identity. She’d have told me, much more precisely than I could tell her, what the look consists in.
+
+Could the very form that constitutes the seeing change while everything about what it’s like stayed the same? My answer is no. Take the way the yellow tapers between those two stretches of red. Give Mary a look in which the yellow runs right across the apple and you’ve changed what she sees, even if she forgets it before you ask. Now make the difference in the taper she sees as small as you please. My answer holds even when the difference is too fine for any later comparison to recover.
+
+Why identify the character of the look with its physical form? Think of the jig again. The very arrangement of the tips that makes it right-handed accounts for its fit. When Mary guides the pencil along the narrowing streak, I take the edge she sees to be physically at work in guiding her hand. If we could trace the organization of that seeing in detail, we could ask which of its relationships does the work. If the look merely accompanies this process, why should the edge Mary sees agree so faithfully with the one her hand follows? The visitor and I agree that one account of the edge should do both jobs.
 
 ### A color our apple cannot give us
 
-In ordinary uniform illumination, light reflected from the apple registers through three classes of retinal cone with overlapping wavelength sensitivities. Take one ready pigment molecule in the [flash counter](#two-flashes-one-counter). A dim light at a wavelength it absorbs readily and a brighter light at a wavelength it absorbs poorly can give it the same chance of switching. Its response alone leaves those lights indistinguishable. A second pigment with a different sensitivity can break the tie. We may vary the spectrum, but each ordinary spectrum is a nonnegative mixture of wavelengths. Trying to stimulate only the medium-wavelength-sensitive cones this way also stimulates others. The preparations available to us cover only part of the possible combinations of cone excitation.
+Imagine two replacement eyes that agree on every apple we can bring into the room. What else can we show them?
 
-Fong and colleagues changed the physical encounter. They mapped individual photoreceptors and directed light to selected cones, aiming to excite the M cones selectively. Participants reported an unusually saturated blue-green, which the researchers called *olo*. In color matching, they needed to add white to the experimental color to match it with ordinary comparison light \[[58](#ref-fong2025)\]. This is evidence of an enlargement of the reachable color gamut under this preparation and readout, not a claim that the ideal M-only preparation was perfectly realized. No ordinary display of the figure can reproduce that percept.
+[]{#ultraviolet-and-olo}We could try the ultraviolet. Griswold and Stark let their observers’ eyes adjust to the dark and measured how faint a light they could detect. By comparing eyes with and without the natural lens, they estimated that at 350 nanometers the lens reduced sensitivity by a factor of about ten thousand. Stark also measured ultraviolet sensitivity in eyes without the lens under bright conditions. We have thresholds. We still have to ask what color, if any, the observers saw. [\[130\]](#ref-griswold-stark1992) [\[131\]](#ref-stark1987)
+
+Now take a wavelength well inside the familiar range. A light at 543 nanometers ordinarily looks green. Could we keep that setting on the laser and give you a color you’d never seen?
+
+Recall [the molecule in the flash counter](#two-flashes-one-counter). A dim light at a wavelength the pigment absorbs readily and a brighter one at a wavelength it absorbs poorly can give it the same chance of switching. Your eye has three classes of cone with overlapping sensitivities. Under uniform illumination any mixture of wavelengths that excites the M cones, most sensitive to the middle wavelengths, will excite other cones too.
+
+Fong and colleagues mapped individual cones and aimed pulses of light at the M cones. Some light spilled onto their neighbors. Even so, observers reported a blue-green of extraordinary saturation, which the investigators called *olo*. To match this patch to one made with ordinary light, they had to add white to the experimental patch. It matters which side needed diluting. The color lay beyond the range they could reach with ordinary light. [\[58\]](#ref-fong2025)
+
+On some trials the investigators deliberately missed. Each pulse landed two cones away from its target in a random direction. The matches moved back toward the ordinary color of the laser. The wavelength had stayed put.
 
 []{#fig-reachable-color}
 
-![[Figure 97.]{.figno} A diagram of reachable cone-excitation combinations. Uniform illumination yields a restricted set of mixtures; targeted retinal stimulation can reach beyond it toward the M-cone vertex. The diagram is schematic and does not reproduce olo.](media/file93.png){fig-alt="Figure 97. A diagram of reachable cone-excitation combinations. Uniform illumination yields a restricted set of mixtures; targeted retinal stimulation can reach beyond it toward the M-cone vertex. The diagram is schematic and does not reproduce olo."}
+![[Figure 97.]{.figno} Which combinations of cone excitations can we reach? The diagram shows why targeting selected cones can extend the range. An ordinary display cannot reproduce olo.](media/file93.png){fig-alt="A curved boundary encloses ordinary light mixtures inside a triangle. Targeted stimulation approaches the M corner beyond that boundary."}
 
-In the terms of [Chapter 23](#ch-reader-recovers), which preparations can we reach (controllability), and which can the reader tell apart (observability)? Two substitute eyes could agree for every apple seen in ordinary light and respond differently when individual cones are targeted. A wider set of preparations gives the proposed organization of color a more demanding test. It can reveal distinctions that the ordinary apple leaves inaccessible.
+[]{#mary-and-olo}Mary could have worked out in her room why ordinary light couldn’t reach the M corner. The observers who made the match could tell her which patch needed the white. In the language of [Chapter 23](#ch-reader-recovers), getting to a new preparation is a question of controllability. Finding out who can tell it from the old ones is a question of observability. The two eyes that agreed on every apple might come apart on this test.
 
-Make two lights from different mixtures of wavelengths, calibrated so that their excitations of all three classes of cone agree. For a reader modeled by those three responses, the lights are metamers. The retina has other light-sensitive cells, including ganglion cells that express melanopsin. Brown and colleagues used a four-primary light source to vary melanopsin excitation while holding predicted cone excitation fixed, at light levels chosen to suppress rod contributions. Under the slow presentation used in their brightness comparison, all six human participants judged the higher-melanopsin stimuli brighter \[[59](#ref-brown2012)\]. The authors also tested the matching of conventional photoreceptor responses. The cone match had left room for a visible difference in brightness. The experiment tells us nothing comparable about a new hue.
+Now leave the illumination uniform. Make two lights from different mixtures of wavelengths, calibrated to agree in their predicted excitation of each of the three classes of cone. For a reader with just those three responses the lights are metamers. What would you bet on a person’s judgment of brightness?
 
-In one experiment the accessible preparations were extended. In the other an additional physical route to a brightness distinction was tested while selected receptor excitations were kept matched. Together they show what it takes to establish a correspondence between a specified physical description and a perceptual distinction. In neither experiment does an abstract geometry by itself establish the character of seeing.
+The retina has other light-sensitive cells, including ganglion cells containing melanopsin. Brown and colleagues used four primaries to vary melanopsin excitation while matching predicted cone responses, at light levels chosen to suppress rod contributions. They also checked the match for conventional photoreceptors. In their slow comparison all six human observers judged the stimulus with higher melanopsin excitation brighter. The three cone responses had left out a distinction that mattered to brightness. The experiment gives us no comparable result about a new hue. [\[59\]](#ref-brown2012)
 
-[]{#mary-and-olo}Mary would have had something quite definite to say about olo before she ever saw it. Given the cone sensitivities, she could work out why ordinary uniform light could not reach the ideal M-only point. The observers still had to make the comparison that put the experimental color beyond the ordinary gamut. They could even tell us which side of the match needed the white light. That sequence makes room for both discoveries, a prediction about how far the ordinary gamut extends and a judgment made by an eye brought beyond it. It also suggests a way around Mary’s door. If she had a way inside the room to put her visual system into the organization of seeing red, the first encounter could happen there. Computation could help her choose the stimulus. What would matter for the encounter is whether the preparation worked.
+Here we held a proposed description of the input steady and found a visual distinction it missed. I’d welcome a proposal about the look of the apple precise enough to run that risk.
 
-### A replacement nobody notices
+### What do we keep when we say the same red? {#what-same-red-keeps}
 
-Chalmers asks us to consider a far stronger substitution. A neural circuit and its replacement preserve the fine-grained causal organization governing attention, comparison, memory and every disposition to notice. Yet whenever somebody switches between them, imagine that the apple changes from red to blue in appearance and back. Nothing accessible to the person for noticing varies. Chalmers takes the implausibility of that consequence as a reason for organizational invariance \[[55](#ref-chalmers1996)\].
+At last let Mary put the apple down and pick it up again. Her thumb is a little farther along the streak. There’s less red in its shadow. Even if we put her hand back exactly where it was, her eyes have already had one look at the apple.
 
-The switches explain how a collective form might change while a reader registers no difference. They give no particular color to that change. Before posing the replacement question, fix the organization whose character we are discussing and the reader through which we intend to compare it. Take, for example, the full physical organization of the visual cortex over the interval of the look. Let the replacement change a molecular relationship within that extent, while leaving the narrator’s records and capacities for noticing unchanged. The complete form of that cortex has changed. Under relational identity, so has its concrete character. No report is needed to confer the change. It does not follow that a particular hue comparison, or any other coarser distinction we call redness, has changed. For that claim we need to specify the comparison and derive the result. A molecular change outside the chosen extent might instead affect a coupling across its boundary. We must not move the boundary after seeing the answer.
+“The same red,” she tells us.
 
-An interface insensitive to a difference cannot provide evidence of that difference by repeating its original test. To establish a silent red-to-blue switch would require a characterization of both qualities and a substitution that changes one corresponding form into the other. The live-versus-replay test gives an example of how to test a process correspondence under conditions where later performance did change. It gives no demonstration of a covert color inversion.
+Which two things has she compared? During the first look something has to happen that can still make a difference during the second. A trace might survive in a form Mary can call to mind. Her eyes might simply have adjusted to the earlier light. We’d have to find out which consequences of the first look reached the comparison and what survived the comparison to reach her answer.
 
-#### What do we keep when we say the same red? {#what-same-red-keeps}
+Give her perfect recall. Now make the substitution between looks. She can compare the second look with the first down to the finest detail. The visitor wants to compare the second look with the one Mary would have had *the second time*, after the very same first look, if we’d left the circuit alone. No improvement in Mary’s memory supplies that missing occasion.
 
-Imagine Mary putting the apple down for a moment and looking at it again. Between the two looks a great deal has happened in the physical organization of her visual cortex. She might have moved the apple a little, or simply looked at the same patch a second time. If we take the complete form of the specified extent during each look, the relational conjecture gives us a very fine-grained notion of character. Any genuine difference in that form is a difference in its concrete character. It is not a difference in every property of the form. The question of which of those differences we call a change of red is a separate question.
+Even in the ordinary business of matching two reds, there’s a good reason to ask what the comparison kept. Go back to the two leftmost switches on the board. Look through a window at the left switch alone. Then look at the lamp that gives their agreement. Each reading sorts the same four preparations into two pairs. Try to find a pair that stays together when we go from one reading to the other.
 
-Recall the three triangles on the page. They all have three corners, but the large one is not the small one, and the one in pencil is not the one in ink. Their common form is physically there before anybody counts the corners. A word in the notebook lets us keep that form without keeping the rest. So it is with the two looks. Some relations in them may match under a specified correspondence; some may differ. A comparison Mary can make might preserve hue while setting aside the position of the apple and a great many other distinctions. The comparison has its own physical realization. It does not make the two complete encounters identical.
+![[Figure 98.]{.figno} The left window and the agreement lamp are both exact. Each splits both pairs made by the other.](media/readout-classes.png){#diagram-same-red-classes fig-alt="The window groups both settings that start with plus and both that start with minus. The lamp groups the two equal settings on one diagonal and the two unequal settings on the other."}
 
-We therefore have three kinds of comparison to make. First, do the complete physical forms match at the fixed extent? Under relational identity this is a comparison of complete characters. Second, do specified physical features match, perhaps under a transformation? A shared invariant does not depend on anybody looking for it. Third, can a given reader tell the cases apart through its actual interface? An agreement at the window is evidence of the last kind. It is not by itself proof of the second, still less of the first.
+With noise in the reading even an excellent match needs care. Pick three chips in a row along a fine gradation of reds. Mary might have trouble telling neighbors apart and easily distinguish the two ends. Two small steps can carry her across a difference she can see.
 
-Suppose we propose that a particular pattern of activity in Mary’s visual pathway fixes her experience of hue. Before the second look we owe her a description of that pattern, the interval over which to compare it and a test of hue we have reason to trust independently. Suppose the patterns match and the test gives good grounds for a difference of hue. Perhaps a longer stretch of her history matters. If we extend the interval to take it in, we have proposed a second account. The first has failed its test.
+Suppose I claim that a particular pattern of activity in Mary’s visual pathway fixes the hue she sees. Before she looks again I’ll specify the cells, the relationships and the interval, and give an independent reason to trust a particular test of hue. Let her eyes adjust to different lights on separate trials. Find cases where my pattern recurs. If her matches to fresh samples give us good grounds for a difference in hue, my proposal fails. I might want to include the preceding minute of adaptation. I’m quite free to try that. I’ll need a fresh page in the notebook.
 
-Return to two switches on the bench. The left window tells us the left sign. The agreement lamp tells us whether the signs match. Both windows give exact records, but they group the four possible preparations in different ways. If we fix the left window, the two preparations in its plus class need not agree at the lamp. There is a physically common feature in each class, and the grouping also records a particular reader’s access to that feature. We can establish which property the lamp reads by changing the signs, rather than by giving its answer a name.
+[]{#reference-over-time}I can go for months without wondering whether what looks white to me has shifted. Peter Delahunt and his colleagues asked four people to adjust a patch until it looked colorless, before and after cataract surgery. The settings shifted sharply after the operation. Over the following months they moved partway back. What seems to stay put from one day to the next can take quite a bit of keeping in place. [\[134\]](#ref-delahunt2004)
 
-![[Figure 98.]{.figno} Two exact readers partition the same four physical preparations in different ways. Shared physical features and equality of a particular record are specified separately.](media/readout-classes.png){#diagram-same-red-classes alt="Figure 98. Four preparations of two signs arranged in a two by two grid. A left-window reader groups rows; a lamp that reads agreement groups opposite corners. The two partitions differ." fig-alt="Figure 98. Four preparations of two signs arranged in a two by two grid. A left-window reader groups rows; a lamp that reads agreement groups opposite corners. The two partitions differ."}
+### Which red? {#hue-mixture}
 
-A deterministic record gives an exact class of preparations that produce the same result. For noisy records we can ask whether the distributions are equal, or how well a specified reader can distinguish them under a fixed test. Approximate indistinguishability need not even be transitive. Two small differences can accumulate to one a reader detects. When Mary and her visitor say “the same red,” we must find out what they have compared and what their reading retains. We should not presume that a spoken word, a match judgment or a particular neural statistic has retained every distinction belonging to the hue.
+Turn the apple slowly. A glint from the window runs across the peel. You can follow one freckle as the bright patch passes over it.
 
-We can also ask which of today’s agreements survive tomorrow’s encounters. In the switch box of [Chapter 28](#transforms-of-readings) a swap brought a hidden sign into view. A later probe might likewise distinguish two preparations that agree at the first visual interface. Fix the extent, the comparison, the stimuli and the allowed subsequent probes before looking at the result. That is a way to test a candidate physical invariant for a particular quality without first declaring two complete experiences identical. It does not yet identify the invariant that underlies Mary’s hue comparisons.
+Suppose I want to build an eye that can keep track of the freckle through that change. In a simple model the peel sends back some light colored by the pigment and some light the color of the window. Give the three cone responses as shares of their total and mark the result on a chart. More light from the window draws the mark straight toward the point for the window itself. As long as some light from the pigment still reaches us, the direction from the window’s point stays the same.
 
-[]{#spectrum-and-symmetry}Imagine Mary and a second visitor holding the apple between them. Both call it red. The second visitor has used that word for ripe apples all her life. Could apples nevertheless look to her the way green leaves look to Mary? Agreement about the word takes us only as far as the public use they have learned. If the visitor’s memories and comparisons went along with the proposed exchange of hues, asking her whether anything seemed wrong might be a particularly poor test.
+That gives the builder a reason to keep a direction. Does Mary see the same hue all along that line?
 
-Physical identity excludes an inversion that preserves the entire physical reality of the encounter. The relational conjecture excludes one that preserves every constitutive relationship at the specified extent. An exchange that changes the organization is a different proposal. It may preserve a person’s spoken answers and still alter what it is like for the fixed organization at the complete scale. A silent exchange of two particular familiar hues is a more specific claim: we have to characterize the two forms and the comparisons to which the exchange refers. A difference in wiring alone supplies neither identification.
+She makes a little patch of light match the red of the apple. I put a second patch beside it, a red washed out with white.
 
-Lay out colored chips for Mary and her visitor. Without naming any colors, ask each of them which two look most alike. Across a range of samples we can compare the pattern of those answers. A square of identical corners would give us no way to name its top left corner until we fixed an orientation. A set of colored chips might have more landmarks. The strongest yellows in a Munsell color solid occur at higher lightness than the strongest reds or blues. Darkening a yellow can bring it into the region we call brown, while a dark blue can still look blue. A proposed exchange that fails to preserve such comparisons gives us a test to try. [\[103\]](#ref-inverted-byrne)
+“Same hue?” I ask.
 
-The same difficulty meets Mary from the other side. Suppose two unfamiliar chips have exactly the same relations to everything she can use as a landmark. She can see that they differ and still be unable to tell which one her books called red. A known sample of ripe tomato under the same light, or an instrument that identifies a specified stimulus, can anchor a name. A distinctive pattern can also help, if she already knows how the pattern maps to the names and can make the comparisons it calls for. Now hold the landmarks fixed and try exchanging two chips. If the exchange changes a measured comparison, it predicts an answer we can check on another trial. Even a unique fit between two sets of judgments would tell Mary only which chips occupied corresponding places in this test. [Note J describes how to put one proposed exchange and one proposed naming rule to a test.](#hue-comparison-tests)
+She adjusts the second light a little. “Now it is.”
 
-[]{#graded-color-comparisons}Genji Kawakita and colleagues tried a comparison of this kind with similarity judgments for 93 colors. They gave their alignment procedure no list telling it which stimulus in one group went with which in another. From the pattern of judgments it recovered a correspondence between groups with typical color vision. The same procedure did not recover that correspondence between a typical group and a group with color-vision differences. The identities of the displayed samples gave the researchers a way to check the result *after* the alignment. There are better and worse matches by this test. It gives us evidence about groups’ judgments and a reason to investigate their physiological differences. It cannot certify that this visitor had the same experience of this apple as Mary. [\[104\]](#ref-kawakita-color)
+Suppose I keep just what the two reds have in common. I’d like to know how far I can get with it. I find a third light that just takes the color out of the paler patch when I add it. What will happen when I add exactly that much of the same light to the richer red?
 
-[]{#bar-for-two-observers}What could we predict about Mary and her visitor individually? With four independently adjustable sources of light we could find two mixtures that match for Mary at a fixed place in her field of view. Her visitor might distinguish those same mixtures. Asano and colleagues measured differences between individuals making judgments of this kind [\[122\]](#ref-asano-display). Suppose measurements made beforehand also give us a pair that matches for the visitor and differs appreciably for Mary. Paint a tilted bar with one mixture and its surround with the other, then exchange the pair of mixtures for the one chosen for the other observer. Before either visitor sees a bar, we could say who should be able to tell us its tilt on each set of trials. The display would have to preserve the matches right across the bar. [Note J gives the conditions for that prediction.](#spectral-bar)
+Try it first on paper. Mark a point for white. Take a step toward red for the first patch and two steps in the same direction for the second. Put the third light one step on the other side of white. Arrange the amounts so mixing two lights puts us halfway between their marks. The first mixture lands on white. The second lands half a step toward red.
 
-Cohen and Dennett warn of the empirical difficulty of separating experience from every possible functional consequence \[[60](#ref-cohen2011)\]. Our answer involves a commitment on the investigator’s side as well. Name the physical form, the reader, the allowed preparations and interventions before taking the new readings. Work out which differences should reach which readers. A failed prediction counts against the proposed characterization. Changing the name of the organization afterward cannot rescue that test. The spring and the spot gave us this discipline at smaller scales. Color deserves at least as demanding an account.
+I kept the direction from white and threw away the distance. The third light has just asked for it back.
+
+Three shares that add up to one leave us two numbers to plot. If the light from the window falls strictly inside the range we can mix and looks white to Mary, we can go all the way round that white on the chart. There’s our circle of directions. What happens along a radius is a question for Mary. Adding white can shift the hue as well as wash out the color. She had good reason to reach for that adjustment. [\[133\]](#ref-abney1984)
+
+[Note J](#mixing-directions) gives a curious result. In the ideal model I can ask just one question after mixing. Is there any color left? If you have to equip me in advance to answer for *any* light I might add, you have to keep every distinction between the points on our chart. Here I get to set the proportions in the mixture.
+
+Which point is red? A point earns its place by the distinctions that pick it out. Find which lights will take it to white, which ones it will match and how those answers change as the eye adjusts. How much freedom have we left to exchange that red with another hue?
+
+### Could we exchange two colors? {#color-exchange}
+
+[]{#spectrum-and-symmetry}Imagine Mary and a friend holding the apple between them. Both call it red. Could apples look to her friend the way green leaves look to Mary? If the memories and comparisons went along with the exchange, asking her friend whether anything seemed wrong might be a particularly poor test. [\[103\]](#ref-inverted-byrne)
+
+Physical identity rules out an inversion that leaves the entire physical reality of the encounter intact. Relational identity rules one out when every relationship constituting the look is preserved. An exchange of wiring could change the look while preserving the spoken answer. To say that two particular familiar hues have traded places we have to identify both of them.
+
+Lay out colored chips. Without naming any colors, ask each woman which two in a group look most alike. We can try matching the patterns of their answers. In a square with four identical corners, any corner could be matched to any other until we fixed an orientation. A color solid has useful landmarks. The strongest yellows in the Munsell solid occur at higher lightness than the strongest reds or blues. Darkening a yellow can bring it into the region we call brown. A dark blue can still look blue.
+
+Suppose two unfamiliar chips bear exactly the same relations to every landmark Mary can use. She may see that they differ and still have no way of telling which one her books called red. A ripe tomato under the same light, or a calibrated instrument that identifies a specified stimulus, could anchor a name. So could a distinctive pattern of comparisons if she knew how the pattern went with the names. Hold the landmarks fixed and try a proposed exchange. Wherever it changes a predicted judgment we have a test. [Note J works through the exchange and the naming problem.](#hue-comparison-tests)
+
+[]{#graded-color-comparisons}Genji Kawakita and colleagues asked people to judge the similarity of 93 colors. Could they match the colors across groups using only the pattern of judgments? They kept the stimulus labels aside to check the answer. They recovered the correspondence between groups with typical color vision. The method failed between a typical group and a group with color-vision differences. Even a unique fit would leave open how alike the looks were for two particular people. [\[104\]](#ref-kawakita-color)
+
+[]{#bar-for-two-observers}I’d like to try a prediction about Mary and her friend individually. Asano and colleagues measured differences between people making color matches on a four-primary display [\[122\]](#ref-asano-display). Suppose we find two mixtures that match for Mary and differ appreciably for her friend. Find a second pair with the advantage reversed. Use independently controlled four-primary pixels to draw a tilted bar in one mixture against a surround in the other, checking the matches right across the bar. Change pairs and the advantage should change hands. [Note J gives the controls and scoring.](#spectral-bar)
+
+Let Mary keep her calibration sheets. Ask her to circle the pair on which she expects to do little better than chance. Only then do we toss a coin for the tilt of each bar. At the end of the afternoon we can check her prediction about her own sight against her scores on the two sets of trials.
+
+Cohen and Dennett press the difficulty of finding empirical grounds for a difference in experience stripped of every functional consequence [\[60\]](#ref-cohen2011). If two accounts give every possible record the same chances, we can repeat the experiment as often as we like and the odds between the accounts won’t budge. Mary can discover a limit on her ability to tell us which way a bar leans. How much of the seeing has she accounted for by finding that limit?
 
 ### What a witness can contribute
 
-A **[witness](#g-witness){.term}** is a further organization that reads a first one. Somebody consulting the spring notebook tomorrow can acquire a record of yesterday’s load. Their attention will never supply yesterday’s restoring force to the spring that bore it. The same distinction applies to the encounter with the apple. Someone else might hear you describe the apple. They might also reason from an independently checked preparation and a relation already established between that preparation and your perception. In either case they need grounds for the inference about you. A record of which apple lay on the table leaves open whether you saw it at all. The character of your encounter belongs to its occurrence. Witnessing it is another encounter with its own physical history.
+Pick up the pencil again. Close your eyes and try to put the point back where you had it.
 
-A reader can read another reader, or acquire a record of its own earlier activity. The limit on a part’s capacity to record a whole applies under the stated conditions in both settings. Mutual reading may reveal something each missed separately. At the next encounter the earlier record has become part of the physical conditions under which the reader operates. We can follow the sequence as far as it goes. Each participant has its own character; no later witness has to inspect the sequence to make the first event real.
+Two looks can differ. You can notice the difference. You can remember noticing it and tell me about it. Each of those things takes some doing. If you lose the only trace of the comparison afterward you’ll be unable to recall it. The loss comes too late to alter the comparison you made. An interruption *during* the look could change the seeing itself if it caught a process taking part in it. [Chapter 33](#ch-narrator) follows some of the routes by which we find out what we’ve lost.
 
-Rosenthal’s higher-order theory allows a thought which makes a state conscious without itself being conscious. An infinite regress is therefore no necessary difficulty for the theory \[[61](#ref-rosenthal2026)\]. Our disagreement concerns what a further act can confer on an original encounter. We regard acquisition of information about an organization as a later physical event. Coleman uses higher-order awareness to explain how qualities become available to a subject \[[62](#ref-coleman2016)\]. Mihálik asks how that would account for the phenomenology of awareness itself \[[63](#ref-mihalik2022)\]. Our proposal locates the character of the reading relation in its own organization as well. We still owe a physical account of what reaches memory, report, shared action or a continuing person’s history.
+On Rosenthal’s account a higher-order thought can make a mental state conscious while remaining unconscious itself. He can stop the regress there [\[61\]](#ref-rosenthal2026). My disagreement concerns what a witness can confer. I hold that the seeing has its character in the seeing. Becoming aware of having seen is another occurrence with a character of its own. Coleman gives higher-order awareness a role in making qualities available to a subject. Mihálik asks what accounts for the phenomenology of awareness itself [\[62\]](#ref-coleman2016) [\[63\]](#ref-mihalik2022). I give the same answer for awareness as for the first look. Its character consists in its own physical organization.
 
-Block’s distinction between phenomenal and access consciousness bears on why seeing, being able to report, and having something available to a continuing subject can call for different tests \[[64](#ref-block1995)\]. A person’s report is especially good evidence of what their narrator reached. A hand adjusting its grip, a choice between alternatives, or a memory altering a later act can give evidence through other interfaces without a spoken report. Neural measurements and interventions provide others still. Which of these distinctions belongs to the encounter is a question for the routes and relationships that realize it. No one of these records inventories them all.
+I come round the table. The point of your pencil is just short of the end of the yellow. There’s a little thread of it running on into the red.
 
-### What the calculation can carry forward
+“Did you see that last bit?”
 
-In Part VII we saw how two independent readers can come under a joint constraint when we connect them. Even with both working perfectly, we can change what reaches them by switching from series to parallel. This gives us a way to study how forms combine and change. Saying that a Bell pair or an exchange of words has character commits me to very little about its resemblance to a human sensation.
+You open your eyes and lean over the apple. “I see it now.”
 
-In [Chapter 4](#ch-orders) four perfectly copied signs had a fourth cumulant of −2 and no irreducible fourth-order information. A copying process, the resulting four records, and the analyst’s statistic are distinct physical realizations. Adding up the sizes of cumulants won’t tell us how much quality there is. The same applies whenever someone changes a label, a prior over saved records or the axes of an image. To make a claim about a changed quality, tell us what changed in the physical form, and at what scale.
+I can see it too. I thought I’d find out what stopped your hand the first time if only I could come round to your side of the table. I’m standing beside you now, with a good view of the very place, and I’m still in need of a piece of your history.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-30 .unnumbered .unlisted}
 
 Kept
-: To realize a quality is to be the organization. To read it is to acquire distinctions about it. To participate is to take part in the relationships of a larger organization. None of these replaces another.
-: The narrator participates in the encounter. Nothing requires the whole experience to reach it.
-: Silent qualitative change is possible. A part cannot in general register every change in its whole, but that theorem does not establish which changes belong to a familiar human quality. The two directions of factorization are separate tests. The two lamps show why.
-: Quality does not need a witness. A witness is another organization with a quality of its own.
+: What it’s like to see the red consists in the organization of the seeing. A change in that form changes the look even when the narrator misses it. The same tissue can sustain several forms. A change in one can leave another intact.
+: The pair of agreement lamps settles every question about the settings preserved by a common reversal. The third lamp reads a relationship the reversal changes.
+: A direction on the chart can survive a glint on the peel. To predict which mixture will look colorless we need to know more, and we need Mary to check the chart.
+: Seeing, noticing and remembering can overlap. A later witness has no work to do to give a completed look its character.
 
 Crossed out
-: Nothing new here. In the last chapter we gave up the idea that a reader’s powers of discrimination settle every question. That idea would have ruled out silent change by definition.
+: I gave Mary a second look to settle the visitor’s question. Even perfect recall of the first gives her the wrong occasion for that comparison.
 
 Open
-: Which organizations have the familiar qualities, red among them? We can’t yet say whether red and blue could be exchanged. Choose a correspondence in advance and test it on fresh preparations.
-: Whose encounter is it? What makes several readers one subject, if anything does?
+: Which relationships constitute the look of the apple? Test a proposed form against a change of adaptation and predict a fresh match. For a proposed exchange of hues, say which landmarks stay fixed.
+: What makes the look, the movement of the pencil and the answer parts of one person’s history?
 
 Words
-: New: [realization](#g-realization), [participation](#g-participation), [narrator](#g-narrator), [witness](#g-witness); revised: [reader](#g-reader) (sense 4).
+: [realization](#g-realization), [participation](#g-participation), [narrator](#g-narrator), [witness](#g-witness) and [reader](#g-reader) (sense 4).
 :::

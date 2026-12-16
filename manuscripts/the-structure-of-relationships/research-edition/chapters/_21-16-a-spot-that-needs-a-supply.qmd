@@ -41,7 +41,7 @@ The numerator is the measured lifetime of the organization. The denominator is t
 
 []{#fig-fed-spot}
 
-![[Figure 43.]{.figno} The fed spot. Fuel flows in from the reservoir and product is removed. The turnover time of the material is about 9.35 units, and the spot was watched for 20,000.](media/file42.png){fig-alt="Figure 43. The fed spot. Fuel flows in from the reservoir and product is removed. The turnover time of the material is about 9.35 units, and the spot was watched for 20,000."}
+![[Figure 43.]{.figno} The fed spot. Fuel flows in from the reservoir and product is removed. The turnover time of the material is about 9.35 units, and the spot was watched for 20,000.](media/file42.png){fig-alt="Arrows bring fuel toward the central spot and carry product away. The observation lasts about 2,140 turnover times."}
 
 To estimate a mean lifetime under continuing noise, we would first have to decide how far the shape may change and still count as one spot. The first time it passes that limit is the *first-exit time*. We would then need repeated runs under the stated noise. The five observations ending at 20,000 supply lower bounds under their actual conditions. A perfectly symmetric spot at the neighboring setting $k=0.066$ lasted longer still. In [Chapter 17](#ch-possible-responses) a small disturbance at that setting will matter.
 

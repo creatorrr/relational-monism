@@ -14,11 +14,11 @@ Similar shapes can occur in readers with different powers of discrimination. The
 
 ### Comparison of record families
 
-Let A and B be finite families of records for the same alternatives h. Use d(ρ,σ)=‖ρ−σ‖₁/2 and physical translation channels T. The forward deficiency ε(A→B) is the infimum over T of sup_h d(Tρ_h^A,ρ_h^B). The same translator must work for all alternatives.
+Let A and B be finite families of records for the same alternatives h. Use d(ρ,σ)=‖ρ−σ‖₁/2 and physical translation channels T. The forward deficiency ε(A→B) is the infimum over T of $\sup_h d(T\rho_h^A,\rho_h^B)$. The same translator must work for all alternatives.
 
 The full set of CPTP maps in finite dimensions is compact, as is the full set of finite classical stochastic matrices of fixed size. Zero deficiency therefore gives exact simulation. If you restrict the translators, check that the optimum still exists.
 
-Apply the admissible translators T_AB and T_BC in sequence. The triangle inequality and contraction of trace distance give:
+Apply the admissible translators $T_{AB}$ and $T_{BC}$ in sequence. The triangle inequality and contraction of trace distance give:
 
 ::: {#eq-nh1 .display-equation}
 $$\varepsilon(A\to C)\leq\varepsilon(A\to B)+\varepsilon(B\to C),$$ [(75)]{.eqno}
@@ -30,9 +30,9 @@ The inequality holds if the class of admissible translators is closed under comp
 
 Exact simulation in both directions on the given family does not require an inverse on the full microscopic state space. A compression is lossless on a family exactly when recovery is possible on that family. A reference-assisted test of quantum channels, such as a norm of the channel difference, can give more information than comparisons on selected unentangled inputs.
 
-For a pair h,h′, the translated source records are within ε of the two target records. Contraction gives d_B(h,h′)≤d_A(h,h′)+2ε. Half the largest positive gap gives a lower bound on ε, without settling the full comparison. The directed profile keeps every positive gap and can assign prior or task weights.
+For a pair h,h′, the translated source records are within ε of the two target records. Contraction gives $d_B(h,h')\le d_A(h,h')+2\varepsilon$. Half the largest positive gap gives a lower bound on ε, without settling the full comparison. The directed profile keeps every positive gap and can assign prior or task weights.
 
-Average-case deficiency uses ∑\_h π_h d(Tρ_h^A,ρ_h^B) in place of the worst-case error and still selects one translator for all alternatives. Averaging pairwise gaps does not give the average translation error. The individual distances can be symmetric even when substitution works in only one direction.
+Average-case deficiency uses $\sum_h\pi_h d(T\rho_h^A,\rho_h^B)$ in place of the worst-case error and still selects one translator for all alternatives. Averaging pairwise gaps does not give the average translation error. The individual distances can be symmetric even when substitution works in only one direction.
 
 Classical Blackwell comparison characterizes exact simulation using all bounded decision problems. With the total-variation (TV) normalization used here, a translator whose error is at most ε increases the expected loss of a simulated decision rule by at most ε when the loss takes values in \[0, 1\]. Apply the target decision rule to the simulated records and use the total-variation inequality for expectations.
 
@@ -59,7 +59,7 @@ For the Gaussian bench with independent detectors, d(D)=2Φ(D/(2σ))−1. For tw
 
 For row separation 0.116 and σ=0.05, d=0.7539512. Adding a detector with separation 1.08 gives a distance of one to the reported precision. Half the difference is 0.1230244, a lower bound on the full forward deficiency. The larger detector set includes the smaller set, so the reverse error is exactly zero.
 
-The review gives the eight-reader directional loss fractions. The arrays and the program that calculates these fractions are not in the archive.
+[Note G](#numerical-record) gives the limits on checking the reported directional losses of the eight readers.
 
 For a classical Markov kernel E, define η(E)=sup\_{p≠q}d(Ep,Eq)/d(p,q). The coefficient is in \[0, 1\]. Apply the bound for each kernel in sequence to get $\eta(F\circ E)\leq\eta(F)\eta(E)$. The same bound applies to the certainty for the Markov chain H→A→B→C with equal history priors. There must be no extra path from H to B or C.
 
@@ -161,11 +161,9 @@ For exact establishment return to the [grounded histories](#grounded-reading-his
 
 ### When is it worth opening the housing? {#inspection-threshold}
 
-On either bench the technician draws a housing at random from a batch with equal numbers of connections and gaps. A single gauge lights green on nine tenths of connections and one tenth of gaps. With those starting odds, the probability of a connection after a green is $p=0.90/(0.90+0.10)=0.90$.
+Half the housings have a connection. A green light comes on for nine tenths of connections and one tenth of gaps. Given green, the chance of a connection is $p=0.90$.
 
-A signature lets the next shift proceed. If the housing is connected, proceeding costs no extra time. Over a gap it costs $D>0$ minutes of rework. The technician can also inspect the joint for $c$ minutes before the next shift needs the entry. Inspection settles which housing she has while its contents are still as they were on the pull. Either housing takes the same time to inspect.
-
-The workshop aims to lose as little bench time as possible on average. Signing now costs $(1-p)D$ minutes on average because only a gap incurs the rework. Inspecting costs $c$ minutes. Signing meets the workshop’s rule when
+Signing over a gap costs $D>0$ minutes of rework. Otherwise signing costs nothing. Inspecting the unchanged joint settles the question at a cost of $c$ minutes in either case. To minimize expected delay, sign when
 
 $$
 (1-p)D\leq c
@@ -173,9 +171,7 @@ $$
 p\geq 1-\frac{c}{D}.
 $$
 
-At equality the two choices cost the same on average. A one-minute inspection gives a threshold of $0.75$ at the bench with four minutes of rework. After a green, signing costs $0.10\times 4=0.4$ minutes on average, so the technician signs. With forty minutes of rework the threshold rises to $0.975$. Signing costs $0.10\times 40=4$ minutes on average, so the technician spends the minute inspecting.
-
-The threshold applies to the use authorized by this signature. An entry certifying that the joint was inspected requires an inspection at either bench. [Return to the two technicians and their work orders.](#signing-at-two-benches)
+At equality either choice serves. For a one-minute inspection and four minutes of rework the threshold is 0.75. Given green, sign and risk an average loss of 0.4 minutes. With forty minutes of rework the threshold rises to 0.975. Now inspect. Certifying an inspection would require opening the housing on either bench. [Return to the work orders.](#signing-at-two-benches)
 
 ### Can the second lamp follow a fresh challenge? {#challenging-the-wiring}
 
@@ -266,7 +262,7 @@ To learn whether the lamps follow the housing, the technician could record the s
 
 For matching finite tensor decompositions, permute the sites and apply a product of local unitaries to all cumulants. The transformation is covariant at every order, including order one. Agreement of the transformed hierarchies is a structural congruence. Reconstruction then gives agreement of the states.
 
-With all orders and strictly positive weights, D_K = \[∑\_S α\_\|S\| ‖K_S−L_S‖₂²\]\^(1/2) is a metric on the aligned coordinates of normalized states. Minimizing over a compact group of isometries gives a metric on the corresponding orbits.
+With all orders and strictly positive weights, $D_K=(\sum_S\alpha_{|S|}\|K_S-L_S\|_2^2)^{1/2}$ is a metric on the aligned coordinates of normalized states. Minimizing over a compact group of isometries gives a metric on the corresponding orbits.
 
 The Hilbert–Schmidt metric compares structures and has no general data-processing inequality. For example, use p=(1/2,1/2,0,0) and q=(0,0,1/2,1/2). Combine outcomes one and two, then outcomes three and four. The squared Euclidean distance increases from 1 to 2. Trace distance and operational deficiency have different guarantees.
 
@@ -276,11 +272,11 @@ Including the traceless part of each one-site operator gives an orthogonal gradi
 
 Independence requires zero crossing terms, and complementarity requires incompatible measurements. The angle does not establish either. Readout features can also be orthogonal in an L² inner product that depends on the ensemble. For fair independent signs a and b, E\[a(ab)\]=E\[b\]=0, although both features use a. Changing the probabilities for b changes the overlap.
 
-For N qubits, expand ρ = 2\^(−N)∑\_P t_P P with t_P = Tr(ρP), where P ranges over products of Pauli matrices and identities. Let A_k=∑\_{wt(P)=k}t_P² be the sector lengths \[[10](#ref-wyderka2019)\]. Orthogonality Tr(PQ)=2\^N δ_PQ gives ∑\_k A_k=2\^N Tr(ρ²), a sum conserved under closed unitary evolution.
+For N qubits, expand $\rho=2^{-N}\sum_P t_P P$ with $t_P=\operatorname{Tr}(\rho P)$, where P ranges over products of Pauli matrices and identities. Let $A_k=\sum_{\mathrm{wt}(P)=k}t_P^2$ be the sector lengths \[[10](#ref-wyderka2019)\]. Orthogonality $\operatorname{Tr}(PQ)=2^N\delta_{PQ}$ gives $\sum_k A_k=2^N\operatorname{Tr}(\rho^2)$, a sum conserved under closed unitary evolution.
 
 For the partial SWAP, A₀=1, A₁=0, A₂=3(c⁴+s⁴), and A₃=6c²s². Their last two terms sum to A₂+A₃=3, with Tr ρ²=1/2. The two- and three-site moments equal the corresponding Pauli components of the connected residuals here because the one-spin states are maximally mixed.
 
-In general, moment sectors and cumulant weights are different nonlinear coordinates. The conservation law applies to purity. It does not give an additive charge of connected correlations. The script checks the sector formulas at 17 angles with the explicit 8×8 density matrix and all 64 Pauli products.
+In general, moment sectors and cumulant weights are different nonlinear coordinates. The conservation law applies to purity. It does not give an additive charge of connected correlations. We checked the sector formulas at 17 angles with the explicit 8×8 density matrix and all 64 Pauli products.
 
 Apply the same translation or rotation to all position arguments of a multilocal kernel and change the internal observable indices consistently. Consider differentiable dynamics that commute with translation and have a continuous family of translated stationary solutions. The derivative of a solution along translation is then a zero mode of the linearization. A grid, a boundary, or a physical reference can break this symmetry.
 
@@ -290,7 +286,7 @@ Moving the apparatus and object together can keep external relations that change
 
 ### Compatibility, boundaries and mixtures
 
-Let P=Z_AZ_BZ_C and Q=Z_CZ_DZ_E be commuting parity constraints. For \|a\|,\|b\|≤1, the state (I+aP+bQ+abPQ)/32 is positive. Its eigenvalues are (1+ap)(1+bq)/32 for $p,q\in\{\pm1\}$. The only possible nonzero connected terms above order one occur on ABC, CDE, and ABDE. Their coefficients in the normalized Pauli representation are a, b, and ab.
+Let $P=Z_A Z_B Z_C$ and $Q=Z_C Z_D Z_E$ be commuting parity constraints. For \|a\|,\|b\|≤1, the state (I+aP+bQ+abPQ)/32 is positive. Its eigenvalues are (1+ap)(1+bq)/32 for $p,q\in\{\pm1\}$. The only possible nonzero connected terms above order one occur on ABC, CDE, and ABDE. Their coefficients in the normalized Pauli representation are a, b, and ab.
 
 No partition into two disjoint nonzero smaller cumulants contributes to these supports. In the exact case a=b=1, the joint preparation has a fourth-order relationship that neither constraint alone has. The construction gives a compatible preparation for these constraints, without specifying a general method for combining marginals. For the dynamics of connected devices, use channel or comb composition \[[47](#ref-chiribella2009)\].
 
@@ -304,7 +300,7 @@ $$\begin{aligned}&L(A\cup B)+L(A\cap B)\\&\quad\leq L(A)+L(B).\end{aligned}$$ [(
 
 For disjoint A and B, $L(A)+L(B)-L(A\cup B)$ is nonnegative. An edge that meets both sets but not the exterior contributes twice its weight. An edge that meets all three contributes once, and the other edges cancel. These weights compare the structures without specifying dynamics for joining them.
 
-Block mutual information across the cut is I(A:Aᶜ)=S(A)+S(Aᶜ)−S(V). Strong subadditivity makes it another symmetric submodular function. Compare it with leakage when different sites contain copies of the same fact. For $\mu_i\in[0,1]$, the threshold sets A_θ={i:μ_i≥θ} give this continuous relaxation:
+Block mutual information across the cut is I(A:Aᶜ)=S(A)+S(Aᶜ)−S(V). Strong subadditivity makes it another symmetric submodular function. Compare it with leakage when different sites contain copies of the same fact. For $\mu_i\in[0,1]$, the threshold sets $A_\theta=\{i:\mu_i\ge\theta\}$ give this continuous relaxation:
 
 ::: {#eq-nh4 .display-equation}
 $$\begin{aligned}&\int_0^1 L(A_\theta)\,d\theta\\&\quad=\sum_S w(S)(\max_{i\in S}\mu_i-\min_{i\in S}\mu_i).\end{aligned}$$ [(78)]{.eqno}
@@ -344,7 +340,7 @@ Reader A sees an empty notch with probability 3/8 and posterior 1. It sees an oc
   1 ≤ λ ≤ 4       7/8 − λ/8                 3/4
   λ ≥ 4                 3/8                 3/4
 
-As λ increases without limit, the reader must pass or be correct. The answer rates are 37.5% and 75%. The script `analysis_data/notch_wager.py` calculates the rates for all six notches from the field-run register and writes `notch_wager.txt` and `notch_wager.json`.
+As $\lambda$ grows, an error eventually costs more than passing on every ambiguous case. Applying the rule to all six notches gives answer rates of 37.5% and 75%.
 
 All 330 three-site readers of [Chapter 27](#ch-same-knowledge) tie at 87.5% on correct guesses. With a pass, the six readers with both adjacent corners answer on 75% of trials; the 108 with only one answer on 62.5%. Of the 216 readers with neither adjacent corner, 204 answer on 37.5%, the rate for the notch alone. The other twelve answer on 43.75%.
 
@@ -356,7 +352,7 @@ An unbounded penalty lies outside the chapter’s bounded-loss comparison. The r
 
 For each write word in the registers of [Chapter 32](#ch-horizons), flip only the write at site i and compare the later reading at site j. The influence of i on j is the fraction of words for which the reading changes. Draw an arrow if the fraction is nonzero. The signed effect is the mean change in the reading at j between writes 1 and 0 at i.
 
-The script `analysis_data/belonging_checks.py` calculates both effects. The field-run register has 4,096 rows and a reading at time 300. At each spacing the saved fed-site table has 128 words and a reading at time 4,000. The results go to `belonging_checks.txt` and `belonging_checks.json`; `belonging_figures.py` draws [Figure 99](#fig-two-belongings) and [Figure 104](#fig-who-changes-whom).
+We calculated both effects on the 4,096 rows at time 300 and, at each spacing, on the 128 fed-site words at time 4,000. Compare [Figure 99](#fig-two-belongings) with [Figure 104](#fig-who-changes-whom).
 
 The rim has twelve arrows between different sites, each from a corner to an adjacent notch. In the table that follows, the columns give the spacing of the fed sites in cells, the number of arrows between different sites, how many of those arrows have a reverse arrow, the number of sites on a cycle, and the numbers of arrows that lower and that raise the occupation of their target. Each fraction is 0.25 (1,024 of 4,096 words), with signed effect +0.25. No arrow goes in the reverse direction, and no site is on a closed cycle. Changing a corner write changes its own reading for every word; changing a notch write does so for three quarters of the words.
 
@@ -392,7 +388,7 @@ The four joint probabilities are q, e₁−q, e₂−q and 1−e₁−e₂+q. Th
 
 Writing cᵢ=E\[Eᵢ\]=1−2eᵢ, the final reliability coefficient is E\[E₁E₂\]=c₁c₂+Cov(E₁,E₂). For n successive reversals, the coefficient is E\[∏ᵢ Eᵢ\]; it factors as ∏ᵢ cᵢ under independence, not in general. Higher-order error relationships can matter even when every pairwise covariance vanishes. For instance, choose E₁ and E₂ as independent fair signs and set E₃=E₁E₂. Each pair is independent, yet their product is +1 every time.
 
-For general finite classical records with a shared context C, a two-stage model with conditionally independent transition noise has kernel K(z\|s)=Σ~c,y~ P(c\|s)K₂(z\|y,c)K₁(y\|s,c). Marginalizing C separately in each kernel need not recover this expression. If additional dependence remains, retain the joint histories or refine C; the chain rule gives a joint kernel without imposing the conditional independence. Kernel composition is associative when interfaces retain the necessary state and context, with identity given by a faithful copy. In quantum models the corresponding composition of fixed CPTP maps is valid on their specified state spaces; correlated environments or shared quantum memories require a joint model, not separately fitted channels.
+For general finite classical records with a shared context C, a two-stage model with conditionally independent transition noise has kernel $K(z\mid s)=\sum_{c,y} P(c\mid s)K_2(z\mid y,c)K_1(y\mid s,c)$. Marginalizing C separately in each kernel need not recover this expression. If additional dependence remains, retain the joint histories or refine C; the chain rule gives a joint kernel without imposing the conditional independence. Kernel composition is associative when interfaces retain the necessary state and context, with identity given by a faithful copy. In quantum models the corresponding composition of fixed CPTP maps is valid on their specified state spaces; correlated environments or shared quantum memories require a joint model, not separately fitted channels.
 
 For two hypotheses h,h′, the total variation distance of their classical record distributions cannot increase under a fixed stochastic kernel. The same contraction holds for trace distance under a fixed CPTP map. Thus a closed chain of readers cannot recover a distinction erased from the full state transmitted to it. A shared switch, side channel or memory makes it a different chain. With a fair independent mask N and Y=SN, I(S;Y)=I(S;N)=0 while I(S;Y,N)=1 bit. For any joint classical records A,B, I(S;A,B)−I(S;A)=I(S;B\|A)≥0 and this increment is bounded above by H(B\|A). For a binary extra record the increment is at most one bit, but it may supply the entire distinction. These are bounds on records available for inspection, not a guarantee that an actual apparatus has the couplings, time or decoder to use them.
 
@@ -413,3 +409,7 @@ $$\varepsilon \geq \frac{1}{2}\sup\limits_{x,x'}\left\lbrack D\left( Q_{x},Q_{x'
 Identical initial records with perfectly distinguishable transformed records therefore force worst-case error at least 1/2. This bound is not sufficient for existence of a kernel in general. For finite classical models one can check feasibility with linear constraints on the entries of K, using auxiliary variables for absolute deviations; for finite quantum models trace distance and CPTP maps give the analogous contraction bound. If a sequence of fixed physical transformations has compatible approximate record maps with uniform errors εᵢ on the required domains, telescoping and contraction bound its cumulative simulation error by Σᵢ εᵢ (at most one in these distance conventions). This bound does not apply to independently fitted maps with unmodeled shared context.
 
 For a visual experiment specify stimuli, recording extent, readout, transformations, calibration, error tolerance and held-out test preparations before measuring. Compare a record model with the same model augmented by the predicted missing route. The test is whether that added record enables prediction of the transformed reading and whether the real apparatus uses it under intervention. This supplies a noncircular test of a proposed physical form; identifying its entire character with that form remains the relational conjecture. [Return to Chapter 28.](#transforms-of-readings)
+
+**Chapters using this note**
+
+[Chapter 26](#ch-reduced-description) · [Chapter 27](#ch-same-knowledge) · [Chapter 28](#ch-joining-moving-matching) · [Chapter 29](#ch-spring) · [Chapter 32](#ch-horizons).

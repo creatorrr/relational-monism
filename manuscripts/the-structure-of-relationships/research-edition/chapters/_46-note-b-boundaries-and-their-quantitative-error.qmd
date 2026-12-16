@@ -12,9 +12,9 @@ If their total size, the leakage, is small, then treating the sides as independe
 :::
 ::::
 
-Divide V into A and B. Let C(A,B) contain the subsets that meet both parts. If all their K_S are zero, reconstruction gives a product state. For a product state, the generating expression factors before you calculate its logarithm, so all terms that cross the cut are zero. The connected components of the hypergraph are therefore the blocks of the finest product factorization.
+Divide V into A and B. Let C(A,B) contain the subsets that meet both parts. If all their $K_S$ are zero, reconstruction gives a product state. For a product state, the generating expression factors before you calculate its logarithm, so all terms that cross the cut are zero. The connected components of the hypergraph are therefore the blocks of the finest product factorization.
 
-In $\rho-\rho_A\otimes\rho_B$, the partitions with no crossing blocks cancel. Group the others by their exact family F of disjoint crossing blocks, with union U_F. The sum over partitions that stay on each side reconstructs the corresponding marginal. Use the scalar one for an empty marginal:
+In $\rho-\rho_A\otimes\rho_B$, the partitions with no crossing blocks cancel. Group the others by their exact family F of disjoint crossing blocks, with union $U_{\mathcal F}$. The sum over partitions that stay on each side reconstructs the corresponding marginal. Use the scalar one for an empty marginal:
 
 ::: {#eq-nb1 .display-equation}
 $$\begin{aligned}\rho-\rho_A\otimes\rho_B=\sum_{\mathcal F}&\left(\bigotimes_{S\in\mathcal F}K_S\right)\\ &\otimes\rho_{A\setminus U_{\mathcal F}}\otimes\rho_{B\setminus U_{\mathcal F}}.\end{aligned}$$ [(62)]{.eqno}
@@ -22,7 +22,7 @@ $$\begin{aligned}\rho-\rho_A\otimes\rho_B=\sum_{\mathcal F}&\left(\bigotimes_{S\
 
 *In words.* The difference between the real state and the product of its two sides is built entirely from connected terms that cross the cut. Each summand takes a set of non-overlapping crossing terms and fills in the untouched sites with their ordinary marginals.
 
-Each marginal has trace norm one. Set w_S = ‖K_S‖₁ and let L sum these weights over all crossing subsets. The triangle inequality and the product rule for trace norms of tensor products give:
+Each marginal has trace norm one. Set $w_S=\|K_S\|_1$ and let L sum these weights over all crossing subsets. The triangle inequality and the product rule for trace norms of tensor products give:
 
 ::: {#eq-nb2 .display-equation}
 $$\begin{aligned}2\delta&\leq\sum_{\mathcal F}\prod_{S\in\mathcal F}w_S\\&\leq\prod_{S\in\mathcal C(A,B)}(1+w_S)-1\\&\leq e^L-1.\end{aligned}$$ [(63)]{.eqno}
@@ -33,3 +33,7 @@ $$\begin{aligned}2\delta&\leq\sum_{\mathcal F}\prod_{S\in\mathcal F}w_S\\&\leq\p
 The middle inequality adds families with overlapping blocks, whose terms are nonnegative. Combine the bound with δ≤1. The tighter sum over disjoint families is exact for the hidden-triple cut.
 
 The exponential bound gives an upper limit on the error. A weighted or truncated leakage must be at least the full unweighted sum, or include an explicit upper bound on the omitted terms. As the repeated-rare-bit example shows, large leakage alone gives no dimension-independent guarantee of large error. We make no priority claim for the bound or its use as a hypergraph diagnostic.
+
+**Chapters using this note**
+
+[Chapter 5](#ch-where-object-ends).

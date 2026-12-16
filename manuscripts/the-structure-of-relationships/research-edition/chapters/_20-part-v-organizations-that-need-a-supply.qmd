@@ -6,7 +6,7 @@ Suppose we could leave a mark on the flame that would tell us, an hour later, wh
 
 []{#fig-ladder-5}
 
-![[Figure 42.]{.figno} Part V stays on one rung, a pattern that keeps itself going, and follows it through cuts, crowding and recovery. Readers are attached only at the end.](media/file41.png){fig-alt="Figure 42. Part V stays on one rung, a pattern that keeps itself going, and follows it through cuts, crowding and recovery. Readers are attached only at the end."}
+![[Figure 42.]{.figno} Part V stays on one rung, a pattern that keeps itself going, and follows it through cuts, crowding and recovery. Readers are attached only at the end.](media/file41.png){fig-alt="The highlighted rung follows a maintained pattern into a history of disturbances, supplies and repairs."}
 
 ### From the wick to a chemical sheet
 

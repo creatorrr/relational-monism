@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="392" viewBox="0 0 720 392" role="img" aria-labelledby="title desc">
+  <title id="title">Two drawings for each pair of agreement lamps</title>
+  <desc id="desc">Read each switch toward or away from the white mark on its slot. The two settings in a row are exact reversals. The third lamp is lit in the left drawing and dark in the right drawing.</desc>
+  <defs>
+    <g id="up">
+      <rect x="-15" y="-26" width="30" height="52" rx="9" fill="#314c63"/>
+      <path d="M-6 -20H6" stroke="white" stroke-width="3"/>
+      <circle cy="-7" r="8" fill="#9de4da"/>
+    </g>
+    <g id="down">
+      <rect x="-15" y="-26" width="30" height="52" rx="9" fill="#314c63"/>
+      <path d="M-6 -20H6" stroke="white" stroke-width="3"/>
+      <circle cy="13" r="8" fill="#9de4da"/>
+    </g>
+    <g id="lit">
+      <circle r="11" fill="#08736c"/>
+      <path d="M0 -7V7 M-7 0H7" stroke="white" stroke-width="3"/>
+    </g>
+    <g id="dark">
+      <circle r="10" fill="white" stroke="#314c63" stroke-width="2"/>
+      <path d="M-6 0H6" stroke="#314c63" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="720" height="392" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="23" text-anchor="middle" fill="#233946">
+    <path fill="#f0f5f7" d="M0 92H720V166H0Z M0 240H720V314H0Z"/>
+    <path stroke="#b0c3c9" stroke-width="1.5" d="M225 10V388 M473 10V388 M0 92H720 M0 166H720 M0 240H720 M0 314H720 M0 388H720"/>
+    <g font-size="22" font-weight="bold">
+      <text x="112" y="34">Agreement</text>
+      <text x="349" y="34" fill="#08685f">Third lamp lit</text>
+      <text x="596" y="34">Third lamp dark</text>
+    </g>
+    <g font-style="italic">
+      <text x="56" y="73">ab</text>
+      <text x="168" y="73">bc</text>
+      <text x="283" y="73">a</text>
+      <text x="349" y="73">b</text>
+      <text x="415" y="73">c</text>
+      <text x="530" y="73">a</text>
+      <text x="596" y="73">b</text>
+      <text x="662" y="73">c</text>
+    </g>
+    <g transform="translate(0 129)">
+      <use xlink:href="#lit" x="25"/>
+      <text x="69" y="8">Lit</text>
+      <use xlink:href="#lit" x="137"/>
+      <text x="181" y="8">Lit</text>
+      <use xlink:href="#up" x="283"/>
+      <use xlink:href="#up" x="349"/>
+      <use xlink:href="#up" x="415"/>
+      <use xlink:href="#down" x="530"/>
+      <use xlink:href="#down" x="596"/>
+      <use xlink:href="#down" x="662"/>
+    </g>
+    <g transform="translate(0 203)">
+      <use xlink:href="#lit" x="25"/>
+      <text x="69" y="8">Lit</text>
+      <use xlink:href="#dark" x="137"/>
+      <text x="181" y="8">Dark</text>
+      <use xlink:href="#down" x="283"/>
+      <use xlink:href="#down" x="349"/>
+      <use xlink:href="#up" x="415"/>
+      <use xlink:href="#up" x="530"/>
+      <use xlink:href="#up" x="596"/>
+      <use xlink:href="#down" x="662"/>
+    </g>
+    <g transform="translate(0 277)">
+      <use xlink:href="#dark" x="25"/>
+      <text x="69" y="8">Dark</text>
+      <use xlink:href="#lit" x="137"/>
+      <text x="181" y="8">Lit</text>
+      <use xlink:href="#up" x="283"/>
+      <use xlink:href="#down" x="349"/>
+      <use xlink:href="#down" x="415"/>
+      <use xlink:href="#down" x="530"/>
+      <use xlink:href="#up" x="596"/>
+      <use xlink:href="#up" x="662"/>
+    </g>
+    <g transform="translate(0 351)">
+      <use xlink:href="#dark" x="25"/>
+      <text x="69" y="8">Dark</text>
+      <use xlink:href="#dark" x="137"/>
+      <text x="181" y="8">Dark</text>
+      <use xlink:href="#down" x="283"/>
+      <use xlink:href="#up" x="349"/>
+      <use xlink:href="#down" x="415"/>
+      <use xlink:href="#up" x="530"/>
+      <use xlink:href="#down" x="596"/>
+      <use xlink:href="#up" x="662"/>
+    </g>
+  </g>
+</svg>

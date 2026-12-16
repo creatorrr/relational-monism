@@ -22,6 +22,7 @@ For the current priorities in *The Structure of Relationships*, start with the [
 
 | Date | Note | Status | Tags |
 | --- | --- | --- | --- |
+| 2026-12-16 | [Which distinctions pick out a red?](2026-12-16-which-red.md) | open | experience, reading, evidence, constraints |
 | 2026-12-15 | [Can readings pick out the parts of a whole?](2026-12-15-can-readings-pick-out-parts.md) | open | parts, reading, quantum |
 | 2026-12-15 | [Can the forces at two handles reveal two hidden extensions?](2026-12-15-two-hidden-spring-extensions.md) | open | parts, reading, constraints |
 | 2026-12-15 | [What does complete character commit us to?](2026-12-15-what-complete-character-commits-us-to.md) | open | identity, evidence, parts |

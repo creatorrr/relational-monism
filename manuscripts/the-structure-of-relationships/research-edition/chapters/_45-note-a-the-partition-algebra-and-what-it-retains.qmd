@@ -12,9 +12,9 @@ The inverse formula recovers the full state. Each connected term above order one
 :::
 ::::
 
-Let V be the full set of labels and $\rho_S=\operatorname{Tr}_{V\setminus S}\rho$. Möbius inversion on the lattice of set partitions gives the cumulant and moment identities in [Chapter 4](#ch-orders).
+Let V be the full set of labels and $\rho_S=\operatorname{Tr}_{V\setminus S}\rho$. Möbius inversion on the lattice of set partitions gives the cumulant and moment identities in [Chapter 4](#ch-orders). In every tensor product put each block back into its labeled slots. For the partition $AC|B$, for instance, permute the factors in $AC,B$ back into the order $A,B,C$ before adding terms.
 
-The pair subtraction has zero partial trace over either site. For more sites, trace out i in the reconstruction formula. The terms with i alone in a block reconstruct the marginal on the other sites, because the state of i has trace one. The terms with i in a smaller block of two or more sites vanish by induction. These terms already account for the marginal, so the only term left, TrᵢK_S, is zero.
+The pair subtraction has zero partial trace over either site. For more sites, trace out i in the reconstruction formula. The terms with i alone in a block reconstruct the marginal on the other sites, because the state of i has trace one. The terms with i in a smaller block of two or more sites vanish by induction. These terms already account for the marginal, so the only term left, $\operatorname{Tr}_i K_S$, is zero.
 
 The cumulant is Hermitian by definition. For order two or higher, tracing out any nonempty set of sites gives zero, even the whole set.
 
@@ -31,7 +31,7 @@ This is also the dimension of the space of Hermitian operators with trace one. P
 
 When you order subsets by size, the map from moments to cumulants is triangular, with an inverse for each diagonal block. Both maps are polynomial on the affine space of Hermitian operators with trace one. The full set of cumulants determines the state. Setting some higher orders to zero can give a reconstruction that is not positive.
 
-For nonzero K_S with \|S\|≥2, the positive and negative parts have the same nonzero trace. Set m = ‖K_S‖₁/2 and ρ\_± = K_S\^±/m. These positive operators have trace one and act on orthogonal eigenspaces. Their difference has zero partial trace, so their marginals on every proper subset are equal.
+For nonzero $K_S,\ |S|\ge2$, the positive and negative parts have the same nonzero trace. Set $m=\|K_S\|_1/2$ and $\rho_\pm=K_S^\pm/m$. These positive operators have trace one and act on orthogonal eigenspaces. Their difference has zero partial trace, so their marginals on every proper subset are equal.
 
 Trace-norm duality with the operator norm gives max \|Tr(KO)\| over −I≤O≤I, attained when O is the spectral sign of K. For a pair, the subtraction uses the independent state as its reference. At higher orders, that reference can fail to be positive. The two states from the spectral construction need not be alternative histories of the physical source.
 
@@ -43,6 +43,10 @@ $$W(\lambda)=\log\operatorname{Tr}\left[\rho\bigotimes_i(I_i+\lambda_i O_i)\righ
 
 *In words.* $W$ is a bookkeeping function. Each $\lambda_i$ is a dial attached to an observable on one site. The logarithm turns products of independent contributions into sums, so differentiating once with respect to each dial in a group picks out exactly what that group holds jointly.
 
-Differentiate once in each distinct source variable in S and evaluate at zero. This gives the trace of the product of K_S and the tensor-product observable $\bigotimes_{i\in S} O_i$. Local observables that span the local operator spaces suffice to recover K_S.
+Differentiate once in each distinct source variable in S and evaluate at zero. This gives the trace of the product of $K_S$ and the tensor-product observable $\bigotimes_{i\in S} O_i$. Local observables that span the local operator spaces suffice to recover $K_S$.
 
 In a Gaussian state, scalar cumulants of linear quadratures above order two can be zero while higher density-operator cumulants are nonzero. The latter also include correlations of nonlinear observables. Connected Euclidean field generating functionals and effective actions require a choice of operator ordering and regularization.
+
+**Chapters using this note**
+
+[Chapter 4](#ch-orders) · [Chapter 7](#ch-shape-of-relationship).

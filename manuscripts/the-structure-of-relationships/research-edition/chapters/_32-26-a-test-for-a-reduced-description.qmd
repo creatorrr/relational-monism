@@ -19,7 +19,7 @@ Why was that one move so destructive? Each turn changes the sign of the product.
 
 A carpenter has the same reason to ask how a chair will be used. A simple model might predict which legs carry a weight at the middle of the seat while saying very little about the pieces of wood. Slide the weight toward a corner. If the prediction breaks down, the carpenter has a reason to examine the joints. A particular failure has told her where more detail might pay.
 
-In [Chapter 4](#ch-orders) we proposed to recover that detail in order, starting with pairs, then triples and larger groups. How much of the work did we need to do?
+How much of the detail we learned to record in [Chapter 4](#ch-orders) would you keep for the next pull?
 
 ### The method
 
@@ -29,17 +29,17 @@ The hard part begins when we keep less. Perhaps a physical channel combines the 
 
 []{#fig-framework}
 
-![[Figure 74.]{.figno} The method as a loop. Hierarchies of states and processes suggest boundaries and collective variables. Readers and compressions keep some distinctions. Dynamics and interventions test what was kept, and a failed test sends the inquiry back.](media/file73.png){fig-alt="Figure 74. The method as a loop. Hierarchies of states and processes suggest boundaries and collective variables. Readers and compressions keep some distinctions. Dynamics and interventions test what was kept, and a failed test sends the inquiry back."}
+![[Figure 74.]{.figno} The method as a loop. Hierarchies of states and processes suggest boundaries and collective variables. Readers and compressions keep some distinctions. Dynamics and interventions test what was kept, and a failed test sends the inquiry back.](media/file73.png){fig-alt="Four panels lead from states and processes through boundaries and readers to interventions. Curved arrows return from the tests to earlier choices."}
 
 Even a list of every nonzero correlation would leave us with a choice. What distinction do we need to keep? How long must it last, and what might happen meanwhile? If the claim concerns a memory, give the reader an unknown input and compare its verdict with an untouched reference. If the claim concerns a meter, state its resources and its noise, then count how often it mistakes one input for another. For a system said to maintain its own record, break the link between that record and what the system does. Measure whether it can still obtain and protect the record. Repair the link and see whether the ability returns.
 
 We owe a description three measurements. How large is the state we have to carry forward? How far do its predictions stray from the observed dynamics? Which distinctions can we still read? A meter with its pointer glued in place is wonderfully easy to predict. It earns that distinction at the price of every message we might have entrusted to it. Even a good division into parts has conditions attached. Switch on an interaction that crosses the division and yesterday’s predictions may fail.
 
-### What the orders cost and what they bought
+### Where would you spend the next reading?
 
-Our wager in [Chapter 4](#ch-orders) was that keeping successively higher orders of connected relationship would generally improve a description of a physical organization. There was a reason it was tempting. A pair can share something neither part holds alone. Three parts can share something no pair holds. Why stop looking?
+In [Chapter 4](#ch-orders) we gave ourselves a list of connected terms and time to turn over just three cards. The list could recover the joint state exactly. Could it help us choose which cards would tell us most about the last one?
 
-Expense is one answer. For labeled parts the full hierarchy grows exponentially. Locality or symmetry may let us omit much of it. Modes, low-order estimates and tensor networks offer other economies, and the physical channels within reach can limit what we need to track. We have an exact rule for transforming the hierarchy under independent channels on the parts. We have no rule of comparable generality for a field theory or a change in the algebra of observables.
+For labeled parts the full hierarchy grows exponentially. Locality or symmetry may let us omit much of it. Modes, low-order estimates and tensor networks offer other economies, and the physical channels within reach can limit what we need to track. We have an exact rule for transforming the hierarchy under independent channels on the parts. We have no rule of comparable generality for a field theory or a change in the algebra of observables.
 
 But suppose we could afford the extra orders. Would they tell us where to look?
 
@@ -51,27 +51,27 @@ Away from those deliberately constructed examples, the advantage disappeared. Fi
 
 Counting neighbors ranked the threats to the fed register quite well. Yet with the center written at spacing sixteen, a count of three gives the same prediction for twenty arrangements. In six the center survives and in fourteen it fails. Even the better guess misses six. [Where the neighbors sit](#ch-freedom) settles the tie. Ranking by the magnitudes of the connected terms alone put the outcomes in reverse order.
 
-The spot gave the higher orders a particularly fair invitation. We knew the response to each of twelve weak sources. We added the individual responses and used the sum to make predictions about 22 fresh pairs at five times the calibration strength. It found even the five pairs that would become blind. The signed hierarchy did earn a place in the experiment. It gave an exact account of what remained after the additive fit.
+The spot gives us two different decisions. First, which disturbances should we try if we want to find the detector’s blind spots? The responses to twelve weak sources taken one at a time let us predict all five nearly blind pairs among 22 comparisons at five times the strength. We used the signed terms to measure what the sum missed.
 
-For the late position of the spot on the original grid, the two coordinates of its *measured* early center gave about a sixteenfold improvement in mean error on the sixty test patterns. If we had to predict before the trial, our best forecast on that grid used both ideas. We used terms through triples to estimate the center and then followed its motion. On the finer grids a direct expansion through triples did about as well. These expansions measure changes from an empty ring. A cumulant centered on a uniform ensemble would answer a different question.
+Second, when must we give our answer? On the original grid, across sixty new patterns of four disks, an estimate from the sources missed the center at time 2,000 by 0.0125 cells on average. A second observer missed by only 0.0008 cells. That observer had seen the center at time 300 *on the very trial being predicted*.
 
-Two promising questions still await a fair trial. Given equal budgets, would the hierarchy pick better detectors in a continuous field? Could it find a useful object in a field without anyone pointing to the neighborhood first? The examples in hand establish neither result.
-
-I’d cross out the wager in its general form. An extra term earns its place when it improves a prediction we care about. The order of the term alone can’t tell us that.
-
-Crossing out the wager still leaves us its discoveries. The connected hierarchy made precise what it means for a relationship to belong to no part on its own, and what an account by parts leaves out. It gave us an exact test for independence in states and processes. Two sides are independent precisely when no connected term crosses between them.
-
-The signs of a residual gave us two ways of preparing a system that one reader could mistake for each other. Those became the look-alikes and then the self-metamers. The simplest connected term, between a label and a record, gave us a measure of certainty. Finally the signed test measured what the additive fit missed. We could watch the corrections grow in coordinates that predicted the spot poorly. That seems a fitting use for an exact chart. It can help us discover when we ought to put it down.
+Give both observers the same deadline, before the new trial begins. One estimates the late center directly. The other estimates the early center first and follows its motion. Both use the effects of individual disks, pairs and triples. Here’s how they did on all 495 patterns after the same 299 calibration runs. The last entry on each grid shows what we gain by letting the second observer wait and measure.
 
 []{#fig-positions}
 
-![[Figure 75.]{.figno} The positions taken up in the book so far, what became of each, and what each one paid for. The last is the subject of the final part.](media/file74.png){fig-alt="Figure 75. The positions taken up in the book so far, what became of each, and what each one paid for. The last is the subject of the final part."}
+![[Figure 75.]{.figno} Mean error in the position at time 2,000, in original cell widths. The time step is 0.1 throughout. Only the third method gets a reading on the new trial. The horizontal scale is logarithmic.](media/three-forecasts.svg){fig-alt="At spacings 1, 0.5 and 0.25, direct errors are 0.010642, 0.000226 and 0.000217. Estimating the early center gives 0.001218, 0.000244 and 0.000233. Measuring it gives 0.000816, 0.000033 and 0.000029."}
+
+On the coarse grid I’d estimate the early center. On both finer grids the direct estimate has a small advantage. On all three I’d take the measurement if you let me. [Note L gives the fits and errors.](#three-spot-forecasts)
+
+There are two different counts of order here. A connected term in Chapter 4 concerns the joint state of a set of parts. A triple in the forecast corrects for what happened when three sources were applied together, measured against an empty ring and the smaller patterns. Both forecasts went through triples. To test the value of adding triples we’d have to stop the same forecast at pairs and score it again.
+
+What I’d like to know next is whether, given the same budget as simpler methods, the connected terms can pick out a useful detector in a continuous field before we’ve decided where to look.
 
 ### A state for the next encounter
 
 If we keep just one thing about a system, what should it be? The friend at the card table needed the product. The late reader of the spot needed its position. Both answers came from looking ahead to the next encounter. Imagine two entirely different pasts. If every question we are equipped to ask from now on would give the same chances of the same answers, we can use one entry in our notebook for both pasts.
 
-Computational mechanics uses precisely this idea for sequences of symbols. A *causal state* collects the past histories that give the same probabilities for every future observation \[[40](#ref-crutchfield1989)\]. When an experimenter can also choose future inputs, the epsilon-transducer takes those inputs into account \[[41](#ref-barnett2015)\].
+Computational mechanics uses precisely this idea for sequences of symbols. A *causal state* collects the past histories that give the same probabilities for every future observation \[[40](#ref-crutchfield1989), [142](#ref-shalizi2001)\]. When an experimenter can also choose future inputs, the epsilon-transducer takes those inputs into account \[[41](#ref-barnett2015)\].
 
 To use the idea at a laboratory bench we have to name the reader, say which probes we can physically apply in the future, and specify when the records will be taken. Now ask about any allowed sequence of probes. If the probability distribution of future records is the same for two histories under every such sequence, those histories share a predictive class. For this reader, that class is the **[state](#g-state){.term}** of the organization. This is the question of [closure from Chapter 11](#can-a-single-column-keep-itself-up-to-date) approached from the other direction. Instead of choosing a smaller description and testing its evolution, we ask what distinctions must survive every allowed future probe. In a deterministic box with freely composable transformations, [Note H gives the exact coarsest refinement](#induced-record-transforms) of a present record that closes under them. The recovered spot is an approximate, experimentally tested example; the exact construction is not a claim that its two coordinates are sufficient for every possible probe.
 
@@ -95,9 +95,7 @@ Kept
 : The state of an organization, for a given reader and given future probes, is its predictive class: the set of histories that no allowed future can tell apart.
 : A predictive class belongs to an interface. Things in the same class at one interface can differ physically.
 : An object is an organization at a scale, for a stretch of time, identified by the distinctions it keeps and what they let us predict or test.
-
-Crossed out
-: *More orders of relationship make a better description.* It held where a high-order relationship had been built in, tied with pairs elsewhere, and lost by a factor of fifteen to a two-component state on the fed spot. What it paid for: the exact meaning of a relationship that no part holds, the independence theorem for states and processes, look-alikes and self-metamers, certainty, and the residual test by which it was itself found out. The hierarchy stays as a chart.
+: The order of a term alone is a poor guide to where to spend a reading. With the same 299 calibration runs, the two forecasts from sources alone trade places as we refine the grid. A fresh reading at time 300 helps on all three grids.
 
 Open
 : Whether the hierarchy improves the choice of detectors in continuous fields, given equal budgets, is untested.

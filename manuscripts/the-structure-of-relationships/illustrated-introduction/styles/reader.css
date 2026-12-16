@@ -44,8 +44,8 @@ nav#landmarks, nav[hidden] { display: none; }
 .table-group tr { page-break-inside: avoid; }
 .reading-box.table-box { page-break-before: always; break-before: page; }
 figure { display: table; width: 100%; }
-#figure-1, #figure-2, #figure-3, #figure-4, #figure-5, #figure-6 { page-break-before: always; break-before: page; }
-p.equation {
+.scientific-diagram { page-break-before: always; break-before: page; }
+.equation > p {
   margin: 1.15em auto;
   padding: 0;
   text-align: center;
@@ -74,3 +74,5 @@ p.equation {
 
 .titlepage p.subtitle { margin: .65em 0 1.8em; text-indent: 0; font-size: 1.05em; }
 .titlepage p.date { margin: 1.4em 0 0; text-indent: 0; font-size: .85em; }
+
+annotation, annotation-xml { display: none; }

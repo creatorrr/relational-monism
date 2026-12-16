@@ -6,7 +6,7 @@ project:
 title: "The Structure of Relationships — Research Edition"
 subtitle: "How physical objects emerge, persist, remember and observe"
 author: Diwank Tomer
-date: '2026-12-15'
+date: '2026-12-16'
 lang: en-US
 rights: Exploratory manuscript
 execute:
@@ -28,11 +28,9 @@ format:
     filters: [../typesetting/boxes.lua]
     include-in-header:
       - file: ../typesetting/pdf.tex
-      - text: '\ManuscriptCover{media/cover-B.jpg}'
-    include-before-body:
-      - text: '\begin{center}\small Exploratory manuscript\end{center}'
+      - text: '\ManuscriptCover{media/research-cover.png}'
+      - file: title.tex
   epub:
     css: reader.css
-    epub-cover-image: media/cover-B.jpg
-    split-level: 2
+    epub-cover-image: media/research-cover.png
     html-math-method: mathml

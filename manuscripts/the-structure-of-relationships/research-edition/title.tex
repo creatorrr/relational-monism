@@ -1,0 +1,19 @@
+\makeatletter
+\renewcommand{\maketitle}{%
+  \thispagestyle{empty}
+  \vspace*{1.25in}
+  \noindent\begin{minipage}{.92\linewidth}
+    \color[HTML]{143446}
+    {\sffamily\small\MakeUppercase{Research Edition}\par}
+    \vspace{.7em}\hrule height .45pt\vspace{2.1em}
+    {\fontsize{36}{39}\selectfont\bfseries\raggedright The Structure\\of Relationships\par}
+    \vspace{1.3em}
+    {\large\@subtitle\par}
+    \vspace{2em}
+    {\Large\@author\par}
+    \vspace{.7em}
+    {\small Exploratory manuscript\quad\@date\par}
+  \end{minipage}
+  \clearpage
+}
+\makeatother

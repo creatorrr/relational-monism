@@ -6,14 +6,12 @@ Where does that difference belong? I’ll argue that what gives each encounter i
 
 []{#fig-ladder-8}
 
-![[Figure 90.]{.figno} Part VIII reaches the top of the ladder: readers that read other readers, and several readers that keep one history.](media/file87.png){fig-alt="Figure 90. Part VIII reaches the top of the ladder: readers that read other readers, and several readers that keep one history."}
+![[Figure 90.]{.figno} Part VIII reaches the top of the ladder: readers that read other readers, and several readers that keep one history.](media/file87.png){fig-alt="The highlighted levels climb from two readers to readers that share a history."}
 
 ### Bridge: from physical readers to the character of experience
 
 At the spring bench in [Chapter 29](#ch-spring), the technician’s words told us about a particular joint because she had seen it and we knew how her entry had reached us. I can put “red” in my notebook because I saw you look at this apple when I asked. A recording of you answering yesterday could have put the same word within earshot. Even if I know for certain which answer I heard, how much do I know about the look of the apple to you?
+A detector looking at a chemical spot let us predict which disturbances we could tell apart. In [Chapter 19](#ch-use) we went further and changed what a controller heard while keeping its activity much the same. Its performance suffered. In [Chapter 20](#stakes-reader-gate) the capacity to make the next reading was itself at stake.
 
-What a reader can distinguish depends on its couplings, timing and noise ([Chapter 23](#ch-reader-recovers)). A part can be in a state without acquiring a record of all that constitutes the whole ([Chapter 15](#ch-part-records-whole)). Equal sets of possible layouts can carry different physical preparation probabilities, as we found on the settled ring. To discover whether a record gets used, and by which route, we change the record under matched conditions ([Chapter 19](#ch-use)). To establish that a replacement preserves a form, we also have to trace the physical relationships inside the agreed comparison ([Chapter 28](#ch-joining-moving-matching)).
-
-I’ll also draw on a few analogies. A recovering spot and a sense organ each register some distinctions readily and miss others. Competition among spots suggests a question about one stimulus extinguishing another. A monitor can register a lost connection. Can a person discover a loss in their own perception in a similar way? The answer has to come from studying the brain and the person.
-
+I want to keep those achievements separate when we come to a person. You could depend on someone else for every bit of care that keeps you alive. That would hardly give me grounds for doubting that it was you who saw the apple. What makes it your look, and what makes it look the way it does?
 In Chapter 1 I took the physical character of an encounter as a starting point. I’m asking now what part the relationships play in constituting that character, including the features of it that no later reader may recover.

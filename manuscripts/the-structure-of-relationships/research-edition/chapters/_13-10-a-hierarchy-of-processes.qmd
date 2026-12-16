@@ -57,7 +57,7 @@ Draw an oval round each reference and its matching output. The ovals now play th
 
 []{#fig-process}
 
-![[Figure 24.]{.figno} The hierarchy of a process. Each oval holds one input reference and the matching output. A connected term that spans several ovals records a relationship among the things the process does.](media/file23.png){fig-alt="Figure 24. The hierarchy of a process. Each oval holds one input reference and the matching output. A connected term that spans several ovals records a relationship among the things the process does."}
+![[Figure 24.]{.figno} The hierarchy of a process. Each oval holds one input reference and the matching output. A connected term that spans several ovals records a relationship among the things the process does.](media/file23.png){fig-alt="Each of three dashed ovals connects a reference above to an output below. A horizontal block crosses the ovals at the channel."}
 
 ::: {#eq-process-cumulants .display-equation}
 $$\begin{aligned}\mathcal K_{\mathrm{state}}&=\operatorname{Cum}(\rho),\\\mathcal K_{\mathrm{process}}&=\operatorname{Cum}(J_{\mathcal E}).\end{aligned}$$ [(23)]{.eqno}
@@ -67,15 +67,15 @@ The partition subtraction is the same in both lines. In the first we apply it to
 
 Several quite different pieces of wiring can account for a crossing term. There was enough in the shared coin to correlate the two displays. A signal passing from one site to the other, a shared conservation rule or an interaction acting on both can also give rise to crossing terms. Try changing the input at the first display from zero to one while the second still receives zero. A fresh shared coin can still flip both, and the second display still shows a one on half the trials. A change in those chances would reveal an influence from the first input. It could travel through a third box. To find that out we would need to intercept the signal there, as we did in the relay with the three bits.
 
-Even if we have reconstructed the channel, a further question remains. How good was the particular probe we used at *distinguishing* it from a rival? Picture two boxes that accept any of $d$ symbols. One always prints zero. The other prints zero except on one special symbol, for which it prints one. Give the boxes that symbol and one test tells you for certain which box you have. With the maximally entangled input the special symbol has weight $1/d$. The resulting Choi states differ by trace distance only $1/d$.
+Even if we have reconstructed the channel, a further question remains. How good was the particular probe we used at *distinguishing* it from a rival? Picture two rival boxes. Each accepts any of $d$ complete input words. One always prints zero. The other prints zero except on one special symbol, for which it prints one. Give the boxes that symbol and one test tells you for certain which box you have. With the maximally entangled input the special symbol has weight $1/d$. The resulting Choi states differ by trace distance only $1/d$.
 
-With an auxiliary reference allowed, the optimum single-use distinguishability lies between the Choi distance and $d$ times that distance, with a ceiling of one ([Note E](#note-e)). We can combine this fact with the crossing bound. Let $L_J$ be the complete crossing cumulant leakage of the grouped Choi state. Compare the actual channel with independent channels obtained from its grouped marginals. Half the diamond norm of their difference, $D_\diamond$, obeys
+With an auxiliary reference allowed, the optimum single-use distinguishability lies between the Choi distance and $d$ times that distance, with a ceiling of one ([Note E](#note-e)). For an input with several parts the joint dimension is $d=\prod_i d_i$, so $N$ input qubits give $d=2^N$. We can combine this fact with the crossing bound. Let $L_J$ be the complete crossing cumulant leakage of the grouped Choi state. Compare the actual channel with independent channels obtained from its grouped marginals. Half the diamond norm of their difference, $D_\diamond$, obeys
 
 ::: {#eq-choi-leakage .display-equation}
 $$D_\diamond\leq \min\{1,\tfrac d2(e^{L_J}-1)\}.$$ [(24)]{.eqno}
 :::
 
-Small enough leakage certifies that even the best probe, with an entangled reference at its disposal, can find only a small difference from independent processing. The input dimension matters. For a large device the bound can give us little information. [Note L](#note-l) derives it.
+Small enough leakage certifies that even the best probe, with an entangled reference at its disposal, can find only a small difference from independent processing. For $N$ qubits this particular guarantee of a small error calls for $L_J$ small compared with $2^{-N}$. A large upper bound leaves the actual error open. [Note L](#note-l) derives it.
 
 ### When a reading can serve as a clock {#spring-ch-clock}
 

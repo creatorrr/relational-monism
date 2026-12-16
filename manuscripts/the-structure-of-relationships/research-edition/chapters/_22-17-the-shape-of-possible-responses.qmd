@@ -28,7 +28,7 @@ We made three changes in this follow-up. We changed the parameter, controlled th
 
 []{#fig-recovery}
 
-![[Figure 44.]{.figno} Cuts of equal dose with different outcomes. At 0.066 the uneven center cut leads to division and the even cut does not. A tiny random nudge also leads to division at 0.066, and dies away at 0.067.](media/file43.png){fig-alt="Figure 44. Cuts of equal dose with different outcomes. At 0.066 the uneven center cut leads to division and the even cut does not. A tiny random nudge also leads to division at 0.066, and dies away at 0.067."}
+![[Figure 44.]{.figno} Cuts of equal dose with different outcomes. At 0.066 the uneven center cut leads to division and the even cut does not. A tiny random nudge also leads to division at 0.066, and dies away at 0.067.](media/file43.png){fig-alt="The center cut stays at one spot while the rim curve climbs over successive readings. Five cuts at a nearby setting give several possible paths."}
 
 ### Where a second spot can start
 
@@ -38,7 +38,7 @@ Sampling more finely along seven directions filled in the gaps. A weak pulse wor
 
 []{#fig-response-geometry}
 
-![[Figure 45.]{.figno} Two geometries of response. The seven-peak patch can be written at twelve discrete sites. The fed spot responds to a weak pulse anywhere in a ring around itself.](media/file44.png){fig-alt="Figure 45. Two geometries of response. The seven-peak patch can be written at twelve discrete sites. The fed spot responds to a weak pulse anywhere in a ring around itself."}
+![[Figure 45.]{.figno} Two geometries of response. The seven-peak patch can be written at twelve discrete sites. The fed spot responds to a weak pulse anywhere in a ring around itself.](media/file44.png){fig-alt="Twelve discrete writing positions surround a patch at left. Successful weak cuts trace a narrow ring in a field of tested locations at right."}
 
 The ring in [Figure 45](#fig-response-geometry) lies entirely outside the spot you can see. The concentration picture tells you where the product is. The pulse map tells you where a particular intervention can produce a second spot. Give “pulse at this position” and “no pulse” equal prior chances, and use the final count as the record. In the terminology of [Chapter 13](#ch-forget-or-reader), the count reader has certainty one when these two preparations give different counts and zero when they give the same count. Suppose someone delivers that same weak pulse and hides its position from us. Finding two spots narrows the search to the band sampled in the calculation. Several positions there gave that very count.
 

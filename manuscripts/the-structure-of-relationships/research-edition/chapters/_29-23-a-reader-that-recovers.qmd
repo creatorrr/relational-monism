@@ -10,7 +10,7 @@ If the labels fell off our two records, when could we still put them back on?
 
 []{#fig-perspective-puzzle}
 
-![[Figure 60.]{.figno} One source of shade, and two sources sixty degrees to either side. Their net direction is the same. The certainty with which they can be told apart fades with time, while two single sources thirty degrees apart remain distinguishable.](media/file59.png){fig-alt="Figure 60. One source of shade, and two sources sixty degrees to either side. Their net direction is the same. The certainty with which they can be told apart fades with time, while two single sources thirty degrees apart remain distinguishable."}
+![[Figure 60.]{.figno} One source of shade, and two sources sixty degrees to either side. Their net direction is the same. The certainty with which they can be told apart fades with time, while two single sources thirty degrees apart remain distinguishable.](media/file59.png){fig-alt="One disk opposite the spot and two disks at angles push it the same way. The difference between their records declines as the spot recovers."}
 
 At time 150, the shape of the disturbed field makes the job easy. By 600 the difference is small. At 2,000 someone looking at the product fields would have almost nothing to go on. Try an ordinary change of direction instead, using a *single* disk in each run and turning its position by thirty degrees between runs. That comparison survives at all three times.
 
@@ -82,7 +82,7 @@ Take the difference meter apart while both edges are held up. We might find two 
 
 []{#fig-complementary-readers}
 
-![[Figure 61.]{.figno} Two meters on one sheet. Each distinguishes motions along one diagonal of the plane of possible motions and is blind along the other. With independent noise of equal size, the two together are equally sensitive in every direction.](media/file60.png){fig-alt="Figure 61. Two meters on one sheet. Each distinguishes motions along one diagonal of the plane of possible motions and is blind along the other. With independent noise of equal size, the two together are equally sensitive in every direction."}
+![[Figure 61.]{.figno} Two meters on one sheet. Each distinguishes motions along one diagonal of the plane of possible motions and is blind along the other. With independent noise of equal size, the two together are equally sensitive in every direction.](media/file60.png){fig-alt="A sum meter misses changes along one diagonal. A difference meter misses the opposite diagonal. Both meters together leave a small central region."}
 
 The sheet has two independent coordinates. Each meter reduces them to one. We can now draw a picture of a meter’s [perspective](#g-perspective) at a given time and noise level. The sum meter alone is sharp for common motion and blind to tilt. Combine the meters with independent noise of equal size and neither direction is favored.
 
@@ -100,13 +100,13 @@ Return to the chemical sheet. Arrange twelve small disks around the settled spot
 
 First give each disk a turn on its own. Lower the reservoir by 0.02, save the complete product field at five reading times, and start from the same settled spot for the next disk. At each time subtract the undisturbed field and divide by 0.02. We now have the change per unit of shade in each of 9,216 cells, for each of twelve disks. Write those results in twelve columns of a matrix $M(t)$. If two weak pulses add, multiplying their columns by the pulse strengths and adding predicts what the entire field will show.
 
-The field reader has independent Gaussian noise of standard deviation $\sigma=0.05$ in each cell. Two patterns of strengths $a$ and $b$ should produce fields that differ by $M(t)(a-b)$. How big is that difference compared with the noise? Its squared length in noise units is $J$.
+Imagine photographing the product field through an array of 9,216 detectors. We give each detector independent Gaussian noise of standard deviation $\sigma=0.05$. The simulated field evolves deterministically. The noise belongs to our camera. Two patterns of strengths $a$ and $b$ should produce fields that differ by $M(t)(a-b)$. How big is that difference compared with the noise? Its squared length in noise units is $J$.
 
 ::: {#eq-fisher .display-equation}
 $$\begin{aligned}g(t)&=\frac{M(t)^{\mathsf T}M(t)}{\sigma^2},\\ J&=(a-b)^{\mathsf T}g(t)(a-b).\end{aligned}$$ [(44)]{.eqno}
 :::
 
-All the calibration results needed for that comparison sit in $g(t)$. Give it the difference of two disturbance patterns and it yields $J$. A large value means the field keeps those patterns well apart. Near zero, they lie along a blind direction of the spot at that reading time. For this model the matrix is its Fisher information[]{#xloc-fisher}[^sor-29-2]. For someone trying to identify a pattern, the same separation gives the following certainty.
+All the calibration results needed for that comparison sit in $g(t)$. Give it the difference of two disturbance patterns and it yields $J$. A large value means the field keeps those patterns well apart. Near zero, they lie along a blind direction of this camera looking at the spot at that time. For this observation model the matrix is the Fisher information[]{#xloc-fisher}[^sor-29-2]. For someone trying to identify a pattern, the same separation gives the following certainty.
 
 ::: {#eq-certainty-from-j .display-equation}
 $$d(a,b)=\operatorname{erf}\!\left(\frac{\sqrt J}{2\sqrt 2}\right).$$ [(45)]{.eqno}
@@ -118,7 +118,7 @@ Freeze the calibration and its prediction rule. Now increase the shade at each a
 
 []{#fig-blind-predictions}
 
-![[Figure 62.]{.figno} Predicted against measured certainty for all 66 comparisons, and the five pairs predicted to be indistinguishable at time 2,000.](media/file61.png){fig-alt="Figure 62. Predicted against measured certainty for all 66 comparisons, and the five pairs predicted to be indistinguishable at time 2,000."}
+![[Figure 62.]{.figno} Predicted against measured certainty for all 66 comparisons, and the five pairs predicted to be indistinguishable at time 2,000.](media/file61.png){fig-alt="Predicted and measured certainties cluster near the diagonal. The magnified panel marks the five pairs predicted to remain near zero."}
 
 The mean discrepancy was 0.022 and the largest 0.098. Fifty-seven of the sixty-six predictions agreed with the measured certainty to within 0.05. The most telling cases were the five pairs predicted to become look-alikes by time 2,000, with certainty below 0.1. All five arrived there. Their measured certainties ranged from zero to 0.077.
 
@@ -129,9 +129,9 @@ The mean discrepancy was 0.022 and the largest 0.098. Fifty-seven of the sixty-s
   Single source; source 30° away        0.551      0.554      0.501
   Single source; opposite source        0.995      0.998      0.995
 
-A successful guess about two visibly different fields could have quite an ordinary explanation. Here we picked, in advance, differences that would leave scarcely a visible trace. The test was limited to one model and one starting spot. The new combinations used the twelve disks already calibrated. What we tested was whether weak single-source responses added accurately at the higher strength. The opening comparison leaves two possible explanations tangled together. Shading two disks changes the angular pattern and the total load. Equal increments at all twelve disks would give a cleaner test of load alone.
+We chose the nearly invisible differences in advance. The response to each disk on its own let us predict which pairs this camera would confuse, on the same spot and at five times the calibration strength. No part of that prediction required the spot to act on a record of its displacement.
 
-For this prediction the sum of the weak responses was enough. We have been wagering that higher orders will earn their place in a description. Keep this simpler result in mind for [Chapter 26](#ch-reduced-description).
+The opening comparison changed both the angular pattern and the total shade. [Chapter 24](#uniform-load-run) gives us a case in which all twelve disks change together.
 
 ### The perspective changes while the spot heals
 
@@ -141,7 +141,7 @@ Call a direction resolved when a disturbance of strength 0.1 along it gives cert
 
 []{#fig-perspective-modes}
 
-![[Figure 63.]{.figno} Above, the sensitivity of the spot to load, direction and elongation over time. Below, the six leading eigenvalues of its information matrix at five times, against the threshold for a direction to count as resolved.](media/file62.png){fig-alt="Figure 63. Above, the sensitivity of the spot to load, direction and elongation over time. Below, the six leading eigenvalues of its information matrix at five times, against the threshold for a direction to count as resolved."}
+![[Figure 63.]{.figno} Above, the sensitivity of the spot to load, direction and elongation over time. Below, the six leading eigenvalues of its information matrix at five times, against the threshold for a direction to count as resolved.](media/file62.png){fig-alt="Sensitivity to the first angular pattern rises after the pulse while several other directions fade. The example comparisons below follow different time courses."}
 
 In the upper panel of [Figure 63](#fig-perspective-modes), follow the load and directional curves from the instant the shade is lifted, at time 100. The average of the two directional weights then stands at about 2,109. Between 250 and 300 it reaches about 6,600. Over that same interval the load weight drops from 2,643 to 39. Our first reading of this rise was that the directional record was still being written. To find out when the writing occurred, we needed another way of reading the field.
 
@@ -155,7 +155,7 @@ Increase the shade to 0.1. We predict −0.2813 cells. At time 100 the slow proj
 
 []{#fig-response-and-reading}
 
-![[Figure 64.]{.figno} Writing and revealing a record. At the end of the weak pulse the slow-mode projection is close to its predicted value, while the visible centroid has reached only about half that displacement. The spatial profiles of sensitivity and visible translation also differ.](media/file63.png){fig-alt="Figure 64. Writing and revealing a record. At the end of the weak pulse the slow-mode projection is close to its predicted value, while the visible centroid has reached only about half that displacement. The spatial profiles of sensitivity and visible translation also differ."}
+![[Figure 64.]{.figno} Writing and revealing a record. At the end of the weak pulse the slow-mode projection is close to its predicted value, while the visible centroid has reached only about half that displacement. The spatial profiles of sensitivity and visible translation also differ.](media/file63.png){fig-alt="At the end of the pulse, the projected translation is nearly at its final value while the visible center is halfway there. The sensitivity profiles peak at different radii."}
 
 In the diagram the radial profiles calculated on the square grid are each normalized on their own scale. Fuel disturbances have their greatest effect two to three cells from the center. The product-field translation is most visible at four. This mode is far from self-adjoint. White noise applied to both fields projects more strongly onto it than the visible translation alone would lead one to estimate. [Note L](#note-l) gives the noise calculation for this particular model.
 
@@ -176,7 +176,7 @@ Kept
 
 Open
 : The second pin on B stayed out through a complete stroke. Had its partner projected, it would have moved. Did the untouched pin itself make a reading? Would you give the same answer for the difference needle that stayed at zero while both edges rose?
-: The test used one model and one starting spot. A clean test of load alone, with equal increments at all twelve disks, has not been run.
+: How well can the same calibration predict blind directions on a different settled spot?
 : When a reader has come back to rest, has it recovered its ability to read, or only lost what it read?
 : Adding responses to single sources was enough here. Where does adding fail, and what replaces it?
 

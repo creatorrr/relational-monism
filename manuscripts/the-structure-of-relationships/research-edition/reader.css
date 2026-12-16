@@ -59,3 +59,13 @@ th { -webkit-hyphens: auto; hyphens: auto; overflow-wrap: break-word; }
 /* Alternate encodings belong to the formula, not to the printed line. */
 annotation, annotation-xml { display: none; }
 p > math[display="block"] { max-width: 100%; overflow-x: auto; }
+
+section.titlepage, #title-block-header { margin: 12% 0; }
+.titlepage h1, #title-block-header h1 { line-height: 1.14; margin-bottom: .7em; }
+.titlepage .subtitle { font-size: 1.25em; }
+.titlepage .author { margin-top: 2em; }
+a.footnote-back { margin-left: .35em; }
+@media (prefers-color-scheme: dark) {
+  a { color: #84dcd9; border-color: currentColor; }
+  a.term { color: inherit; }
+}

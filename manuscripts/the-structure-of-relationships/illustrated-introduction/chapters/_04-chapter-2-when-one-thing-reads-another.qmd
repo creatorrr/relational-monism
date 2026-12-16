@@ -86,9 +86,11 @@ Let the technician try applying either of two nearby loads, without telling you 
 
 I call the gauge a *reader* because of the differences in the pull that its mechanism can register at the pointer. The technician is a reader too. She can remember which load she saw after the pointer has swung back. She can come around to your end of the bench and tell you. And if one day she notices the pointer sticking, she can fetch a screwdriver and find out why. What each reader can do with a difference that reaches it depends on its own physical organization.
 
-How much could we tell about two readers working together if we’d tested each one separately? Try it with two boxes joined by a cable. Feed the first box a plus or a minus, chosen by a fair coin. Each box passes on the sign it gets, except when a switch reverses it. Let the switches act independently, each reversing the sign one time in ten. In a hundred trials we’d expect the right sign at the far end eighty-two times. On eighty-one of those occasions both boxes got it right. On one, both got it wrong.
+Let’s put the technician in the next room with a television picture of the dial. This time you toss a coin to choose between two loads she can easily tell apart. She has a light clamp and a heavy one, and sends through the hatch whichever you’ll need for the job. By lunchtime you’ve hardly had a minute to spare between trying a load and hearing the clamp drop into the tray.
 
-Now wire a single switch to both boxes. Nine times in ten the sign goes straight through. The tenth time it gets reversed twice. Each box still gets nine out of ten right. Together they never miss. We could spend all afternoon testing the boxes one at a time and miss the very thing that made the pair so reliable.
+In the afternoon I play her the morning’s pictures while you make fresh tosses. She sends through just as many clamps of each kind as before. This time you should get the one you need about half the time.
+
+I could have sat beside her all afternoon watching her choose the right clamp for the reading. I’d have had to come back into the workshop to find out how often it fitted the job in hand.
 
 At the kitchen table I might have said that the apple supplies the color and your eye picks it up. After a while at the bench I find myself lingering over those words, *picks it up*. Light falls on the peel and some of it comes off again whether anybody looks or not. A little of that light enters your eye. There are differences in it that your eye can register and others that escape you altogether.
 

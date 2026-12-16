@@ -1,16 +1,18 @@
 ## Note M · What the spring possesses and what the gauge establishes {#note-m}
 
-Two springs rest at their natural lengths. Each ruler shows zero extension and each force gauge shows zero load. Four zeros will do for the notebook. To compare the stiffnesses we need readings at different extensions. To say how we know the stiffnesses we have to follow the measurements, calibrations or inferences that brought the numbers to the page. An earlier measurement can still bear on that question after the spring itself is gone. [Chapter 6](#ch-relationship-becomes-property) follows the first inquiry from a single spring to a pair with a hidden junction. [Chapter 27](#ch-same-knowledge) asks how a particular reading distinguishes the possibilities. The calculus also applies to the clock in [Chapter 10](#ch-processes), the ring register in [Chapter 15](#ch-part-records-whole), and the overlapping accounts in [Chapter 28](#ch-joining-moving-matching). [Chapter 29](#ch-spring) asks what grounds someone has for saying that a particular organization exists.
+The gauges on the two springs in [Chapter 6](#spring-ch-law) agree at rest. Their slopes differ. To distinguish what a spring permits, what happens and what an observer can establish, start with three entries.
 
-Organization is the structure of physical relationships, including the constraints they exhibit. A constraint can limit which values occur together or fix how probabilities are distributed among possibilities. The relationships in question might involve only a few measured quantities, run across several coupled parts, or extend through an entire history. Which extent is apt, whether it has a stable boundary, and how a physical clock or a witness enters the inquiry depend on the case. The definition imposes no minimum complexity.
+:::: {#x-note-m .explainer}
+::: {.unnumbered .unlisted}
+#### Note M in plain terms {#note-m-in-plain-terms .unnumbered .unlisted}
 
-The **[physical exhaustiveness conjecture](#g-physical-exhaustiveness-conjecture){.term}** concerns what can differ between two situations. **Wherever there is a physical difference, some physical relationship or constraint also differs.** The point at rest can conceal a difference in the force law. Even an entire force law at the outer ends of an assembly can conceal differences at an internal junction. The conjecture extends to relationships beyond the reach of any gauge. Someone who thinks a spring has an intrinsic nature could accept it, provided that nature could never differ between springs whose relationships and constraints matched throughout.
-
-Our ontological position is **physical identity**: quality is identical to some physical aspect of reality. The **[relational identity conjecture](#g-identity-thesis){.term}** proposes that this aspect is physical relational organization. On that conjecture the spring’s elastic character consists in the relationships sustaining its response to a load, and what it feels like to pull the spring consists in the physical organization of that encounter. A measurement of stiffness describes one constraint. Specifying a physical extent and testing the candidate form gives evidence for its constitution, not evidence that quality has suddenly become physical.
+Two spring gauges both show zero. One technician knows how the springs are joined and can predict the next pull. Another has only the readings. To test the [adequacy](#g-adequacy) of a record, list the histories that could have left it. The physical reasons for including those histories give us the [grounding](#g-grounding) of the test.
+:::
+::::
 
 ### The allowed line and the point at rest {#spring-law}
 
-Choose the positive force direction along increasing extension. Let $x$ be extension from natural length and $F$ the restoring force. Hold fixed the particular spring, the length and force standards, and the linear elastic regime, with $k>0$ the spring’s stiffness. The permitted extensions form an interval $I$ containing zero. The description space, the admissible force and extension pairs, and the actual pair for the resting spring are
+Let $x$ be extension in the linear range $I$ containing zero, $F$ the restoring force in the direction of increasing $x$, and $k>0$ the stiffness. Fix the standards of length and force. Write the space of descriptions, the permitted pairs and the resting pair as
 
 ::: {#eq-spring-rest .display-equation}
 $$\begin{aligned}
@@ -20,11 +22,11 @@ $$\begin{aligned}
 \end{aligned}$$ [(98)]{.eqno}
 :::
 
-The spring at rest occupies the origin. Each force line through the origin is a possible account of the four zeroes. The slope is $-k$, so $k=-dF/dx$ distinguishes one spring from another once the axes have physical units. In [Figure 12](#fig-spring-force), a one-millimetre extension gives restoring forces of minus one and minus two newtons. The steepness belongs to each spring while it is at rest. The other points on its line are possible readings under the stated conditions.
+The point $(0,0)$ lies on every permitted line. The slope $-k$ distinguishes the springs. At an extension of one millimeter the restoring forces in [Figure 12](#fig-spring-force) are $-1$ and $-2$ newtons.
 
 Clamp either spring at its natural length and require the clamp to stay fixed. The allowed $(x,F)$ pairs of this clamped model reduce to the origin. To characterize the spring’s stiffness we must allow an imposed extension to vary. The two accounts describe different conditions.
 
-We write a *constrained description* as $\mathcal C=(\mathsf X,\mathsf B,\omega)$, with $\omega\in\mathsf B\subseteq\mathsf X$. Its entries give the candidate descriptions, the physically admissible descriptions, and the one that obtains at the stated resolution. The investigator can leave the last entry unknown. The candidate descriptions may be whole histories or probability laws. Two processes with the same set of outcomes, for example, can assign those outcomes different probabilities. A product decomposition into elementary constituents and an independently specified time are optional structures. The stand-alone essay used $\mathfrak O$ for this triple. Here $\mathcal C$ distinguishes it from the embedded organization model in [Chapter 30](#ch-quality).
+We write a *constrained description* as $\mathcal C=(\mathsf X,\mathsf B,\omega)$, with $\omega\in\mathsf B\subseteq\mathsf X$. Its entries give the candidate descriptions, the physically admissible descriptions, and the one that obtains at the stated resolution. The investigator can leave the last entry unknown. The candidate descriptions may be whole histories or probability laws. Two processes with the same set of outcomes, for example, can assign those outcomes different probabilities. A product decomposition into elementary constituents and an independently specified time are optional structures. We reserve $\mathfrak O$ for the embedded organization in [Chapter 30](#ch-quality).
 
 [Return to the two slopes on the spring graph.](#spring-ch-law)
 
@@ -153,7 +155,7 @@ To reproduce the count, let $A(c)$ count adjacent pairs of ones in a six-bit cor
   Corner words                    18   18   15   6   6   0   1
   Layouts per corner word         64   32   16   8   4   2   1
 
-Multiply the two rows column by column and add. The result is 2,041. Equivalently, enumerate all 4,096 twelve-bit writes, apply the notch rule, and count distinct output words. The one- and two-site tests accept all 4,096 words. The three-site tests leave 2,041, which satisfy every remaining order. The whole exclusion loss is $\gamma_3=\log_2(4096/2041)\simeq1.00494$ bits. The register and reader examples come from *The Structure of Relationships*, Narrative Edition, Reader and Form, with Explainers, especially its chapter on what a part can record about its whole and its Note L. Transferring the count to a chemical field would require independent grounds for reducing that field to this register.
+Multiply the two rows column by column and add. The result is 2,041. Equivalently, enumerate all 4,096 twelve-bit writes, apply the notch rule, and count distinct output words. The one- and two-site tests accept all 4,096 words. The three-site tests leave 2,041, which satisfy every remaining order. The whole exclusion loss is $\gamma_3=\log_2(4096/2041)\simeq1.00494$ bits. See [Chapter 15](#ch-part-records-whole) and [Note L](#note-l) for the two ways of weighting these layouts. Transferring the count to a chemical field would require independent grounds for reducing that field to this register.
 
 #### Learning from an allowed pair
 
@@ -296,10 +298,14 @@ The gauge’s chance of lighting over a connection belongs to its physical respo
 
 #### Evidence along a reader’s worldline {#warrant-along-reader-worldline .unnumbered .unlisted}
 
-For a claim made at a particular time, first specify the event at which the reader must give its answer. A record acquired by then has a causal history ending at or before that event. A light signal that *could* have arrived establishes only causal opportunity. A detector must have been coupled to the relevant difference, and a surviving physical channel must have carried the evidence used. A reader may also infer a fact about a remote or untested target from independently grounded preparation records, a tested law, or traces of other events. The claim warranted is the one that follows from those premises and records. A common cause may warrant an inference where no signal arrives from the target itself.
+Fix the event at which the reader must answer. Which evidence reached it? A common cause can leave a trace here that warrants an inference about a distant event even if no signal from that event has arrived. Conversely, light may have had time to reach the desk while the detector was unplugged.
 
-If the surviving histories give different answers, extra calculation on the same record cannot choose among them with certainty. If they all give the same answer, the reader still has to recover it in time. A limit on its memory, energy or available operations can prevent the calculation. The reader must give its answer by the deadline. The technician can inspect the wiring the next morning and revise the conclusion if that inspection uncovers a way the lamp could have lit over a gap. [The reader with a deadline](#reading-deadline) separates the distinctions a register holds from those its user can recover in time.
+If the remaining histories disagree, calculating longer on the same record cannot decide between them. If they agree, [a deadline](#reading-deadline) can still prevent the reader from finding the answer. Tomorrow’s inspection might uncover a way the lamp could have lit over a gap.
 
-For a later answer, take the causal past of the later event on the reader’s worldline. For eventual access, ask whether a signal can reach *any* event along that worldline. In cosmology, the particle horizon concerns the reach of signals since the assumed beginning by a specified epoch. An event horizon, when the spacetime and worldline admit one, concerns eventual causal contact. Neither construction specifies a working instrument or establishes that a record survived. A difference that varies independently of every record available to one reader cannot be settled from those records alone. Another reader may be coupled to it. Under exhaustiveness, a physical difference entails a difference in some relationship or constraint. Whether any reader could register that difference is a further physical question. [\[96\]](#ref-horizons-davis) [Return to the copy in the second workshop.](#reading-and-causal-horizons)
+For a later answer take the causal past of the later event. For eventual access consider all later events along the reader’s worldline. In cosmology the particle horizon concerns the reach of signals by a specified epoch, the event horizon eventual contact when such a horizon exists \[[96](#ref-horizons-davis)\]. Either calculation leaves us to establish what the instrument received and retained. [Return to the second workshop.](#reading-and-causal-horizons)
 
 [Return to the question of what warrants an existence claim.](#spring-ch-warrant)
+
+**Chapters using this note**
+
+[Chapter 6](#ch-relationship-becomes-property) · [Chapter 10](#ch-processes) · [Chapter 15](#ch-part-records-whole) · [Chapter 23](#ch-reader-recovers) · [Chapter 27](#ch-same-knowledge) · [Chapter 28](#ch-joining-moving-matching) · [Chapter 29](#ch-spring) · [Chapter 30](#ch-quality) · [Chapter 32](#ch-horizons).

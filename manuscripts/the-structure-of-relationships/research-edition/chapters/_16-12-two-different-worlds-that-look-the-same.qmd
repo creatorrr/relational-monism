@@ -1,12 +1,12 @@
 ## 12. Two different worlds that look the same {#ch-look-alikes}
 
-From your chair the two square trays are easy to tell apart. Each has a peak in the center and six more around it, like a little relief map. One has six additional peaks farther out. You could name that tray before anyone had finished counting them.
+Each square tray shows a simulated field on a $128\times128$ grid. From your chair the two trays are easy to tell apart. Each has a peak in the center and six more around it, like a little relief map. One has six additional peaks farther out. You could name that tray before anyone had finished counting them.
 
 A screen goes up. Someone slides one of the trays behind it and hands you a row of 65 numbers. The detectors that produced those numbers lie on a straight line through the central peak. Which tray are you looking at now?
 
 []{#fig-look-alikes}
 
-![[Figure 27.]{.figno} The two trays and what the row reports. The row of detectors crosses the central peak in both. The two sets of readings lie almost on top of each other. The triangle marks a place off the row where the trays differ greatly.](media/file26.png){fig-alt="Figure 27. The two trays and what the row reports. The row of detectors crosses the central peak in both. The two sets of readings lie almost on top of each other. The triangle marks a place off the row where the trays differ greatly."}
+![[Figure 27.]{.figno} The two trays and what the row reports. The row of detectors crosses the central peak in both. The two sets of readings lie almost on top of each other. The triangle marks a place off the row where the trays differ greatly.](media/file26.png){fig-alt="The seven-peak and thirteen-peak fields differ outside their central row. The profiles below overlap almost everywhere along the row."}
 
 Trace the two curves below the trays in [Figure 27](#fig-look-alikes). There are slight differences even along the line. We can ask whether a single noisy reading will reveal enough of them to name the tray.
 
@@ -70,7 +70,7 @@ The ranges in the first column bracket the unknown largest list that meets the p
 
 []{#fig-readers}
 
-![[Figure 28.]{.figno} Information about the full bench of 2,041 layouts for readers of different shapes, under the stated noise.](media/file27.png){fig-alt="Figure 28. Information about the full bench of 2,041 layouts for readers of different shapes, under the stated noise."}
+![[Figure 28.]{.figno} Information about the full bench of 2,041 layouts for readers of different shapes, under the stated noise.](media/file27.png){fig-alt="Reading five sites gives 4.88 bits. The cross gives 9.31 and the full window reaches 11. A row and a column of equal length give different scores."}
 
 Rotate the row to make a column. The number of detectors and their individual noise levels stay the same, while the information goes from 4.88 bits to 5.79. Leave the row horizontal and add the well-placed detector and it reaches 6.33 bits. Merely counting the peaks gives 2.89 bits. The sum of the squared field amplitudes gives 3.58 bits at the precision tested. [Note G](#note-g) explains the numerical procedure and the list bounds. In practice we have to tell an instrument maker where the detectors go and what they respond to. A count of detectors leaves both decisions open.
 

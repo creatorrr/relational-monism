@@ -90,10 +90,10 @@ These are the words to which the book gives a meaning of its own. Several were g
 
 : *Sense 1, [Chapter 28](#ch-joining-moving-matching).* Of a detector, for a stated problem: the set of questions that the permitted encounters can carry back from the detector to a source. A coupling can bring a collective difference inside it without creating the difference.
 
-  *Sense 2, [Chapter 32](#ch-horizons).* Of a subject: the extent of the continuing reading organization within which distinctions become jointly available to shape its history. Defined by joint availability and not by size. The constitutive horizon covers maintained capacities, and the encounter horizon covers what was acquired and carried forward on one occasion. A process can use two readings together and keep only their product. An archive can keep both values without either ever shaping a later choice. [Note K](#recovering-two-records) works out the difference. Horizons can nest and overlap.
+  *Sense 2, [Chapter 32](#ch-horizons).* Of a subject: the extent of the continuing reading organization within which distinctions become jointly available to shape its history. Defined by joint availability and not by size. The [constitutive and encounter horizons](#horizons-check) distinguish the capacities maintained across an interval from what was acquired and carried forward on one occasion. A process can use two readings together and keep only their product. An archive can keep both values without either ever shaping a later choice. [Note K](#recovering-two-records) works out the difference. Horizons can nest and overlap.
 
 [identity conjecture]{#g-identity-thesis .gterm}
-: Chapter 1. Physical identity is the ontological commitment that quality is identical to some physical aspect of reality. The relational identity conjecture proposes that this aspect is physical relational organization at every scale. Physical identity together with physical exhaustiveness entails relational determination of character. Relational identity asserts constitution, and that a genuine difference of complete organization is a difference of complete character. Partial records or effective congruence do not establish congruence of the complete form.
+: *[Chapter 1](#ch-how-many-objects).* Physical identity is the ontological commitment that quality is identical to some physical aspect of reality. The relational identity conjecture proposes that this aspect is physical relational organization at every scale. Physical identity together with physical exhaustiveness entails relational determination of character. Relational identity asserts constitution, and that a genuine difference of complete organization is a difference of complete character. Partial records or effective congruence do not establish congruence of the complete form.
 
 [inventory]{#g-inventory .gterm}
 : *[Chapter 1](#ch-how-many-objects).* The view that the world comes already divided into listed things, each with its properties. A list of this kind is fixed by the question it was made to answer. We start from the inventory and collect what it leaves out.
@@ -112,6 +112,9 @@ These are the words to which the book gives a meaning of its own. Several were g
 
 [memory]{#g-memory .gterm}
 : *[Chapter 9](#ch-empty-memory).* A device whose later readings track its earlier inputs, as shown by a test that uses inputs the reader does not already know and compares the readings with them afterwards. A device can be a memory while holding nothing in particular, and a state with no connected terms can sit in one.
+
+[monitor]{#g-monitor .gterm}
+: *[Chapter 33](#monitor-test).* A reader that checks another reading against independent evidence of what should have reached it. A live test pulse can reveal a failed route even when the monitor cannot recover the missing message.
 
 [narrator]{#g-narrator .gterm}
 
@@ -165,7 +168,7 @@ These are the words to which the book gives a meaning of its own. Several were g
 : *[Chapter 6](#ch-relationship-becomes-property).* A relationship among smaller parts, recorded as a feature of the larger part that contains them. The stiffness of a rail summarizes the relationships among its fibers that the rest of the chair responds to. The parity of a triple of signs is a property of the triple that no single sign has.
 
 [quality]{#g-quality .gterm}
-: Chapter 30. Qualitative character: what a particular thing or happening is, as the particular thing it is. For a human experience it includes what the experience is like. Physical identity identifies quality with a physical aspect; relational identity conjectures that this aspect is physical organization. Under relational identity, complete concrete character is as fine-grained as the complete physical form at the fixed extent. A shared physical feature and an equality of records at a specified reader are narrower comparisons; see [Chapter 31](#what-same-red-keeps). Particular character does not imply narrator access, human sensation or unified subjecthood.
+: *[Chapter 30](#ch-quality).* Qualitative character: what a particular thing or happening is, as the particular thing it is. For a human experience it includes what the experience is like. Physical identity identifies quality with a physical aspect; relational identity conjectures that this aspect is physical organization. Under relational identity, complete concrete character is as fine-grained as the complete physical form at the fixed extent. A shared physical feature and an equality of records at a specified reader are narrower comparisons; see [Chapter 31](#what-same-red-keeps). Particular character does not imply narrator access, human sensation or unified subjecthood.
 
 [reader]{#g-reader .gterm}
 

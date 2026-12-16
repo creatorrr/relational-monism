@@ -4,7 +4,7 @@ In a stadium wave, everybody gets to keep their seat. Three people a little way 
 
 []{#fig-wave}
 
-![[Figure 19.]{.figno} The wave and the seats. The pattern moves along the row while every person stays in place. Watching one seat shows only someone standing and then sitting.](media/file18.png){fig-alt="Figure 19. The wave and the seats. The pattern moves along the row while every person stays in place. Watching one seat shows only someone standing and then sitting."}
+![[Figure 19.]{.figno} The wave and the seats. The pattern moves along the row while every person stays in place. Watching one seat shows only someone standing and then sitting.](media/file18.png){fig-alt="A cluster of three standing spectators moves right through three rows of seats. The circled spectator rises and sits in place."}
 
 The flame on the table offers a variation. Its shape stays above the wick while fuel enters and combustion products leave. Water can pass through a whirlpool whose shape endures. A soliton, a special kind of solitary wave, can keep its form as it travels along a channel. We are used to recognizing a shape in all these circumstances. If something had been *sent* through one of them, what evidence would establish that it was received? A wave-like succession of events can also be produced by people following a timetable.
 
@@ -26,6 +26,8 @@ The full exchange is the operation SWAP, written $W_{AC}$. It exchanges the stat
 
 Suppose we keep the detector at C and read the vertical sign on every run. The results begin as fair as a coin. They stay fair through the exchange and are fair after it is finished. Nor would changing sites help. All three single-spin states remain maximally mixed. Whatever is traveling, looking at a spin by itself gives no evidence of its passage.
 
+At the start let $P$ project onto the Bell state of A and B. The two marginals are $I/2$, so $K_{AB}=P-I/4$ has eigenvalue $3/4$ along the Bell state and $-1/4$ in each of three perpendicular directions. Adding the magnitudes gives $3/2$. The signed joint test $2P-I$ attains that value. Measuring a product of two local observables bounded by one gives at most one in absolute value here, by the covariance bound.
+
 So look in the relationships. How much of the initial AB tie is left? How much has appeared between B and C? And what is available only to a measurement involving all three? Their connected terms have the following trace norms.
 
 ::: {#eq-swap-norms .display-equation}
@@ -40,7 +42,7 @@ The AB term starts at $3/2$ and decreases as the square of a cosine. The BC term
 
 []{#fig-swap}
 
-![[Figure 20.]{.figno} The handover. The pair term between A and B falls, the pair term between B and C rises to the same height, and a three-way term appears in between and vanishes at both ends. B is never touched.](media/file19.png){fig-alt="Figure 20. The handover. The pair term between A and B falls, the pair term between B and C rises to the same height, and a three-way term appears in between and vanishes at both ends. B is never touched."}
+![[Figure 20.]{.figno} The handover. The pair term between A and B falls, the pair term between B and C rises to the same height, and a three-way term appears in between and vanishes at both ends. B is never touched.](media/file19.png){fig-alt="The AB and BC curves trade heights. The dashed three-site curve starts and ends at zero and reaches its maximum halfway across."}
 
 At either end, adding the sizes gives $3/2$. Halfway, the total is $(3+\sqrt3)/2$, about 2.37. The reversible operation has preserved the full state information and changed the sum of the sizes of the connected terms. There is no conserved stock of those sizes to follow from hand to hand.
 
@@ -66,7 +68,7 @@ Exactly the amount that the two-site sector loses, the three-site sector gains, 
 
 []{#fig-swap-sectors}
 
-![[Figure 21.]{.figno} Two exact descriptions of the same exchange. Above, the sizes of the connected terms, whose sum changes. Below, the sector lengths, whose sum stays at 3 throughout.](media/file20.png){fig-alt="Figure 21. Two exact descriptions of the same exchange. Above, the sizes of the connected terms, whose sum changes. Below, the sector lengths, whose sum stays at 3 throughout."}
+![[Figure 21.]{.figno} Two exact descriptions of the same exchange. Above, the sizes of the connected terms, whose sum changes. Below, the sector lengths, whose sum stays at 3 throughout.](media/file20.png){fig-alt="Below the changing trace norms, the squared pair and triple weights cross twice. The horizontal line for their total stays at three."}
 
 A sector includes the square of every moment of that size, even one completely explained by smaller groups. The trace norm of a connected term measures what survives the connected subtraction. A pure product state and a pure entangled state have the same grand total of squared moments because both have purity one. Their distributions over sectors can be very different. As we saw in [Chapter 7](#ch-shape-of-relationship), neither measure provides a conserved substance of connected correlation moving from one place to the next.
 
@@ -86,7 +88,7 @@ At the beginning B and C are independently prepared, and the chance of a pass is
 
 Which spins may the receiver touch? We’d better settle that *before* we score it. A receiver given all three spins could reverse the exchange and recover the original signal from A, without showing that C had received anything. In a longer spin chain the receiver might have to gather amplitude from several specified sites into one qubit to run the joint test. The allowed sites and the decoding operation are part of the result.
 
-Quantum states can travel along a chain of spins that stay in place \[[11](#ref-bose2003)\]. In a different physical setting, a dark-state polariton can store quantum information coherently in a collective excitation of many atoms \[[12](#ref-fleischhauer2000)\]. In either kind of arrangement a single-site detector may miss much of what is available. In simulations of 40 variations of a chain of 36 spins, a receiver reading a wave-shaped mode across the last 12 spins achieved mean Bell overlap 0.882. The best single site achieved 0.473. These are model results. To test a receiver on a device or in a numerical study, choose or train it first, then score it on fresh inputs.
+Quantum states can travel along a chain of spins that stay in place \[[11](#ref-bose2003)\]. In a different physical setting, a dark-state polariton can store quantum information coherently in a collective excitation of many atoms \[[12](#ref-fleischhauer2000)\]. In either kind of arrangement a single-site detector may miss much of what is available. In [reported simulations](#chain-receiver) of 40 variations of a chain of 36 spins, a receiver reading a wave-shaped mode across the last 12 spins achieved mean Bell overlap 0.882. The best single site achieved 0.473. To test a receiver on a device or in a numerical study, choose or train it first, then score it on fresh inputs.
 
 ### Did the wave go through the middle?
 
@@ -106,7 +108,7 @@ On the first trial the complete visible record at A, B and C is the same for bot
 
 []{#fig-relay}
 
-![[Figure 22.]{.figno} A relay and a scheduled copy give identical records until something is changed in the middle. The change propagates in the relay and stops in the scheduled copy.](media/file21.png){fig-alt="Figure 22. A relay and a scheduled copy give identical records until something is changed in the middle. The change propagates in the relay and stops in the scheduled copy."}
+![[Figure 22.]{.figno} A relay and a scheduled copy give identical records until something is changed in the middle. The change propagates in the relay and stops in the scheduled copy.](media/file21.png){fig-alt="An intervention at B propagates to C along a chain. In the second drawing B and C receive instructions separately and C is unaffected."}
 
 ### Choosing what to follow
 

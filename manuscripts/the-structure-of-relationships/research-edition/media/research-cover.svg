@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2100" viewBox="0 0 1600 2100" role="img" aria-labelledby="book-title subject">
+ <title id="book-title">The Structure of Relationships · Research Edition</title>
+ <desc id="subject">Diwank Tomer. A network of translucent folded planes, with a single bright point shared by the folds.</desc>
+ <rect width="1600" height="2100" fill="#122939"/>
+ <g font-family="Liberation Sans, sans-serif" fill="#a4e1d3">
+  <text x="124" y="148" font-size="43" letter-spacing="8">RESEARCH EDITION</text>
+  <path d="M128 203H1472M128 1843H1472" stroke="#73a8ad" stroke-width="2"/>
+  <g font-family="Liberation Serif, serif" font-size="178" font-weight="bold" fill="#fff7e8" letter-spacing="-5">
+   <text x="114" y="418">The Structure</text>
+   <text x="114" y="595">of Relationships</text>
+  </g>
+  <g font-size="59" fill="#cbddd9">
+   <text x="128" y="733">How physical objects emerge,</text>
+   <text x="128" y="807">persist, remember and observe</text>
+  </g>
+  <text x="124" y="1986" font-family="Liberation Serif, serif" font-size="85" fill="#fff7e8">Diwank Tomer</text>
+ </g>
+ <g stroke-width="4" stroke-linejoin="round" stroke="#bce3de">
+  <path d="M238 1220L689 952L773 1335L510 1588Z" fill="#2f787b"/>
+  <path d="M773 1335L1049 1013L1363 1220L1135 1502Z" fill="#71608f"/>
+  <path d="M773 1335L1135 1502L510 1588L859 1734Z" fill="#4c7180"/>
+  <path d="M238 1220L773 1335L510 1588M689 952L1049 1013M1135 1502L859 1734" stroke-dasharray="7 15" fill="none" opacity=".75"/>
+ </g>
+ <g fill="#bce3de">
+   <circle cx="238" cy="1220" r="23"/><circle cx="689" cy="952" r="23"/><circle cx="1363" cy="1220" r="23"/><circle cx="859" cy="1734" r="23"/>
+   <circle fill="#e2c8e8" cx="1049" cy="1013" r="23"/><circle fill="#e2c8e8" cx="510" cy="1588" r="23"/><circle fill="#e2c8e8" cx="1135" cy="1502" r="23"/>
+   <circle fill="#f9c875" cx="773" cy="1335" r="30"/>
+ </g>
+</svg>

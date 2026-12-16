@@ -32,7 +32,7 @@ At the top of the position-matched range the ideal guess is right about 50.6% of
 
 []{#fig-scar}
 
-![[Figure 46.]{.figno} Three ways of comparing a cut spot with an uncut one. With original positions the cut is obvious. With saved images aligned, something of it remains. With spots that evolved at the same position, almost nothing does.](media/file45.png){fig-alt="Figure 46. Three ways of comparing a cut spot with an uncut one. With original positions the cut is obvious. With saved images aligned, something of it remains. With spots that evolved at the same position, almost nothing does."}
+![[Figure 46.]{.figno} Three ways of comparing a cut spot with an uncut one. With original positions the cut is obvious. With saved images aligned, something of it remains. With spots that evolved at the same position, almost nothing does.](media/file45.png){fig-alt="Matching initial positions, aligning final images and growing controls at the landing positions give successively smaller ranges of discrimination. The last lies near zero."}
 
 Fine details in an aligned image can carry the imprint of where on the grid the field evolved. That was enough to make the first aligned comparison look like evidence for a lasting internal mark. When the controls evolved at the same position, the specified reader could barely distinguish the cut and uncut fields. We have evidence for an enduring displacement relative to the sheet. That relation requires an external **[reference](#g-reference){.term}**. The uncertainty on the final comparison leaves room for unequal fields and for another detector that could distinguish them. Additional positions should be tested under the same noise and other conditions.
 

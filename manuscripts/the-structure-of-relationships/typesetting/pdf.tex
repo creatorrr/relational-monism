@@ -3,6 +3,11 @@
 \usepackage{tcolorbox}
 \tcbuselibrary{breakable}
 \captionsetup{labelformat=empty}
+\definecolor{readinglink}{HTML}{116269}
+\AtBeginDocument{\hypersetup{linkcolor=readinglink,urlcolor=readinglink,citecolor=readinglink,hypertexnames=false}}
+\makeatletter
+\renewcommand*{\@pnumwidth}{2.1em}
+\makeatother
 
 \newcommand{\ManuscriptCover}[1]{%
   \AtBeginDocument{%

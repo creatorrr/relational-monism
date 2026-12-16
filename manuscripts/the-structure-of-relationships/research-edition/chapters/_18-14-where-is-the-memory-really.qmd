@@ -18,7 +18,7 @@ Reversing an arrow inside the block has no effect on the donor. The computer use
 
 []{#fig-boundaries}
 
-![[Figure 32.]{.figno} Reading and support in the model magnet. The direction can be read at one small region. What keeps it steady is a much larger region, and the two need not have the same edge.](media/file31.png){fig-alt="Figure 32. Reading and support in the model magnet. The direction can be read at one small region. What keeps it steady is a much larger region, and the two need not have the same edge."}
+![[Figure 32.]{.figno} Reading and support in the model magnet. The direction can be read at one small region. What keeps it steady is a much larger region, and the two need not have the same edge.](media/file31.png){fig-alt="A small central readout lies inside a larger region of aligned arrows and a still wider oval of supporting spins."}
 
 ### A question the same spins forget very quickly
 

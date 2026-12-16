@@ -14,7 +14,7 @@ One shared pulse gives $(-A)(-B)=AB$. If both signs have just gone from plus to 
 
 []{#fig-shared-flips}
 
-![[Figure 25.]{.figno} Storing a bit in the agreement of two signs. The shared flip reverses both signs and leaves their product. A flip of either sign alone reverses the product.](media/file24.png){fig-alt="Figure 25. Storing a bit in the agreement of two signs. The shared flip reverses both signs and leaves their product. A flip of either sign alone reverses the product."}
+![[Figure 25.]{.figno} Storing a bit in the agreement of two signs. The shared flip reverses both signs and leaves their product. A flip of either sign alone reverses the product.](media/file24.png){fig-alt="A pair starts with two plus signs. Two minus signs leave its product positive, while reversing only A makes the product negative."}
 
 We can ask how long each of our three possible records lasts. Give the two private clocks rates $\alpha$ and $\beta$, and the shared clock rate $\gamma$. From [(21)](#eq-parity-decay), the correlation of A with its starting sign decays as $\exp[-2(\alpha+\gamma)t]$. Both clocks that can flip A enter the rate. For B it is $\exp[-2(\beta+\gamma)t]$. For the product we get $\exp[-2(\alpha+\beta)t]$. We could run the shared clock as fast as we pleased. Its rate would still never appear in the lifetime of the product.
 
@@ -24,9 +24,9 @@ Cover the starting record again and try to recover it at time five. Either produ
 
 ### Finding where the protection lies
 
-Cover the wiring. How could we tell which of six spins share a disturbance?
+[]{#six-spin-protocol}Cover the wiring. How could we tell which of six spins share a disturbance?
 
-Draw two arrows at right angles in the notebook and turn both a quarter turn clockwise. They still meet at a right angle. Turn only one and they now lie along the same line. This little drawing helps with a six-spin search in which a hidden triple underwent the same random rotation on every trial. All the other sites rotated independently. For a pair of spin-half particles the collective quantity preserved by a common rotation is the total spin. The singlet has total spin zero and the triplet total spin one[]{#xloc-singlet}[^sor-14-1]. A common rotation never mixes the two. An exchange observable, built from the pair’s X, Y and Z correlations together, tells them apart.
+Draw two arrows at right angles in the notebook and turn both a quarter turn clockwise. They still meet at a right angle. Turn only one and they now lie along the same line. This little drawing helps with a six-spin search in which the three spins of a hidden triple shared a rotation drawn afresh on each trial. All the other sites rotated independently. For a pair of spin-half particles the collective quantity preserved by a common rotation is the total spin. The singlet has total spin zero and the triplet total spin one[]{#xloc-singlet}[^sor-14-1]. A common rotation never mixes the two. An exchange observable, built from the pair’s X, Y and Z correlations together, tells them apart. In the [reported search](#pair-search) we score each of the three pairs and add the scores. Three spins of one half can have total spin one half or three halves. There is no singlet of the triple.
 
 The investigators could search for a group whose readings revealed the starting value well. That was the raw transmission score. They could also subtract whatever the separate parts transmitted on their own and rank the groups by the remainder, the connected score. For either sort of search, knowing to try the exchange observable was an additional physical clue.
 
@@ -122,7 +122,7 @@ To read the agreement bit we took both signs on the same trial and multiplied. W
 Kept
 : A shared reversal preserves a bit stored in the agreement of two signs. Private reversals set its lifetime.
 : Strongly transmitting individual sites can obscure the protected group. Removing their separate contributions helped recover it in the six-spin search.
-: A closed description follows its own change. With contractive effective dynamics and a defect bounded by $\varepsilon$, accumulated error is at most $\varepsilon t$.
+: A closed description follows its own change. With contractive effective dynamics, matching initial data and a defect bounded by $\varepsilon$ along the trajectories in question, accumulated error is at most $\varepsilon t$.
 : The full hierarchy has the same rates as the state. Interactions can make different orders depend on one another.
 
 Crossed out

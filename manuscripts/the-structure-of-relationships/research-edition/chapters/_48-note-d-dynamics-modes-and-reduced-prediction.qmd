@@ -28,7 +28,7 @@ $$\begin{aligned}\dot\rho_S={}&-\frac{i}{\hbar}[H_S,\rho_S]\\&-\frac{i}{\hbar}\s
 
 *In words.* The state of a group changes for two reasons. The first term is its own internal dynamics. The second is its interaction with each site outside it, and evaluating that term requires the joint state of the group with the outside site. This is how each order of the hierarchy comes to depend on the next.
 
-Here H_S contains terms that act only inside S; the partial trace removes terms that act only outside S. For a two-site product state with interaction V, define $V_A=\operatorname{Tr}_B[V(I_A\otimes\rho_B)]$ and $V_B=\operatorname{Tr}_A[V(\rho_A\otimes I_B)]$. The initial derivative of the pair cumulant is:
+Here $H_S$ contains terms that act only inside S; the partial trace removes terms that act only outside S. For a two-site product state with interaction V, define $V_A=\operatorname{Tr}_B[V(I_A\otimes\rho_B)]$ and $V_B=\operatorname{Tr}_A[V(\rho_A\otimes I_B)]$. The initial derivative of the pair cumulant is:
 
 ::: {#eq-nd3 .display-equation}
 $$\begin{aligned}\dot K_{AB}=-\frac{i}{\hbar}\big[&V-V_A\otimes I_B-I_A\otimes V_B,\\&\rho_A\otimes\rho_B\big].\end{aligned}$$ [(67)]{.eqno}
@@ -58,7 +58,7 @@ $$\|z(t)\|_1\leq\int_0^t\|D(\rho(u))\|_1\,du\leq\epsilon t.$$ [(69)]{.eqno}
 
 *In words.* Here $z$ is the gap between what the smaller description predicts and what the full dynamics give for the same compressed quantities. The gap grows no faster than the defect $D$, which measures how far compressing and then evolving differs from evolving and then compressing. If the defect never exceeds $\epsilon$, the error after time $t$ is at most $\epsilon t$. This is the closure test of [Chapter 11](#ch-two-fading-memories) with a number attached.
 
-Where D is zero, the effective prediction is exact. For a differentiable E_t that changes with time into a fixed effective space, replace D by $\dot E_t + E_t\mathcal L_t - \mathcal L_{\mathrm{eff},t}E_t$. The same integral proof applies to two-time propagators that do not increase trace distance.
+Where D is zero, the effective prediction is exact. For a differentiable $\mathcal E_t$ that changes with time into a fixed effective space, replace D by $\dot E_t + E_t\mathcal L_t - \mathcal L_{\mathrm{eff},t}E_t$. The same integral proof applies to two-time propagators that do not increase trace distance.
 
 A global inverse of a reversible evolution can give zero defect without a useful reduction. Thus specify the allowed location, reach, resources, and task for the compression in advance. For exact and approximate physical model reduction see \[[16](#ref-grigoletto2025)\].
 
@@ -74,3 +74,7 @@ $$\begin{aligned}
 *In words.* If some coordinates are kept and the rest discarded, the kept ones obey an equation with three parts: their own dynamics, a term that remembers what the discarded coordinates were at the start, and a term through which the kept coordinates’ own past returns after passing through the discarded ones. The smaller description is closed only if the last two can be neglected or modeled.
 
 The second term contains the initial conditions for y; the integral contains feedback through y at earlier times. This projection-memory formula is related to the method of Mori \[[17](#ref-mori1965)\]. A compression gives an approximately closed law only if you can neglect or model these terms.
+
+**Chapters using this note**
+
+[Chapter 11](#ch-two-fading-memories).

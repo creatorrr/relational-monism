@@ -6,19 +6,15 @@ Tomorrow the machine will read down the left-hand page looking for a reason to r
 
 Suppose somebody quietly changes “open” to “closed” overnight. In the morning the machine on the left will fail to request an inspection. The one on the right will run its schedule exactly as before. We had to wait until the next day to see whose work the mark affected.
 
-### How a whole can have a history of its own
+### What the two pages hold together
 
-We could build a third machine to consult both pages. What already holds between two records before anything consults them together? Our two spins bear the signs $a$ and $ah$. We tossed a fair coin for $a$. Show me a single spin and I cannot give you the message $h$. Show me both and I can take their product. The relationship is there while the two spins retain their individual states. If a reader subsequently acts on the product, that relationship makes a difference to a further physical history.
+We could build a third machine to consult both pages. What already holds across them before anyone does?
 
-What does it take to get even that far? We can put your left ear and the Moon on the same list. At the resolution of an ordinary measurement their crossing terms are too small to detect. Writing their names side by side has added no detectable relationship. If every connected term crossing a division vanishes exactly, the state is the product of the states on the two sides. The same statement holds for a process under the conditions developed in [Chapter 5](#ch-where-object-ends) and [Chapter 10](#ch-processes). The Bell pair offers the other possibility. Two spins can actually realize a collective constraint, whether or not either spin can read the constraint alone.
-
-Ask next how the connection arose. A single settled classical field treated as an ensemble of one has no statistical cumulants beyond the first order. Change the field and its dynamics may nevertheless give a connected response. Conversely, a connected response may come from shared noise, a shared constraint, or direct communication. The clock in [Chapter 11](#ch-two-fading-memories) reversed both spins. Flipping one independently left the other alone. The clock explains the coincidence and also why the product survived it.
-
-An account of a particular encounter asks more of us than grouping its participants or measuring a coincidence. Take the two lamps of [Chapter 31](#ch-red-replacement-witness). They share one switch. The agreement that lights either lamp can change while the other holds steady. To say which agreement constitutes a lamp’s particular form, we give the variables and constraints, the interval, the couplings and the transformations the form should survive. We can then prepare matched cases and see how the interfaces respond. [Chapter 30](#ch-quality) describes the terms of that test. A promised distinction that disappears, or a transformation under which the supposed form comes apart, counts against this proposal. Enlarging the boundary until it includes the whole room would do nothing to repair it. A relationship may constitute the encounter even if nobody later acquires a record of it.
+Try a different way of recording the opening on two fresh pages. Write the result of a fair toss on one page. On the other, copy the result if the door opened and reverse it if the door stayed shut. A reader of either page gets a fair toss. Together the marks settle the question about the door. To learn whose day the opening will change we have to follow the marks a little farther.
 
 ### Two different jobs for the notebook
 
-The right-hand machine never received the news about the door. It does depend on the book. Here is a way to feel the force of both facts without having to take either one on trust.
+Go back to the schedules. The right-hand machine never received the news about the door. It does depend on the book. Here is a way to feel the force of both facts without having to take either one on trust.
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### Worked example: Two tests for the notebook {#worked-example-two-tests-for-the-notebook .unnumbered .unlisted}
@@ -40,7 +36,7 @@ We have tested such routes in two models. Changing the middle register of the re
 
 []{#fig-two-belongings}
 
-![[Figure 99.]{.figno} Left, a donor supports a loop, and the loop maintains a spare that can give support when needed. Right, two organizations share a record and only one of them uses a particular entry. Conceptual diagram.](media/file94.png){fig-alt="Figure 99. Left, a donor supports a loop, and the loop maintains a spare that can give support when needed. Right, two organizations share a record and only one of them uses a particular entry. Conceptual diagram."}
+![[Figure 99.]{.figno} Left, a donor supports a loop, and the loop maintains a spare that can give support when needed. Right, two organizations share a record and only one of them uses a particular entry. Conceptual diagram.](media/file94.png){fig-alt="At left, a one-way donor feeds a maintenance loop. At right, an event enters two histories through a shared record."}
 
 ### Where two readings meet
 
@@ -56,7 +52,7 @@ We could make the answer different today. Connect the meters to a device that pu
 
 []{#fig-joint-history}
 
-![[Figure 100.]{.figno} Three arrangements: separate archives, a shared physical operation, and a continuing reading process in which the joint response influences the next encounter.](media/file95.png){fig-alt="Figure 100. Three arrangements: separate archives, a shared physical operation, and a continuing reading process in which the joint response influences the next encounter."}
+![[Figure 100.]{.figno} Three arrangements: separate archives, a shared physical operation, and a continuing reading process in which the joint response influences the next encounter.](media/file95.png){fig-alt="Two streams first terminate in separate archives, then meet in one response. Only in the third arrangement does their response guide the next observation."}
 
 For a detector, its horizon in [Chapter 28](#ch-joining-moving-matching) consisted of questions its couplings could carry back to a source. We propose that what makes a **[subject](#g-subject){.term}** is the organization of a continuing history. Its **[horizon](#g-horizon){.term}** reaches as far as the continuing reading organization within which distinctions become jointly available to shape that history. One multiplication or one flash can have a physical character. An object such as the spring we put away overnight keeps distinctions by which we can recognize it next morning. What invites us to speak of a subject is the way earlier encounters enter, and may alter, later ones.
 
@@ -72,67 +68,27 @@ Where did Monday’s line come from? A recorder could play the sound of last wee
 
 A microphone lying on the desk while the room is quiet retains the capacity to pick up a sound. Its response to the door slam was a particular encounter. What the workshop maintains across the silent interval belongs to the *constitutive horizon* of the reader. The routes through which the slam was actually acquired, combined and carried forward give us the *encounter horizon*. A spare circuit can belong to the first without conducting a signal in the second. A passing stimulus can enter the second without becoming a maintained part of the first. The donor that supplied the magnet is another reason to keep support, participation, readout and function distinct.
 
-The door sensor could write its sign into a blank register and leave it there all night. [The reversible switch](#reversible-register) tells us how the writing could be undone the next morning if the original sign were still available. The workshop’s log poses another question. What prepares its blank pages, protects the marks through the night and puts them in the inspector’s hands in the morning? Any account of the ordinary direction in which our records accumulate has to include those conditions.
+[]{#two-switch-traces}Take the log out of the machine and turn it end for end. Suppose two pens have traced the movements of two switches. Can you tell which row they wrote first?
 
-#### Which end of the strip came first? {#two-switch-traces}
+One of my favorite examples of two readings meeting is a strip on which neither column gives the slightest clue. Uncover both and the odds go to 81 to 1. One switch usually breaks an agreement and the other usually restores it. On the strip you can see which one led and which followed, twice running. [Note J gives you the strip to try with a card over one column.](#try-the-strip)
 
-Lay a strip of paper across the open notebook. Two pens have marked it side by side, one for switch A and one for switch B. A pen writes 0 for off and 1 for on. Each row gives the positions of both switches. Exactly one switch moves between rows. The strip has been cut square at both ends, and a fair toss decided which end to lay at the top of the page. Put a card over B’s column.
+Knowing which way to read the strip gives us no measure of how long the writing took. For that we need [a clock](#spring-clock). How far back does the inspector have to read to make sense of the latest entry?
 
-  A   B
-  --- ---------
-  0   Covered
-  1   Covered
-  1   Covered
-  0   Covered
-  0   Covered
+### How long does a sound last? {#present-interval}
 
-  : With B under the card
+[]{#a-record-at-an-instant}Somebody recorded the door slamming. The file has kept the sequence of pressures all winter. Play it and you hear the latch click, the bang and a little rattle of glass in the door. There’s time enough between the click and the rattle to hear one follow the other. The winter you kept the file adds nothing to that interval.
 
-Which row did the pens write first? You can see both places where A changed. You can even tell that B moved wherever A stayed still. Here is what the technician learned on marked strips. When the switches agree, A is three times as likely as B to move next. When they differ, B is three times as likely as A. Suppose those odds hold at every step, the four switch settings are equally likely at the start, and we take five consecutive rows without choosing them for their marks.
+Try a tune on the same loudspeaker. Hold the last note fixed and change the note leading into it. What had sounded like a rise can become a fall. Give the two notes more and more time apart. When do you find yourself having to call the first back to mind? We can vary the pause and ask separately when the movement is lost and how long you can still pick out the first note.
 
-Try A’s column from the top. Try it from the bottom. The strings look different. Yet each has exactly the same chance of coming out of this recorder. Where A stays on for two rows, we know B moved, but did it move into agreement with A or out of it? Under the card either completion is possible. Even a much longer strip of A alone would leave the odds at one to one. Cover A instead and B is just as uninformative about this question.
+We can ask how much of the past is at work in a sentence too. Yulia Lerner and her colleagues rearranged a recorded story by words, sentences or paragraphs. In some parts of the auditory cortex the blood oxygen signal followed even the thoroughly scrambled material reliably across listeners. Elsewhere it took whole sentences or longer stretches in order to get reliable agreement [\[136\]](#ref-lerner2011). That experiment measures a dependence on the preceding story. How long a passage each listener heard as a whole is a further question.
 
-Now lift the card. Keep the strip where it is.
-
-  A   B
-  --- ---
-  0   0
-  1   0
-  1   1
-  0   1
-  0   0
-
-  : The same five rows with both pens visible
-
-From the top, A leaves B behind, B catches up, and the pair does it again. All four moves go the way the technician usually sees. From the bottom, B leaves A behind and A catches up. Every move goes the less likely way. The two ends have identical marks, and agreement comes and goes either way. What gives the top row odds of 81 to 1 of having been written first is which switch broke each agreement and which restored it. Sometimes all four unlikely moves really do occur. [Note J pairs up the hidden histories and works out the odds once both pens are visible.](#switch-trace-odds)
-
-Give one machine A’s column and the other B’s. Neither can mark a likely beginning. Now let each consult its neighbor’s marks, row for row. Both can circle the same end on the strength of the same four moves. Turn the strip round and they will still circle that end. The paper tells them which rows are neighbors. The marks they can compare and the behavior of the switches give them grounds for choosing a direction along those rows. To read off a duration they would need [a clock](#spring-clock). Counting the two circles as two independent inspections would count the strip twice.
-
-#### Where do the switches get their bias? {#where-the-switches-get-their-bias}
-
-Imagine two equal chambers full of tagged particles. Choose one particle, giving every tag the same chance, and move it through the partition to the other chamber. Either crossing can be undone by moving the same particle back. Fit a contact that responds only to red tags. Each red crossing from left to right advances the switches one place in the sequence 00, 10, 11, 01, back to 00. A crossing from right to left takes them one step back. The pens mark a row at each red crossing.
-
-Count 300 red particles on the left and 100 on the right. Of the 400 reds that could next trip the contact, 300 would take the switches one way and 100 the other. There are the three-to-one odds. Leave 100 blues on the left and 300 on the right. A contact fitted for blue would favor the opposite turn. A contact responding alike to all 800 particles would find 400 on each side and favor neither. Both colors tend to spread toward an even division. Their currents run in opposite directions through the partition while both help the chambers mix.
-
-Follow four red particles across from left to right. Starting from 00, the pens come back to 00. Count the reds on the left, though, and you will find four fewer than before. In a small chamber you can watch the odds change from one crossing to the next. The exact 81 to 1 belongs to the recorder with steady odds. A large supply with the same proportions can come as close as we please over four moves. And if all you have is an undated count of 300 on one side, you still have to ask how it came about. In an equilibrium recording, an unusual crowd tends to thin out whichever way you play away from the frame that shows it. The [finite-chamber calculation in Note J](#switch-trace-reservoir) follows both ends of that recording.
-
-Carlo Rovelli asks a related question about a box of moving balls. Pick out the balls on the right at one end of a movie and follow their mean position. At that end they are crowded to one side. Far more arrangements give them a mean near the middle. Now pick out the balls on the left at the other end of the very same movie. That end is the unusual one for the second group.
-
-We could mark the two groups with a pencil after watching the movie. Rovelli goes a step further. He puts a small probe in the box for every possible group of balls. Each probe is drawn toward the center of mass of its own group. By the time we pick out our two groups, their probes have been responding to them all along. Which of these couplings does nature supply? \[[117](#ref-rovelli-arrow)\]
-
-Rovelli proposes that the quantities through which our part of the world interacts with the rest might single out a low-entropy past in this way. The little recorder gives us a narrower result we can check. Its contact and the particle counts explain why one turn is common. Its two aligned pens let a reader recognize that turn on paper. To explain why the workshop’s blank pages, its inspections and our own memories all pick out the same past, we would have to follow the conditions that sustain them across many such encounters.
-
-[]{#a-record-at-an-instant}Consider the workshop’s sound library while the loudspeaker is switched off. A stored recording of the door has a physical arrangement now. The playback equipment has a disposition we could test by pressing a switch. Playing the file makes the loudspeaker cone move through a sequence that takes time, and a connected microphone can undergo an encounter it never had while the file sat on the shelf. All three descriptions matter if somebody asks what was present in the quiet room.
-
-A saved brain state poses the same question on a harder example. The stored pattern can bear a relationship to the state it records. Whether loading it into working machinery would resume an encounter depends on the dynamics and couplings that machinery supplies. There is no general reason in our account to deny quality at an instant. A mark already has a form and a spring already has a stiffness. But a quality constituted by following one sound into another requires the physical sequence. Even an exact description of a moment in the sequence has yet to play the next note.
+I see no reason to assign one width to the present. The edge of the moving door, a tune, an unfolding sentence and an ache can each draw on a different stretch of the same afternoon. To find the extent of any one of them we have to ask which earlier differences still enter the encounter, which can be recalled later and which have simply left us changed.
 
 []{#fig-horizons}
 
-![[Figure 101.]{.figno} A horizon can overlap another. A reader also has routes available that a particular encounter does not activate. These are conceptual diagrams and not estimates of the spatial boundary of any subject.](media/file96.png){fig-alt="Figure 101. A horizon can overlap another. A reader also has routes available that a particular encounter does not activate. These are conceptual diagrams and not estimates of the spatial boundary of any subject."}
+![[Figure 101.]{.figno} A horizon can overlap another. A reader also has routes available that a particular encounter does not activate. These are conceptual diagrams and not estimates of the spatial boundary of any subject.](media/file96.png){fig-alt="Overlapping networks share some paths. A separate diagram places the current reading inside a maintained network with additional idle routes."}
 
-On Monday score the spot’s response for load. On Tuesday take the same record and score it for direction. Did the spot acquire a new capacity overnight? It may have had both all along. To make a claim about what was physically available, give its preparation and history, the intervention, when it was read, the readout and its noise, and the resources and couplings actually in place. In our chosen range the spot resolved five directions of variation during a disturbance and two after recovery. A stronger disturbance might destroy it and leave a distinction the weaker disturbance could never make. Even for one spot, what it can distinguish is a property of an encounter between organizations.
-
-The encounter can change the reader that receives the next one. A pulse reduced the toy meter’s gain for a later pulse in [Chapter 24](#ch-recovered-or-gone). When the fed spot’s pulse stopped, its snapshot became more sensitive to direction as its reading of load faded. Whether it uses either change in a later action remains an experimental question. We can also ask what a local visual organization underwent, what changed in the larger organization that participated, and what reached a narrator. The first two can change with no difference in the report. The character of each belongs to the organization at that scale. A person who later compares the reports has a further encounter of their own.
+A sound can leave the window rattling and the inspector reaching for a pen. If I play the recording at closing time I might get her to write the same words. Which slam will her entry tell us about?
 
 ### A prepared answer {#partviii-route-test}
 
@@ -159,9 +115,7 @@ If the multiplication never feeds another encounter, it establishes a collective
 
 What the questions give us is evidence for the acquisition and joint use of records, their continuity, autonomy and capacity to survive separation. They yield no universal numerical threshold for a subject. A mark may set off a distant machine years later without enrolling the machine in the same continuing reader. An enduring object can take a passing part in someone else’s encounter. And a small circuit can compute a distinction whose consequences carry through a much larger continuing process. The relationships have whatever character they have while the inspector is still deciding how to test them. [The comparison controls in Note K](#partviii-comparison-controls) give the experimental conditions behind this inference.
 
-Think of Mary turning the apple to look again at a patch near the stem. What she remembers of the first look could guide the turn, and the second look could lead her to revise her comparison with the far side. Her visitor could also suggest the turn and come to agree with her about the match. Suppose we later show Mary alone which patch she mistook for the original one. On some trials let her send the correction to the visitor. On others hold it back, keeping the visitor’s view of the apple the same. If the visitor revises her judgment when the correction arrives, we have traced a way that news from Mary could change the visitor’s next comparison. That gives their agreement a history. It still leaves room for each to remember her own look. Even within Mary, discovering that she can revise either comparison separately leaves open how the two entered the encounter she remembers. [The next chapter proposes a way to ask what each comparison left her able to answer.](#question-after-the-patches)
-
-A map can show the routes the workshop maintains and pick out those exercised on a particular occasion. Give the arrows a direction. Note which readers have a common source, which can translate one another’s records, and which can draw on a distinction together. None of these entries can stand in for the other three. Sum and difference cannot be translated into each other, yet together they can determine a probe. Two disconnected archives might translate one another perfectly. Some connections involve several readers in a way that no list of pairwise strengths can capture. At different resolutions or timescales we may find nested, overlapping or incomparable horizons. Two events that seem separate on a short clock can enter one reading on a slower one. A map describes those possibilities without adding an observer to the workshop.
+Think of Mary turning the apple to look again at a patch near the stem. Her friend suggests a turn. Mary sees where she went wrong, corrects her mark and passes the apple back. Try giving her friend yesterday’s correction instead. If the next turn now takes the patch out of sight, we have found a route through which today’s two looks helped to guide a single movement.
 
 []{#workshop-history-forks}There can be more than one answer to “Which machine carries on from Monday?” At closing time, copy the inspector’s log and the program’s working state to a second machine. On Tuesday one stays with the old door and the other goes to a door across town. Alter Monday’s entry before the copy and both Tuesday inspections may change. Alter the hinge found by the inspector across town and only that branch gets the new result. Both machines inherited a route from Monday. From Tuesday on, each can have news the other has never received.
 
@@ -175,7 +129,11 @@ Mary has not moved. Nobody has cut a connection or written a second memory. Wher
 
 ![[Figure 102.]{.figno} Three extents of one encounter. The events and relationships within their common parts are shared, not copied.](media/nested-readers.png){#diagram-nested-readers alt="Figure 102. Three nested boundaries surround the same look, memory, report and shared connections." fig-alt="Figure 102. Three nested boundaries surround the same look, memory, report and shared connections."}
 
-Ask now which outline contains the person who sees the apple. We can be more precise about our question. All three organizations have the physical character that belongs to their respective forms. If all three include the same look, and the same episode of the narrator giving an account, the look and the account have not happened three times. The relationship between them is shared. Enlarging the outline adds relationships; it does not take the character away from the smaller organization. A person need not be a uniquely delimited spectator to whom all the readings are delivered.
+When I first asked where my own experience lived, I gave the word *my* a free pass. I had the look to account for and there I was, somewhere farther along, waiting to receive it.
+
+What makes the look Mary’s? Follow it into the history in which she turns the apple. Then ask what Mary can tell her friend about it and follow the route to her answer. She can lose the second route while the first still guides her fingers. If we want to put another Mary at the receiving end of both, where shall we put her, and what will she be doing that we’ve left out?
+
+Even if we agreed to the last cell on where to draw the line, we’d still have a choice. The [two agreements and the third lamp](#third-lamp) concerned the very same three switches. Each reading kept distinctions the other lost. You couldn’t go from one to the other by drawing the line a little tighter.
 
 We can start with an outline that includes the narrator and enough of the route from the earlier look to a later choice to study their joint use. Move the line inward. We will eventually leave something outside that used to be inside. It might be a cell of little consequence for the question we have chosen. It might be the route by which a distinction from the earlier look reaches the next action. The smaller region can still receive the signal from outside. Redrawing an outline is different from cutting a wire. To find what it can sustain on its own, we have to change the actual coupling and check the result.
 
@@ -185,7 +143,7 @@ I’d try the following experiment. Choose a specified visual region, two indepe
 
 ![[Figure 103.]{.figno} The sign model in Note J predicts a plateau, a jump, and another plateau. The replay test distinguishes having the live record from using it. This is a model prediction, not neural data.](media/extent-profile.png){#diagram-extent-profile alt="Figure 103. Exact illustrative sign model: optimal decoding accuracy is 50, 50, 100 and 100 percent across four nested records. With an independent replay of the mask, the decision is correct half the time." fig-alt="Figure 103. Exact illustrative sign model: optimal decoding accuracy is 50, 50, 100 and 100 percent across four nested records. With an independent replay of the mask, the decision is correct half the time."}
 
-One possibility is that a range of nearby extents will have nearly the same capacities for acquiring, using and carrying forward particular distinctions. Another is that we will find sharply different thresholds for different distinctions. The change in available information may come long before a change in what can be used, or after it when time and a further connection are supplied. Specify the task and allowable error before comparing the profiles; do not draw a favorable boundary afterward. Different orders of expansion may also give different profiles. A map of these differences, rather than a universal score or a head count, is a way to investigate the physical unity of a continuing subject. [Note J sets out the comparisons and their controls.](#nested-readership)
+A steady score as we move the boundary, then a jump as one route comes in, would tell us where to try the cut. I’d choose the task and the allowable error before drawing the first line.
 
 ### What an arrow can establish
 
@@ -197,7 +155,7 @@ At the seven fed sites the map depends on the spacing. At eighteen cells or more
 
 []{#fig-who-changes-whom}
 
-![[Figure 104.]{.figno} The effects of initial writes on later readings at fixed sites. The patch has twelve arrows from corners to notches. The fed arrangement has no arrows at eighteen cells, six at sixteen and forty-two at fourteen. These are dependencies of formation and readout. They are not a map of coupling between established subjects.](media/file97.png){fig-alt="Figure 104. The effects of initial writes on later readings at fixed sites. The patch has twelve arrows from corners to notches. The fed arrangement has no arrows at eighteen cells, six at sixteen and forty-two at fourteen. These are dependencies of formation and readout. They are not a map of coupling between established subjects."}
+![[Figure 104.]{.figno} The effects of initial writes on later readings at fixed sites. The patch has twelve arrows from corners to notches. The fed arrangement has no arrows at eighteen cells, six at sixteen and forty-two at fourteen. These are dependencies of formation and readout. They are not a map of coupling between established subjects.](media/file97.png){fig-alt="Corner writes point to notches in the patch. The seven fed sites acquire six inward arrows at one spacing and all 42 directed arrows at a tighter one."}
 
 At fourteen cells a map covered in arrows might look like a crowded community of spots sustaining one another. Read the signs before trusting that impression. Twenty-four mean effects on target occupation are negative. Among sites that were written, a nearest ring neighbor lowers the mean probability of occupation by 0.5. Eighteen arrows between ring sites two or three steps apart raise it by 0.0625. These are averages over the other simultaneous writes. Write all seven at once and every reading is zero. A distant spot might weaken a nearer competitor for feed, giving the target room to survive. The register gives the sign of the effect and leaves that route undecided.
 
