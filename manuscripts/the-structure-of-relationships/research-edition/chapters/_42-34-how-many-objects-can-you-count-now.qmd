@@ -6,7 +6,7 @@ Let’s ask for a few more minutes. Leave the flame burning and the notebook ope
 
 []{#fig-room-end}
 
-![[Figure 109.]{.figno} The room of the first chapter, with what each thing in it turned out to keep.](media/file101.png){fig-alt="Figure 109. The room of the first chapter, with what each thing in it turned out to keep."}
+![[Figure 109.]{.figno} The room of the first chapter, with what each thing in it turned out to keep.](media/file101.png){fig-alt="A reader faces the original notebook, magnet and flame. Labels now trace the table’s support, the continuing flame and the routes from the page."}
 
 ### What the table is holding
 
@@ -42,37 +42,67 @@ Could the reader use the record to keep itself working? Let the live record guid
 
 Give simpler correlation measures and standard reduced models the same resources, inputs and access at every stage. A simpler method that does as well earns the job. A higher-order description earns its extra cost if it finds a usable readout the alternatives miss. We would learn from either result something that our deliberately constructed displays cannot tell us.
 
-### Why put so much weight on relationships?
+### What we can learn about our own eyesight {#flower-camera}
 
-Think what remained to be explained after we had named the things on the table. What enables the magnet to keep its direction tomorrow? What allows the same flame to remain while the gases leave? How does a word survive a night without a reader and arrive at the next day’s inspection? In each case a difference we took to belong to a thing became intelligible through physical relationships and the constraints they exhibit. Neighbors preserve a direction. Fuel and air supply a continuing reaction. Marks can survive absence and become available again under particular couplings. The definition of organization gathers these familiar answers into one idea. Physical exhaustiveness extends that thought beyond the room. Wherever there is a physical difference, some physical relationship or constraint also differs. The difference at a joint can matter even when nobody looks under the chair.
+When you were looking at the apple, how much of the light coming off it could you see?
 
-The person at the table undergoes a visual encounter long before a visitor can ask how it looked. I take its quality to be identical to some physical aspect of that encounter. Relational identity proposes that this aspect is the physical form. Why choose that candidate? The relationships give us ways to work out what happens, what transformations preserve it, and how a later reader can acquire some of the distinction. If a different physical constitution accounts for character better, our commitment to physical identity can stand while the relational conjecture changes.
+I’ll put a flower beside it. In the photograph on my screen a green star spreads out from the center of the flower along the petals. I switch off the screen. You can still see the petals right up to the center. There’s no gap in the shape of a star.
 
-We still need to discover how the forms of particular familiar qualities transform and combine. The calculus lets us describe collective relationships, compare reading processes and find state variables that carry an earlier encounter forward. That is considerable work without an additional principle whose job would be to confer quality on an otherwise ordinary physical process.
+Suppose I made the picture with a camera sensitive to ultraviolet light. I asked it to put green wherever the petal sent back more than a certain amount of light in a narrow band. You can read the whole answer off the screen. I keep just one bit per square in the picture. If you can pick out every green square on the screen, you could make me an exact copy of the pattern with a green pencil and some squared paper.
 
-### A place at the table for the visitor
+Suppose a bird can pick out the star directly. We have good experimental grounds for taking such differences in sight seriously. Mary Caswell Stoddard and her colleagues trained wild hummingbirds to find a reward by distinguishing lights, including mixtures of ultraviolet and visible light [\[135\]](#ref-stoddard2020). I could learn to pick the right feeder from my screen. What grounds would I have for saying that I’d seen the flower as the bird saw it?
 
-Our visitor can use our definition of organization and still ask whether two springs could differ physically even if all their relationships and constraints agreed. Suppose the visitor grants us exhaustiveness. We can agree on which load test will distinguish two stiffnesses. When the visitor turns to the apple, they can still ask why the experience of red should *be* the physical form of that encounter. That is where we owe them the argument for identity. A rival who can distinguish cases our account misses, and explain that difference, has given us a reason to change our minds.
+There’s a stronger question. Suppose we could bring about every physical relationship constituting the bird’s seeing by some other means. Would that give us the character of the look? On the account I’ve argued for, yes. My green pencil copied the pattern down to the last square. I still have to find out what I’d have to copy to bring about that seeing.
 
-One fairly precise rival is the **[dependence thesis](#g-dependence-thesis){.term}**. Within the relevant physical laws, quality supervenes on an appropriate organizational basis. **[supervenience](#g-supervenience){.term}**[]{#xloc-supervenience}[^sor-42-1] means that two physically possible situations which agree on that basis cannot differ in the quality in question. The appropriate basis has to be found. Chalmers’s organizational invariance makes a more specific dependence claim about fine-grained functional organization \[[55](#ref-chalmers1996)\].
+Choose two small pieces of petal that match by eye, one from inside the star and one from outside. I put them behind identical round openings. At a fixed distance, in this light, can you tell which of the two returns more ultraviolet? I’ll hide the handling behind a screen and let a fresh toss decide which side gets which piece. We can check your choices against the camera’s record afterward. Repeat the trial, sometimes letting you see the screen.
 
-Suppose the proposed basis $B(x)$ determines the quality $Q(x)$ on the family of situations under discussion. We could write $Q=f\circ B$. Dependence allows two forms of the basis to have the same quality. Suppose we learned something stronger. Every quality in this family picked out exactly one form of the basis, so the correspondence could be read backward too. Our visitor could still take the two to be separate things linked by a law. We hold that the organization itself is the character of the encounter. The dependence equation alone supplies no physical reader of $B$, a route by which it can compute $f$, or a reader of $Q$. Two readers at the notch depended on the same writing pattern and still could not reproduce one another’s records in both directions without error. A translation test can establish sufficiency for a specified record. To treat that result as sufficiency for qualitative character would require a further argument.
+Suppose we’ve spent a morning on this and found a pair you can separate easily with the screen on and do no better than chance with it off. You know the result. Now I switch the screen off and make one more toss.
 
-Bring a candidate physical correlate to the table even if you doubt the dependence thesis. Tell us which reader you have in mind, what organization it encounters, and which distinctions you expect to survive a change. We can measure its surroundings, try its transformations and inquire into the physical routes by which the results reached us. We have argued for identity. The visitor has just as much use for an experiment whose outcome neither of us settled in advance.
+“Which side?”
 
-[]{#what-the-visitor-can-check}Give the visitor the keys to the workshop. They could settle which wire drives the lamp even if they went home unconvinced that seeing red consists in physical relationships. There is a corresponding limit on what we could ask them to settle. Suppose our visitor’s law linking an encounter to its character gives every possible record exactly the probability we give it, under every test we can run. Then whatever appears in the notebook bears equally on both accounts. We favor identity because one organization then accounts for how the encounter happens, what changes it, and what character belongs to it. If we can find a setting where one account gives a mark a better chance of appearing than the other does, we have a reason to run that trial. First we must agree what that setting does to the apparatus and what the mark records. [Note K gives the test for two such families of predictions.](#testing-rival-forms)
+“I can’t tell.”
 
-This difference matters when the questions get personal. Could someone physically identical to you go through life without experience? Could a machine give every answer you would give, by consulting answers prepared yesterday? The first asks what follows from our conjecture. The second invites us to change an input on the bench. [The reader’s guide follows that distinction through seven familiar questions](#seven-questions-about-quality).
+“How do you know you can’t?”
+
+You could show me the whole morning’s work. It gives you grounds for a prediction about your own sight on this next trial. To tell me which side, you’d need news of the last toss.
+
+### When can I trust an answer? {#seven-settings}
+
+The [three lamps](#third-lamp) let us make that distinction exact. Before I lower the screen the visitor tries a little brass stop I’ve fitted to the board. It prevents just one setting, all three switches down. She tries the other seven. Each time I’ll choose afresh, giving all seven settings equal chances. She can see the two agreement lamps. The third stays covered and she gets one look. This time she can’t ask me to move a switch.
+
+“Can you tell whether the third lamp is lit?”
+
+“Sometimes.”
+
+“Tell me when.”
+
+“Whenever both my lamps are lit.”
+
+With both lamps lit, all three switches agree. The stop rules out all down. They must be up, and the third lamp must be lit. For each of the other three readings she can still draw two settings, one the exact reverse of the other. One lights the third lamp and one leaves it dark.
+
+If I insist on an answer every time, she can get one setting right for certain and must guess on the other six. Her best chance of being right is $4/7$. If I ask her to tell me *whether her evidence settles the question*, she can be right on all seven. She can give me a certified answer about the lamp on just one.
+
+**A physical organization can acquire knowledge of the structure of its own ignorance.**
+
+How much did she have to keep from the moment when she tried the switches for herself? Imagine I slip the stop out of its slot while the screen is down. Next time both her lamps light she’ll have exactly the reading on which she used to be certain. Her grounds for certainty included a piece of brass she can no longer see.
+
+[]{#fig-ladder}
+
+![[Figure 110.]{.figno} The ladder of scales runs from a pair of records to several readers with a shared history. The strip beside it distinguishes a state at one time, a process and a history. Part I works with states on the first two rungs.](media/file102.png){fig-alt="The final ladder returns to two records at the foot of the scale. Higher rungs describe the larger histories into which those records can enter."}
 
 ### What remains if we disagree {#method-without-the-conjectures}
 
-I’d like the visitor to try the [three rules we used in the first chapter](#rules-of-consideration) even if we disagree on every philosophical claim in the book. Who met whom, where and in what order? Who’s asking, what could they do and what grounds have they for an answer? How far in space and time did the reading extend? If a record crossed that interval, what wrote it, what kept it, and how do we know which occasion it belongs to?
+Breuer asked how far a part can go in distinguishing states of the whole to which it belongs [\[22\]](#ref-breuer1995). Wolpert asked which questions a physical device can be set to answer correctly, including questions about its own answers [\[23\]](#ref-wolpert2008). The limits we met in [Chapter 15](#ch-part-records-whole) leave room for the morning’s work with the flower. You needed access to two sets of entries, your choices and the camera’s readings. How many of the events that went into making those choices did you have to reconstruct?
 
-We might return to the apple to examine a rival to physical identity or relational identity. Before saying that an organization *produces* its quality, ask whether the two expressions name different things or one occurrence described twice. What would production amount to in either case? Before saying that a thing *possesses* a nature beyond its relationships, ask what distinction is at issue, apart from a difference between descriptions. If the visitor and I cannot specify that distinction yet, the difficulty is ours as well as theirs. An unfinished objection is no proof of my conjecture.
+To find out how steadily you match the red of the apple from day to day, we’ll need a little constancy somewhere. We might keep the chip you chose yesterday, record the light and arrange to make the match again. We can put any one of these in question and look for an independent check. The red could be changing every day. We might have just the equipment we need to discover that.
 
-Think of the coins. The product of the three signs is positive. Which sign did we set last? The equation is silent. We knew the order because we knew how the coins were prepared. I’d like to be at least as careful when the nouns are a person, a quality and the person’s knowledge of it.
+[]{#what-the-visitor-can-check}A visitor who doubts my account of quality can take the other chair. We can agree to look for a physical form that fixes the hue. She might go as far as the **[dependence thesis](#g-dependence-thesis){.term}**. Given the laws, whenever the form is the same the hue must be the same. Philosophers call this **[supervenience](#g-supervenience){.term}**.[]{#xloc-supervenience}[^sor-42-1] Chalmers proposes a form specified by fine-grained functional organization [\[55\]](#ref-chalmers1996). I say that what it’s like to see that red consists in the physical relationships that make up the seeing. Even a perfect correspondence would leave us room to disagree about identity.
 
-The visitor is welcome to suggest another kind of entity or another ground for a claim. I want to be able to tell what we disagree about without having the choice of a noun or a verb settle it for us. If all four of my claims fail, I’d still use those questions to find out where I went wrong.
+Suppose she shows me two looks that agree in every respect I’ve listed, and gives me good grounds for thinking the hue changed. She’s found a mistake in my list. I need her in the other chair. [The reader’s guide gives us seven questions to try together.](#seven-questions-about-quality)
+
+This book, too, has a place in the room. The account I’ve given of the world is one of the things a few of its inhabitants have been able to put together inside it. You can trace an entry back to a calculation, change a preparation and try to get the result again. Sometimes we discovered a limit on what we could find out. Each time we managed that, we knew a little more about the world, including the part of it that was doing the looking.
+
+I’d like to understand the world. I don’t expect to finish.
 
 ### The page you turn
 
@@ -88,33 +118,17 @@ When you tell someone, “I turned to page four,” the account is another event
 #### In the notebook: the whole book {#in-the-notebook-the-whole-book .unnumbered .unlisted}
 
 Kept
-: A whole can hold distinctions its parts leave undetermined. The connected hierarchy describes joint states and processes under the stated assumptions. Local admissibility tests describe which configurations are excluded. The first extent that detects an exclusion can differ from the order at which statistical weights reveal an association.
-: An object is an organization taken at a scale and over a stretch of time, identified by the distinctions it keeps. It has four extents, of correlation, readout, support and function, and they need not coincide.
-: What survives can be a shape, a readable distinction or a predictive law, and these survive separately. A record may outlast every carrier that held it, and may need an outside reference to be read.
-: []{#final-notebook-availability}A reader is a physical organization with a perspective that has sharp directions and blind ones. A part cannot in general record everything about the whole it belongs to, itself included. To say that a distinction is available, name the reader, the record it can reach, and the operations it can finish in time. The [hundred cards](#reading-deadline) give an exact case. To say that an answer applies to this piece of the world, ask what connects the reading to it. The entries in [the spring notebook](#registry-computation-grounds) came from earlier calibrations and from someone who saw the joint. In the [cabinet with four gauges](#shared-gauge-setting), reversing one switch changes what every lamp says about the spring. The lamps still agree just as often. If the morning reader can find out how often the switch was reversed, even without finding its setting for yesterday’s trial, that changes what the old lamp readings can tell us about yesterday’s spring.
-: Use is shown by intervention with a matched replay. Support is the signed effect of a stated intervention.
-: A state carries what we need to predict the next encounter. Seeing the spot’s early position helped on all three grids. Without that look, a direct expansion through triples caught up on the finer grids. Matching positions also passed a probe test. A separate reconstruction found that one matched pair remained hard to distinguish on a finer grid, while the original grid’s slow restoring drift became much weaker.
-: Our exhaustiveness conjecture says that two physically different situations must differ somewhere in their relationships or constraints. Quality is physical. Together with exhaustiveness this implies that complete matching organizations cannot differ in character; relational identity conjectures that the organization itself is the character. A witness learns about a form through a reading history. We propose that subjecthood consists in the organization of a continuing history. No reader confers character on the rest, and the proposal does not require an exclusive horizon. Nested organizations share the events they include, while their capacities and constitutive relationships may differ.
+: A whole can hold a distinction that every part taken separately misses. Where we find a correlation, where a reader can recover the distinction, what supports it and what uses it can give us four different outlines.
+: A record can outlast its carriers. To test its use, interrupt the route from this occasion while keeping the reader busy with a matched replay.
+: []{#final-notebook-availability}To say what a reader can establish, give it a history, a route to the record and time to do the work. [A hundred cards](#reading-deadline) put a price on the time. [Four gauges](#shared-gauge-setting) can agree while hiding a common error. [Two lamps](#seven-settings) can tell us exactly when to withhold an answer.
+: Quality is physical. I propose that the character of an encounter consists in its physical organization and that a subject is the organization of a continuing history. Several histories can share an encounter.
 
-Crossed out
-: *An object is a line on the inventory.* It paid for the question of where an object ends.
-: *An object has one boundary, where no connected term crosses.* It paid for an exact theorem about independence and for the discovery that there are four boundaries.
-: *An object is what persists.* It paid for the tests of reference and intervention.
-: *What a system holds is what a reader can tell apart.* It paid for certainty, look-alikes and the limits of self-reading, and it stands as an account of access.
-: *Tightly connected means well supported.* It paid for signed tests of support.
-: *More orders of relationship make a better description.* It paid for the hierarchy as an exact chart, and for the test that showed a state can do better.
-
-Open: experiments designed and not run
-: The combined experiment above. The exchange of gaps between two histories. The stored-address test of a reader that keeps itself working. Wider tests of center sufficiency and mesh refinement. The matched-heading test of learned compass calibration. The two-reader replay. The clean test of load. The reset error of the spot. Selection of detectors from history terms on held-out trays. The two-detector test of accessibility. The surviving-route test of noticing a deficit. The widening of extinction with competition.
-: []{#final-notebook-noise}On the fed spot, [write a displacement and let the supply fluctuate](#spot-retention-trial). How long can a reader recover the written side from one later picture, and how does that time vary with spot radius under matched conditions?
-: []{#trials-of-stakes-and-access}Can widening a color comparison reveal a swap that ordinary comparisons miss? Can a reporting machine learn when to decline a guess about its own next move? Does a workshop reader given one repair use its fresh observation to preserve its capacity for a second reading? The [color comparisons](#spectrum-and-symmetry), the [sheet and its meter](#narrator-limits-worked), and the [workshop test](#stakes-reader-gate) each give us something to check.
-
-Open: questions
-: Which physical relationships constitute the familiar qualities of human experience? Which measurements would distinguish two proposed accounts?
-: When several readers match a system piece by piece, which further observations can show that their matches fit together across the whole? [Three switches give a case where even every pair agrees.](#matching-extents)
-: Which profiles of joint reading, as we vary physical extent and the interval of the encounter, explain the unity that people report? Which transitions are gradual, and which depend on a small route that makes a previously unavailable distinction jointly usable?
-: []{#final-notebook-order}The [toric code](#toric-sector-scene) supplies a physical model in which a winding reading earns its cost. Where else, especially in systems whose preparations do not impose an explicit parity, can we identify the valuable higher orders before testing every subset?
-: Is anything in nature, short of a living thing, in need of its own observations?
+Open
+: []{#trials-of-stakes-and-access}Can we find a collective record in advance and show that a reader uses it to keep itself working? Try the combined trial above and the [one-repair test](#stakes-reader-gate).
+: []{#final-notebook-noise}How long does a displacement remain readable when [the spot’s supply fluctuates](#spot-retention-trial)? How does that time vary with radius?
+: []{#final-notebook-order}In the [toric code](#toric-sector-scene) we knew where to look for a winding record. How can we pick out a useful high order elsewhere before trying every subset?
+: Which relationships constitute a particular hue or the unpleasantness of an ache? Which [changes of the light](#hue-mixture) or [routes to relief](#pain-and-later-choice) would separate two proposed answers?
+: Where and for how long do distinctions meet in one encounter? What would establish that two people share more than the consequences of what one of them saw?
 
 Words
 : New: [dependence thesis](#g-dependence-thesis), [supervenience](#g-supervenience).

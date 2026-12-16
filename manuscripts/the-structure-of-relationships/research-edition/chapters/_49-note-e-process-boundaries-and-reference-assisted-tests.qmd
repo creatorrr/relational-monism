@@ -12,7 +12,7 @@ If the joint channel factors, the two parts act independently at the chosen inte
 :::
 ::::
 
-For maximally entangled input-reference states with trace one, the Choi operator has trace one and input-reference marginal I/d_in. A product channel gives a product Choi operator on the same reference and output blocks. Conversely, if the Choi operator factors on those blocks, the inverse Choi map gives a product channel. The reference constraint applies to the marginals of the factors, so the exact cumulant independence theorem applies.
+For maximally entangled input-reference states with trace one, the Choi operator has trace one and input-reference marginal $I/d_{\mathrm{in}}$. A product channel gives a product Choi operator on the same reference and output blocks. Conversely, if the Choi operator factors on those blocks, the inverse Choi map gives a product channel. The reference constraint applies to the marginals of the factors, so the exact cumulant independence theorem applies.
 
 A Choi-state norm needs further dimensional and normalization information to give a diamond-norm bound. A crossing cumulant identifies departure from product structure at the chosen blocks. An intervention answers whether one side can signal to the other. A process tensor maps interventions to outcomes multilinearly, and its Choi representation obeys causal trace constraints. You can calculate cumulants of consistently normalized factors. Relating those cumulants to omitted interventions or physical divisibility requires a separate argument.
 
@@ -27,7 +27,7 @@ $$
 
 The test identifies an effect at the far end. A relay between the two devices could carry it. To attribute a *direct* encounter we have to say which carriers the model includes and identify the coupling that operated during the trial. In the [Hamiltonian description of Note D](#eq-nd2), that means a genuine pair term between the specified sites. In an open apparatus, an account of the drive and intermediate carriers can be essential to that attribution.
 
-For the three-qubit partial swap, set c=cos(gt) and s=sin(gt). Let W exchange A and C. With $\rho(0)=|\Phi^+\rangle\langle\Phi^+|_{AB}\otimes I_C/2$ and U=cI−isW, expand Uρ(0)U†. Each one-site marginal stays maximally mixed and A and C stay independent. The pair residuals are c²K_AB(0) and s²K_BC(T), where T=π/(2g).
+For the three-qubit partial swap, set c=cos(gt) and s=sin(gt). Let W exchange A and C. With $\rho(0)=|\Phi^+\rangle\langle\Phi^+|_{AB}\otimes I_C/2$ and U=cI−isW, expand Uρ(0)U†. Each one-site marginal stays maximally mixed and A and C stay independent. The pair residuals are $c^2K_{AB}(0)$ and $s^2 K_{BC}(T)$, where T=π/(2g).
 
 The three-site residual is:
 
@@ -40,3 +40,7 @@ $$\begin{aligned}&K_{ABC}(t)\\&\quad=-ics[W_{AC},K_{AB}(0)\otimes I_C/2].\end{al
 The trace norms are 3c²/2, 3s²/2, and √3\|cs\|. The three-site term vanishes at the endpoints and is nonzero halfway through. The joint state of the receiver and the reference is $s^2|\Phi^+\rangle\langle\Phi^+|+c^2 I/4$, with Bell overlap (1+3s²)/4.
 
 To measure the overlap, use the three Pauli-pair expectation values: $(1+\langle XX\rangle-\langle YY\rangle+\langle ZZ\rangle)/4$. A fixed replacement gives 1/4. A value above 1/2 certifies entanglement with the reference. An overlap of one with this Choi probe certifies perfect transfer in the ideal model with equal input and output dimensions. Specify the accessible receiver and test time in advance.
+
+**Chapters using this note**
+
+[Chapter 10](#ch-processes).

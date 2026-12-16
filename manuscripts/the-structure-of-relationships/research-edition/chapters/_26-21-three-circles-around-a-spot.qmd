@@ -33,7 +33,7 @@ Build a circular wall through which nothing flows, and keep feeding the sheet in
 
 []{#fig-spot-extents}
 
-![[Figure 53.]{.figno} Four distances from one spot, drawn to scale: the visible edge at 3.9 cells, the smallest dish in which it survives, between six and seven, and the radii within which 90% and 99% of its fuel is replenished.](media/file52.png){fig-alt="Figure 53. Four distances from one spot, drawn to scale: the visible edge at 3.9 cells, the smallest dish in which it survives, between six and seven, and the radii within which 90% and 99% of its fuel is replenished."}
+![[Figure 53.]{.figno} Four distances from one spot, drawn to scale: the visible edge at 3.9 cells, the smallest dish in which it survives, between six and seven, and the radii within which 90% and 99% of its fuel is replenished.](media/file52.png){fig-alt="Concentric circles mark a visible radius of 3.9 cells, a narrow band at six to seven cells and wider replenishment radii of eleven and seventeen."}
 
 ::: {.unnumbered .unlisted .inset .predict}
 #### Which change of supply would you notice? {#which-change-of-supply-would-you-notice .unnumbered .unlisted}

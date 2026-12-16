@@ -28,7 +28,7 @@ With cards, four probabilities described everything we could read from the two f
 
 []{#fig-bell}
 
-![[Figure 5.]{.figno} The Bell pair. The pair as a whole is in one definite state, while each spin taken alone is a fair coin along every axis. The two local descriptions together leave out the relationship.](media/file4.png){fig-alt="Figure 5. The Bell pair. The pair as a whole is in one definite state, while each spin taken alone is a fair coin along every axis. The two local descriptions together leave out the relationship."}
+![[Figure 5.]{.figno} The Bell pair. The pair as a whole is in one definite state, while each spin taken alone is a fair coin along every axis. The two local descriptions together leave out the relationship.](media/file4.png){fig-alt="The two local states each have entropy one bit. The joint pure state above them has entropy zero."}
 
 ### What fits in a description of one spin?
 

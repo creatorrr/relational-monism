@@ -36,7 +36,7 @@ A different objection would send me back to the bench. Perhaps a particular patt
 
 Take the scrap of paper at my elbow. I can draw three triangles on it and use the same word for all three. One is so small I have trouble keeping the pencil lines apart. Another takes up most of the page. The word “triangle” lets us talk about what the three have in common without having to keep their sizes in mind. Thinking of a triangle while leaving its size aside is something your brain can do. The activity in your brain has a size of its own, happens at a particular time, and makes a difference to what you draw next.
 
-I can leave the size out of my account of a triangle. Try leaving it out of the pencil mark. I think there’s a similar difficulty in the idea of a physical happening with no character of its own. I can leave the red off my page when I draw what happens in your eye. The drawing has its own look. Why suppose the seeing I drew began without one?
+I can leave the size out of my account of a triangle. Try leaving it out of the pencil mark. There’s a limit to what the drawing can teach us here. When I sketch the route from the apple to your eye, you can look down at the gray line and then up at the red streak. Those are two looks of yours. What I want to explain is the second. How much red I’ve put on the page tells us very little about what went into that look.
 
 At the kitchen table you knew the color of the apple with your eyes shut. When you opened them, light from the streak set up relationships among living cells that had been absent a moment before. I’d like to know those relationships well enough to do what we did with the springs. I’d like to put down on paper, in advance, what changing one of them would do to the look of the apple.
 
@@ -76,7 +76,11 @@ The retinal map in the experiment with olo tells us which cells to aim the light
 
 You give the eye a trial. You call every sample on the color chart by the same name you gave before. We put the apple back on the table. You find the streak, follow it as it thins, and point out the small strip of yellow at its broad end. I take care to check the places where it was hard to make anything out. With either eye the streak goes out of view at the same place in the shade. By the end of the trial we have a notebook full of agreements.
 
-One part of the replacement is made of a different material. We could find all sorts of ways to tell the two materials apart. To understand the agreements in the notebook, I’d want to know what the old material did as you looked, and what the new material does in its place. Which relationships have the two in common, and which differences can our tests bring into view? We can get a feel for this question with two lamps on the bench, where the wiring is ours to inspect.
+How much could we tell about two readers working together if we’d tested each one separately? Try it with two boxes joined by a cable. Feed the first box a plus or a minus, chosen by a fair coin. Each box passes on the sign it gets, except when a switch reverses it. Let the switches act independently, each reversing the sign one time in ten. In a hundred trials we’d expect the right sign at the far end eighty-two times. On eighty-one of those occasions both boxes got it right. On one, both got it wrong.
+
+Now wire a single switch to both boxes. Nine times in ten the sign goes straight through. The tenth time it gets reversed twice. Each box still gets nine out of ten right. Together they never miss. We could spend all afternoon testing the boxes one at a time and miss the very thing that made the pair so reliable.
+
+So I’d want to try the parts of the new eye together, all the way to the cells that take up its signals. I’d also want to see what happens next, when you turn toward the window. Let me show you why with the two lamps in [the box below](#box-3).
 
 :::: {#box-3 .reading-box}
 **At the bench · Two lamps and three switches**
@@ -96,17 +100,27 @@ $$
 Start with all three up again, and turn them all down together. When the switches settle, both lamps are lit. Every switch has changed position. The left and middle switches still agree, and so do the middle and right. You can tell that much by looking at the lamps. To find out which way the switches point, you have to look somewhere else.
 ::::
 
-Back at the bench, cover the two right-hand switches. I set the three switches to up, up, up, or to up, down, up. You see up through the opening either way. I’m about to exchange the left and middle settings. Which way will the switch at the opening point? You’d have to lift the cover far enough to see the middle one to be sure.
+Leave the switches hidden and watch both lamps. Suppose they’re dark. The left switch disagrees with the middle one and so does the right. That settles something about the two outside switches. They point the same way.
 
-Leave the cover on and let me change the job. This time I’ll turn every switch the other way. You can tell me the answer at once. How much you need to see now to predict the next reading depends on what I’m about to do. That gives us a question we can take back to the makers of the eye.
+Exchange the left and middle settings. The first lamp stays dark. Now the two that used to be on the outside meet at the second lamp, and it lights. You knew exactly what both lamps would do without knowing which way a single switch pointed.
 
-Before you decide whether to keep the eye, you might ask the people who made it why the streak still looks the same. “Everybody who’s tried it says it does” gives you the experience of the people who wore it before you. Imagine they could also tell you what the old material did, show you how the new one does it, and describe a change in the look of the streak you’d be able to see if they’d got that wrong. You’d have an explanation you could try out for yourself.
+Between them the lamps settle every question about the settings whose answer survives turning all three switches over together. Try choosing which way the middle one points. The lights tell you where to put the other two. Choose the other way and you turn all three over. That uses up the possibilities.
 
-Let’s agree in advance on how much of you we’re comparing. Take the whole visual cortex over the few seconds you spend following the streak. If a minute change in activity makes a genuine difference in the complete organization at that extent, then on my account its character has changed. A smaller part of the cortex has a character of its own, and so does a larger organization that includes it.
+I fit one more lamp. It lights when an even number of switches point down toward the foot of the board. With all three up, all three lamps shine. Turn all the switches down together and the new lamp goes out.
+
+Now what would you like the makers of the eye to keep? If they tell us which signals will reach the next cells under the kitchen light, can they work out what those cells will receive when you step into daylight? We could have them write down the answer before you move.
+
+Here’s a harder question. Let the makers change a little of the material in your visual cortex while preserving all your powers of comparison. Imagine two drawings of the very moment you glance at the apple, one showing what would happen with the old material, the other with the new. Both drawings are in front of me. In either case you get one look. Where would you have got the other look to compare it with?
+
+Suppose the change leaves you every bit as ready to say “red,” pick a matching chip and point to the yellow patch. Could the look itself be exactly the same? I think it could, if the change leaves intact the relationships that make up that look. Change one of those relationships and something about the look changes, however faithfully you give the old answers.
+
+You might put a finger on a pattern the two drawings share and say, “There. That’s the whole of what it was like.” I owe you as good a reason for including anything else as you owe me for stopping there.
 
 ## The same red
 
-You put the apple down for a while. When you pick it up again, a little less of the red is in the shade of your fingers. You look at the broad end of the streak. Is it the same red you saw before? You may have no trouble answering me. Yet a great deal has changed between the two looks, even at the extent we’ve just chosen. You can see a little more of the peel. Your eye takes a different course over it. On my account the complete character of the encounter is exceedingly particular. To say that the two looks had exactly the same character would be to say that their complete physical organizations matched. We need not mean anything so sweeping when we say that the red was the same.
+This time you really do look twice. You put the apple down for a while. When you pick it up again, a little less of the red is in the shade of your fingers. Is it the same red you saw before?
+
+Even if you could remember the first look perfectly well, it’s already done something to your eyes. They’ve had time to adjust to the light. To find out what a replacement did to your second look I’d want to compare it with the second look you’d have had if we’d left everything alone. Remembering the first one can’t give you that.
 
 I pull the scrap of paper toward us again. Take the small triangle and the large one. Each has three corners. They had that much in common while the paper lay face down on the table, before either of us counted. The small one is still the small one. Neither the fact that they share a form nor the ease with which we can name it makes the drawings identical.
 
@@ -116,7 +130,7 @@ Think how much later I get your verdict on the two reds. Whatever the looks had 
 
 Suppose I pick out a pattern of activity during your first look and say that, for you in this light, it settles the hue. Before you look again I ought to tell you just which activity to compare and how I’d find out whether the hue had changed. If my pattern recurs and you see a different hue by a test we trust, I can try including more of what went on. That gives me a new proposal. The first one failed.
 
-Try putting a small patch of color beside the streak. Which looks more orange? Two reds you’d called alike might come apart with that patch beside them. Or we could let your eyes adjust to a different light before asking again. As with the covered switches, I’d like to say beforehand which changes we’ll try and where in the visual pathway the first response will let us predict the next.
+Try putting a small patch of color beside the streak. Which looks more orange? Two reds you’d called alike might come apart with that patch beside them. Or we could let your eyes adjust to a different light before asking again. As with the two lamps, I’d like to say beforehand which changes we’ll try and where in the visual pathway the first response will let us predict the next.
 
 I don’t yet know what physical feature makes two looks alike in hue. Finding one that would tell us when the likeness will last would be a start.
 

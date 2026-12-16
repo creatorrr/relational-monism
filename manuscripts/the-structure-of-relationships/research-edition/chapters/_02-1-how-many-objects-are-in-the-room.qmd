@@ -8,7 +8,7 @@ We begin here because you and I can point to the thing that puzzles us. We can f
 
 The character of that red belongs to the physical encounter itself. I take that as a starting point. What I propose to find out is whether it consists in the relationships that make the encounter what it is. It is a long way from a candle to an argument about seeing red. At the flame, though, we can already ask what an explanation of this kind owes us. Wax and air reach one another in a particular place. If their meeting matters to the flame, there ought to be some way to tell.[]{#room-promise}
 
-What keeps the magnet pointing one way? How could we tell whether a line you penciled in the notebook tonight moved your hand tomorrow? In each case we’ll try making one small change and follow its consequences. [There is a guide to the argument and the mathematics at the back.](#room-reading-guide)
+What keeps the magnet pointing one way? How could we tell whether a line you penciled in the notebook tonight moved your hand tomorrow? In each case we’ll try making one small change and follow its consequences. [The opening guide maps two ways through the book.](#room-reading-guide)
 
 ### What belongs on the list
 
@@ -22,7 +22,7 @@ An **[inventory](#g-inventory){.term}** starts with the world divided into thing
 
 []{#fig-room}
 
-![[Figure 1.]{.figno} The chair carries some of your weight. The table supports the notebook, the magnet and the candle. The flame draws on material from outside the candle. The notebook can keep a record for the person in the chair.](media/file0.png){fig-alt="Figure 1. The chair carries some of your weight. The table supports the notebook, the magnet and the candle. The flame draws on material from outside the candle. The notebook can keep a record for the person in the chair."}
+![[Figure 1.]{.figno} The chair carries some of your weight. The table supports the notebook, the magnet and the candle. The flame draws on material from outside the candle. The notebook can keep a record for the person in the chair.](media/file0.png){fig-alt="Overhead plan of a seated reader reaching toward an open notebook. A magnet lies above the page and a burning candle to its right."}
 
 ### Where the notebook’s weight goes
 
@@ -41,7 +41,7 @@ Imagine that the table could tip about the line through those right feet. The no
 
 []{#fig-load}
 
-![[Figure 2.]{.figno} An ideal table seen from above. The 8 N load adds 2 N at each foot when centered. A quarter-meter move to the right changes those additions to 1 N at each left foot and 3 N at each right foot.](media/file1.png){fig-alt="Figure 2. An ideal table seen from above. The 8 N load adds 2 N at each foot when centered. A quarter-meter move to the right changes those additions to 1 N at each left foot and 3 N at each right foot."}
+![[Figure 2.]{.figno} An ideal table seen from above. The 8 N load adds 2 N at each foot when centered. A quarter-meter move to the right changes those additions to 1 N at each left foot and 3 N at each right foot.](media/file1.png){fig-alt="Each of four feet carries two extra newtons. After the load moves right, each left foot carries one and each right foot three."}
 
 [The table assumptions and what the scales miss are in the technical notes.](#room-table-test)
 :::
@@ -66,7 +66,7 @@ I would trust the one in the connected block. Before the wait, I have no prefere
 
 []{#fig-two-blocks}
 
-![[Figure 3.]{.figno} The detector looks at the same arrow in three model magnets. The block around it remains connected to its surroundings in the first. It is isolated in the second. In the third, the update rule for the isolated block uses the state of a second magnet. The second magnet evolves on its own.](media/file2.png){fig-alt="Figure 3. The detector looks at the same arrow in three model magnets. The block around it remains connected to its surroundings in the first. It is isolated in the second. In the third, the update rule for the isolated block uses the state of a second magnet. The second magnet evolves on its own."}
+![[Figure 3.]{.figno} The detector looks at the same arrow in three model magnets. The block around it remains connected to its surroundings in the first. It is isolated in the second. In the third, the update rule for the isolated block uses the state of a second magnet. The second magnet evolves on its own.](media/file2.png){fig-alt="Three arrays show the same circled spin in a connected block, an isolated block and a block receiving a field from a donor on the right."}
 
 The little window shows us what we can *read*. The cut gives us a way to look for what *supports* it. We could satisfy ourselves about both and still have a question left. Does anything in the room actually use the reading? On our tabletop the bar simply lies there. A detector wired to a switch would give the magnet’s direction somewhere to matter. We could change the signal reaching the switch and watch what it did. The notebook beside the magnet gives us a chance to try that thought without a wire.
 

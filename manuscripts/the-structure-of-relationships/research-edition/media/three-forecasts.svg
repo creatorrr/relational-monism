@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="578" viewBox="0 0 720 578" role="img" aria-labelledby="title desc">
+<title id="title">Mean position errors for three forecasts</title>
+<desc id="desc">Errors on all 495 four-source patterns. Measuring at time 300 gives the smallest error on each grid. The two forecasts made before the trial trade places after refinement.</desc>
+<rect width="720" height="578" fill="#fff"/>
+<g font-family="Liberation Sans,Arial,sans-serif" fill="#182e46" font-size="21">
+<text x="20" y="34" text-anchor="start" font-weight="700" font-size="22" fill="#182e46">Grid spacing</text>
+<text x="384" y="34" text-anchor="middle" font-weight="700" font-size="21" fill="#182e46">Smaller error to the left</text>
+<text x="700" y="34" text-anchor="end" font-weight="700" font-size="22" fill="#182e46">Mean error</text>
+<text x="228" y="68" text-anchor="middle" font-weight="400" font-size="19" fill="#182e46">0.00001</text>
+<text x="332" y="68" text-anchor="middle" font-weight="400" font-size="19" fill="#182e46">0.0001</text>
+<text x="436" y="68" text-anchor="middle" font-weight="400" font-size="19" fill="#182e46">0.001</text>
+<text x="540" y="68" text-anchor="middle" font-weight="400" font-size="19" fill="#182e46">0.01</text>
+<rect x="7" y="83" width="706" height="156" rx="8" fill="#f1f5f7"/>
+<text x="20" y="113" text-anchor="start" font-weight="700" font-size="22" fill="#182e46">Spacing 1</text>
+<line x1="228" y1="87" x2="228" y2="233" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="332" y1="87" x2="332" y2="233" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="436" y1="87" x2="436" y2="233" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="540" y1="87" x2="540" y2="233" stroke="#bfcdd7" stroke-width="1.6"/>
+<text x="20" y="148" text-anchor="start" font-weight="400" font-size="21" fill="#1c3c5a">Direct</text>
+<line x1="212" y1="141" x2="572" y2="141" stroke="#c4cfd9"/>
+<rect x="535.81" y="134" width="14" height="14" fill="#1c3c5a"/>
+<text x="700" y="148" text-anchor="end" font-weight="400" font-size="23" fill="#1c3c5a">0.010642</text>
+<text x="20" y="185" text-anchor="start" font-weight="400" font-size="21" fill="#1c3c5a">Estimate at 300</text>
+<line x1="212" y1="178" x2="572" y2="178" stroke="#c4cfd9"/>
+<circle cx="444.91" cy="178" r="8" fill="#fff" stroke-width="3" stroke="#1c3c5a"/>
+<text x="700" y="185" text-anchor="end" font-weight="400" font-size="23" fill="#1c3c5a">0.001218</text>
+<text x="20" y="222" text-anchor="start" font-weight="700" font-size="21" fill="#006459">Measure at 300</text>
+<line x1="212" y1="215" x2="572" y2="215" stroke="#c4cfd9"/>
+<circle cx="426.82" cy="215" r="8" fill="#006459" stroke-width="3" stroke="#006459"/>
+<text x="700" y="222" text-anchor="end" font-weight="700" font-size="23" fill="#006459">0.000816</text>
+<rect x="7" y="245" width="706" height="156" rx="8" fill="#f1f5f7"/>
+<text x="20" y="275" text-anchor="start" font-weight="700" font-size="22" fill="#182e46">Spacing 0.5</text>
+<line x1="228" y1="249" x2="228" y2="395" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="332" y1="249" x2="332" y2="395" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="436" y1="249" x2="436" y2="395" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="540" y1="249" x2="540" y2="395" stroke="#bfcdd7" stroke-width="1.6"/>
+<text x="20" y="310" text-anchor="start" font-weight="400" font-size="21" fill="#1c3c5a">Direct</text>
+<line x1="212" y1="303" x2="572" y2="303" stroke="#c4cfd9"/>
+<rect x="361.83" y="296" width="14" height="14" fill="#1c3c5a"/>
+<text x="700" y="310" text-anchor="end" font-weight="400" font-size="23" fill="#1c3c5a">0.000226</text>
+<text x="20" y="347" text-anchor="start" font-weight="400" font-size="21" fill="#1c3c5a">Estimate at 300</text>
+<line x1="212" y1="340" x2="572" y2="340" stroke="#c4cfd9"/>
+<circle cx="372.29" cy="340" r="8" fill="#fff" stroke-width="3" stroke="#1c3c5a"/>
+<text x="700" y="347" text-anchor="end" font-weight="400" font-size="23" fill="#1c3c5a">0.000244</text>
+<text x="20" y="384" text-anchor="start" font-weight="700" font-size="21" fill="#006459">Measure at 300</text>
+<line x1="212" y1="377" x2="572" y2="377" stroke="#c4cfd9"/>
+<circle cx="281.93" cy="377" r="8" fill="#006459" stroke-width="3" stroke="#006459"/>
+<text x="700" y="384" text-anchor="end" font-weight="700" font-size="23" fill="#006459">0.000033</text>
+<rect x="7" y="407" width="706" height="156" rx="8" fill="#f1f5f7"/>
+<text x="20" y="437" text-anchor="start" font-weight="700" font-size="22" fill="#182e46">Spacing 0.25</text>
+<line x1="228" y1="411" x2="228" y2="557" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="332" y1="411" x2="332" y2="557" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="436" y1="411" x2="436" y2="557" stroke="#bfcdd7" stroke-width="1.6"/>
+<line x1="540" y1="411" x2="540" y2="557" stroke="#bfcdd7" stroke-width="1.6"/>
+<text x="20" y="472" text-anchor="start" font-weight="400" font-size="21" fill="#1c3c5a">Direct</text>
+<line x1="212" y1="465" x2="572" y2="465" stroke="#c4cfd9"/>
+<rect x="359.99" y="458" width="14" height="14" fill="#1c3c5a"/>
+<text x="700" y="472" text-anchor="end" font-weight="400" font-size="23" fill="#1c3c5a">0.000217</text>
+<text x="20" y="509" text-anchor="start" font-weight="400" font-size="21" fill="#1c3c5a">Estimate at 300</text>
+<line x1="212" y1="502" x2="572" y2="502" stroke="#c4cfd9"/>
+<circle cx="370.21" cy="502" r="8" fill="#fff" stroke-width="3" stroke="#1c3c5a"/>
+<text x="700" y="509" text-anchor="end" font-weight="400" font-size="23" fill="#1c3c5a">0.000233</text>
+<text x="20" y="546" text-anchor="start" font-weight="700" font-size="21" fill="#006459">Measure at 300</text>
+<line x1="212" y1="539" x2="572" y2="539" stroke="#c4cfd9"/>
+<circle cx="276.09" cy="539" r="8" fill="#006459" stroke-width="3" stroke="#006459"/>
+<text x="700" y="546" text-anchor="end" font-weight="700" font-size="23" fill="#006459">0.000029</text>
+</g>
+</svg>

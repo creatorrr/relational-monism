@@ -6,7 +6,7 @@ Alongside the idea of an object as a knot of relationships, I’d like to try a 
 
 []{#fig-ladder-3}
 
-![[Figure 18.]{.figno} Part III stays with small systems, three spins and six signs, and follows them through time. The description grows from a state to a process.](media/file17.png){fig-alt="Figure 18. Part III stays with small systems, three spins and six signs, and follows them through time. The description grows from a state to a process."}
+![[Figure 18.]{.figno} Part III stays with small systems, three spins and six signs, and follows them through time. The description grows from a state to a process.](media/file17.png){fig-alt="The many-part and few-part rungs are highlighted beside the change from a snapshot to a process."}
 
 ### Bridge: from a state to a process
 

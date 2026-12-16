@@ -190,19 +190,21 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 32. Whose history is it? {#chapter-32-switch-traces .unnumbered .unlisted}
 
-- [Which end of the strip came first?](#two-switch-traces) (worked reading)
-- [Where do the switches get their bias?](#where-the-switches-get-their-bias) (two chambers and Rovelli’s box)
+- [How long does a sound last?](#present-interval) (the door, the tune and the sentence)
+- [Which end of the strip came first?](#try-the-strip) (worked reading in Note J)
 :::
 
 ::: {.unnumbered .unlisted}
 ### Chapter 33. The narrator is one of the readers {#chapter-33.-the-narrator-is-one-of-the-readers .unnumbered .unlisted}
 
+- [What happened before the answer?](#comparison-interrupted) (tracing a comparison)
 - [Metacognitive](#xloc-metacognition) (note)
 :::
 
 ::: {.unnumbered .unlisted}
 ### Chapter 34. How many objects can you count now? {#chapter-34.-how-many-objects-can-you-count-now .unnumbered .unlisted}
 
+- [When can I trust an answer?](#seven-settings) (the stop on the switchboard)
 - [The dependence thesis](#xloc-supervenience) (note)
 :::
 
@@ -258,6 +260,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ### Note I · Boundaries, intervention effects and changes that persist {#note-i-boundaries-intervention-effects-and-changes-that-persist .unnumbered .unlisted}
 
 - [Note I in plain terms](#xloc-note-i) (box in the text)
+- [Who needs the repair address?](#two-rounds-of-repair) (two readers and two rounds)
 :::
 
 ::: {.unnumbered .unlisted}
@@ -266,16 +269,24 @@ The chapter notes explain the mathematics at the point where it first enters a c
 - [Note J in plain terms](#xloc-note-j) (box in the text)
 - [What the pin boards can distinguish](#pin-perspectives) (calculation)
 - [Two switch traces](#switch-trace-odds) (symmetry proof, odds and finite reservoir)
+- [Where do the switches get their bias?](#where-the-switches-get-their-bias) (two chambers and Rovelli’s box)
+- [What must we keep to predict a mixture?](#mixing-directions) (the glint and the color circle)
 :::
 
 ::: {.unnumbered .unlisted}
 ### Note K · Physical forms, predictive states and accessible observables {#note-k-physical-forms-predictive-states-and-accessible-observables .unnumbered .unlisted}
 
 - [Note K in plain terms](#xloc-note-k) (box in the text)
+- [What belongs through a quiet interval?](#horizons-check) (two horizons)
 - [Why six distances and the side of the fourth tip settle the fit of a jig](#jig-fit-proof)
 :::
 
 ::: {.unnumbered .unlisted}
+### Notes L and M {.unnumbered .unlisted}
+
+- [Note L in plain terms](#x-note-l)
+- [Note M in plain terms](#x-note-m)
+
 ### Worked readings {#worked-readings .unnumbered .unlisted}
 
 - [Reading a bit and clearing the same register](#reading-in-reverse)

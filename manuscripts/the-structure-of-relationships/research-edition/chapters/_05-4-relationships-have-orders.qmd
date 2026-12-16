@@ -8,7 +8,7 @@ Imagine you come upon the coins with someone’s hand covering B. You can see + 
 
 []{#fig-parity}
 
-![[Figure 6.]{.figno} The parity rule. In each of the four configurations that occur, the product of the three signs is +. Any two of the signs, read without the third, are independent.](media/file5.png){fig-alt="Figure 6. The parity rule. In each of the four configurations that occur, the product of the three signs is +. Any two of the signs, read without the third, are independent."}
+![[Figure 6.]{.figno} The parity rule. In each of the four configurations that occur, the product of the three signs is +. Any two of the signs, read without the third, are independent.](media/file5.png){fig-alt="Of four allowed triangles, one has three plus signs and the others each have a different single plus sign. Each edge displays every sign pair once."}
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### A hand over the middle coin {#a-hand-over-the-middle-coin .unnumbered .unlisted}
@@ -90,7 +90,7 @@ The fourth connected statistic gives a curious result here. Both preparations ha
 
 []{#fig-fourth-card}
 
-![[Figure 7.]{.figno} A fourth card. Four copies have a fourth cumulant of −2 but no irreducible fourth-order information. Even parity has cumulant +1 and one bit of irreducible fourth-order information.](media/file6.png){fig-alt="Figure 7. A fourth card. Four copies have a fourth cumulant of −2 but no irreducible fourth-order information. Even parity has cumulant +1 and one bit of irreducible fourth-order information."}
+![[Figure 7.]{.figno} A fourth card. Four copies have a fourth cumulant of −2 but no irreducible fourth-order information. Even parity has cumulant +1 and one bit of irreducible fourth-order information.](media/file6.png){fig-alt="Two rows of identical signs face eight rows with an even number of minuses. The fourth cumulant is larger in magnitude on the side with only two rows."}
 
 How much news did the fourth-order table actually bring? Take the distribution of greatest entropy that still satisfies the smaller tables. It tells us how much uncertainty they allow. Subtract the entropy of the distribution we actually have. For the copies the smaller tables left no choice, so the difference is zero. For the parity cards the smaller tables allow four independent fair signs, four bits of entropy. The actual eight permitted rows have three bits. The fourth-order table settles one bit.
 
@@ -98,9 +98,9 @@ This gives a hierarchy of **[irreducible information](#g-irreducible-information
 
 We can also ask about a row before ever assigning it a probability. Could the row occur? For four copies, checking agreement in all the pairs rules out fourteen of the sixteen rows. For positive parity every possible triple occurs, and we need all four cards before we can cross out a single row. [Chapter 15](#ch-part-records-whole) takes up another possibility, a pair that rules out no row at all and nevertheless changes the odds.
 
-### A bet we can take into the next room
+### Where would you look first?
 
-Once we have chosen the parts and specified their joint state, writing down the connected terms order by order lets us recover that state exactly. We will make a bet on what this will buy us. To describe an organization, we will list its connected terms, and expect that keeping more orders gives a better description. Perhaps we will be able to recognize an object as a place where these terms are dense. That is a working position we can put to use for much of the book. It will take the chemical spot in [Chapter 25](#ch-state-carries) to show where it fails. Our notebook will keep what we learned from trying it.
+Suppose I gave you the whole list of connected terms for a hundred cards, including the chances for each card. You could recover their joint distribution exactly. I deal a hand from that distribution. You want to guess the sign on the last card and have time to turn over just three of the others. Which three? The large term on the four copies ought to make us wary of spending our time on the largest entry in the list. I’d like to see when the higher orders can show us where to look.
 
 ### Putting the two signs to work
 
@@ -126,7 +126,7 @@ Each part carries exactly half the norm. Divide each by its own trace, just as w
 
 []{#fig-spectrum}
 
-![[Figure 8.]{.figno} The two preparations hidden in a residual. Rescaled, the positive entries and the negative entries of the three-coin cumulant are two sets of configurations. They have opposite parity, and any two of their signs look the same.](media/file7.png){fig-alt="Figure 8. The two preparations hidden in a residual. Rescaled, the positive entries and the negative entries of the three-coin cumulant are two sets of configurations. They have opposite parity, and any two of their signs look the same."}
+![[Figure 8.]{.figno} The two preparations hidden in a residual. Rescaled, the positive entries and the negative entries of the three-coin cumulant are two sets of configurations. They have opposite parity, and any two of their signs look the same.](media/file7.png){fig-alt="The eight sign triples separate into two columns by product. Cover any position and the four pairs left in each column agree as sets."}
 
 There is a practical interpretation of the trace norm as well. Give a measurement $O$ scores between −1 and +1. How large a response $|\mathrm{Tr}(KO)|$ can that measurement get from the residual? The largest possible one is $\|K\|_1$. It is reached by assigning +1 to the positive eigenspace of $K$ and −1 to the negative eigenspace. For the coins the measurement is just the parity. For quantum states the winning measurement may require a joint operation that the available apparatus cannot perform. Then the norm gives an upper limit on what someone at that apparatus can read.
 
@@ -142,7 +142,6 @@ Kept
 : The prescribed partition subtraction gives a connected term for each group. Keeping all the terms, including the single-part states, lets us recover the joint state exactly.
 : The positive and negative parts of a nonzero higher-order term give two preparations with identical readings on every proper subset. A suitable measurement on the whole distinguishes them perfectly. The greatest response of any bounded measurement is the trace norm.
 : Four copies can have a larger connected statistic in magnitude than four parity signs, even though their pair tables already fix every probability. Irreducible information measures what the smaller tables left open.
-: Our working bet is that including successively higher orders will improve our description of an organization.
 
 Open
 : What can terms that cross a line tell us about the two sides?

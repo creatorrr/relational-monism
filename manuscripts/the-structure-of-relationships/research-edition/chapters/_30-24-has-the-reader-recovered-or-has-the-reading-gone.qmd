@@ -20,7 +20,7 @@ The deflection comes back within the model’s tolerance for rest after 2.65 sec
 
 []{#fig-readiness}
 
-![[Figure 65.]{.figno} Left, the toy: after a common pulse the sum meter’s information weight is 40.5% of its rested value. Right, the fed spot: certainty about an earlier pulse when a second pulse is used as a probe, compared with waiting until the same reading time.](media/file64.png){fig-alt="Figure 65. Left, the toy: after a common pulse the sum meter’s information weight is 40.5% of its rested value. Right, the fed spot: certainty about an earlier pulse when a second pulse is used as a probe, compared with waiting until the same reading time."}
+![[Figure 65.]{.figno} Left, the toy: after a common pulse the sum meter’s information weight is 40.5% of its rested value. Right, the fed spot: certainty about an earlier pulse when a second pulse is used as a probe, compared with waiting until the same reading time.](media/file64.png){fig-alt="A pulse reduces the response to common motion while sparing tilt. On the spot a second probe gives a brief advantage that fades with delay."}
 
 Would the second reading tell us which way both edges moved? Suppose both went down. The sensitivity change depends only on the strength of the first excitation. Up together and down together therefore give identical later test readings. A comparison between these two histories says the meter has lost their difference. A comparison with a fresh meter says the effect of the encounter persists. Both verdicts are right.
 
@@ -63,7 +63,7 @@ The load mode of the linearized spot has a period near 220 units and a decay tim
 
 []{#fig-probe-timing}
 
-![[Figure 66.]{.figno} The timing of a probe matters. The difference between the certainty obtained after a second pulse and the certainty after waiting changes sign during the damped mass oscillation.](media/file65.png){fig-alt="Figure 66. The timing of a probe matters. The difference between the certainty obtained after a second pulse and the certainty after waiting changes sign during the damped mass oscillation."}
+![[Figure 66.]{.figno} The timing of a probe matters. The difference between the certainty obtained after a second pulse and the certainty after waiting changes sign during the damped mass oscillation.](media/file65.png){fig-alt="The difference between probing and waiting changes sign with the starting time of the second pulse, then approaches zero."}
 
 We added a hidden sensitivity variable to the toy meter. The spot already has its full state in its two fields $u$ and $v$. The probe changes how a difference in those fields becomes visible in the product. It may be that someone who looked *before* the probe could already have obtained more evidence than we recovered afterwards. To settle that question we would keep both readings and compare them with a matched observer who kept the first reading and continued to watch without intervening. We have yet to run that joint test or measure a reset error for the spot.
 
@@ -75,7 +75,7 @@ In the fly compass of [Chapter 19](#ch-use), the relevant distinction is between
 
 []{#fig-fly-calibration}
 
-![[Figure 67.]{.figno} A compass has a state and a calibration. The same bump position can have different physical relations to the same landmark after different histories of alignment. The proposed matched-state test would separate those two.](media/file66.png){fig-alt="Figure 67. A compass has a state and a calibration. The same bump position can have different physical relations to the same landmark after different histories of alignment. The proposed matched-state test would separate those two."}
+![[Figure 67.]{.figno} A compass has a state and a calibration. The same bump position can have different physical relations to the same landmark after different histories of alignment. The proposed matched-state test would separate those two.](media/file66.png){fig-alt="Two compass rings put the activity peak in the same place under one landmark. The earlier alignment arrows differ."}
 
 That suggests a further experiment. After two different alignment histories, bring the bump to the same position in darkness, matching actual heading and locomotor state as closely as possible. Reveal the same landmark in both cases. A difference in response would tell us that matching the bump position had left a difference in the reader. The fly papers separately establish use of a heading estimate and lasting recalibration of visual inputs. This matched-state test remains a proposal.
 
@@ -91,7 +91,7 @@ Arrive in time to see just the second deflection and you will get plus half the 
 
 []{#fig-temporal-parity}
 
-![[Figure 68.]{.figno} Two histories with identical records at each time taken separately. Whether the second deflection repeats or reverses the first distinguishes them perfectly.](media/file67.png){fig-alt="Figure 68. Two histories with identical records at each time taken separately. Whether the second deflection repeats or reverses the first distinguishes them perfectly."}
+![[Figure 68.]{.figno} Two histories with identical records at each time taken separately. Whether the second deflection repeats or reverses the first distinguishes them perfectly.](media/file67.png){fig-alt="The second pulse repeats or reverses the first. Either pulse by itself can point up or down in either history."}
 
 For readings $X_1$ and $X_2$ the rule is $X_2=HX_1$. This is the parity in [Chapter 4](#ch-orders), with two of the entries taken at different times. All pair terms vanish. The third-order connected term for $H,X_1,X_2$ equals one. Classical records at different times admit the same hierarchy as records from separate places. For a sequence on a quantum system, we must first specify the measuring instruments. The unmeasured events need have no joint probability distribution.
 
@@ -129,7 +129,7 @@ The ratio $T_p/t$ sets the optimum in units of the pulse length. With a pulse la
 
 []{#fig-thermal-readers}
 
-![[Figure 69.]{.figno} Left, the accuracy of a single delayed look as the damping is varied at fixed stiffness. Right, the accuracy of a reader of the whole trajectory, and of two kinds of single look, as stiffness is varied at fixed damping.](media/file68.png){fig-alt="Figure 69. Left, the accuracy of a single delayed look as the damping is varied at fixed stiffness. Right, the accuracy of a reader of the whole trajectory, and of two kinds of single look, as stiffness is varied at fixed damping."}
+![[Figure 69.]{.figno} Left, the accuracy of a single delayed look as the damping is varied at fixed stiffness. Right, the accuracy of a reader of the whole trajectory, and of two kinds of single look, as stiffness is varied at fixed damping.](media/file68.png){fig-alt="The snapshot curve has a peak at intermediate relaxation time. With fixed friction, the full trajectory score stays level as stiffness varies."}
 
 Give a second observer a recorder that sees the entire trajectory during the push, knows the meter’s parameters and adds no noise of its own. Knowing the position at each instant, this observer can calculate and subtract the restoring force. The remaining signal is the applied force plus thermal noise. Its squared separation in noise units is the time integral of the squared difference of the two forces divided by $2\gamma k_B T$. The stiffness drops out of this calculation ([Note J](#note-j)).
 
@@ -143,11 +143,11 @@ The record of an encounter depends on its strength as well as its timing. Our pr
 
 Use the single disk and the two disks at sixty degrees on either side. At a lowering of 0.1, the late certainty is 0.008. Triple that lowering and the certainty reaches 0.216. At 0.6 it reaches 0.335. Even the original calibration predicts a small nonzero separation owing to its finite strength and the grid asymmetry. The comparison lies along a *nearly* blind direction. The stronger pulses disclose how poorly weak addition represents it there.
 
-Shade all twelve disks together and compare the outcome with no shade. With a lowering of 0.1 the spot survives and the late field carries very little trace. With 0.2 the spot dies, while the unshaded twin lives. Late certainty stays at one as long as the test runs. Extinction gives an outside detector an enduring record. There is then no surviving spot to use it.
+[]{#uniform-load-run}Shade all twelve disks together and compare the outcome with no shade. With a lowering of 0.1 the spot survives and the late field carries very little trace. With 0.2 the spot dies, while the unshaded twin lives. Late certainty stays at one as long as the test runs. Extinction gives an outside detector an enduring record. There is then no surviving spot to use it.
 
 []{#fig-nonlinear-perspective}
 
-![[Figure 70.]{.figno} Above, late certainty against the strength of the disturbance for two comparisons, predicted and measured. Below, the share of the response that an additive description misses, by order, at three reading times.](media/file69.png){fig-alt="Figure 70. Above, late certainty against the strength of the disturbance for two comparisons, predicted and measured. Below, the share of the response that an additive description misses, by order, at three reading times."}
+![[Figure 70.]{.figno} Above, late certainty against the strength of the disturbance for two comparisons, predicted and measured. Below, the share of the response that an additive description misses, by order, at three reading times.](media/file69.png){fig-alt="Stronger pulses make a weak response visible. At the later readings the remaining difference includes a component beyond the leading fit."}
 
 To measure what addition misses before extinction, choose every other disk for six sources and run all sixty-four on/off patterns at a lowering of 0.1. Assign an independent fair sign to each source. Expand the mean field reading in products of these signs. Independence makes each coefficient a connected term between the output and its particular set of interventions. Square the coefficients in noise units and sum by order. This partitions the response variation exactly ([Note J](#note-j)).
 

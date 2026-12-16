@@ -4,7 +4,7 @@ After a cut the spot may settle a little to one side of its old position. Which 
 
 []{#fig-ladder-6}
 
-![[Figure 59.]{.figno} Part VI works on a single rung. One pattern, the fed spot, is treated as a reader of what happens around it, and followed through an encounter and its aftermath.](media/file58.png){fig-alt="Figure 59. Part VI works on a single rung. One pattern, the fed spot, is treated as a reader of what happens around it, and followed through an encounter and its aftermath."}
+![[Figure 59.]{.figno} Part VI works on a single rung. One pattern, the fed spot, is treated as a reader of what happens around it, and followed through an encounter and its aftermath.](media/file58.png){fig-alt="A reader with a limited view joins the scale of patterns in a medium. The time column highlights the process of reading."}
 
 ### Bridge: from a pattern we read to a pattern that reads
 

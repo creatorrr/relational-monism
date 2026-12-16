@@ -16,7 +16,7 @@ For this purpose a coin can be represented by a dot on a page. Connect two dots 
 
 []{#fig-hypergraph}
 
-![[Figure 10.]{.figno} A hypergraph of relationships. Lines are pair terms and shaded shapes are higher terms. Two dense groups appear, and the point marked P belongs clearly to neither.](media/file9.png){fig-alt="Figure 10. A hypergraph of relationships. Lines are pair terms and shaded shapes are higher terms. Two dense groups appear, and the point marked P belongs clearly to neither."}
+![[Figure 10.]{.figno} A hypergraph of relationships. Lines are pair terms and shaded shapes are higher terms. Two dense groups appear, and the point marked P belongs clearly to neither.](media/file9.png){fig-alt="Two dense clusters flank a gray point. It shares a line with the left cluster and a shaded region with the right."}
 
 Suppose we put an upright sheet of paper on the table. On one side lies a single coin. On the other lie the remaining two. There is such an obvious separation on the table that it is instructive to see what it takes to find one in the readings.
 
@@ -58,7 +58,7 @@ Suppose we stop adding after pairs and triples. One large six-site term could un
 
 []{#fig-bound}
 
-![[Figure 11.]{.figno} The ceiling on the error of a cut. At a leakage of 0.2, the exponential bound gives about 0.111. The six-sign parity model in the next chapter has an actual error of 0.1. In the dephased spin chain the ceiling has already reached 1 at a leakage of 1.511, while the computed error is only 0.091.](media/file10.png){fig-alt="Figure 11. The ceiling on the error of a cut. At a leakage of 0.2, the exponential bound gives about 0.111. The six-sign parity model in the next chapter has an actual error of 0.1. In the dephased spin chain the ceiling has already reached 1 at a leakage of 1.511, while the computed error is only 0.091."}
+![[Figure 11.]{.figno} The ceiling on the error of a cut. At a leakage of 0.2, the exponential bound gives about 0.111. The six-sign parity model in the next chapter has an actual error of 0.1. In the dephased spin chain the ceiling has already reached 1 at a leakage of 1.511, while the computed error is only 0.091.](media/file10.png){fig-alt="The ceiling on trace-distance error rises from zero with leakage, bends upward and levels off at one. The two examples sit below it."}
 
 ### Losing sight of a part
 

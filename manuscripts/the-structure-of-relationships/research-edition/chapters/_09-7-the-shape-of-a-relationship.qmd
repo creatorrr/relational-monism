@@ -16,7 +16,7 @@ and call it a kernel. The subtraction is the cumulant subtraction of [Chapter 4]
 
 []{#fig-fields}
 
-![[Figure 16.]{.figno} A field and a kernel. The field on the left has a value at each point. The kernel on the right has a value for each set of three points. The triangle marks which three are meant and is not a surface in the material.](media/file15.png){fig-alt="Figure 16. A field and a kernel. The field on the left has a value at each point. The kernel on the right has a value for each set of three points. The triangle marks which three are meant and is not a surface in the material."}
+![[Figure 16.]{.figno} A field and a kernel. The field on the left has a value at each point. The kernel on the right has a value for each set of three points. The triangle marks which three are meant and is not a surface in the material.](media/file15.png){fig-alt="A single marked position on the field grid is followed by a triangle linking three separated positions on the same grid."}
 
 If the addresses are in spacetime, each has three spatial coordinates and a time. We need $4n$ coordinates for $n$ addresses before we specify the quantities measured there. In a continuous quantum field a real instrument averages over a small region. A notation that accepts a point for each argument does not endow those points with separate physical controls. The choice of observables and the regions they sample belong in the description.
 
@@ -46,7 +46,7 @@ Sometimes the decay *is* smooth, and then a single number can do much of the wor
 
 []{#fig-correlation-length}
 
-![[Figure 17.]{.figno} Two components of a kernel, each with its own correlation length. At a separation equal to its correlation length, each has fallen to about 37% of its value at zero separation.](media/file16.png){fig-alt="Figure 17. Two components of a kernel, each with its own correlation length. At a separation equal to its correlation length, each has fallen to about 37% of its value at zero separation."}
+![[Figure 17.]{.figno} Two components of a kernel, each with its own correlation length. At a separation equal to its correlation length, each has fallen to about 37% of its value at zero separation.](media/file16.png){fig-alt="Both curves start at one and fall exponentially. At any positive separation the curve with length 3.5 is above the curve with length 1.2."}
 
 Choosing the region in which to take the readings also changes what counts as a typical pair. Make a ball, a thin sheet and a narrow strip of equal volume. They offer different pairs of positions at different separations, and different triples and larger groups besides. Each samples its own portion of every kernel. In some physical regimes the entanglement across a surface grows with the area. A sum of connected terms inside the region counts a different quantity, and requires its own argument for any such law.
 
@@ -54,9 +54,9 @@ Choosing the region in which to take the readings also changes what counts as a 
 
 We have two mathematical conveniences that are easily asked for more than they provide. One lets us obtain many statistics without writing a separate subtraction for each. In [Chapter 4](#ch-orders) a measurement $O$ gave a response $\mathrm{Tr}(KO)$ to a cumulant $K$, and its signs picked out the strongest response. Attach a dial $\lambda_i$ to each observable $O_i$ in a generating function. Take the logarithm, differentiate once for each dial of interest, and set all the dials to zero. The result is the connected statistic for that choice of observables. Vary the observables and we can retrieve every term. [Note A](#note-a) gives the function.
 
-Field theory uses generating functionals and effective actions on this principle. Its Legendre transform relates sources to fields. A Hodge dual would be a different mathematical operation, on a differential form. The source-to-field transform supplies no such dual for the cumulant.
+Field theory uses generating functionals and effective actions on this principle. Its Legendre transform relates sources to fields.
 
-The other convenience applies in a particular physical circumstance. Let $q$ be the density of conserved mass or charge and $j$ its current. A change in $q$ in a small region must be accounted for by what flowed across its boundary. Write that balance at both detector positions, $x$ and $y$. Their equal-time connected density correlation then obeys[]{#xloc-partial-derivative}[^sor-09-3]
+The other convenience applies in a particular physical circumstance. Let $q$ be the density of conserved mass or charge and $j$ its current. A change in $q$ in a small region must be accounted for by what flowed across its boundary. Write that balance at both detector positions, $x$ and $y$. Take distinct positions and fields regular enough to differentiate under the average. Singular fields at coincidence can require additional contact terms. The equal-time connected density correlation then obeys[]{#xloc-partial-derivative}[^sor-09-3]
 
 ::: {#eq-kernel-transport .display-equation}
 $$\partial_t C_2(x,y)+\nabla_x\cdot J_x+\nabla_y\cdot J_y=0,$$ [(18)]{.eqno}

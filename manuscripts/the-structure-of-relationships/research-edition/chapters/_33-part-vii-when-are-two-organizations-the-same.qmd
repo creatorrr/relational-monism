@@ -6,7 +6,7 @@ What would it take for one meter to stand in for the other? We can start with re
 
 []{#fig-ladder-7}
 
-![[Figure 76.]{.figno} Part VII compares one reader with another and asks what happens when readers are joined, moved or substituted.](media/file75.png){fig-alt="Figure 76. Part VII compares one reader with another and asks what happens when readers are joined, moved or substituted."}
+![[Figure 76.]{.figno} Part VII compares one reader with another and asks what happens when readers are joined, moved or substituted.](media/file75.png){fig-alt="The scale now highlights one reader of another, with both a process and a history alongside."}
 
 ### What carries over when we put two readers on the bench?
 

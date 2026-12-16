@@ -65,7 +65,7 @@ $$
 $$
 :::
 
-Here the changes in power are −1, −1, −1 and +1. Each counter loses exactly as much from the first three lamps as it gains from the fourth. A different instrument, with its own table of sensitivities, may pick up the exchange.
+In [Figure 4](#figure-4) the changes in power are −1, −1, −1 and +1. Each counter loses exactly as much from the first three lamps as it gains from the fourth. A different instrument, with its own table of sensitivities, may pick up the exchange.
 ::::
 
 ::: {#figure-4 .scientific-diagram}
@@ -76,7 +76,7 @@ Two lights with different spectra that match in color for a particular observer 
 
 Leave the dials where they are and let me have a turn in the chair. The lens of your eye absorbs more light at some wavelengths than at others. Pigment near the center of the retina filters the light further. My filters differ a little from yours. Even before the light reaches my cones, the proportions of the wavelengths may have changed. The pigments in the cones themselves vary too.
 
-Would that spoil your match for me? Suppose my L cones caught twice as much light as yours at every wavelength. Two mixtures that gave you the same L catch would give me the same catch too, doubled. Each class could have its own multiplier and I’d still keep all your matches. What might send me back to the dials is a change in the *relative* contributions of the lamps. Perhaps the fourth lamp supplies a little more to my L cones than the other three do between them.
+Would that spoil your match for me? Suppose my L cones caught twice as much light as yours at every wavelength. Two mixtures that gave you the same L catch would give me the same catch too, doubled. Each class could have its own multiplier and I’d still keep all your matches. What might send me back to the dials is a change in the *relative* contributions of the lamps. As the lens yellows, for instance, it cuts down the light from a short-wave lamp more than the light from a long-wave one. The two sides of your match can go out of balance.
 
 Yuta Asano, Mark Fairchild and Laurent Blondé used a display of this kind with fifty-eight people who had typical color vision. The observers judged the size of the color difference in each of four pairs of lights close to a match. Their judgments differed appreciably. An average observer might serve well enough in designing the display. To find out what you or I could see on it, I’d still pull up the chair.
 
@@ -88,9 +88,9 @@ Yuta Asano, Mark Fairchild and Laurent Blondé used a display of this kind with 
 
 There’s an experiment I’d like to try on this screen. Before using the lamps to draw anything, we’ll go back to taking turns at the controls. We’ll keep the black cross to steady the eye and give each of us the same time to get used to the background. You can approach the match you made earlier from several different settings, to see how well it holds up. We’ll save the settings for a pair that match for you and try them on me. In one of two intervals the mixture changes. If I can regularly tell you which interval it was, we’ll keep that pair. Call it Pair A. On our sheet you’ll be Observer 1 and I’ll be Observer 2.
 
-For Pair B I take the controls and find a match of my own. We check the two mixtures on you. If the exchange is easy for you to see this time, we have our second pair. Whether we can find both pairs depends on the range of the lamps, the differences between our eyes and how small a change either of us can pick out. With both pairs in hand we can try something neither of us has yet seen on this screen.
+For Pair B I take the controls and find a match of my own. We check the two mixtures on you. If the exchange is easy for you to see this time, we have our second pair. Whether we can find both pairs depends on the range of the lamps, the differences between our eyes and how small a change either of us can pick out. With both pairs in hand we can try the test in [Figure 5](#figure-5). Neither of us has seen the bar on this screen yet.
 
-Light the round patch with the first mixture in Pair A. Then give a narrow bar running across the black cross the light from the second mixture. Its top leans a little to one side of the vertical. On other trials we can have it lean as far to the other side. We’ll choose the direction at random each time. There are two buttons within reach of the chair, one for a left tilt and one for a right.
+For this part we’ll need a screen where we can set the four lights separately at each little dot, as on a four-primary display. Light the round patch with the first mixture in Pair A. Then give a narrow bar running across the black cross the light from the second mixture. Its top leans a little to one side of the vertical. On other trials we can have it lean as far to the other side. We’ll choose the direction at random each time. There are two buttons within reach of the chair, one for a left tilt and one for a right.
 
 So far you’ve judged *when* the mixtures change. To see the bar you have to tell *where* we’ve used each one. If your match for Pair A holds all along the bar, there’s no usable change at its edge for your eye to follow. A guess one way is as good as a guess the other. For me there’s a visible difference between these mixtures. If that gives me enough contrast to trace a bar this size, I should get its tilt right more often than I would by guessing. We’ll mix trials of Pair B in among those of Pair A, drawing the tilt afresh each time. On the Pair B trials you ought to have the advantage. If we repeated the same tilt for both pairs in a predictable order, you might get the second one right by remembering the first.
 

@@ -20,7 +20,7 @@ Read the bit after five time units and compare it with the one originally writte
 
 []{#fig-live-loop}
 
-![[Figure 47.]{.figno} The live arrangement and the replayed one. The noise switch acts on the stored bit in both. In the live arrangement the sensor tells the controller what the switch is doing now. In the replay the controller is fed a sensor record from a different run.](media/file46.png){fig-alt="Figure 47. The live arrangement and the replayed one. The noise switch acts on the stored bit in both. In the live arrangement the sensor tells the controller what the switch is doing now. In the replay the controller is fed a sensor record from a different run."}
+![[Figure 47.]{.figno} The live arrangement and the replayed one. The noise switch acts on the stored bit in both. In the live arrangement the sensor tells the controller what the switch is doing now. In the replay the controller is fed a sensor record from a different run.](media/file46.png){fig-alt="The controller gets either the live sensor output or a trace from another run. Its decision steers the store that holds the bit."}
 
 ### What five units bought
 
@@ -37,7 +37,7 @@ Write a fair bit at the start. At time five the decoder knows which storage to r
 
 []{#fig-live-replay}
 
-![[Figure 48.]{.figno} Recovery of the bit after five time units under the four arrangements. The live signal and the replay produce the same average rate of switching.](media/file47.png){fig-alt="Figure 48. Recovery of the bit after five time units under the four arrangements. The live signal and the replay produce the same average rate of switching."}
+![[Figure 48.]{.figno} Recovery of the bit after five time units under the four arrangements. The live signal and the replay produce the same average rate of switching.](media/file47.png){fig-alt="Recovery bars reach 62.2% for one group, 77.4% for the best fixed arrangement, 68.3% for replay and 81.9% for live sensing."}
 
 With the live sensor the controller gains about 4.5 percentage points over the best fixed policy. With the replay it loses about 9.2. Using the unrounded probabilities gives a gap of about 13.7 points. The number of moves has the same distribution in both runs.
 

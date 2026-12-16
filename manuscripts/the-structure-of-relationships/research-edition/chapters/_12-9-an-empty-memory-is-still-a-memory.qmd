@@ -28,7 +28,7 @@ Draw a line between the sites of each fast pair flip. A set preserves its produc
 
 []{#fig-wiring}
 
-![[Figure 23.]{.figno} Prepared groups and wired groups in the six-sign apparatus. A fast flip reverses two signs inside a wired group and so leaves its parity alone.](media/file22.png){fig-alt="Figure 23. Prepared groups and wired groups in the six-sign apparatus. A fast flip reverses two signs inside a wired group and so leaves its parity alone."}
+![[Figure 23.]{.figno} Prepared groups and wired groups in the six-sign apparatus. A fast flip reverses two signs inside a wired group and so leaves its parity alone.](media/file22.png){fig-alt="The two prepared triangles are joined by three marked pairings. A fast reversal acts on both ends of a pairing."}
 
 The smallest nonempty protected sets are the connected components of the wiring diagram. Every site joined by a line to a member must be included with it. When the pair flips connect the three sites of each wired triple, the triple is just such a component. A clock can also flip more than two sites. Mark with ones the sites it flips, and on a second list the sites whose product you want to preserve. Multiplying the lists entry by entry and counting ones tells you the size of the overlap. If the count is even, the product survives that clock.
 

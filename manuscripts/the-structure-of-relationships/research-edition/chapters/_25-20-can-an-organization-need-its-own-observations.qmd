@@ -10,7 +10,7 @@ At a spacing of 18 grid cells or greater, all 128 words were read correctly. Red
 
 []{#fig-fed-words}
 
-![[Figure 49.]{.figno} Exact recovery of seven-site words at each spacing, and the certainty of a reader of the center alone about whether the center was written.](media/file48.png){fig-alt="Figure 49. Exact recovery of seven-site words at each spacing, and the certainty of a reader of the center alone about whether the center was written."}
+![[Figure 49.]{.figno} Exact recovery of seven-site words at each spacing, and the certainty of a reader of the center alone about whether the center was written.](media/file48.png){fig-alt="As spacing increases, the fraction of intact words and certainty of the central write rise together to one and remain there."}
 
 One reader sees only the center. Give each word equal prior probability and call the center write $H$. The certainty of that reader is the difference between the probability of a later occupied reading given a write and the probability given an empty start. It is one at 18 cells and beyond, 0.4375 at 16, 0.109375 at 14 and 0.015625 at 12. A final reading on the tightly packed sheet tells us very little about what was originally written there.
 
@@ -24,7 +24,7 @@ Connected terms expose a feature of the same result. Among trials with the cente
 
 []{#fig-crowding}
 
-![[Figure 50.]{.figno} Top: the chance that a written site still reads as occupied, against the number of its written nearest neighbors, at four spacings. Bottom: the connected terms for one and two neighbors.](media/file49.png){fig-alt="Figure 50. Top: the chance that a written site still reads as occupied, against the number of its written nearest neighbors, at four spacings. Bottom: the connected terms for one and two neighbors."}
+![[Figure 50.]{.figno} Top: the chance that a written site still reads as occupied, against the number of its written nearest neighbors, at four spacings. Bottom: the connected terms for one and two neighbors.](media/file49.png){fig-alt="Survival falls with more occupied neighbors, sooner at tighter spacing. The change caused by one extra neighbor varies with how many are already present."}
 
 On the patch, writing two corners can fill an empty notch. On this sheet, written neighbors tend to remove the later reading of a written site when all the pulses arrive together. The pair terms tell us that two neighbors’ effects need not add like two independent single-neighbor effects. Even counting neighbors is a description of a group. [Chapter 22](#ch-freedom) will take apart the particularly revealing case of three neighbors. The same count sometimes spares the center and sometimes costs it.
 
@@ -42,7 +42,7 @@ The proposed second cut is identical in every trial. The supply, delay and prepa
 
 []{#fig-shuffled-gap}
 
-![[Figure 51.]{.figno} The exchange test. A first cut changes the gap. Gaps are then exchanged between pairs with different histories, and a second cut tests whether survival goes with the gap or with the history.](media/file50.png){fig-alt="Figure 51. The exchange test. A first cut changes the gap. Gaps are then exchanged between pairs with different histories, and a second cut tests whether survival goes with the gap or with the history."}
+![[Figure 51.]{.figno} The exchange test. A first cut changes the gap. Gaps are then exchanged between pairs with different histories, and a second cut tests whether survival goes with the gap or with the history.](media/file50.png){fig-alt="Two spots change their separation after cuts. In the proposed test we exchange healed gaps between histories before cutting again."}
 
 ### Preserving the capacity for a new reading
 
@@ -54,13 +54,19 @@ A proposed device has a gate taking input from one of two registers. A stored ad
 
 We can work out an ideal case. Let either side be equally likely to fail. Assume the calibration identifies it correctly and the repair works. If left loose, the contact soon reads zero for every input. Give the device one repair pulse, then send fresh instructions through both registers in an unpredictable order, including a zero and a one on each side. Check what the device reads and which commands it carries out. With its own address it can repair the right contact every time. Give it the address recorded on an independent trial and it still spends one pulse, but repairs the right contact only half the time. The failure shows up the next time a one has to pass through the loose contact. Those fractions follow from the assumptions. We have yet to measure them in a device.
 
-One thing at *stake* in this reading is the capacity to take and use the next one. The comparison has a budget of one pulse and a deadline at the next set of instructions. An equally well timed replay that preserves the capacity just as often would count against the proposed role of the live address under those conditions. A strip of wax pressed by the loose contact could also register which side failed. Left in the case without any connection to the coils, it contributes nothing to the repair. We have given *better for this reader* a meaning we can check. Whether anything feels bad to the reader is a further question, one that will matter when we come to [a person reporting on pain](#stakes-pain-readers).
+Give the device enough charge and time for two pulses, and suppose a pulse does no harm to a sound contact. A fixed instruction, *seat both*, now serves as well as the live address. When I say that this reader needs its record, the single charge and the deadline belong in the claim.
+
+What stands to be lost is the capacity to take and use the next reading. The loose contact could press a mark into wax and leave it in the case. Only the address with a route to the coils can help. Whether losing that capacity feels bad is another question, one we’ll meet when we come to [a person reporting on pain](#stakes-pain-readers).
 
 []{#fig-loop}
 
-![[Figure 52.]{.figno} The loop we are looking for. A distinction is acquired and retained as a record, the record changes an action, and the action helps to maintain the capacity to acquire the next distinction. The proposed interventions test each arrow.](media/file51.png){fig-alt="Figure 52. The loop we are looking for. A distinction is acquired and retained as a record, the record changes an action, and the action helps to maintain the capacity to acquire the next distinction. The proposed interventions test each arrow."}
+![[Figure 52.]{.figno} The loop we are looking for. A distinction is acquired and retained as a record, the record changes an action, and the action helps to maintain the capacity to acquire the next distinction. The proposed interventions test each arrow.](media/file51.png){fig-alt="Arrows link acquiring, retaining and acting on a record. Maintaining the capacity to acquire a new distinction closes the proposed circuit."}
 
-In the loop in [Figure 52](#fig-loop) the system acts on a record and so keeps its capacity to take and use a fresh reading. A matched intervention on the record should impair that capacity. We’ve tested supply to a spot, use of an observation by a controller and the effect of neighbors on growth and injury. We’re still looking for an instance of the whole loop.
+Put two of these readers on the bench, A and B. Give each one pulse per round. This time A watches B’s contacts and repairs the loose one, while B does the same for A. I replace A’s first address with a recording from another trial. Whose reading is at risk?
+
+B’s, of course. But give them another round. If A got the repair wrong, B can no longer tell which contact A needs repaired. We let a recording supply B’s pulse in that case. Half the time B is still working and A gets the right repair. In the other half an independent guess saves A half the time. A’s chance of passing the second round is three in four. With both observations live it was certain. A has a use for news about B even if all we test in the end is A’s ability to read.
+
+[Note I follows the two wirings through all 256 cases.](#two-rounds-of-repair) The rules of a small machine can close the loop in [Figure 52](#fig-loop). We’ve still to build the device and test the contacts with fresh instructions. In the chemical sheet we have evidence for continued supply, recovery and displacement. Whether a spot uses an earlier observation to keep itself reading remains open.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-19 .unnumbered .unlisted}
@@ -68,8 +74,9 @@ In the loop in [Figure 52](#fig-loop) the system acts on a record and so keeps i
 Kept
 : The seven-site register recovered every word at spacings of at least 18 cells. At closer spacings the outcome with three neighbors depended on their arrangement.
 : In the pilot, an established neighbor about 19 to 21 cells away increased the dose a spot could survive.
+: In the two-round model a reader can help preserve its own capacity by repairing its neighbor. The delay makes a difference to whose loss we see.
 
 Open
-: Would survival follow the exchanged gap? Could using an address keep a reader working? Both tests remain to be run.
-: We have yet to show by intervention that a system here needs its own observations. Why do three forming neighbors have such different effects?
+: Would survival follow the exchanged gap? Would the one-pulse device use the stored address to preserve its ability to carry out fresh instructions?
+: Why do three forming neighbors have such different effects?
 :::

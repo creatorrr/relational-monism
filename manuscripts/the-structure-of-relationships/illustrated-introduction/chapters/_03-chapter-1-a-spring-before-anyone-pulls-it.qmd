@@ -9,7 +9,7 @@ I like that word *is* here. We say the spring *is* stiff with the same ease with
 I want to work out what was in the drawer to make that statement true. There’s room for the two springs on the bench.
 
 ::: {#plate-2 .art-plate}
-![*Under tension*](plates/print/chapter1.jpg){fig-alt="A long black beam rests between red uprights. Thin black lines bunch at one joint, and a small blue block sits in the far lower corner." fig-pos="H" width="100%"}
+![*Under tension*](plates/print/chapter1.jpg){fig-alt="A thick black bar crosses the canvas. A red block meets it from below on the left. Another overlaps it from above beside a large yellow field at upper right. Fine vertical lines cross the span. A small blue rectangle sits at lower right." fig-pos="H" width="100%"}
 :::
 
 ## Two readings of zero
@@ -51,7 +51,7 @@ The forces are equal in size. You felt the reason for the minus sign in your fin
 We put each spring away at the point where its line goes through zero. The rest of the line describes situations we *could* put it in. We’re free to choose where to stop along the ruler. Try choosing the pull as well. Hold the second spring at the extra millimeter with the one newton that did the job for the first. The grip will draw your hand back. At one newton it settles only half a millimeter from the mark.
 
 ::: {#figure-1 .scientific-diagram}
-![*Figure 1. The dots mark the readings we took. The dashed guide shows where we could stop next time. At half a millimeter the lines predict a pull of half a newton for the first spring and a whole newton for the second.*](book_art/ch1.png){fig-alt="Graph of holding force in newtons against extension in millimeters. Straight lines with slopes of 1 and 2 newtons per millimeter share the measured origin. At 1 millimeter, measured points lie at 1 and 2 newtons respectively. At half a millimeter, the lines predict 0.5 and 1 newton." fig-pos="H"}
+![*Figure 1. The dots mark the holding force at each extension we tried. The dashed guide shows where we could stop next time. At half a millimeter the lines predict a pull of half a newton for the first spring and a whole newton for the second.*](book_art/ch1.png){fig-alt="Graph of holding force in newtons against extension in millimeters. Straight lines with slopes of 1 and 2 newtons per millimeter share the measured origin. At 1 millimeter, measured points lie at 1 and 2 newtons respectively. At half a millimeter, the lines predict 0.5 and 1 newton." fig-pos="H"}
 :::
 
 When you let go, the wire keeps its coils. The material will still give under strain as it did a moment ago. Together those facts fix how much pull it will take to hold the end at each mark. Unless the spring is damaged, you can come back tomorrow and use the same line.
@@ -122,11 +122,13 @@ Suppose we’d put the springs away joined end to end and slipped into the drawe
 
 When I began with the problem of seeing red, one of the words I kept coming back to was *emergent*. At this bench I can say what I mean by it. The assembled pair has a stiffness neither spring has alone. I can work out how that stiffness arises and put a finger on the joint I’d have to change to get a different value. I wanted to be able to do as much for seeing.
 
-The first two springs looked alike on the gauge until we stretched them. The second two pulled alike even then. To account for the difference between the assemblies we had to look at the joint. I suspect we could go on in this fashion. Wherever there is a physical difference, I think some physical relationship or constraint differs, even if the difference lies beyond the reach of any instrument we possess.
+Each wire brought something to the job. The way the metal holds together, the thickness of the wire and the turns we gave it all went into those three newtons per millimeter. Even the stiffness of a single spring takes some assembling.
 
-Imagine making a copy of the pair. For the hour the two assemblies lie in the drawer, suppose they match in *every* physical relationship and constraint over the whole extent we’re comparing. Two gauges could hardly establish all that. But suppose it’s true. On my conjecture the match would leave no room for a difference in physical constitution. And since I take the character of a thing to be physical, it would leave no room for a difference in character either.
+I think that wherever two things differ physically, some physical relationship or constraint differs. I go a step further. The elastic character of this pair consists in those relationships, right down through the fittings and the wire.
 
-That still leaves the question I care most about. What does the elastic character of the pair consist in? My answer is the relationships themselves, down through the fittings and the wire. They determine what can move, how much effort it takes and how far a change at one end reaches. I think the same answer holds for the character of a physical event, right up to the moment you open your eyes and see the red of an apple. The springs give me a small case in which I know what I mean by that answer.
+“You’ve told me what the springs *would* do,” you say. “I can see the red *now*.”
+
+So you can. There’s a difference we can try out here at the bench. Even with the drawer shut I can tell you how hard the grip would press against your fingers. For you to feel that pressure, something has to happen between your fingers and the grip.
 
 One last pull. You draw the side-by-side springs out a millimeter and hold them there. I can see your fingers tighten around the grip. I’d have a hard time judging the force by that movement alone. But the pull has traveled through both springs to the fixed hook, and just above it the pointer has come to rest at six.
 

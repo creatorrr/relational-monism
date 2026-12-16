@@ -10,7 +10,7 @@ Leave the notch unwritten. Give its left corner a pulse and wait 300 time units.
 
 []{#fig-notch}
 
-![[Figure 33.]{.figno} Four starting patterns at the two corners of an unwritten notch. The notch ends with a peak only in the last, when both corners were written.](media/file32.png){fig-alt="Figure 33. Four starting patterns at the two corners of an unwritten notch. The notch ends with a peak only in the last, when both corners were written."}
+![[Figure 33.]{.figno} Four starting patterns at the two corners of an unwritten notch. The notch ends with a peak only in the last, when both corners were written.](media/file32.png){fig-alt="Four triangles show the two corner writes. Only the last, with both lower circles filled, also fills the upper notch."}
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### What would a peak entitle you to infer? {#what-would-a-peak-entitle-you-to-infer .unnumbered .unlisted}
@@ -44,7 +44,7 @@ Twelve pairs have magnitude 0.25. Place a line between the members of each and y
 
 []{#fig-patch-cumulants}
 
-![[Figure 34.]{.figno} The connected terms recover the ring. The strongest pairs join neighboring sites and the strongest triples join each notch to its two corners. The third panel uses a different weighting of the same layouts.](media/file33.png){fig-alt="Figure 34. The connected terms recover the ring. The strongest pairs join neighboring sites and the strongest triples join each notch to its two corners. The third panel uses a different weighting of the same layouts."}
+![[Figure 34.]{.figno} The connected terms recover the ring. The strongest pairs join neighboring sites and the strongest triples join each notch to its two corners. The third panel uses a different weighting of the same layouts.](media/file33.png){fig-alt="The largest pair terms trace a ring and the largest triples bridge adjacent edges. A second weighting adds links across the ring."}
 
 We can recover the neighbors here without knowing where the marks on the slips came from. There is a choice hidden in the success of our tally, though. We gave one vote to each *write*. How many should we give to a *layout* that can be written in several ways?
 
@@ -58,7 +58,7 @@ Under uniform layout weights, the six adjacent corner pairs have negative terms 
 
 []{#fig-ensemble-sparsity}
 
-![[Figure 35.]{.figno} One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero.](media/file34.png){fig-alt="Figure 35. One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero."}
+![[Figure 35.]{.figno} One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero.](media/file34.png){fig-alt="At orders two, three and four only 18, 24 and 24 terms survive for uniform writes. All possible terms survive for uniform distinct layouts."}
 
 Both maps came from the same register. At my desk I can give every saved layout equal weight. At the tray, twelve independent fair writes favor layouts we can make in many ways. To say what either map tells us about the apparatus, we have to say where its weights came from. We’ll meet that difficulty again in [Chapter 30](#ch-quality).
 
@@ -68,7 +68,7 @@ Walk round the ring counting sites instead of votes. If you ever passed a filled
 
 []{#fig-spring-ring}
 
-![[Figure 36.]{.figno} The six corners and six notches alternate around the ring. A notch with two occupied corner neighbors must end up occupied.](media/file35.png){fig-alt="Figure 36. The six corners and six notches alternate around the ring. A notch with two occupied corner neighbors must end up occupied."}
+![[Figure 36.]{.figno} The six corners and six notches alternate around the ring. A notch with two occupied corner neighbors must end up occupied.](media/file35.png){fig-alt="Six squares and six circles alternate around the register. The detail at right enlarges a single square between two occupied circles."}
 
 There are six places where the forbidden sequence 1,0,1 could occur. Those six exclusions suffice. To check this, pick any twelve-bit word that passes all six tests and use it as the input. The corners keep their bits. Every notch that the corner writes could force is filled already. The word thus settles to itself. Of the 4,096 candidate words, 2,041 occur. This argument is exact for the twelve-site reduction and the settling rule checked at time 300. When the subject is the chemical field itself, we need independent grounds for the resolution and reduction before assigning it that count.
 
@@ -85,7 +85,7 @@ The three-site probability tables are enough to reconstruct the maximum-entropy 
 
 []{#fig-register-two-hierarchies}
 
-![[Figure 37.]{.figno} The two hierarchies for the twelve-site register. Reweighting makes the connected terms dense, but under either weighting the maximum-entropy hierarchy terminates at triples.](media/file36.png){fig-alt="Figure 37. The two hierarchies for the twelve-site register. Reweighting makes the connected terms dense, but under either weighting the maximum-entropy hierarchy terminates at triples."}
+![[Figure 37.]{.figno} The two hierarchies for the twelve-site register. Reweighting makes the connected terms dense, but under either weighting the maximum-entropy hierarchy terminates at triples.](media/file36.png){fig-alt="Counts of connected terms extend through order four under both weightings. The information bars below stop at order three."}
 
 The drops in the table were obtained in the numerical reconstruction in [Note L](#note-l). The argument above explains the zeros at higher orders. Counting newly excluded rows measures something else. All 4,096 candidate words get through the pair tests. Only 2,041 get through the triple tests. The log-count loss at order three is $\log_2(4096/2041)$, about 1.00494 bits, for both preparations. [Note M relates this count to the entropy drops and gives the parity example and two independent enumerations of the ring.](#spring-support)
 
@@ -101,7 +101,7 @@ Under the randomized writes a final corner has a pair term of norm one with its 
 
 []{#fig-input-output}
 
-![[Figure 38.]{.figno} Every non-zero connected term that includes a final reading. A corner records only its own write. A notch records its own write, each corner’s, and their combinations.](media/file37.png){fig-alt="Figure 38. Every non-zero connected term that includes a final reading. A corner records only its own write. A notch records its own write, each corner’s, and their combinations."}
+![[Figure 38.]{.figno} Every non-zero connected term that includes a final reading. A corner records only its own write. A notch records its own write, each corner’s, and their combinations.](media/file37.png){fig-alt="The final corner has a single incoming line. The final notch has incoming terms involving its own write and two neighbors, with smaller grouped terms beneath."}
 
 These are relationships between separately recorded classical input and output bits from a known randomized preparation. In the quantum case a sequence of events cannot simply be treated as a set of independent sites in a state. The slots and interventions of [Chapter 10](#ch-processes) matter there.
 
@@ -131,7 +131,7 @@ Consider a test where it matters enormously *which* assignment we give the reade
 
 []{#fig-partial-report}
 
-![[Figure 39.]{.figno} A schematic partial-report trial. A twelve-letter array is flashed and removed; a tone subsequently selects one row. The whole report and the partial report ask for different records. The letters are illustrative, not the original experimental stimulus.](media/file38.png){fig-alt="Figure 39. A schematic partial-report trial. A twelve-letter array is flashed and removed; a tone subsequently selects one row. The whole report and the partial report ask for different records. The letters are illustrative, not the original experimental stimulus."}
+![[Figure 39.]{.figno} A schematic partial-report trial. A twelve-letter array is flashed and removed; a tone subsequently selects one row. The whole report and the partial report ask for different records. The letters are illustrative, not the original experimental stimulus.](media/file38.png){fig-alt="A grid of three rows of four letters disappears. After a blank, one of three cues selects the row to report."}
 
 The tone selected one row on a given trial. Adding the three possible partial reports as if one person had made all three on that trial would give a fictitious whole report. What we can conclude is that the family of immediate partial-report tests reached more distinctions than the whole-report count by itself suggested. Changing access changed what the reporting process could recover.
 
@@ -145,7 +145,7 @@ The word *allowed* earns its place. If the parity of three coins is fixed and kn
 
 []{#fig-self-metamers}
 
-![[Figure 40.]{.figno} The number of distinct records available from subsets of the twelve sites, against the ceiling set by counting.](media/file39.png){fig-alt="Figure 40. The number of distinct records available from subsets of the twelve sites, against the ceiling set by counting."}
+![[Figure 40.]{.figno} The number of distinct records available from subsets of the twelve sites, against the ceiling set by counting.](media/file39.png){fig-alt="The attainable number of records initially follows the doubling bound, then falls below it before reaching 2,041 with all twelve sites."}
 
 An eleven-site reader comes much closer. Omit a corner and there are 1,268 possible records. Of them 495 specify one layout and 773 fit two. Optimal guesses succeed 62.1% of the time. The residual uncertainty is 0.757 bits. Omit a notch instead and success falls to 55.3%, leaving 0.894 bits. Eleven bits’ worth of sites have been exposed both times. Which site disappeared makes a measurable difference.
 
@@ -157,7 +157,7 @@ One bit can be hidden locally in a Bell pair. It is tempting to put any spin sta
 
 []{#fig-bell-masking}
 
-![[Figure 41.]{.figno} One encoder, two families of inputs. A classical sign is hidden locally in the Bell pair, but the plus and minus superpositions give definite, different readings at each spin.](media/file40.png){fig-alt="Figure 41. One encoder, two families of inputs. A classical sign is hidden locally in the Bell pair, but the plus and minus superpositions give definite, different readings at each spin."}
+![[Figure 41.]{.figno} One encoder, two families of inputs. A classical sign is hidden locally in the Bell pair, but the plus and minus superpositions give definite, different readings at each spin.](media/file40.png){fig-alt="Two basis signs leave matching local mixtures. Superpositions through the same encoder give locally distinguishable states."}
 
 A claim about where a message is hidden needs its family of permitted inputs. No isometric encoding can hide an arbitrary unknown quantum state from *both* of two individual outputs \[[26](#ref-modi2018)\]. Give the input a maximally entangled reference $R$ and encode it into outputs P and Q. The three systems are jointly pure. Their entropies obey
 

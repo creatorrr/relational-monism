@@ -16,7 +16,7 @@ The two gauges and the rulers can supply a more faithful entry. Along the horizo
 
 []{#fig-spring-force}
 
-![[Figure 12.]{.figno} At rest, both springs give zero restoring force. At an extension of one millimeter, their restoring forces are minus one and minus two newtons. Each line describes how one spring responds over its linear range.](media/file11.png){fig-alt="Figure 12. At rest, both springs give zero restoring force. At an extension of one millimeter, their restoring forces are minus one and minus two newtons. Each line describes how one spring responds over its linear range."}
+![[Figure 12.]{.figno} At rest, both springs give zero restoring force. At an extension of one millimeter, their restoring forces are minus one and minus two newtons. Each line describes how one spring responds over its linear range.](media/file11.png){fig-alt="Two falling lines cross at zero. The dashed line for the stiffer spring drops two newtons for each millimeter of extension, twice the slope magnitude of the solid line."}
 
 A clamp at each natural length would keep the four original readings perfectly reproducible. If the clamps must stay put, the only allowed point on either graph is the origin. To measure stiffness we keep different things fixed. The spring remains the same spring, the force and length standards remain the same standards, and the extension may vary within the linear regime. Its physical relationships constrain which pairs of values we could obtain. They apply to a stretch no one has yet tried. [Note M gives the notation for the set of allowed pairs and the point realized at rest.](#spring-law)
 
@@ -28,7 +28,7 @@ Now fasten the same two springs side by side to the end fixtures. When we move t
 
 []{#fig-spring-join}
 
-![[Figure 13.]{.figno} The junction of two springs connected in series transmits a common force, and their extensions add. Springs connected in parallel share an extension, and their forces add at the fixtures.](media/file12.png){fig-alt="Figure 13. The junction of two springs connected in series transmits a common force, and their extensions add. Springs connected in parallel share an extension, and their forces add at the fixtures."}
+![[Figure 13.]{.figno} The junction of two springs connected in series transmits a common force, and their extensions add. Springs connected in parallel share an extension, and their forces add at the fixtures.](media/spring-assemblies.png){fig-alt="Two springs in line each extend half a millimeter under 1.5 newtons. Between common grips each extends a full millimeter and the two pulls add to six newtons."}
 
 Cover one spring in the drawing of the series pair. On the bench its neighbor still feels its pull. Now unhook it. The forces no longer balance as they did when we calculated the stiffness at the outer ends. We could leave the joint position out of our final entry only because we’d required a position at which the forces balance and the extensions add to the total.
 
@@ -56,7 +56,7 @@ Tap the steel table lightly. A mode can describe a pattern of motion across its 
 
 []{#fig-pendulums}
 
-![[Figure 14.]{.figno} The two normal modes of the pendulums. Any small motion of the pair is a sum of these two, and the pair of mode values carries exactly the same information as the pair of displacements.](media/file13.png){fig-alt="Figure 14. The two normal modes of the pendulums. Any small motion of the pair is a sum of these two, and the pair of mode values carries exactly the same information as the pair of displacements."}
+![[Figure 14.]{.figno} The two normal modes of the pendulums. Any small motion of the pair is a sum of these two, and the pair of mode values carries exactly the same information as the pair of displacements.](media/file13.png){fig-alt="Two pendulums connected by a spring swing together in the left drawing and apart in the right. Only the second motion changes the spring’s length."}
 
 In the worked example, moving the left bob 4 mm and leaving the right one in place gave us 2 mm in each mode. Suppose I can reach only the left bob. You watch both bobs against a ruler as I hold them in their starting positions, with the right bob secured at zero. Every millimeter I move the left bob adds half a millimeter to *each* mode. Knowing how to calculate either mode from the two readings gives me no way, with that one handle, to change it alone.
 
@@ -66,7 +66,7 @@ In the crystal’s thermal state the displacements of neighboring atoms are corr
 
 The spring still pulls on the bob under the cover. Take the bob away and you change the motion of the one we can see. That gives me a reason to count the hidden bob as a part even after I’ve lost independent access to it. Which divisions of an unfamiliar system have equally good physical grounds?
 
-Turning a spin detector lets us read the same site in another basis. Treating normal modes as units changes the sites themselves. A detector can couple to a mode spread over a crystal. A signal can travel its length while any one atom moves a tiny fraction of that distance. For a finite calculation we can cap the number of phonons each mode may hold and take cumulants of the mode states. With identical particles or continuous fields, neither a particle label nor a point on the page by itself guarantees separate preparation and measurement. In the next chapter we will specify the observables that make a part available.
+Turning a spin detector lets us read the same site in another basis. Treating normal modes as units changes the sites themselves. A detector can couple to a mode spread over a crystal. A signal can travel its length while any one atom moves a tiny fraction of that distance. For a finite calculation we can cap the number of phonons each mode may hold and take cumulants of the mode states. With identical particles or continuous fields, neither a particle label nor a point on the page by itself guarantees separate preparation and measurement. To defend a choice of parts we can ask which probes address them separately and which interactions act on only a few at a time. Changing coordinates while carrying all the probes and couplings along preserves those tests. Changing which observables we group into parts can change the answers \[[140](#ref-zanardi2001), [141](#ref-carroll2021)\].
 
 ### What can go inside one part
 
@@ -111,7 +111,7 @@ Cover all but one display and the remaining sign is fair. Uncover any two, even 
 
 []{#fig-hidden-triples}
 
-![[Figure 15.]{.figno} The hidden groups. Two triple terms and one six-part term are the whole of the structure. Replacing each triple by its product turns the six-part term into an ordinary pair term between two variables.](media/file14.png){fig-alt="Figure 15. The hidden groups. Two triple terms and one six-part term are the whole of the structure. Replacing each triple by its product turns the six-part term into an ordinary pair term between two variables."}
+![[Figure 15.]{.figno} The hidden groups. Two triple terms and one six-part term are the whole of the structure. Replacing each triple by its product turns the six-part term into an ordinary pair term between two variables.](media/file14.png){fig-alt="Two shaded triangles on six sites become a pair of signs joined by one line when each triangle is replaced by its parity."}
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### Worked example: Keep the parities, discard the signs {#worked-example-keep-the-parities-discard-the-signs .unnumbered .unlisted}
@@ -156,7 +156,7 @@ Kept
 : Pairs of signs gave no clue to the two hidden triples. Once their products were known, two readings held all the dependence between the groups.
 
 Open
-: Triples helped with six signs. Five methods tied on the spin chain. When do higher orders improve a prediction, as we hoped in [Chapter 4](#ch-orders)?
+: Triples disclosed the hidden sign that pairs missed. Five methods tied on the spin chain. Can we tell in advance when the next order will earn its cost?
 : When can we safely treat a jointed rail as a beam?
 : How do we map a relationship with two addresses?
 

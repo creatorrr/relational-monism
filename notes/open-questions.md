@@ -141,6 +141,8 @@ Try two checks.
 
 ### Q11. Identity and dependence
 
+[Which distinctions pick out a red?](2026-12-16-which-red.md) separates three questions about the very same light. What survives shading and glint, what must a record keep to predict a mixture, and what does a person judge to be the same hue? Which of those tests could rule out a proposed constitutive relationship?
+
 [The working judgment on complete character](2026-12-15-what-complete-character-commits-us-to.md) gives a conditional dependency between the conjectures. What independently supports it at one fixed extent?
 
 [Chapter 30][claims] allows the visitor to accept exhaustiveness and still put the character of the jig in an intrinsic nature. A law pairing each organization with a quality could also fit every report. State what kind of argument could favor identity if the predictions coincide. For a [replacement][red], specify whether the test compares complete organization, an effective form or only the records at an interface.

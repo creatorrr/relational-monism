@@ -46,9 +46,9 @@ $$\begin{aligned}P_{\mathrm{success}}&=\tfrac12(1+\|p\rho_1-(1-p)\rho_0\|_1)\\&=
 
 The scalar norm does not determine the decision curve. At p=0 or 1 the norm is zero for every record. For 0 \< p \< 1, the operator K and the record marginal give Δ and thus the two conditional states, ρ₀=ρ̄−pΔ and ρ₁=ρ̄+(1−p)Δ. [Chapter 27](#ch-same-knowledge) and [Note H](#note-h) work out a case with equal certainties but nonzero deficiency in one direction.
 
-For M equally probable classical alternatives, let r be the number of possible records. For each record y, guess the label x with the largest conditional probability p(y\|x). The best one-shot success is (1/M)∑\_y max_x p(y\|x)≤r/M, and it is at most one.
+For M equally probable classical alternatives, let r be the number of possible records. For each record y, guess the label x with the largest conditional probability p(y\|x). The best one-shot success is $\frac1M\sum_y\max_x p(y\mid x)\le r/M$, and it is at most one.
 
-For a quantum register of dimension d, let {M_x} be any positive operator-valued measure (POVM). Use states σ_x of trace one. The bound is P_succ=(1/M)∑\_x Tr(M_xσ_x)≤(1/M)∑\_x Tr M_x=d/M. Perfect discrimination requires orthogonal supports. The Shannon inequality H(X\|Y)≥log₂M−log₂r follows from I(X:Y)≤H(Y)≤log₂r. The version for quantum accessible information uses the Holevo bound.
+For a quantum register of dimension d, let $\{M_x\}$ be any positive operator-valued measure (POVM). Use states $\sigma_x$ of trace one. The bound is $P_{\mathrm{succ}}=\frac1M\sum_x\operatorname{Tr}(M_x\sigma_x)\le\frac1M\sum_x\operatorname{Tr}M_x=d/M$. Perfect discrimination requires orthogonal supports. The Shannon inequality H(X\|Y)≥log₂M−log₂r follows from I(X:Y)≤H(Y)≤log₂r. The version for quantum accessible information uses the Holevo bound.
 
 A real-valued record with unlimited precision is not a finite-bit record. A physical model must specify noise, resolution, and storage. These bounds apply to the chosen label ensemble and record. Breuer \[[22](#ref-breuer1995)\] and Wolpert \[[23](#ref-wolpert2008)\] give broader limits on self-measurement and inference.
 
@@ -91,3 +91,7 @@ Now mix trials on which the machine can read the difference meter with trials on
 In the human case, different theories give quite different reasons to follow a distinction through those extra routes. Dehaene and Naccache’s workspace account asks when a visual distinction becomes widely available for such tasks as keeping it in mind and choosing what to do. [\[109\]](#ref-dehaene2001workspace) [Rosenthal’s higher-order account](#ref-rosenthal2026) asks whether one state represents the subject as being in another. We agree that such representation can change what someone can know about an encounter. Our conjecture gives the earlier encounter a character of its own. [Integrated information theory](#ref-oizumi2014) asks which physical whole possesses an irreducible structure of causes and effects, even in silence. Communication with a narrator could give us evidence about that structure. Measuring how freely something can be reported gives no direct measure of its irreducibility. One experiment might bear on access, on noticing, or on which parts act together. The particular intervention tells us which inference it supports.
 
 [Return to the visual experiment](#what-a-seen-trial-shows) or [to the apple and the problem of describing an encounter](#encounter-and-its-description).
+
+**Chapters using this note**
+
+[Chapter 9](#ch-empty-memory) · [Chapter 13](#ch-forget-or-reader) · [Chapter 24](#ch-recovered-or-gone) · [Chapter 27](#ch-same-knowledge) · [Chapter 33](#ch-narrator).

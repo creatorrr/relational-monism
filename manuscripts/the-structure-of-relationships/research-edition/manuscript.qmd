@@ -1,3 +1,5 @@
+{{< include chapters/_44-a-reader-s-guide.qmd >}}
+
 {{< include chapters/_01-part-i-the-room-and-what-an-inventory-leaves-out.qmd >}}
 
 {{< include chapters/_02-1-how-many-objects-are-in-the-room.qmd >}}
@@ -83,8 +85,6 @@
 {{< include chapters/_42-34-how-many-objects-can-you-count-now.qmd >}}
 
 {{< include chapters/_43-technical-notes.qmd >}}
-
-{{< include chapters/_44-a-reader-s-guide.qmd >}}
 
 {{< include chapters/_45-note-a-the-partition-algebra-and-what-it-retains.qmd >}}
 

@@ -8,7 +8,7 @@ A disturbance will tell us something the displays didn’t. Reverse every spin o
 
 []{#fig-memory-congruence}
 
-![[Figure 77.]{.figno} Two encodings of one sign. Reversing the spin changes the single-spin record. Reversing both spins of the pair leaves their product alone.](media/file76.png){fig-alt="Figure 77. Two encodings of one sign. Reversing the spin changes the single-spin record. Reversing both spins of the pair leaves their product alone."}
+![[Figure 77.]{.figno} Two encodings of one sign. Reversing the spin changes the single-spin record. Reversing both spins of the pair leaves their product alone.](media/file76.png){fig-alt="Flipping every sign changes the single-spin answer from plus to minus. The pair goes from two minuses to two pluses, keeping its product."}
 
 ### The difference between a good guess and a reliable witness
 
@@ -33,7 +33,7 @@ Make a write rarer, once in five trials. Now count twenty combinations in their 
 
 []{#fig-notch-priors}
 
-![[Figure 78.]{.figno} Success of the two readers as the probability of a write is varied. They agree at 50% and differ by 15 points at 20%. The lower curve, the certainty rescaled for the prior, is the same for both readers at every probability.](media/file77.png){fig-alt="Figure 78. Success of the two readers as the probability of a write is varied. They agree at 50% and differ by 15 points at 20%. The lower curve, the certainty rescaled for the prior, is the same for both readers at every probability."}
+![[Figure 78.]{.figno} Success of the two readers as the probability of a write is varied. They agree at 50% and differ by 15 points at 20%. The lower curve, the certainty rescaled for the prior, is the same for both readers at every probability.](media/file77.png){fig-alt="Accuracy curves separate at low prior probabilities and meet at a half. The lower curve gives zero gap in certainty throughout."}
 
 ::: {.unnumbered .unlisted .inset .predict}
 #### Suppose a witness may decline to answer {#suppose-a-witness-may-decline-to-answer .unnumbered .unlisted}
@@ -63,11 +63,11 @@ Could a translator with a coin do better? We need it to reproduce the probabilit
 
 []{#fig-notch-translator}
 
-![[Figure 79.]{.figno} The best translator from the notch-only record to the three-outcome record. It is exact in the reverse direction and has a worst-case error of 0.15 in this one.](media/file78.png){fig-alt="Figure 79. The best translator from the notch-only record to the three-outcome record. It is exact in the reverse direction and has a worst-case error of 0.15 in this one."}
+![[Figure 79.]{.figno} The best translator from the notch-only record to the three-outcome record. It is exact in the reverse direction and has a worst-case error of 0.15 in this one.](media/file78.png){fig-alt="The translator sends an empty notch to definite zero. For an occupied notch it chooses definite one with probability 0.6 and uncertainty with probability 0.4."}
 
 We’ve already seen where the shortfall shows up in practice. At one write in five, B beat A by 0.15. If A could reproduce B’s records more closely than that, it could use B’s guessing rule on the copies and beat its own best score.
 
-The name for the least unavoidable loss in this direction is the **[deficiency](#g-deficiency){.term}** of A with respect to B. Choose a translator that gets only A’s record. Try it under every history and keep the worst error. Then give the translator every permitted opportunity to improve that worst case. In symbols, with $\sigma_h^A$ and $\sigma_h^B$ the two record laws under history $h$, the prescription is
+The name for the least unavoidable loss in this direction is the **[deficiency](#g-deficiency){.term}** of A with respect to B, in Le Cam’s comparison of experiments \[[139](#ref-lecam1964)\]. Choose a translator that gets only A’s record. Try it under every history and keep the worst error. Then give the translator every permitted opportunity to improve that worst case. In symbols, with $\sigma_h^A$ and $\sigma_h^B$ the two record laws under history $h$, the prescription is
 
 ::: {#eq-deficiency .display-equation}
 $$\varepsilon(A\to B)=\inf_{\mathcal T}\sup_h
@@ -75,6 +75,10 @@ $$\varepsilon(A\to B)=\inf_{\mathcal T}\sup_h
 :::
 
 Read the half-norm as the error of a translated record, the supremum as the choice of the hardest history, and the infimum[]{#xloc-infimum}[^sor-34-3] as the best bound any permitted translator can achieve. One rule serves for all the histories. A translator allowed to open the notebook could win a very different game.
+
+Which histories count? For a feeding animal the reach of its movements, the timing of visits and the food actually within reach constrain the encounters. An extra site that it can visit once a year can spoil an exact guarantee. A history of probability zero can do the same if we include it in the supremum.
+
+For a different question, estimate the distribution $\pi$ of visits under a stated foraging policy. Minimize the average translation error $\int \tfrac12\|\mathcal T(\sigma_h^A)-\sigma_h^B\|_1\,d\pi(h)$ using one translator throughout. A failure confined to one visit in ten thousand costs at most one ten-thousandth in that average. If a mistake on that visit poisons the animal, we have a reason to examine its cost separately.
 
 Suppose B uses its card to decide whether to sign off on a write. A can run that same test on a translated card. If the translator keeps each record law within 0.15 of B’s in total variation, the chance of affirming an unwritten notch can increase by at most 0.15. For a real write the chance of missing it can likewise rise by at most 0.15. A has to finish both the translation and the test before its answer is due. [Note H works out how these error bounds carry through a relay.](#graded-record-tests)
 
@@ -112,7 +116,7 @@ The register from the field simulation lets us check that conclusion against eve
 
 []{#fig-context-selection}
 
-![[Figure 80.]{.figno} All 330 three-site readers have the same accuracy at even odds. The six that include both true neighbors stand apart in mutual information and have zero deficiency.](media/file79.png){fig-alt="Figure 80. All 330 three-site readers have the same accuracy at even odds. The six that include both true neighbors stand apart in mutual information and have zero deficiency."}
+![[Figure 80.]{.figno} All 330 three-site readers have the same accuracy at even odds. The six that include both true neighbors stand apart in mutual information and have zero deficiency.](media/file79.png){fig-alt="All 330 readers tie on success. The cluster with zero translation loss has six members and the highest mutual information."}
 
 Here the ranking by triples picked all six exact readers on a field-derived register whose design didn’t impose a parity rule. The result follows exactly from the measured binary register’s conditional laws. An exhaustive search with the right scoring rule could also have found the six, and a plain graph of output *pairs* already identifies neighboring sites. What the triples supplied was a reason to suspect those neighbors mattered to this particular question. More generally, to reconstruct both conditional states for a binary history we need the full operator joining history and record, together with the record’s marginal. Certainty keeps only the operator’s norm. [Note F](#note-f) shows what that leaves out.
 
@@ -122,7 +126,7 @@ At the notch we knew in advance exactly what might have caused a peak. Real inst
 
 A spring at its natural length would give zero. So would a gap. A list containing only springs would let us answer before we had even glanced at the gauge. Suppose the workshop has checked the possible force paths. The case can contain a gap or an elastic link. A technician calibrated the gauge before our shift, and her entry gives us the error range we need. We pull the ends a known distance apart. The gauge now repeatedly reads a force outside the error range for the gap. Every remaining explanation contains a link. If a mechanical stop could also have carried the load, the narrower conclusion would be that force reached the gauge. To identify the part that transmitted it we’d need a different reading.
 
-[]{#single-mark}All alternatives consistent with a given attainable reading make up its *fiber*. That reading settles a question if every member of its fiber gives the same answer. A decoder that promises to settle the question *every time* has to pass this test on every attainable fiber. At the notch, B’s card marked “definite 1” settles a write on this trial. On the next trial the same instrument can hand us a card marked “unknown.” The certainty of 0.75 describes the reader across trials. It cannot tell us which card we are holding. [Note M gives both tests.](#spring-reading)
+[]{#single-mark}All alternatives consistent with a given attainable reading make up its *[record fiber](#g-record-fiber)*. A reading [settles a question exactly](#g-exact-establishment) if every member of its fiber gives the same answer. A decoder that promises to settle the question *every time* has to pass this test on every attainable fiber. At the notch, B’s card marked “definite 1” settles a write on this trial. On the next trial the same instrument can hand us a card marked “unknown.” The certainty of 0.75 describes the reader across trials. It cannot tell us which card we are holding. [Note M gives both tests.](#spring-reading)
 
 ::: {.unnumbered .unlisted .inset .mathbox}
 #### How far apart do the predicted readings have to be? {#how-far-apart-do-the-predicted-readings-have-to-be .unnumbered .unlisted}
@@ -146,7 +150,7 @@ For these trays the bound is approximately $(1-0.754)/2=0.123$. The reverse tran
 
 []{#fig-tray-deficiency}
 
-![[Figure 81.]{.figno} The two trays with and without the extra detector. Translating the row’s record into the augmented record costs at least 0.123. The reverse costs nothing.](media/file80.png){fig-alt="Figure 81. The two trays with and without the extra detector. Translating the row’s record into the augmented record costs at least 0.123. The reverse costs nothing."}
+![[Figure 81.]{.figno} The two trays with and without the extra detector. Translating the row’s record into the augmented record costs at least 0.123. The reverse costs nothing.](media/file80.png){fig-alt="A horizontal row through seven or thirteen peaks leaves the extra peaks off the line. Adding one off-row sample makes their fields almost perfectly distinguishable."}
 
 A translation can fail badly for one pair of trays, or fail a little for a great many. Among eight bench readers, nearly every pair of readers where neither contained the other gave lower bounds between 0.44 and 0.50 in both directions. Each could separate some trays its partner scarcely distinguished. No single pair of histories can give a bound above 0.5 by this argument. A whole family can have deficiency above 0.5.
 
@@ -169,9 +173,9 @@ Here a negative difference contributes zero. Half the largest entry gives the bo
 
 []{#fig-loss-profiles}
 
-![[Figure 82.]{.figno} The fraction of the target reader’s distinguishable pairs that are lost in translating from the source reader, in each direction.](media/file81.png){fig-alt="Figure 82. The fraction of the target reader’s distinguishable pairs that are lost in translating from the source reader, in each direction."}
+![[Figure 82.]{.figno} The fraction of the target reader’s distinguishable pairs that are lost in translating from the source reader, in each direction.](media/file81.png){fig-alt="The center-to-corner loss fraction is 45%, against 8% in reverse. The other paired bars also show unequal losses in opposite directions."}
 
-These six fractions come from an earlier review. The underlying arrays and program were unavailable for this book, so the numbers remain reported values. They describe how widely a loss spreads. To compute an *average translation error* we would instead choose one translator for all histories and average its errors under a stated prior. Even a complete profile of pairwise gaps would miss the difference at the notch, where every gap was zero.
+These six reported fractions describe how widely a loss spreads. We lack the pair arrays needed to check them. Even a complete profile of pairwise gaps would miss the difference at the notch, where every gap was zero.
 
 Here’s the test I’d try with fresh tray pairs. Set some aside during calibration. From the rest, choose detectors using history terms, pair terms, position, or direct discrimination. Give each method the same numbers of trials and detectors and compare them on the reserved pairs. Joint signals and correlated noise are places where we’d expect the hierarchy to help. The experiment remains to be run.
 

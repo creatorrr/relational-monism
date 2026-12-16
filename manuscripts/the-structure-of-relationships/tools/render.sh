@@ -10,6 +10,7 @@ editions=(research-edition illustrated-introduction)
 for edition in "${editions[@]}"; do
     quarto render "$book/$edition" --to pdf
     quarto render "$book/$edition" --to epub --no-clean
+    uv run --script "$book/tools/prepare_epub.py" "$book/$edition/_output/manuscript.epub" "$edition"
 done
 
 mkdir -p "$output"

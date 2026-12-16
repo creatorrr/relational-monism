@@ -8,7 +8,7 @@ At time 50 the two maps of peak positions coincide for every pair. Yet at *each 
 
 []{#fig-history-count}
 
-![[Figure 29.]{.figno} How many of the six pairs each reader can still tell apart. The peak reader has lost all six by time 50. The fine-field reader holds all six to beyond time 100 and four of them at time 2,400.](media/file28.png){fig-alt="Figure 29. How many of the six pairs each reader can still tell apart. The peak reader has lost all six by time 50. The fine-field reader holds all six to beyond time 100 and four of them at time 2,400."}
+![[Figure 29.]{.figno} How many of the six pairs each reader can still tell apart. The peak reader has lost all six by time 50. The fine-field reader holds all six to beyond time 100 and four of them at time 2,400.](media/file28.png){fig-alt="The peak record falls from four distinguishable pairs to zero. The field record holds six at first and four at late times."}
 
 The peak reader did what the compression in [Chapter 6](#ch-relationship-becomes-property) did. It kept where a peak sat while leaving out how high it stood and what lay between peaks. Its map could have forgotten the pulse while the field still bore a perfectly readable trace. With a closed quantum system, information can similarly survive in degrees of freedom a particular measurement cannot reach. An open system can pass a distinction into its surroundings. To make a claim about forgetting we need to say which system, which description, and which reader we have actually tested.
 
@@ -62,7 +62,7 @@ At time 100 the full-field certainties range from 0.810 to almost one. At time 2
 
 []{#fig-history-norm}
 
-![[Figure 30.]{.figno} The range of certainty across the six notches for each reader. The band for the fine-field reader lies wholly above the threshold at time 100 and straddles it at time 2,400. The peak reader is at zero from time 50.](media/file29.png){fig-alt="Figure 30. The range of certainty across the six notches for each reader. The band for the fine-field reader lies wholly above the threshold at time 100 and straddles it at time 2,400. The peak reader is at zero from time 50."}
+![[Figure 30.]{.figno} The range of certainty across the six notches for each reader. The band for the fine-field reader lies wholly above the threshold at time 100 and straddles it at time 2,400. The peak reader is at zero from time 50.](media/file29.png){fig-alt="The field band narrows near the dashed success threshold. The peak readings fall together to low certainty and stay there."}
 
 The last point on the plot is the last reading taken. It gives no lifetime for the four distinctions that remained detectable there. There is a question we *can* pursue with the measurements at hand. If a distinction survives, which variables must a reader reach to find it?
 
@@ -107,7 +107,7 @@ We can test reach on the tray directly. Cover the field except for a five-by-fiv
 
 []{#fig-reader-reach}
 
-![[Figure 31.]{.figno} Certainty about a write at one site, for a small window at another. Only nearest neighbors exceed the threshold.](media/file30.png){fig-alt="Figure 31. Certainty about a write at one site, for a small window at another. Only nearest neighbors exceed the threshold."}
+![[Figure 31.]{.figno} Certainty about a write at one site, for a small window at another. Only nearest neighbors exceed the threshold.](media/file30.png){fig-alt="The nearest neighbors form a cluster near certainty one. More distant pairs scatter below the dashed threshold."}
 
 About the uniformly weighted bench of 2,041 layouts, a corner window gets roughly 3.8 bits and a notch window about 3.5. A window on the central seven peaks gives only about 1.9. The central peak is present in every tray, far from the writes whose outcomes vary. In this patch, placing a window near the edge can tell us more than looking at the middle.
 

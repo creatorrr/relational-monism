@@ -4,7 +4,7 @@ Somebody handed us the cards and told us how many there were. Could we have work
 
 []{#fig-ladder-2}
 
-![[Figure 9.]{.figno} Part II moves from a handful of parts to very many, and from coins to the table and the chair. The relationships among records are described in states at a single time. A load test helps us distinguish a single reading from a physical constraint.](media/file8.png){fig-alt="Figure 9. Part II moves from a handful of parts to very many, and from coins to the table and the chair. The relationships among records are described in states at a single time. A load test helps us distinguish a single reading from a physical constraint."}
+![[Figure 9.]{.figno} Part II moves from a handful of parts to very many, and from coins to the table and the chair. The relationships among records are described in states at a single time. A load test helps us distinguish a single reading from a physical constraint.](media/file8.png){fig-alt="The highlighted rung moves up to many parts. The side scale still marks a state at one time."}
 
 ### Bridge: from a few parts to many
 

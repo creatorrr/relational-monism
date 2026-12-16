@@ -23,5 +23,3 @@ The trace norm is ‖X‖₁ = Tr√(X†X). For a Hermitian operator, add the a
 Classical ensembles have scalar cumulants with similar rules. A field also requires a choice of observables, domains and regularization.
 
 For the two lights on the spring gauge, [Note M](#grounded-reading-histories) follows the wires back to the possible histories of the trial. [Note H](#graded-record-tests) uses those histories to ask how often a decision would go wrong. Four gauges reading a single housing pose a different problem. [Their agreements reveal the effect of a copied lead](#gauge-agreement-network) while leaving a shared reversal of every display invisible. For the question of what an instrument can establish about a replacement, [Note K](#adequate-physical-forms) explains why matching its readings can leave the interior of the replacement open.
-
-In plain-text formulas a subscript is sometimes written with an underscore, so that K_S is the connected term on the set S and ρ_A is the marginal on A.
