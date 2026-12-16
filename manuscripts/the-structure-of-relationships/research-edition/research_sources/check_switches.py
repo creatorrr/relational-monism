@@ -1,6 +1,7 @@
 """Exhaust Note L's deterministic records and check Figure 96 with Python 3."""
 
 import sys
+from collections import Counter
 import xml.etree.ElementTree as ET
 from itertools import permutations, product
 from pathlib import Path
@@ -53,6 +54,11 @@ operations = {
     for signs in settings
 }
 assert len(operations) == 48
+# Exchanging the outside settings carries each old agreement to the other lamp.
+assert Counter(F) == {pair: 2 for pair in product((1, -1), repeat=2)}
+assert all(by_setting[s[::-1]] == (v, u) for s, (u, v) in by_setting.items())
+assert Counter(F[:-1]) == {(1, 1): 1, (1, -1): 2, (-1, 1): 2, (-1, -1): 2}
+
 all_records = set(records())
 assert len(all_records) == 4140
 closed = {r for r in all_records if all(stable(r, o) for o in operations)}
@@ -60,6 +66,15 @@ extremes = {tuple(range(8)), (0,) * 8}
 assert closed == extremes | {relabel(F), relabel(G)}
 reset = [settings.index((1, b, c)) for a, b, c in settings]
 assert {r for r in closed if stable(r, reset)} == extremes
+# A predictor must distinguish any two states with different target answers
+# now, and its own classes must close under each allowed operation.
+C = [u for u, _ in F]
+for target, required in [(C, 4), (G, 2), (list(zip(C, G)), 8)]:
+    # A record determines the answer if appending it creates no new classes.
+    predictors = [r for r in closed if len(set(zip(r, target))) == len(set(r))]
+    assert min(len(set(r)) for r in predictors) == required
+    assert min(len(set(r)) for r in predictors if stable(r, reset)) == 8
+print("Minimum classes for C, G and (C, G): 4, 2, 8. With reset: 8, 8, 8.")
 print("4,140 partitions under 48 operations. Only constant, F, G and full state close.")
 print("After left reset is added only constant and full state close.")
 # Setting a to +1 makes the next first lamp reveal b. Keep both earlier readings.

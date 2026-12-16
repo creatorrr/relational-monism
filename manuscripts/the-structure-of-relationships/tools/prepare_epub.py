@@ -90,7 +90,7 @@ def prepare_documents(docs, edition):
     cover = opf.find(f".//{OPF}item[@properties='cover-image']")
     title = opf.find(".//{http://purl.org/dc/elements/1.1/}title")
     if edition == "illustrated-introduction":
-        title.text = "The Structure of Relationships — Illustrated Introduction"
+        title.text = "The Structure of Relationships: Illustrated Introduction"
     ncx.find(f"{NCX}docTitle/{NCX}text").text = title.text
     depth = max(len(list(p.iterancestors(NCX + "navPoint"))) + 1 for p in ncx.iter(NCX + "navPoint"))
     for meta in ncx.iter(NCX + "meta"):

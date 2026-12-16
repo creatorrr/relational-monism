@@ -22,6 +22,8 @@ The **[physical exhaustiveness conjecture](#g-physical-exhaustiveness-conjecture
 
 Take the spring by itself. Its stiffness gives us a relationship between extension and restoring force across a range of loads. It leaves open what about the wire accounts for that law. Suppose the material could differ in its intrinsic nature while every arrangement, interaction and possible response, even of its constituents, stayed the same. That would be a difference my conjecture rules out. I can’t rescue the conjecture by entering the proposed nature under *constraints*. I’d have to show what it constrained.
 
+Sydney Shoemaker asked how much of a property’s identity we can recover from the causal powers it gives its bearer. David Lewis considered the possibility of exchanging the properties that fill two roles while keeping the entire pattern of roles fixed \[[143](#ref-shoemaker1980), [144](#ref-lewis2009)\]. Could such an exchange make for a physically different world? My answer is no, provided every physical relationship and constraint stays fixed. There’s the point at which my conjecture rules out a version of *quidditism*. The spring test alone could never rule it out.
+
 The woman who fitted the jig might agree with every prediction and still ask what gives the tool its handed shape. I would put the jig back in her hands. The way those four tips stand to one another *is* its handed shape. That last judgment belongs to identity.
 
 #### What the two claims already give us {#three-claims-together}
@@ -133,6 +135,10 @@ Chalmers’s structure-and-dynamics objection, developed by Alter [\[52\]](#ref-
 
 I see no work here for a separate quality or a hidden bearer to do. The very organization I take to be the look guides the hand and gives rise to the report. If we agree down to the last probability, the two visitors can keep their accounts through every trial. Where we disagree is over what is there doing the work.
 
+U. T. Place and J. J. C. Smart argued for identifying experiences with brain processes \[[145](#ref-place1956), [146](#ref-smart1959)\]. Saul Kripke raised a difficulty for such identities. Suppose the word *pain* and the name of a particular brain process each keep their reference as we consider how things might have been. If they name one thing, they can never come apart. How, then, can we seem to imagine them apart? Heat presents itself to me by way of a sensation. I can imagine some other cause giving me that sensation in the absence of heat. Now try to imagine having the very same painful feeling in the absence of the pain. In explaining why pain seems separable from a proposed physical process, we’ve lost the easy distinction between a thing and the way it feels [\[147\]](#ref-kripke1980).
+
+I accept the consequence. If we’ve found the organization that constitutes this pain, bringing about that very organization brings about the pain wherever we manage it. Why, then, do the two seem separable? Distinguishing a description from an occurrence helps explain how I can think of one without thinking of the other. I still owe an argument to anyone who takes that apparent separation to be a real possibility.
+
 Neurophenomenal structuralism seeks correspondences between the relational structure of qualities and neural structure [\[53\]](#ref-lyre2022). I share the demand for a correspondence adequate to the particular look. The third visitor we’ll meet at the apple goes as far as I do on identity. She thinks I’ve drawn the look too wide.
 
 ### Turning the detector
@@ -177,7 +183,7 @@ We can take two films of the running machine and lay one exactly over the other.
 
 I count the stop in the organization of the machine equipped for both inputs. The narrower process along the working path can be identical on the two runs. If my account of the ache includes the capacity of the spare, I’m committed to a difference in the ache on the first run. I owe Maudlin grounds for including it. Showing what would have happened on the second run establishes the capacity and leaves that debt outstanding.
 
-My account has affinities with identity theories of mind, panqualityism and panpsychism \[[56](#ref-sep-panpsychism)\]. Where I part company with categorical forms of Russellian monism \[[57](#ref-sep-russellian)\] is over what constitutes character. On those accounts it lies in the intrinsic natures underlying the relationships physics describes. I locate it in the physical organization itself. Which relationships, then, make the apple look red?
+My account also has affinities with panqualityism and panpsychism \[[56](#ref-sep-panpsychism)\]. Where I part company with categorical forms of Russellian monism \[[57](#ref-sep-russellian)\] is over what constitutes character. On those accounts it lies in the intrinsic natures underlying the relationships physics describes. I locate it in the physical organization itself. Which relationships, then, make the apple look red?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-29 .unnumbered .unlisted}

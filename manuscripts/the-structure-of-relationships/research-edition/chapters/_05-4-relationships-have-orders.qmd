@@ -98,9 +98,11 @@ This gives a hierarchy of **[irreducible information](#g-irreducible-information
 
 We can also ask about a row before ever assigning it a probability. Could the row occur? For four copies, checking agreement in all the pairs rules out fourteen of the sixteen rows. For positive parity every possible triple occurs, and we need all four cards before we can cross out a single row. [Chapter 15](#ch-part-records-whole) takes up another possibility, a pair that rules out no row at all and nevertheless changes the odds.
 
-### Where would you look first?
+### Where would you look first? {#bet-on-order}
 
-Suppose I gave you the whole list of connected terms for a hundred cards, including the chances for each card. You could recover their joint distribution exactly. I deal a hand from that distribution. You want to guess the sign on the last card and have time to turn over just three of the others. Which three? The large term on the four copies ought to make us wary of spending our time on the largest entry in the list. I’d like to see when the higher orders can show us where to look.
+Suppose I gave you the whole list of connected terms for a hundred cards, including the chances for each card. You could recover their joint distribution exactly. I’ll deal a hand from that distribution and give you a point if you can guess the sign on the last card. You can turn over three of the others, provided you mark the places before I deal. Which three would you choose? The large term on the four copies ought to make us wary of spending our time on the largest entry in the list. I’m going to make a bet all the same.
+
+Imagine I have to pay for the list a page at a time. I’ve bought the pairs. I can have the page of triples next. I expect that as I buy my way up through the orders I’ll get steadily better advice about where to spend my three turns. I know what I’ll have if I buy the last page. It’s the value of the next page I’m betting on.
 
 ### Putting the two signs to work
 
@@ -144,6 +146,7 @@ Kept
 : Four copies can have a larger connected statistic in magnitude than four parity signs, even though their pair tables already fix every probability. Irreducible information measures what the smaller tables left open.
 
 Open
+: My bet is that keeping more orders will make the list a better guide to the next reading. [We’ll come back to the cards in Chapter 26.](#spending-a-reading)
 : What can terms that cross a line tell us about the two sides?
 : The number of subsets grows exponentially with the number of parts. How much of this description could we use for a real table?
 

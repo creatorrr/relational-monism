@@ -140,6 +140,17 @@ For the direct estimate, sum the late centers for the four triples, subtract the
 
 On the original sixty test patterns the direct and measured-center errors were 0.012517 and 0.000774 at unit spacing and step. At quarter spacing and step 0.1 they fell to 0.000251 and 0.000032. These are errors in a deterministic simulation. No camera has yet had to locate the center in a noisy image. [Return to the clocks of the grid.](#gs-refinement-main)
 
+#### How much do the triples buy? {#pairs-and-triples .unnumbered .unlisted}
+
+For [the hole in the card](#cost-of-triples) use the first row above, with grid spacing and time step both one. Keep all 299 calibration patterns in both fits. Let $x_i$ indicate the presence of disk $i$. Fit each coordinate of the displacement from the empty trial at time 2,000 by ordinary least squares with equal weights. The predictors are the products $\prod_{i\in S}x_i$ for $|S|\leq k$, including the constant. For $k=2$ there are 79 coefficients. For $k=3$ there are 299 and the fit interpolates the calibration data, giving the direct estimate above. The pair fit uses observations of triples too. It has to account for them with the terms it has.
+
+| Highest term | Mean error | Largest error |
+|:---|---:|---:|
+| Pairs | 0.019923 | 0.040838 |
+| Triples | 0.010620 | 0.046682 |
+
+These are Euclidean distances in original cell widths. Of the 495 four-disk patterns, 396 improved with triples, 84 got worse and 15 tied within $10^{-10}$ cell. The code uses the symmetries of the square to obtain equivalent trials. Each distinct pattern gets one vote, including those obtained by rotation or reflection. The two fits use the same observations and deadline. They differ in the number of coefficients. This comparison concerns products of source indicators on one mesh. The question of which connected correlations to measure in a new field remains open. [Return to Chapter 26.](#cost-of-triples)
+
 ### A record written and a record revealed
 
 Let $z_*$ denote the resting fuel–product field and $L$ its Jacobian. For the weak restoring mode use right and left eigenvectors with eigenvalue $\lambda_1$, the left eigenvector $\psi$ normalized on a true infinitesimal translation. For small deviations $a=\psi^\mathsf T(z-z_*)$ satisfies $\dot a=\lambda_1 a+\psi^\mathsf T g$ to first order, with $g$ the perturbation to the RHS. The visible centroid need not equal this projection until faster modes relax. We computed both eigenvectors and obtained residuals below $2\times10^{-16}$ relative to their norms. For a shade at +8 cells, lowering .02 for 100 units, the response-function approximation neglecting the very small restoring drift over the pulse predicts −.0563 cells. The projected record at time 100 is −.0556, the visible centroid −.0275; the centroid at times 300 and 600 is −.0535 and −.0522. For lowering .1 these are −.2813, −.2693, −.1299, −.2447 and −.2414. This is a distinction between availability to a chosen reader and the excitation of a dynamical mode, not a universal inference about when experience occurs.
@@ -196,6 +207,8 @@ $$\varepsilon(R\to C)=1-\frac{1}{\max_r m_r}.$$ [(97)]{.eqno}
 
 For the two lamps take $X=\{-1,+1\}^3$, $C=ab$ and $R=bc$. All four pairs of readings occur, each at two switch settings. Each record value leaves both target values possible, and vice versa. Hence $\Omega_0=1$ and the deficiency is $1/2$ in each direction. If instead the target is $(ab,bc)$, it determines $R$ exactly, but each $R$ leaves two target values, so the deficiencies from target to reader and reader to target are zero and one half respectively. This is the counting obstruction of [Chapter 15](#ch-part-records-whole) in an operational form. A larger target containing a reader does not force this obstruction for every restricted family of physical realizations. These calculations leave open which distinctions in a human encounter reach a narrator.
 
+Under uniform sampling of the eight switch settings each pair of lamp readings has probability $1/4$, so $I(C;R)=0$. The four rows printed in Chapter 31 also give zero with equal weights. The absence of a decoding rule holds for any weights with full support. Independence can fail. With [the brass stop](#seven-settings) and uniform weights on the remaining seven settings, the counts for $(+,+),(+,-),(-,+),(-,-)$ are $1,2,2,2$. Either reading of $R$ still allows both values of $C$. The certificate in Chapter 34 concerns $G$ given the *pair*.
+
 ### Which switch readings close? {#closed-switch-forms}
 
 Let a deterministic reading group the eight settings of [the three switches](#third-lamp) by equality of output. Under a specified operation the reading closes if two settings with the same reading always give the same new reading. The reader knows which operation was applied. Allow all six permutations of the switches followed by any of the eight choices of which switches to reverse. Up to renaming the outputs there are exactly four groupings that close under all 48 operations.
@@ -205,6 +218,8 @@ Write up as $0$ and down as $1$, and add triples of bits modulo two. The reversa
 If $H$ contains a triple with one bit set, permutations give all three unit vectors and sums give the whole cube. If it contains a triple with two bits set, we obtain all three such triples and zero, the even parity subgroup. Adding any odd triple gives the whole cube. This leaves just two further possibilities, zero alone and the pair $000,111$. All four subgroups are invariant under permutations.
 
 Zero alone keeps the full setting. The whole cube gives a constant. In signs, the pair $000,111$ gives exactly the classes of $F=(u,v)=(ab,bc)$ and the even subgroup gives those of $G=abc$. Neither reading determines the other. Together they recover $a=vG$, $b=uvG$ and $c=uG$.
+
+Apply [the coarsest refinement in Note H](#induced-record-transforms) to the first lamp. Predicting $C$ after every allowed sequence requires $u$ for the identity operation and $v$ for [the exchange of the outside settings](#outside-exchange). The four classes of $F$ suffice, since the third pairwise agreement is $uv$. For the target $G$ two classes suffice. For $(C,G)$ all eight are needed. Keeping enough to predict a reading under intervention can require distinctions absent from the present reading.
 
 Allow one more operation, setting the left switch up regardless of its previous position. The two all-equal settings now give different first agreements. The settings $(+,+,+)$ and $(-,-,+)$ have equal parity before the operation and opposite parities after it. Only the full setting and the constant still close.
 

@@ -12,7 +12,7 @@ The same distance is the norm of the connected term between the history label an
 :::
 ::::
 
-Let H be a classical bit with equal prior probabilities, and let ρ₀ and ρ₁ be the conditional states of S. The marginal of H is I/2; that of S is the average of the two conditional states. Subtract the product of the marginals to get $K_{H:S}=Z_H\otimes(\rho_0-\rho_1)/4$. Because ‖Z‖₁=2, the norm is the trace distance between ρ₀ and ρ₁.
+Let H be a classical bit with equal prior probabilities, and let $\rho_0$ and $\rho_1$ be the conditional states of S. The marginal of H is $I/2$; that of S is the average of the two conditional states. Subtract the product of the marginals to get $K_{H:S}=Z_H\otimes(\rho_0-\rho_1)/4$. Because $\|Z\|_1=2$, the norm is the trace distance between $\rho_0$ and $\rho_1$.
 
 A partial trace or CPTP reader cannot increase the distance. The identity still holds for the output records. On a subsystem U, all cumulants crossing between H and U vanish exactly when the two conditional states on U agree.
 
@@ -28,7 +28,7 @@ The bound relates binary distance to the history terms at each order of the micr
 
 These statements concern a specified family of alternatives. A state cumulant without the label need not record that label. We make no priority claim for applying moment-cumulant reconstruction and binary state discrimination to self-observation in this way.
 
-For a write probability p=P(H=1), set Δ=ρ₁−ρ₀ and ρ̄=(1−p)ρ₀+pρ₁. Use $Z_H=|0\rangle\langle0|-|1\rangle\langle1|$. The subtraction gives:
+For a write probability $p=P(H=1)$, set $\Delta=\rho_1-\rho_0$ and $\bar\rho=(1-p)\rho_0+p\rho_1$. Use $Z_H=|0\rangle\langle0|-|1\rangle\langle1|$. The subtraction gives:
 
 ::: {#eq-nf2 .display-equation}
 $$\begin{aligned}K_{H:S}&=-p(1-p)Z_H\otimes\Delta,\\ \|K_{H:S}\|_1&=4p(1-p)d(\rho_0,\rho_1).\end{aligned}$$ [(73)]{.eqno}
@@ -44,15 +44,15 @@ $$\begin{aligned}P_{\mathrm{success}}&=\tfrac12(1+\|p\rho_1-(1-p)\rho_0\|_1)\\&=
 
 *In words.* This is the best achievable chance of guessing the history. The second form splits the operator inside the norm into a part that depends only on the prior and the average record, and a part proportional to the difference of the records. The norm of the difference alone, which is what certainty measures, does not fix the whole expression. That is why two readers with equal certainty could differ at the notch.
 
-The scalar norm does not determine the decision curve. At p=0 or 1 the norm is zero for every record. For 0 \< p \< 1, the operator K and the record marginal give Δ and thus the two conditional states, ρ₀=ρ̄−pΔ and ρ₁=ρ̄+(1−p)Δ. [Chapter 27](#ch-same-knowledge) and [Note H](#note-h) work out a case with equal certainties but nonzero deficiency in one direction.
+The scalar norm does not determine the decision curve. At $p=0$ or 1 the norm is zero for every record. For $0<p<1$, the operator K and the record marginal give $\Delta$ and thus the two conditional states, $\rho_0=\bar\rho-p\Delta$ and $\rho_1=\bar\rho+(1-p)\Delta$. [Chapter 27](#ch-same-knowledge) and [Note H](#note-h) work out a case with equal certainties but nonzero deficiency in one direction.
 
-For M equally probable classical alternatives, let r be the number of possible records. For each record y, guess the label x with the largest conditional probability p(y\|x). The best one-shot success is $\frac1M\sum_y\max_x p(y\mid x)\le r/M$, and it is at most one.
+For M equally probable classical alternatives, let r be the number of possible records. For each record y, guess the label x with the largest conditional probability $p(y\mid x)$. The best one-shot success is $\frac1M\sum_y\max_x p(y\mid x)\le r/M$, and it is at most one.
 
-For a quantum register of dimension d, let $\{M_x\}$ be any positive operator-valued measure (POVM). Use states $\sigma_x$ of trace one. The bound is $P_{\mathrm{succ}}=\frac1M\sum_x\operatorname{Tr}(M_x\sigma_x)\le\frac1M\sum_x\operatorname{Tr}M_x=d/M$. Perfect discrimination requires orthogonal supports. The Shannon inequality H(X\|Y)≥log₂M−log₂r follows from I(X:Y)≤H(Y)≤log₂r. The version for quantum accessible information uses the Holevo bound.
+For a quantum register of dimension d, let $\{M_x\}$ be any positive operator-valued measure (POVM). Use states $\sigma_x$ of trace one. The bound is $P_{\mathrm{succ}}=\frac1M\sum_x\operatorname{Tr}(M_x\sigma_x)\le\frac1M\sum_x\operatorname{Tr}M_x=d/M$. Perfect discrimination requires orthogonal supports. The Shannon inequality $H(X\mid Y)\ge\log_2 M-\log_2 r$ follows from $I(X:Y)\le H(Y)\le\log_2 r$. The version for quantum accessible information uses the Holevo bound.
 
 A real-valued record with unlimited precision is not a finite-bit record. A physical model must specify noise, resolution, and storage. These bounds apply to the chosen label ensemble and record. Breuer \[[22](#ref-breuer1995)\] and Wolpert \[[23](#ref-wolpert2008)\] give broader limits on self-measurement and inference.
 
-For a fixed ensemble and a classical readout chain X→R→Y with no additional side information, data processing gives I(X:Y)≤I(X:R). Exact self-metamers have the same internal record, or the same conditional distribution of records if the reader is noisy. Approximate confusion need not be transitive: A can be close to B and B close to C without A being close to C.
+For a fixed ensemble and a classical readout chain $X\to R\to Y$ with no additional side information, data processing gives $I(X:Y)\le I(X:R)$. Exact self-metamers have the same internal record, or the same conditional distribution of records if the reader is noisy. Approximate confusion need not be transitive: A can be close to B and B close to C without A being close to C.
 
 Rate–distortion theory gives the best tradeoff between information retention and a specified loss. For a physical benchmark, set limits on the channels, time, energy, noise, and other resources. A living or nonliving organization need not attain the optimum.
 

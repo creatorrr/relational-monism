@@ -145,4 +145,11 @@ The numbered works are cited in the text by their numbers. They give the mathema
 140. []{#ref-zanardi2001}P. Zanardi, [Virtual Quantum Subsystems](https://doi.org/10.1103/PhysRevLett.87.077901), *Physical Review Letters* 87, 077901 (2001).
 141. []{#ref-carroll2021}S. M. Carroll and A. Singh, [Quantum mereology: Factorizing Hilbert space into subsystems with quasiclassical dynamics](https://doi.org/10.1103/PhysRevA.103.022213), *Physical Review A* 103, 022213 (2021).
 142. []{#ref-shalizi2001}C. R. Shalizi and J. P. Crutchfield, [Computational Mechanics: Pattern and Prediction, Structure and Simplicity](https://doi.org/10.1023/A:1010388907793), *Journal of Statistical Physics* 104, 817–879 (2001).
+143. []{#ref-shoemaker1980}S. Shoemaker, [Causality and Properties](https://doi.org/10.1007/978-94-017-3528-5_7), in P. van Inwagen (ed.), *Time and Cause*, 109–135 (1980).
+144. []{#ref-lewis2009}D. Lewis, Ramseyan Humility, in D. Braddon-Mitchell and R. Nola (eds.), *Conceptual Analysis and Philosophical Naturalism*, MIT Press, 203–222 (2009).
+145. []{#ref-place1956}U. T. Place, “Is Consciousness a Brain Process?” *British Journal of Psychology* 47, 44–50 (1956).
+146. []{#ref-smart1959}J. J. C. Smart, [Sensations and Brain Processes](https://doi.org/10.2307/2182164), *The Philosophical Review* 68, 141–156 (1959).
+147. []{#ref-kripke1980}S. A. Kripke, *Naming and Necessity*, Lecture III, Harvard University Press (1980).
+148. []{#ref-parfit1984}D. Parfit, *Reasons and Persons*, Part III, Oxford University Press (1984).
+149. []{#ref-nagel1974}T. Nagel, [What Is It Like to Be a Bat?](https://doi.org/10.2307/2183914), *The Philosophical Review* 83, 435–450 (1974).
 :::

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="535" viewBox="0 0 720 535" role="img" aria-labelledby="title desc">
+  <title id="title">A world without a direction</title>
+  <desc id="desc">B can still influence preference when the route from B to the report is interrupted. Two points that differ only in B now give the same report.</desc>
+  <rect width="720" height="535" fill="white"/>
+  <g font-family="Liberation Sans, Arial, sans-serif" font-size="17" fill="#253e54" text-anchor="middle">
+    <text x="180" y="27" font-weight="bold" font-size="19">Both routes available</text>
+    <rect x="23" y="55" width="144" height="44" rx="8" fill="#ddf1ed" stroke="#08736c" stroke-width="1.6"/>
+    <text x="95" y="83" font-weight="bold" fill="#08736c" font-size="16">Local reader A</text>
+    <rect x="193" y="55" width="144" height="44" rx="8" fill="#e8f1fa" stroke="#275b8c" stroke-width="1.6"/>
+    <text x="265" y="83" font-weight="bold" fill="#275b8c" font-size="16">Local reader B</text>
+    <rect x="23" y="164" width="144" height="44" rx="8" fill="#efe9f7" stroke="#664399" stroke-width="1.6"/>
+    <text x="95" y="192" font-weight="bold" fill="#664399" font-size="16">Report</text>
+    <rect x="193" y="164" width="144" height="44" rx="8" fill="#fbeede" stroke="#aa491c" stroke-width="1.6"/>
+    <text x="265" y="192" font-weight="bold" fill="#aa491c" font-size="16">Preference</text>
+    <path d="M95 100 L95.0 159.0" stroke="#08736c" stroke-width="2.2" fill="none"/>
+    <path d="M95 163 l4.0 -10.0 l-8.0 0.0 Z" fill="#08736c"/>
+    <path d="M265 100 L265.0 159.0" stroke="#275b8c" stroke-width="2.2" fill="none"/>
+    <path d="M265 163 l4.0 -10.0 l-8.0 0.0 Z" fill="#275b8c"/>
+    <path d="M238 100 L132.5 161.0" stroke="#275b8c" stroke-width="2.2" fill="none"/>
+    <path d="M129 163 l10.7 -1.5 l-4.0 -6.9 Z" fill="#275b8c"/>
+    <text x="180" y="243" font-size="16">A and B reach the report.</text>
+    <text x="180" y="297" font-weight="bold" font-size="19">Different records</text>
+    <rect x="89" y="313" width="200" height="164" fill="#f5f8fa"/>
+    <circle cx="189" cy="395" r="60" fill="#efe9f7" stroke="#664399" stroke-width="1.8"/>
+    <circle cx="189" cy="395" r="30" fill="#ddf1ed" stroke="#08736c" stroke-width="1.8"/>
+    <text x="72" y="460" font-size="14">−1</text>
+    <text x="129" y="498" font-size="14">−1</text>
+    <path d="M84 455 h5 M129 477 v5" stroke="#536e81" stroke-width="1.2" fill="none"/>
+    <text x="72" y="400" font-size="14">0</text>
+    <text x="189" y="498" font-size="14">0</text>
+    <path d="M84 395 h5 M189 477 v5" stroke="#536e81" stroke-width="1.2" fill="none"/>
+    <text x="72" y="340" font-size="14">1</text>
+    <text x="249" y="498" font-size="14">1</text>
+    <path d="M84 335 h5 M249 477 v5" stroke="#536e81" stroke-width="1.2" fill="none"/>
+    <path d="M89 313 V477 H289" stroke="#536e81" stroke-width="1.4" fill="none"/>
+    <text x="189" y="525" font-size="16">Distinction A</text>
+    <text x="46" y="395" font-size="16" transform="rotate(-90 46 395)">Distinction B</text>
+    <circle cx="189" cy="335" r="6" fill="#275b8c" stroke="white" stroke-width="1.5"/>
+    <circle cx="189" cy="455" r="6" fill="#aa491c" stroke="white" stroke-width="1.5"/>
+    <text x="540" y="27" font-weight="bold" font-size="19">One route impaired</text>
+    <rect x="383" y="55" width="144" height="44" rx="8" fill="#ddf1ed" stroke="#08736c" stroke-width="1.6"/>
+    <text x="455" y="83" font-weight="bold" fill="#08736c" font-size="16">Local reader A</text>
+    <rect x="553" y="55" width="144" height="44" rx="8" fill="#e8f1fa" stroke="#275b8c" stroke-width="1.6"/>
+    <text x="625" y="83" font-weight="bold" fill="#275b8c" font-size="16">Local reader B</text>
+    <rect x="383" y="164" width="144" height="44" rx="8" fill="#efe9f7" stroke="#664399" stroke-width="1.6"/>
+    <text x="455" y="192" font-weight="bold" fill="#664399" font-size="16">Report</text>
+    <rect x="553" y="164" width="144" height="44" rx="8" fill="#fbeede" stroke="#aa491c" stroke-width="1.6"/>
+    <text x="625" y="192" font-weight="bold" fill="#aa491c" font-size="16">Preference</text>
+    <path d="M455 100 L455.0 159.0" stroke="#08736c" stroke-width="2.2" fill="none"/>
+    <path d="M455 163 l4.0 -10.0 l-8.0 0.0 Z" fill="#08736c"/>
+    <path d="M625 100 L625.0 159.0" stroke="#275b8c" stroke-width="2.2" fill="none"/>
+    <path d="M625 163 l4.0 -10.0 l-8.0 0.0 Z" fill="#275b8c"/>
+    <path d="M598 100 L557 124 M527 141 L489 163" stroke="#536e81" stroke-width="2" fill="none" stroke-dasharray="7 5"/>
+    <path d="M536 124 l16 16 M536 140 l16 -16" stroke="#aa491c" stroke-width="3.5" fill="none"/>
+    <text x="540" y="243" font-size="16">B still reaches preference.</text>
+    <text x="540" y="297" font-weight="bold" font-size="19">Same report along B</text>
+    <rect x="449" y="313" width="200" height="164" fill="#f5f8fa"/>
+    <rect x="489" y="313" width="120" height="164" fill="#efe9f7"/>
+    <path d="M489 313 v164 M609 313 v164" stroke="#664399" stroke-width="1.8" fill="none"/>
+    <rect x="519" y="313" width="60" height="164" fill="#ddf1ed"/>
+    <path d="M519 313 v164 M579 313 v164" stroke="#08736c" stroke-width="1.8" fill="none"/>
+    <text x="432" y="460" font-size="14">−1</text>
+    <text x="489" y="498" font-size="14">−1</text>
+    <path d="M444 455 h5 M489 477 v5" stroke="#536e81" stroke-width="1.2" fill="none"/>
+    <text x="432" y="400" font-size="14">0</text>
+    <text x="549" y="498" font-size="14">0</text>
+    <path d="M444 395 h5 M549 477 v5" stroke="#536e81" stroke-width="1.2" fill="none"/>
+    <text x="432" y="340" font-size="14">1</text>
+    <text x="609" y="498" font-size="14">1</text>
+    <path d="M444 335 h5 M609 477 v5" stroke="#536e81" stroke-width="1.2" fill="none"/>
+    <path d="M449 313 V477 H649" stroke="#536e81" stroke-width="1.4" fill="none"/>
+    <text x="549" y="525" font-size="16">Distinction A</text>
+    <text x="406" y="395" font-size="16" transform="rotate(-90 406 395)">Distinction B</text>
+    <circle cx="549" cy="335" r="6" fill="#275b8c" stroke="white" stroke-width="1.5"/>
+    <circle cx="549" cy="455" r="6" fill="#aa491c" stroke="white" stroke-width="1.5"/>
+    <text x="679" y="395" font-size="15" transform="rotate(-90 679 395)">Blind direction</text>
+    <path d="M659 434 L659.0 359.0" stroke="#536e81" stroke-width="2.2" fill="none"/>
+    <path d="M659 355 l-4.0 10.0 l8.0 0.0 Z" fill="#536e81"/>
+    <path d="M659 355 L659.0 430.0" stroke="#536e81" stroke-width="2.2" fill="none"/>
+    <path d="M659 434 l4.0 -10.0 l-8.0 0.0 Z" fill="#536e81"/>
+    <path d="M12 263 H708" stroke="#c5d3dc" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>

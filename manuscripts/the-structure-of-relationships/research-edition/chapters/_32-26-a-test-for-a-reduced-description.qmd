@@ -35,9 +35,13 @@ Even a list of every nonzero correlation would leave us with a choice. What dist
 
 We owe a description three measurements. How large is the state we have to carry forward? How far do its predictions stray from the observed dynamics? Which distinctions can we still read? A meter with its pointer glued in place is wonderfully easy to predict. It earns that distinction at the price of every message we might have entrusted to it. Even a good division into parts has conditions attached. Switch on an interaction that crosses the division and yesterday’s predictions may fail.
 
-### Where would you spend the next reading?
+### Where would you spend the next reading? {#spending-a-reading}
 
-In [Chapter 4](#ch-orders) we gave ourselves a list of connected terms and time to turn over just three cards. The list could recover the joint state exactly. Could it help us choose which cards would tell us most about the last one?
+In [Chapter 4](#bet-on-order) I offered to pay for a list of connected terms a page at a time. Before the deal I had to mark the three places I’d turn over once all hundred cards were on the table. I was betting that each new order would help me choose which three to turn to predict the last card.
+
+You could have saved me the price of ninety-six pages. Draw a circle round the three places you mean to turn over and the place of the last card. The joint table for those four tells you how often each of the eight triples will turn up and which answer will win more often when it does. With the pages through order four you can make that table for *every* choice of three. What could I learn on page five that would improve my score?
+
+Sometimes I really do need the fourth page. Let the first ninety-nine signs be independent and fair. At one table the last sign is the product of the first three. At the other table it’s the product of the next three. Every table for three cards or fewer agrees between the two ways of dealing. Turn over the first three cards and you can win every time with one dealer. With the other you might as well toss a coin. [Note A gives the score.](#three-card-score)
 
 For labeled parts the full hierarchy grows exponentially. Locality or symmetry may let us omit much of it. Modes, low-order estimates and tensor networks offer other economies, and the physical channels within reach can limit what we need to track. We have an exact rule for transforming the hierarchy under independent channels on the parts. We have no rule of comparable generality for a field theory or a change in the algebra of observables.
 
@@ -63,9 +67,15 @@ Give both observers the same deadline, before the new trial begins. One estimate
 
 On the coarse grid I’d estimate the early center. On both finer grids the direct estimate has a small advantage. On all three I’d take the measurement if you let me. [Note L gives the fits and errors.](#three-spot-forecasts)
 
-There are two different counts of order here. A connected term in Chapter 4 concerns the joint state of a set of parts. A triple in the forecast corrects for what happened when three sources were applied together, measured against an empty ring and the smaller patterns. Both forecasts went through triples. To test the value of adding triples we’d have to stop the same forecast at pairs and score it again.
+There are two different counts of order here. A connected term in Chapter 4 concerns the joint state of a set of parts. A triple in the forecast corrects for what happened when three sources were applied together, measured against an empty ring and the smaller patterns. Both forecasts went through triples. Comparing them tells us very little about the price I ought to pay for that page.
 
-What I’d like to know next is whether, given the same budget as simpler methods, the connected terms can pick out a useful detector in a continuous field before we’ve decided where to look.
+[]{#cost-of-triples}To find out what the triples buy us in the spot calculation, I went back to the original grid and a time step of one. I fitted two forecasts of the final position to the same 299 runs. Both had to give an answer before the new trial began. One could use effects up through pairs. The other could use triples as well.
+
+The triples cut the average miss almost in half. Suppose you had to cut a round hole in a piece of card, center it on each prediction in turn and be sure you could see the actual center of the spot through it on all 495 trials. Which forecast would let you cut the smaller hole?
+
+With pairs I can get away with a radius of about 0.041 cell. With triples I need 0.047. [Note L gives the two fits.](#pairs-and-triples)
+
+I can always buy an extra page and ignore it. What enlarged the worst miss was the way I *used* the triples. The harder question is still open. Can the connected terms pick out a useful detector in a continuous field, given the same budget as simpler methods?
 
 ### A state for the next encounter
 
@@ -96,6 +106,9 @@ Kept
 : A predictive class belongs to an interface. Things in the same class at one interface can differ physically.
 : An object is an organization at a scale, for a stretch of time, identified by the distinctions it keeps and what they let us predict or test.
 : The order of a term alone is a poor guide to where to spend a reading. With the same 299 calibration runs, the two forecasts from sources alone trade places as we refine the grid. A fresh reading at time 300 helps on all three grids.
+
+Crossed out
+: *Each higher order will be a better guide to the next reading.* Four pages settle the choice of three cards. The other ninety-six could tell me a great deal about the hand without winning me another point.
 
 Open
 : Whether the hierarchy improves the choice of detectors in continuous fields, given equal budgets, is untested.

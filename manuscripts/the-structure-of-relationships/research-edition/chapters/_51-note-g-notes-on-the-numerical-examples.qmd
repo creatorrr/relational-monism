@@ -95,7 +95,7 @@ For a notch, let L and R be the neighboring corner writes, W the notch write, an
   NLW, NLR, NWR                  0.25
   NLWR                           0.25
 
-These terms describe relations within one record. Their magnitudes do not add as independent amounts of information. In the conditional AND experiment, set W = 0. The NLR norm is then 0.5, and all other triples with the target and two inputs are zero. With the conditional 0/1 code, the cumulant is 1/16.
+These terms describe relations within one record. Their magnitudes do not add as independent amounts of information. In the conditional AND experiment, set $W=0$. The NLR norm is then 0.5, and all other triples with the target and two inputs are zero. With the conditional 0/1 code, the cumulant is 1/16.
 
 The calibration and test use a fixed split:
 
@@ -108,7 +108,7 @@ Both two-bit methods select the two correct inputs for each notch and predict al
 
 The reconstruction and the field-run CSV agree in every row. A test on held-out words from that register confirms the selection algebra and shows a tie with the pair method for the AND rule. The test uses the saved register, without a new partial differential equation (PDE) simulation.
 
-For the Gaussian calculation, use equal priors, common covariance σ²I, and means a and b. The likelihood-ratio test projects the record onto a−b. Its optimal success rate is Φ(‖a−b‖/(2σ)), where Φ is the standard-normal cumulative distribution function. The certainty is 2Φ(‖a−b‖/(2σ))−1 = erf(‖a−b‖/(2√2σ)). The 90% threshold is exactly ‖K‖₁≥0.8. At σ=0.05 the threshold distance rounds to d=0.128.
+For the Gaussian calculation, use equal priors, common covariance $\sigma^2 I$, and means a and b. The likelihood-ratio test projects the record onto $a-b$. Its optimal success rate is $\Phi(\|a-b\|/(2\sigma))$, where $\Phi$ is the standard-normal cumulative distribution function. The certainty is $2\Phi(\|a-b\|/(2\sigma))-1=\operatorname{erf}(\|a-b\|/(2\sqrt{2}\sigma))$. The 90% threshold is exactly $\|K\|_1\ge 0.8$. At $\sigma=0.05$ the threshold distance rounds to $d=0.128$.
 
 Applying the formula to the six saved pair distances at each time gives the time series in [Chapter 13](#ch-forget-or-reader). At time 2,400, four of the six comparisons are above threshold, with a minimum norm of 0.7667388 and a maximum of 0.9999961. For the exact binary peak pattern, the norm is zero for equal layouts and one for different layouts.
 
@@ -124,11 +124,11 @@ These calculations use the enumerated outcomes. The later blind-spot experiment 
 
 For each weighting we calculated cumulants of orders two through four. We compared the 330 three-site readers by taking all 55 pairs of extra sites with each of the six target notches.
 
-Count the 4,096 equally weighted write words to get exact conditional probabilities, Bayes decision success, and mutual information. The conditional probabilities given H are the same for other priors on H if the other bits stay independent and fair. A finite linear program finds the stochastic matrix that minimizes the worst-case total-variation (TV) error to the three-outcome target. The auxiliary variables bound the absolute errors for the separate outcomes. The program limits half their sum by the same ε for each history.
+Count the 4,096 equally weighted write words to get exact conditional probabilities, Bayes decision success, and mutual information. The conditional probabilities given H are the same for other priors on H if the other bits stay independent and fair. A finite linear program finds the stochastic matrix that minimizes the worst-case total-variation (TV) error to the three-outcome target. The auxiliary variables bound the absolute errors for the separate outcomes. The program limits half their sum by the same $\varepsilon$ for each history.
 
-All 330 readers give 87.5% success under equal priors. Only the six that use both true neighbors have zero deficiency. The ranking by \|K\_{H,N,X}\| selects the true neighbors. The pair scores \|K\_{H,X}\| outside N are all zero.
+All 330 readers give 87.5% success under equal priors. Only the six that use both true neighbors have zero deficiency. The ranking by $|K_{H,N,X}|$ selects the true neighbors. The pair scores $|K_{H,X}|$ outside N are all zero.
 
-The six readers reach 95% success at p=0.2 and 0.750 bits of mutual information at p=0.5. The other selections reach at most 90% success and about 0.660 bits under the respective priors. Their smallest deficiency is 0.0625.
+The six readers reach 95% success at $p=0.2$ and 0.750 bits of mutual information at $p=0.5$. The other selections reach at most 90% success and about 0.660 bits under the respective priors. Their smallest deficiency is 0.0625.
 
 These are exact comparisons on the register. The checks also cover the notch translator and the partial swap. For the Gaussian calculation on the trays we had only the rounded distances.
 
@@ -142,11 +142,11 @@ The cross has 130 detector readings in the table; the full window has 4,225. The
 
 The twelve-site register is a binary reduction of a 128-by-128 Swift–Hohenberg field. Each write pulse has peak amplitude one and width two grid spacings. The stated step size is 0.25, and the readout uses local peaks at time 300. The research technical notes give the parameters and definitions.
 
-The sheet in the fed model is a 96-by-96 periodic grid with $F=0.04,\ D_u=0.2,\ D_v=0.1$. The initial plan specified k=0.066, a settling time of 4,000 units, the cuts, and a reading at 2,000 units. The later tests used k=0.067, longer readings, a revised measure of mass, a finer radial scan, and writes on seven sites. The symmetry and scar controls also came after the initial plan.
+The sheet in the fed model is a 96-by-96 periodic grid with $F=0.04,\ D_u=0.2,\ D_v=0.1$. The initial plan specified $k=0.066$, a settling time of 4,000 units, the cuts, and a reading at 2,000 units. The later tests used $k=0.067$, longer readings, a revised measure of mass, a finer radial scan, and writes on seven sites. The symmetry and scar controls also came after the initial plan.
 
-The weak-pulse map, the threshold of 0.25 on an empty sheet, and the finer scan show a radial response. This protocol found no discrete writable sites. At k=0.066 a perfectly symmetric trajectory continues through 80,000 units. The uneven cut and random perturbations of $10^{-4}$ show an asymmetry that increases slowly. At k=0.067 the five spots with initial perturbations each stay single through 20,000 units.
+The weak-pulse map, the threshold of 0.25 on an empty sheet, and the finer scan show a radial response. This protocol found no discrete writable sites. At $k=0.066$ a perfectly symmetric trajectory continues through 80,000 units. The uneven cut and random perturbations of $10^{-4}$ show an asymmetry that increases slowly. At $k=0.067$ the five spots with initial perturbations each stay single through 20,000 units.
 
-The turnover time 1/(F+k) is the inventory divided by the removal flux. It neither counts replaced molecules nor measures a stochastic lifetime. For lifetime under continuous noise, use a separate distribution of first-exit times.
+The turnover time $1/(F+k)$ is the inventory divided by the removal flux. It neither counts replaced molecules nor measures a stochastic lifetime. For lifetime under continuous noise, use a separate distribution of first-exit times.
 
 The earlier scar classifier held out 32 trials, of which 23 were side cuts. A rule that always guesses side cut scores 23/32.
 

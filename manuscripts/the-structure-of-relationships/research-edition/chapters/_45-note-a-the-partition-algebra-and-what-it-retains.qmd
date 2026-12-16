@@ -18,7 +18,7 @@ The pair subtraction has zero partial trace over either site. For more sites, tr
 
 The cumulant is Hermitian by definition. For order two or higher, tracing out any nonempty set of sites gives zero, even the whole set.
 
-Let dᵢ be the Hilbert space dimension at site i. A higher-order cumulant is in the tensor product of the local spaces of traceless Hermitian operators. Include the independent coordinates of the one-site states. The total real dimension is:
+Let $d_i$ be the Hilbert space dimension at site i. A higher-order cumulant is in the tensor product of the local spaces of traceless Hermitian operators. Include the independent coordinates of the one-site states. The total real dimension is:
 
 ::: {#eq-na1 .display-equation}
 $$\sum_{\varnothing\ne S\subseteq V}\prod_{i\in S}(d_i^2-1)
@@ -33,9 +33,9 @@ When you order subsets by size, the map from moments to cumulants is triangular,
 
 For nonzero $K_S,\ |S|\ge2$, the positive and negative parts have the same nonzero trace. Set $m=\|K_S\|_1/2$ and $\rho_\pm=K_S^\pm/m$. These positive operators have trace one and act on orthogonal eigenspaces. Their difference has zero partial trace, so their marginals on every proper subset are equal.
 
-Trace-norm duality with the operator norm gives max \|Tr(KO)\| over −I≤O≤I, attained when O is the spectral sign of K. For a pair, the subtraction uses the independent state as its reference. At higher orders, that reference can fail to be positive. The two states from the spectral construction need not be alternative histories of the physical source.
+Trace-norm duality with the operator norm gives $\max |\operatorname{Tr}(KO)|$ over $-I\le O\le I$, attained when $O$ is the spectral sign of $K$. For a pair, the subtraction uses the independent state as its reference. At higher orders, that reference can fail to be positive. The two states from the spectral construction need not be alternative histories of the physical source.
 
-One generating description uses local observables Oᵢ and parameters λᵢ:
+One generating description uses local observables $O_i$ and parameters $\lambda_i$:
 
 ::: {#eq-na2 .display-equation}
 $$W(\lambda)=\log\operatorname{Tr}\left[\rho\bigotimes_i(I_i+\lambda_i O_i)\right].$$ [(61)]{.eqno}
@@ -47,6 +47,14 @@ Differentiate once in each distinct source variable in S and evaluate at zero. T
 
 In a Gaussian state, scalar cumulants of linear quadratures above order two can be zero while higher density-operator cumulants are nonzero. The latter also include correlations of nonlinear observables. Connected Euclidean field generating functionals and effective actions require a choice of operator ordering and regularization.
 
+[]{#three-card-score}For [the hundred cards](#bet-on-order), let $Y$ be the last sign and $X_S$ the signs at three positions chosen before the deal. For each possible reading $x$ choose the more probable answer, breaking ties either way. The chance of a point is
+
+$$
+\sum_{x\in\{-1,1\}^3}\max_{y\in\{-1,1\}} P(X_S=x,Y=y).
+$$
+
+Every summand comes from the four-card marginal on these positions and the last. Reconstruction uses only connected terms supported there. Maximizing over $S$ therefore needs at most order four, however many cards are in the hand. Suppose all signs before the last are independent and fair, with the last given by the product of a particular triple. Observing any other triple leaves at least one factor independent and fair. The scores are $1$ and $1/2$. Finding the best triple can still take work. [Return to Chapter 26.](#spending-a-reading)
+
 **Chapters using this note**
 
-[Chapter 4](#ch-orders) · [Chapter 7](#ch-shape-of-relationship).
+[Chapter 4](#ch-orders) · [Chapter 7](#ch-shape-of-relationship) · [Chapter 26](#spending-a-reading).

@@ -22,13 +22,13 @@ $$K^{(\mathcal P)}_{B_1,\ldots,B_m}=
 
 *In words.* When sites are gathered into groups, the connected term among the groups is a sum of products of the old connected terms. A product is kept only if its pieces, taken together with the grouping, link every group to every other. Old terms that sit inside one group become part of that group’s own state.
 
-The join condition keeps a term only if the blocks of π and P together connect all the new groups. Substitute the moment reconstruction into the grouped definition. Partition inversion cancels the terms that fail the join condition. This is the operator form of the Leonov–Shiryaev product-cumulant formula \[[5](#ref-burchardt2020)\]. [Chapter 6](#ch-relationship-becomes-property) gives the three-site case.
+The join condition keeps a term only if the blocks of $\pi$ and P together connect all the new groups. Substitute the moment reconstruction into the grouped definition. Partition inversion cancels the terms that fail the join condition. This is the operator form of the Leonov–Shiryaev product-cumulant formula \[[5](#ref-burchardt2020)\]. [Chapter 6](#ch-relationship-becomes-property) gives the three-site case.
 
 If each block has its own CPTP map, trace preservation gives consistent marginals of the transformed state. Substituting these marginals in the partition formula gives $K'_S=(\bigotimes_{i\in S}E_i)K_S$. The tensor product of CPTP maps is CPTP and cannot increase the trace norm of the Hermitian input $K_S$.
 
-Define the local replacement channel Eᵢ(X) = μᵢX + (1−μᵢ)Tr(X)τᵢ, where τᵢ is fixed. For a cumulant with two or more sites, the replacement term is zero because the partial trace is zero. Thus $K'_S=(\prod_{i\in S}\mu_i)K_S$. Each one-site state changes according to its own channel.
+Define the local replacement channel $E_i(X)=\mu_i X+(1-\mu_i)\operatorname{Tr}(X)\tau_i$, where $\tau_i$ is fixed. For a cumulant with two or more sites, the replacement term is zero because the partial trace is zero. Thus $K'_S=(\prod_{i\in S}\mu_i)K_S$. Each one-site state changes according to its own channel.
 
-If you set τᵢ = ρᵢ for a specified preparation, that choice keeps the original marginal. If τ changes with the unknown input, the construction does not define one fixed linear channel for arbitrary inputs.
+If you set $\tau_i=\rho_i$ for a specified preparation, that choice keeps the original marginal. If $\tau$ changes with the unknown input, the construction does not define one fixed linear channel for arbitrary inputs.
 
 **Chapters using this note**
 

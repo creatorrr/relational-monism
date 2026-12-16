@@ -7,7 +7,7 @@
 
 Edit the chapter files included by each edition’s `manuscript.qmd`. The accepted pre-migration sources and tools are in [commit `dd61278`](https://github.com/creatorrr/relational-monism/tree/dd61278/manuscripts/the-structure-of-relationships). Both editions have an `exports/imported/` folder with the original PDF and EPUB, copied byte for byte under the new filenames. New builds write to `exports/`. The imported copies retain their original edition titles internally.
 
-The [v1.2.0 revision record](research-edition/editorial_updates/Revision_v1.2.0.md) summarizes changes to both editions. See the [agreed scope](research-edition/editorial_updates/Scope_v1.2.0.md) and the [numerical source record](research-edition/research_sources/README.md) for the claims and their evidence.
+The [v1.2.1 revision record](research-edition/editorial_updates/Revision_v1.2.1.md) covers the wager, the two versions of the replacement test and the production corrections. The [v1.2.0 revision record](research-edition/editorial_updates/Revision_v1.2.0.md) summarizes changes to both editions. See the [agreed scope](research-edition/editorial_updates/Scope_v1.2.0.md) and the [numerical source record](research-edition/research_sources/README.md) for the claims and their evidence.
 
 ## Import provenance
 

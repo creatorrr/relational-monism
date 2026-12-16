@@ -67,7 +67,7 @@ The visitor can inspect the wiring and try all eight settings. Then I put up a s
 ::: {.unnumbered .unlisted .inset .worked}
 #### Two lamps, three switches {#worked-example-two-lamps-three-switches .unnumbered .unlisted}
 
-Start each trial with all three up. Call the first agreement the form we want to know, $C=ab$. Give a reader only the second lamp’s record, $R=bc$. Cover the middle column and see how much of it you can restore from the last one.
+Start each trial with all three up. Call the first agreement the form we want to know, $C=ab$. Let the visitor see only the second lamp’s record, $R=bc$. Cover the first two columns. How much of the middle one can you restore from the last?
 
 | Reverse from all up | First lamp $ab$ | Second lamp $bc$ |
 |:--------------------|:---------------:|:----------------:|
@@ -76,18 +76,38 @@ Start each trial with all three up. Call the first agreement the form we want to
 | Middle only         | Dark            | Dark             |
 | Right only          | Lit             | Dark             |
 
-An exact recovery rule $C=f(R)$ exists if every preparation giving the same $R$ gives the same $C$. The first two rows defeat it. To ask whether the form settles the record, cover the last column. The first and last rows defeat $R=g(C)$. When both rules exist the columns make exactly the same distinctions.
+An exact recovery rule $C=f(R)$ exists if every preparation giving the same $R$ gives the same $C$. The first two rows defeat it. To ask whether the form settles the record, leave only the middle column showing. The first and last rows defeat $R=g(C)$. When both rules exist the columns make exactly the same distinctions.
 
 One reading can settle a particular question even when no rule works for every reading. Which preparations remain possible matters, as it did at [the notch](#ch-same-knowledge). A reader also needs the means to carry out the rule. [Note L](#lamp-variation) gives the exact errors with unrestricted translation and the bound for noisy records.
 :::
 
-Here the organization we’re following is the first agreement. All we keep of the reader is the settled state of the second lamp.
+Try the right switch by itself. You can change the second reading while the first stays put. The left switch lets you do the reverse. The middle one changes both. Turn all three over and both agreements survive.
 
-**A transformation can preserve the organization while changing its reader, preserve its reader while changing the organization, or change both.**
+[]{#outside-exchange}I slip a card over the first lamp. The visitor can still see the second. I’m free to use any of the eight settings. I set the switches behind the screen and ring the bell.
 
-Try the right, left and middle switches in turn, starting afresh each time. Reversing all three preserves both.
+“Lit,” she says.
 
-The field in [Chapter 25](#ch-state-carries) once carried a readable record of a ring pulse. As the record faded we could still find a consequence in the sediment. Our second lamp, lit throughout the reversal of the left switch, never received the news.
+“Which two agree?”
+
+“The middle and the right.”
+
+“And the left and the middle?”
+
+“You tell me.”
+
+I offer to exchange the settings of the two outside switches, leaving the middle one alone.
+
+“Go ahead,” she says. “Leave the card where it is.”
+
+I make the exchange and ring again. Her lamp goes dark.
+
+“Your lamp was dark the first time,” she says.
+
+I take the card away. My lamp is lit.
+
+“Of course it is. I told you those two agreed when they were on my side.”
+
+Her lamp still compares the middle setting with the one on the right. I’ve brought the old left setting round to it. She could have missed the first bell altogether and still told me what my lamp said then. She needed her first reading to tell me what it says now.
 
 Now let the visitor use both lamps. Call her record $F=(ab,bc)$. She can tell me whether the two *outside* switches agree, although I’ve given her no lamp for that pair. If both lamps are dark, for instance, the outside switches both disagree with the middle one. They agree with each other.
 
@@ -111,7 +131,11 @@ The visitor proposes [a test from Chapter 28](#ch-joining-moving-matching). I’
 
 Try exchanging the left and middle settings. The first lamp still has the same pair to compare. The second will now say whether the old outside settings agreed, which she already knows. In signs, writing $u=ab$ and $v=bc$, the new pair is $(u,uv)$.
 
-In fact, her two drawings will stay exact reversals through any common sequence of exchanges and flips. They’ll always predict the same pair of readings. We say the pair *closes* under these operations. Someone watching the third lamp alone can also keep an exact account. Exchanging settings leaves its sign alone and reversing any one switch changes it. [Note L proves that these are the only two nontrivial ways of grouping the eight settings that close under all 48 operations.](#closed-switch-forms)
+In fact, her two drawings will stay exact reversals through any common sequence of exchanges and flips. They’ll always predict the same pair of readings. We say the pair *closes* under these operations.
+
+Turn the question round. Suppose I care only about predicting the first lamp. Can I afford to throw away the second reading? If all eight settings are equally likely, it tells me nothing at all about the first agreement now. Yet I have to keep what it tells me if you’re free to exchange the outside settings. I need a distinction involving the right switch to predict what the first lamp will do. There’s no wire from that switch to the first lamp.
+
+Someone watching the third lamp alone can also keep an exact account. Exchanging settings leaves its sign alone and reversing any one switch changes it. [Note L proves that these are the only two nontrivial ways of grouping the eight settings that close under all 48 operations.](#closed-switch-forms)
 
 I cover the third lamp again. Both of hers are lit.
 
@@ -152,6 +176,20 @@ I’d cross out my outline. I’d keep the identity. She’d have told me, much 
 Could the very form that constitutes the seeing change while everything about what it’s like stayed the same? My answer is no. Take the way the yellow tapers between those two stretches of red. Give Mary a look in which the yellow runs right across the apple and you’ve changed what she sees, even if she forgets it before you ask. Now make the difference in the taper she sees as small as you please. My answer holds even when the difference is too fine for any later comparison to recover.
 
 Why identify the character of the look with its physical form? Think of the jig again. The very arrangement of the tips that makes it right-handed accounts for its fit. When Mary guides the pencil along the narrowing streak, I take the edge she sees to be physically at work in guiding her hand. If we could trace the organization of that seeing in detail, we could ask which of its relationships does the work. If the look merely accompanies this process, why should the edge Mary sees agree so faithfully with the one her hand follows? The visitor and I agree that one account of the edge should do both jobs.
+
+“Suppose I leave Mary every way of noticing a change,” she says. “Where else will you look for the effect of my replacement?”
+
+“At the point of her pencil.”
+
+“Very well. You can have the pencil too. I’ll keep every way the rest of Mary responds to that bit of the circuit, during the look and ever afterward. Try another apple. Move the light. You can tell the pieces apart if you open them up. What reason have you given me for putting the difference between them into the look?”
+
+“On that evidence I’d leave the difference out of my account of the look.”
+
+“Then we agree?”
+
+“About what to do with the molecule, yes. You’ve taken away the reason I offered for counting it. I take the edge Mary sees to be at work in guiding her hand. I’ve yet to show that every difference in seeing has to make a second difference somewhere else in Mary.”
+
+Where can the experiment prove us wrong? In our choice of the relationships that make up the seeing. We have to name them while there’s still time for the next trial to go against us. If two accounts agree on every possible outcome, the pencil can’t decide between them.
 
 ### A color our apple cannot give us
 
@@ -241,7 +279,9 @@ Suppose two unfamiliar chips bear exactly the same relations to every landmark M
 
 Let Mary keep her calibration sheets. Ask her to circle the pair on which she expects to do little better than chance. Only then do we toss a coin for the tilt of each bar. At the end of the afternoon we can check her prediction about her own sight against her scores on the two sets of trials.
 
-Cohen and Dennett press the difficulty of finding empirical grounds for a difference in experience stripped of every functional consequence [\[60\]](#ref-cohen2011). If two accounts give every possible record the same chances, we can repeat the experiment as often as we like and the odds between the accounts won’t budge. Mary can discover a limit on her ability to tell us which way a bar leans. How much of the seeing has she accounted for by finding that limit?
+We can give the pencil a trial of its own. On a display let a streak differ from its surround in both hue and brightness. Calibrate the two differences separately for Mary. At first they end at the same place. Now let one run on a little farther, sometimes the change in hue, sometimes the change in brightness. On some trials Mary adjusts a line beside the streak to match the length of the color. On others she puts the point of her pencil where the color runs out. Before we separate the ends, the visitor and I must each say which endpoint we expect Mary to follow in each task. If the two answers come apart we’ll know what went wrong with an account that gave them a single guide.
+
+Cohen and Dennett press the difficulty of finding empirical grounds for a difference in experience stripped of every functional consequence [\[60\]](#ref-cohen2011). Mary can discover a limit on her ability to tell us which way a bar leans. How much of the seeing has she accounted for by finding that limit?
 
 ### What a witness can contribute
 
