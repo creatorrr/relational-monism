@@ -84,7 +84,9 @@ Other motions leave signatures in the spectrum. The elongation decays on a rough
 
 An independent reconstruction tried this at a single setting. The shade came from the right. By time 600, the center had moved left by about 0.24 of an original grid cell on all three meshes. Watch what happened next. On the original grid, the displacement had fallen to about 0.22 by time 2,000. With squares half as wide, it stayed near 0.241. With squares a quarter as wide, it stayed near 0.239. On either fine grid the change over that interval was less than a millionth of an original cell.
 
-The shove survived the change of graph paper. The slow return depended strongly on its spacing. That matters if we intend to use the spot as a memory. The coarse calculation gave us a good reason for expecting its position record to fade on *that grid*. It gave us a poor clock for how long the same record would last on a uniform sheet. The finer calculations followed it to time 2,000. What happens over much longer intervals, or near the setting where a round spot loses stability, still calls for a test. [The mesh sizes, decay rates and position measurements are in Note L.](#gs-refinement-note)
+The shove survived the change of graph paper. The slow return depended strongly on its spacing. That matters if we intend to use the spot as a memory. The coarse calculation gave us a good reason for expecting its position record to fade on *that grid*. It gave us a poor clock for how long the same record would last on a uniform sheet. The finer calculations followed it to time 2,000. What happens over much longer intervals, or near the setting where a round spot loses stability, still calls for a test. [Note L gives the mesh sizes, decay rates and position measurements.](#gs-refinement-note)
+
+What if we forbid both forecasters to watch the new trial? Give them the same 299 calibration runs, then try all 495 ways of placing four disks. One forecaster adds up the contributions of single disks, pairs and triples to the *late* position. The other does the same arithmetic for the *early* position and uses the fitted curve to carry that estimate forward. On the original grid the second forecast cuts the mean error nearly ninefold. On the two finer grids the first catches up and even does a little better. Let the second forecaster actually see the early position, though, and it wins on all three grids. [The figures for the three forecasts](#three-spot-forecasts) show how much depended on that one look.
 
 []{#spot-retention-trial}Suppose the supply keeps fluctuating after the spot has moved. How long could someone arriving late still tell which way it was moved? We propose writing one of two messages by placing the recovered spot a short distance to the left or right of a fixed mark. Each reader gets a single picture at an appointed time. The mark is visible. The earlier pictures and the fluctuations in the supply are hidden. On fresh trials with either message equally likely, we could count the correct guesses at each delay. Before we start, we would choose how well the reader has to do for the message to count as retained. A long retention time would mean that the same left–right distinction stayed above that threshold throughout the wait. A reader tested only at the end could miss a stretch during which the message had been unreadable.
 
@@ -143,10 +145,10 @@ Kept
 Open
 : The matched-center bet has passed for three histories and three weak probes on this grid. The remaining tests are wider families of disturbances, other readers and mesh refinement.
 : The two-reader replay test has not been run.
-: The working position of [Chapter 4](#ch-orders) has now lost a direct comparison. What is left of it?
+: We needed the effect of triples even to estimate the early center. What, then, did the success of two coordinates cost the working position of [Chapter 4](#ch-orders)?
 
 Words
 : New: [state](#g-state).
 :::
 
-[^sor-31-1]: *Why some cases are held back.* A formula with adjustable numbers can always be made to match the cases it was adjusted on. The honest test is to adjust it on some cases, the training set, and then check it on others it has never met, the held-out set. Good performance there is evidence that the formula has captured something real.
+[^sor-31-1]: *Why some cases are held back.* Adjusting a formula to fit a set of cases can make it look unusually good on those very cases. The honest test is to adjust it on some cases, the training set, and then check it on others it has never met, the held-out set. Good performance there is evidence that the formula has captured something real.

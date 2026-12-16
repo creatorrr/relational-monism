@@ -36,7 +36,7 @@ The page has given us a distinction between caring for something over time and r
 
 Maturana and Varela developed the idea of organizational closure in theoretical biology. Montévil and Mossio described a form of closure in which each constraint helps to maintain others and depends on them for its own maintenance \[[65](#ref-maturana1980)\]. A mark on a page has another way of belonging to a history. The door can change what the machine does tomorrow without that machine having done anything to maintain yesterday’s opening.
 
-We have measured this kind of passage before. Changing the middle register of the relay in [Chapter 8](#ch-outlives-parts) altered its output while the scheduled copy kept the old value. Giving the controller of [Chapter 19](#ch-use) a replay cost the same work as giving it the live record. It recovered 68.3% of messages with the replay and 81.9% with the live record. A replay could tell the controller what had happened on another trial. To help it recover today’s message the differences reaching it had to come from today.
+We have tested such routes in two models. Changing the middle register of the relay in [Chapter 8](#ch-outlives-parts) altered its output while the scheduled copy kept the old value. In [Chapter 19](#ch-use) the controller made the same number of moves on average with either signal. We did not measure the work those moves cost. It recovered 68.3% of messages with the replay and 81.9% with the live record. A replay could tell the controller what had happened on another trial. To help it recover today’s message the differences reaching it had to come from today.
 
 []{#fig-two-belongings}
 

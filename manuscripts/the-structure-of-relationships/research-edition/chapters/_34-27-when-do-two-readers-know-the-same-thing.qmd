@@ -100,6 +100,8 @@ There is a second way to be late. Give every card its own wire, so that all hund
 
 Yesterday’s slip makes better sense now. Someone inspected yesterday’s cards, worked out the answer and put it where a later reader could find it in time. If we want to credit a device with doing the *whole* job within a deadline, we ought to ask who had the cards before its clock started. [Note L shows how to compare readers on the same budget and what changes if one receives a key or an earlier record.](#reading-budget-note)
 
+A key may arrive in plenty of time to interpret a reading and too late to choose what to measure. Imagine an instrument with two settings. You have to make your choice while the signal is present. Tomorrow’s label will tell you which setting would have given a certain answer. The question is how often you can be sure with the record you actually kept. [For a single quantum spin we can work out the price of that delay.](#late-calibration)
+
 ### Which windows are worth cutting?
 
 With even odds, A’s probability for a direct write after a reading is either zero or four fifths. B’s is zero, one, or one half. The extra windows let B recognize the occasions when the notch is a perfectly good witness. Over all trials A keeps about 0.549 bits of mutual information with the write and B keeps 0.750, despite the tied score.

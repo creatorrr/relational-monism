@@ -49,11 +49,11 @@ Higher orders did tell us where to look when there was a hidden parity to find. 
 
 Away from those deliberately constructed examples, the advantage disappeared. Five ways of dividing the spin chain picked the same cut. In the AND register, pairs already picked the two corners that the triple terms selected.
 
-For the fed register, counting neighbors was enough to describe the outcomes. Ranking by the size of connected terms without their signs actually put those outcomes in reverse order.
+Counting neighbors ranked the threats to the fed register quite well. Yet with the center written at spacing sixteen, a count of three gives the same prediction for twenty arrangements. In six the center survives and in fourteen it fails. Even the better guess misses six. [Where the neighbors sit](#ch-freedom) settles the tie. Ranking by the magnitudes of the connected terms alone put the outcomes in reverse order.
 
 The spot gave the higher orders a particularly fair invitation. We knew the response to each of twelve weak sources. We added the individual responses and used the sum to make predictions about 22 fresh pairs at five times the calibration strength. It found even the five pairs that would become blind. The signed hierarchy did earn a place in the experiment. It gave an exact account of what remained after the additive fit.
 
-For the late record, carrying the center of the spot forward gave about a fifteenfold improvement over expanding in subsets of sources through third order. The center required two coordinates. There is a qualification worth carrying along with that result. Those subset contrasts used the empty ring as their reference. They belong to the same family of expansions by order, but they differ from the centered cumulants of a uniform ensemble. The direct contest tested the subset expansion.
+For the late position of the spot on the original grid, the two coordinates of its *measured* early center gave about a sixteenfold improvement in mean error on the sixty test patterns. If we had to predict before the trial, our best forecast on that grid used both ideas. We used terms through triples to estimate the center and then followed its motion. On the finer grids a direct expansion through triples did about as well. These expansions measure changes from an empty ring. A cumulant centered on a uniform ensemble would answer a different question.
 
 Two promising questions still await a fair trial. Given equal budgets, would the hierarchy pick better detectors in a continuous field? Could it find a useful object in a field without anyone pointing to the neighborhood first? The examples in hand establish neither result.
 

@@ -30,7 +30,7 @@ The majority vote answered a question about the original direction. The same spi
 With four plus signs the majority is positive and the product is positive. Reverse the first one. In the string − + + + the majority is still positive while the product is negative. A single reversal always flips the parity. Overturning the majority of a well-ordered large magnet takes many reversals, at a rate set by the size and the dynamics.
 :::
 
-In a 16-spin model, parity falls to the test threshold after an estimated 0.60 sweeps. The majority takes about 274. With 144 spins, parity reaches the threshold sooner still, after roughly 0.05 sweeps. The majority remained above threshold as far as the last reading at 60,000 sweeps. Increasing the size has lengthened one memory and shortened the other.
+In a 16-spin model, parity falls to the test threshold after an estimated 0.60 sweeps. The majority takes about 274. With 144 spins, parity reaches the threshold sooner still, after roughly 0.05 sweeps. The majority remained above threshold as far as the last reading at 60,000 sweeps. In these runs the larger magnet kept one memory longer and lost the other sooner. [How closely can we date the crossing?](#room-magnet-trial)
 
 There is another wrinkle in the question “What is the parity?” We ought to ask *when*. Someone who sees 143 spins can guess the last one and give the present parity correctly about 96.5% of the time. In a separate test a decoder saw all 144 spins after ten sweeps and was asked for the *initial* parity. It succeeded just 51.6% of the time. A nearly complete view is quite useful for the present-tense question. A complete view ten sweeps late supplies almost nothing for the past-tense one.
 

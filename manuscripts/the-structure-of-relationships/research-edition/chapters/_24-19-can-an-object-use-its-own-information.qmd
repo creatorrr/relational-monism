@@ -8,7 +8,7 @@ The choice matters because the noise comes in two forms. Recall [Chapter 11](#ch
 
 There are three components besides the environmental switch. A sensor records its position. A controller receives the signal and selects an encoding. The bit occupies whatever storage the controller last chose. Unplugging the sensor is a tempting test. But then the controller would lose both the news of the present noise and the activity of moving the bit. If performance worsened, which loss mattered?
 
-Let the controller listen to a sensor recording from an independent run. The recorded switch changes at the same average rate. The controller can follow its usual rule, and it will move the bit just as often. What the playback has lost is the timing of the changes *in the current run*. Sometimes its reading agrees with the live switch by chance. Sometimes it recommends just the wrong storage.
+Let the controller listen to a sensor recording from an independent run. The recorded switch changes at the same average rate. The controller can follow its usual rule, and over many trials it will move the bit just as often on average. What the playback has lost is the timing of the changes *in the current run*. Sometimes its reading agrees with the live switch by chance. Sometimes it recommends just the wrong storage.
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### A trial in which the two signals disagree {#a-trial-in-which-the-two-signals-disagree .unnumbered .unlisted}
@@ -24,22 +24,24 @@ Read the bit after five time units and compare it with the one originally writte
 
 ### What five units bought
 
-The table gives the recovery probabilities and their conversion into certainties using [Chapter 13](#ch-forget-or-reader). For example, $2(0.819)-1=0.638$. A tested decoder gives a lower bound on certainty. It reaches equality if the decoder is optimal.
+Use the two triples of [Chapter 11](#ch-two-fading-memories). The switch turns their shared clock on or off, starting with equal chances and changing position at independent exponential intervals of mean one time unit. The private clocks keep running. We give the controller an ideal transfer, instantaneous and lossless. The live controller uses agreement when the shared clock is on and a single triple when it is off. The replay controller follows exactly the same rule on an independent switch history.
+
+Write a fair bit at the start. At time five the decoder knows which storage to read. For success probability $p$, its score $2p-1$ gives a lower bound on [certainty](#ch-forget-or-reader), with equality for an optimal decoder. The table gives the model predictions, rounding the probabilities to the nearest tenth of a percent and the bounds down to three decimals.
 
   Storage method                Correct recovery   Certainty at least
   ----------------------------- ------------------ --------------------
-  Fixed single-group encoding   62.2%              0.244
+  Fixed single-group encoding   62.2%              0.243
   Fixed agreement encoding      77.4%              0.548
   Immediate live sensing        81.9%              0.638
-  Independent replay            68.3%              0.366
+  Independent replay            68.3%              0.365
 
 []{#fig-live-replay}
 
-![[Figure 48.]{.figno} Recovery of the bit after five time units under the four arrangements. The controller is equally active with the live sensor and with the replay.](media/file47.png){fig-alt="Figure 48. Recovery of the bit after five time units under the four arrangements. The controller is equally active with the live sensor and with the replay."}
+![[Figure 48.]{.figno} Recovery of the bit after five time units under the four arrangements. The live signal and the replay produce the same average rate of switching.](media/file47.png){fig-alt="Figure 48. Recovery of the bit after five time units under the four arrangements. The live signal and the replay produce the same average rate of switching."}
 
-The best fixed policy recovered 77.4% of the bits. A live signal improved the rate by 4.5 percentage points. Following the replay cost 9.1 points relative to the same fixed policy. Together these make the 13.6-point difference between immediate live sensing and independent replay. The controller was equally busy in the two runs.
+With the live sensor the controller gains about 4.5 percentage points over the best fixed policy. With the replay it loses about 9.2. Using the unrounded probabilities gives a gap of about 13.7 points. The number of moves has the same distribution in both runs.
 
-This device **[uses](#g-use){.term}** a record. We selected the bit, sensor and policy in advance. Changing the reading under matched conditions changed both the controller’s choice and the prospect of recovering the bit. There is a quantitative limit to what the two success rates could tell us about the sensor. Assume the full replay stream has the marginal distribution of the live sensor, is independent of the exogenous environmental history, and feeds the same downstream mechanism. Under those assumptions, the relative entropy between the live and replay joint laws equals the mutual information between environment history and sensor stream. Passing the joint data through the recovery test cannot increase relative entropy. Treating the measured success rates as the probabilities in the calculation gives at least 0.0682 bits per trial about the conditions for keeping the bit. [Note L](#note-l) gives the derivation.
+This device **[uses](#g-use){.term}** a record. We selected the bit, sensor and policy in advance. Changing the reading under matched conditions changed both the controller’s choice and the prospect of recovering the bit. There is a quantitative limit to what the two success rates could tell us about the sensor. Assume the full replay stream has the marginal distribution of the live sensor, is independent of the exogenous environmental history, and feeds the same downstream mechanism. Under those assumptions, the relative entropy between the live and replay joint laws equals the mutual information between environment history and sensor stream. Passing the joint data through the recovery test cannot increase relative entropy. Using the model probabilities before rounding gives a lower bound of about 0.069 bits per trial about the conditions for keeping the bit. [Note L](#controller-recovery-rates) gives the calculation.
 
 []{#work-alongside-replay}If we built the controller, we could put a meter on its power supply and ask how much work each policy cost per trial. Two controllers could draw the same power and put the bit in different places. We would still need to read the bit at the end. [Note L describes the work and heat measurements we could make alongside a replay.](#controller-energy-comparison)
 
@@ -71,7 +73,7 @@ On the chemical sheet, the open question is closer to home. A trace of a first c
 #### In the notebook {#in-the-notebook-18 .unnumbered .unlisted}
 
 Kept
-: Matched changes in a record can establish what a process uses it for. Live and replayed controllers moved the bit equally often, yet recovered it 81.9% and 68.3% of the time, respectively.
+: Matched changes in a record can establish what a process uses it for. Live and replayed controllers made equally many moves on average, yet recovered the bit 81.9% and 68.3% of the time, respectively.
 : The switch was a common cause of the sensor reading and the bit’s fate. Playback interrupted one route while preserving the other.
 : Walking flies slowed and turned when their internal heading estimate was changed. This is observed behavior. A replayed route between two readers making a joint decision is a proposed experiment.
 

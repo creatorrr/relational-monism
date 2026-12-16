@@ -31,11 +31,11 @@ If the person preparing the coins chose their rule with a fair toss, a reader of
 
 ### Which coin determines which? {#parity-and-grammar}
 
-We have described a preparation in which A and B are tossed first. A visitor who arrives after the preparation can write the rule as $c=ab$. The visitor could equally write $a=bc$ or $b=ac$. All three are the same constraint, $abc=+1$. Nothing in that constraint singles out a coin as the agent or the recipient of an action.
+Go back to the rule that makes the product positive. You toss A and B and set C. I arrive after you have covered B. Can I tell which way B lies? Can I tell which coin you set last?
 
-Apply our [three rules of consideration](#rules-of-consideration). The coins, the preparer, the hand and the visitor are the organizations here. During preparation, the preparer inspects two coins and sets the third. During inspection, light from the exposed faces reaches the visitor's eyes. The visitor has access to A and C, not to the covered face of B. The reader who knows the rule has a further ground, perhaps an earlier instruction retained in memory. That reader's relevant extent includes the instruction, the interval of retention and this inspection. The rule alone does not specify any of these encounters or their order.
+Before you began, you told me which product to expect. I remember your instruction. Now I can see A and C, and by the time you ask for my answer I know the hidden sign, $b=ac$. You could uncover B and let me check. Even with all three coins in view I should still have no idea which you set last, unless I knew something more about your way of preparing them.
 
-There is a difference between the statement that A and B were used in setting C and the statement that their product equals C. The former needs the history of the preparation; the latter is a relation among the three signs. If we replace the verb “determines” with the constraint itself, we can see what extra facts we would need to put a direction back into the sentence.
+The rule $abc=+1$ lets us write $c=ab$, $a=bc$ or $b=ac$. You used the first of these equations to set a coin. I used the third to find out what lay under your hand. The [three questions](#rules-of-consideration) have given us two quite different uses of the word *determines*. Only the history of the preparation tells us which coins you looked at before you set the last one.
 
 The pair residuals we learned to write in [Chapter 2](#ch-two-cards) are all zero here. Yet three independent tosses give +++ a chance of 1/8 and our positive-product rule gives it 1/4. We can write down the departure. The question is what we would have to subtract if there were also some agreement between the pairs.
 

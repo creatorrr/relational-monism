@@ -123,7 +123,7 @@ Words
 : New: [connected](#g-connected); revised: [residual](#g-residual) (sense 2).
 :::
 
-[^sor-04-1]: *A Bell state.* A Bell state is a particular way of preparing two spins together. Neither spin has a definite direction of its own, yet the two results are perfectly related whenever both are measured along the same axis. It is named after John Bell, who showed that the full pattern of such correlations, including detector settings at intermediate angles, cannot be produced by spins that each carry answers written in advance.
+[^sor-04-1]: *A Bell state.* Either spin of a Bell pair gives a fair sign along any axis. For the state in [(1)](#eq-bell) the signs agree along X or Z and are opposite along Y. On a common axis halfway between X and Y, all four pairs of signs occur with probability one quarter. The state takes its name from John Bell, who showed that the full pattern of correlations for independently chosen settings cannot be reproduced by local instructions fixed in advance and independent of those choices.
 
 [^sor-04-2]: *The bracket notation.* The symbol \|0⟩ is a label and nothing more, read “ket zero”. It names a state the way a tag names a jar. Two labels written together, as in \|00⟩, name the state of two spins: the first is in state 0 and so is the second.
 

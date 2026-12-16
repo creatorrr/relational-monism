@@ -58,7 +58,7 @@ A related clinical finding is extinction. A patient may report a stimulus on eit
 
 ### How would a reader know it had lost something?
 
-Place a lamp beside the difference meter and arrange for a tilt to light it. The lamp is dark. Perhaps the sheet lay flat. Perhaps someone unplugged the meter. Watch it on a second perfectly calm day and the ambiguity remains. The failure of a channel and the reading of zero through a healthy channel can say precisely the same thing.
+Place a lamp beside the difference meter and arrange for a tilt to light it. The lamp is dark. Perhaps the sheet lay flat. Perhaps someone unplugged the meter. Watch it on a second perfectly calm day and the ambiguity remains. The failure of a channel and a zero on a healthy channel can say precisely the same thing.
 
 Give a monitor independent access to a calibrated pulse that tilts the sheet. Now it has two records of its own. A tilt ought to have reached the meter at a particular time, and the meter produced zero. The monitor can pass that discrepancy on. On a trial with no test tilt, the healthy and disconnected meters agree again. Suppose the monitor receives its pulse record from a tape of yesterday’s test. The same two entries could then appear while today’s sheet lay flat and the meter worked. A separate record from the apparatus that actually tilted the sheet would give the monitor grounds to attribute the silence to this trial’s meter, if the remaining checks ruled out other faults.
 
@@ -98,7 +98,9 @@ We could test the effect of history using the same pair of boxes from Chapter 28
 
 Draw a second chair up to the workshop desk. This morning one person saw the door open and recorded the time on the left. Someone else entered the maintenance shifts on the right. At noon they consult both pages and call the team that was on duty. The time of the opening alone would not have told them which team to call. The list of shifts alone would not have supplied the missing time.
 
-Imagine the same conversation, the same call, and a slip in an envelope bearing the name of the team. A third person worked the answer out beforehand. At noon the two people simply opened the envelope. Alter the recorded time so it falls in the other shift, leaving the schedule and both people’s memories alone. The envelope gives the old answer. The live consultation sends the call somewhere else. The original call fitted both histories, much as a reading of zero on the force gauge fitted both springs.
+Leave the date off the shift list. It might be yesterday’s. Both people could have copied their entries without a single mistake and still call the wrong team. Have the first person record the date as well as the hour. Have the second copy the duty date from the roster. At noon they check the dates against each other. They can now catch that particular mistake. The dates were on the pages all morning. The first comparison took place at noon.
+
+Imagine the same conversation, the same call, and a slip in an envelope bearing the name of the team. A third person worked the answer out beforehand. At noon the two people simply opened the envelope. After the slip has been sealed but before noon, alter the recorded time so it falls in the other shift. Suppose the person who saw the door open has forgotten the hour. In the live consultation the written time is now their only clock record. The envelope gives the old answer. The live consultation sends the call somewhere else. The original call fitted both histories, much as a reading of zero on the force gauge fitted both springs.
 
 []{#fig-notebook-routes}
 
@@ -126,7 +128,7 @@ One of the routes through this afternoon’s workshop leads to the person who sa
 #### In the notebook {#in-the-notebook-32 .unnumbered .unlisted}
 
 Kept
-: A report shows that some route produced it. Which route is shown only by a change made along one. A broadcast and a relay give the same pages until the first record is altered.
+: A broadcast and a relay can give us identical pages. Altering the first entry tests the wiring. To tell which wiring was in use yesterday we also need evidence that bears on yesterday.
 : The narrator is a role in a network of readers. It reads other readers and speaks for the organization without encompassing it.
 : A lost route need not appear as a gap. A sheet that never tilts and a sheet whose tilt cannot reach the report give the same account. Noticing a loss takes a further route that separates failure from absence.
 : Four changes can come apart: losing a distinction, losing access to it, losing the capacity to notice the loss, and constructing an account of what remains.

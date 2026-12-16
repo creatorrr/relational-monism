@@ -60,6 +60,16 @@ Prepare three switches with independent fair signs. In a second preparation choo
 
 If $V$ is part of $U$, write $r_{UV}$ for restriction in the first model and $r'_{UV}$ in the second. Maps $f_U$ and $f_V$ must satisfy $f_V\circ r_{UV}=r'_{UV}\circ f_U$. A match made on the larger extent must give the same answer about the smaller one as a match made there directly. For a cover by smaller extents, compatibility on shared parts and existence of an extension to the whole are separate requirements. To get uniqueness, the retained relationships must distinguish the possible wholes up to physical congruence. In the switch example, the product is a reading that the cover lacks.
 
+Consider an empty region inside a coil. In two trials the current has settled before noon and stays fixed until one. The magnetic field in the region is uniform and vertical, of strength $B$ or $2B$. The operator records the chosen current and the trial number before noon. At one an inspector receives that entry. With a calibration retained from the morning and grounds for excluding other fields and changes of current, she can infer the strength. No probe entered the region during the hour.
+
+Take a cylinder of cross section $S$ wholly inside the region, with its axis vertical. On each time slice orient both ends upward and the side outward. Maxwell’s equation for magnetic flux \[[126](#ref-magnetic-flux)\] requires
+
+$$
+\Phi_{\mathrm{top}}-\Phi_{\mathrm{bottom}}=-\Phi_{\mathrm{side}}.
+$$
+
+In either trial the net side flux vanishes. Could the lower end have flux $BS$ and the upper end $2BS$? That combination would require net inward side flux $BS$. The exclusion follows from a law that also applies to nonuniform fields. A list of our two uniform preparations alone would give no such reason. This is a constraint across the cylinder at one time. It tells us neither that the lower end acted on the upper nor whether the conditions on what can adjoin the lower portion count as part of that portion’s *own* organization.
+
 Physical exhaustiveness proposes that wherever two situations differ physically, some physical relationship or constraint also differs. To use local descriptions to test that idea, we must give independent grounds for counting two realizations as physically different and for the proposed way of comparing their relationships. If our descriptions span only a cover, what would settle complete agreement is a single compatible correspondence preserving all the cross-part constraints. If every difference in the complete organization makes the organizations at some extent in the family noncongruent, we can write the conjecture as $s\not\equiv_{\mathrm{phys}}s'\Rightarrow\exists U:\mathcal O_U(s)\not\cong\mathcal O_U(s')$. Without that premise we must compare the whole family with its restrictions. Defining physical sameness from the start as agreement of our chosen charts would remove the question we set out to investigate. [Return to the claim about the whole room.](#why-put-so-much-weight-on-relationships)
 
 #### What could distinguish two accounts? {#testing-rival-forms}

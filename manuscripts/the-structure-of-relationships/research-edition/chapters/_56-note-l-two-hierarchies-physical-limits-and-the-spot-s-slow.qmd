@@ -1,6 +1,6 @@
 ## Note L · Two hierarchies, physical limits and the spot’s slow dynamics {#note-l}
 
-This note supplies the calculations behind the fourth card ([Chapter 4](#ch-orders)), the limits on hiding a quantum state, the two hierarchies of the register, the comparison of binary readers, and the new explanation of the late spot record. The source of the numerical follow-up is `research_sources/SoR_left_on_the_table.zip`; its numbered scripts and original output files are preserved unmodified. These are calculations on the supplied models, not new observations of a biological or laboratory specimen.
+This note supplies the calculations behind the fourth card ([Chapter 4](#ch-orders)), the limits on hiding a quantum state, the two hierarchies of the register, the comparison of binary readers, and the new explanation of the late spot record. The original numerical follow-up is in `research_sources/SoR_left_on_the_table.zip`; its numbered scripts and original output files are preserved unmodified. These are calculations on the supplied models, not new observations of a biological or laboratory specimen.
 
 ### What smaller marginals determine
 
@@ -46,13 +46,17 @@ There is an exact connection to cumulants for the straight, simple horizontal lo
 
 For finite classical experiments on two hypotheses, with unrestricted stochastic translation and worst-case total-variation deficiency as in [Note H](#note-h), the testing characterization of deficiency for dichotomies gives the largest positive difference of the optimal binary success curves over priors. It is an established comparison theorem \[[42](#ref-blackwell1953)\], not a new result from the simulations. In the notch the largest gap is $0.95-0.80=0.15$ at prior 0.2. For the rescaled history norm, both readers give $4(0.2)(0.8)(0.75)=0.48$; the norms of the prior-weighted difference operators are 0.60 and 0.90. The connected subtraction removes a first-order term needed to make that decision. `03_binary_history_curve.py` compares the theorem’s curve with linear-programming deficiencies for 2,000 random pairs (agreement about $2.3\times10^{-10}$). For two qubit record states, the Alberti–Uhlmann criterion uses all prior-weighted trace norms to characterize exact channel convertibility \[[44](#ref-alberti1980)\]. Do not extend the finite classical numerical deficiency formula to general quantum outputs, or the qubit exact-ordering criterion to arbitrary higher dimensions.
 
-For the controller comparison of [Chapter 19](#ch-use), let $P_{ES}$ be the live joint law of an exogenous environment history and full sensor stream, and let replay give $P_EP_S$. If the downstream response is the same stochastic channel in both conditions, including the conditional recovery test, the data-processing inequality gives
+[]{#controller-recovery-rates}To reproduce the [controller table](#ch-use), follow the correlation of the stored sign with its initial value. From [(21)](#eq-parity-decay), a single triple loses correlation at rate 0.06 with the shared clock off and 0.56 with it on. Agreement loses correlation at rate 0.12 in either setting. Changing the encoding preserves the current sign, including any error.
+
+Let $G$ have rows $(-1,1)$ and $(1,-1)$ in the order off, on. For each initial switch state let $a_i(t)$ be the expected signed score after time $t$. Conditioning on the first short interval gives $a'=(G-\operatorname{diag}r)a$ with $a_i(0)=1$. For the two fixed policies and the live controller respectively use $r=(0.06,0.56)$, $(0.12,0.12)$ and $(0.06,0.12)$. For replay use $G\otimes I+I\otimes G$, indexing first by the actual switch and then by the recorded one, with $r=(0.06,0.12,0.56,0.12)$. Average the entries of $a(5)$ over the equally likely starts, add one and divide by two. The live and replay probabilities $p$ and $q$ are about 0.819460 and 0.682663.
+
+For the information bound let $P_{ES}$ be the live joint law of an exogenous environment history and full sensor stream, and let replay give $P_EP_S$. If the downstream response is the same stochastic channel in both conditions, including the conditional recovery test, the data-processing inequality gives
 
 ::: {#eq-sensor-information .display-equation}
-$$I(E:S)=D_{\mathrm{KL}}(P_{ES}\|P_EP_S)\geq D_{\mathrm{KL}}(\operatorname{Bern}(.819)\|\operatorname{Bern}(.683))\simeq0.0682\ \text{bits}.$$ [(93)]{.eqno}
+$$I(E:S)=D_{\mathrm{KL}}(P_{ES}\|P_EP_S)\geq D_{\mathrm{KL}}(\operatorname{Bern}(p)\|\operatorname{Bern}(q))\simeq0.06902\ \text{bits}.$$ [(93)]{.eqno}
 :::
 
-*In words.* Under these assumptions, the difference in recovery rates is evidence of at least that much information in the sensor stream about the environment per trial. The stream need not contain the protected bit. The inequality treats the reported rates as exact probabilities, not as a finite-sample confidence bound. If the downstream policy changes the environment, the exogenous history and shared mechanism must first be specified so that the product-law comparison is justified. Replay is worse than the best tested fixed policy by 9.1 percentage points; live sensing beats that policy by 4.5 points. The full live–replay gap of 13.6 points is not wholly a gain over the best fixed policy.
+*In words.* Under these assumptions, the difference in recovery rates is evidence of at least that much information in the sensor stream about the environment per trial. The stream need not contain the protected bit. Using the rounded table entries 0.819 and 0.683 would give 0.0682 bits. Neither calculation supplies a finite-sample confidence bound. If the downstream policy changes the environment, the exogenous history and shared mechanism must first be specified so that the product-law comparison is justified. Of the 13.7 percentage points separating live sensing from replay, about 4.5 come from the improvement over the best fixed policy. The other 9.2 come from doing worse than that policy on replay.
 
 #### Comparing the energy costs of sensing and replay {#controller-energy-comparison .unnumbered .unlisted}
 
@@ -117,9 +121,24 @@ Each history was then given the same fresh probe, either a disk above the spot, 
   Range for A versus unshifted C across all readings                                       0.646–0.837               0.701–0.873
   ------------------------------------------------------------------------------------------------------------------------------
 
-This is evidence about a particular noisy reader, one pair of histories and three probes in a numerical model. The control shows that the reader could see a displacement when one was present. No matched-center test was run on the quarter-width mesh. The reconstruction did not repeat the third matched history or the sixty held-out source patterns. The comparison with a fly compass remains a proposed experiment.
+This is evidence about a particular noisy reader, one pair of histories and three probes in a numerical model. The control shows that the reader could see a displacement when one was present. No matched-center test was run on the quarter-width mesh. That reconstruction omitted the third matched history. A separate calculation below revisits the sixty held-out source patterns. The comparison with a fly compass remains a proposed experiment.
 
 The supplied archive contains the model and analysis code, the numerical summaries, the resting fields and five late strong-pulse field pairs. For this edition we reran the original-grid equilibrium and spectrum and the matched-center script at both of its resolutions. We independently recomputed the final center from each saved late product field. The fine-grid eigenspectra and the intermediate pulse readings in the first table come from the supplied numerical output. [Return to the grid experiment](#gs-refinement-main) or [the matched-center comparison](#gs-refinement-pair).
+
+#### What can we forecast before a new trial? {#three-spot-forecasts .unnumbered .unlisted}
+
+The separate calculation in the research note [*When does the spot’s early position help?*](https://github.com/creatorrr/relational-monism/blob/main/notes/2026-12-11-spot-predictions.md) used the same twelve disk locations, with the supply lowered by 0.1 per active disk for the first 100 units. Lowerings add where disks overlap. Every method had the same 299 calibration patterns with at most three disks. For each of the 495 four-disk patterns the target was the center at time 2,000. The entries are mean Euclidean errors in original cell widths, with each pattern counted once.
+
+  Spacing   Step    Direct     Estimated center   Measured center
+  --------- ------- ---------- ------------------ -----------------
+  1         1       0.010620   0.001218           0.000812
+  1         0.1     0.010642   0.001218           0.000816
+  0.5       0.1     0.000226   0.000244           0.000033
+  0.25      0.1     0.000217   0.000233           0.000029
+
+For the direct estimate, sum the late centers for the four triples, subtract the sum for the six pairs, add the four singles and subtract the empty pattern. For the middle column of forecasts apply that rule at 300 instead. Carry this estimate forward with a polynomial of total degree five in the two center coordinates, fitted by least squares on the calibration runs, with 21 coefficients per output coordinate. The last column uses that same map with the exact simulated center at 300 on the new trial. Only this last forecast requires access during the test run. Equal numbers of training runs still allow different fitting costs.
+
+On the original sixty test patterns the direct and measured-center errors were 0.012517 and 0.000774 at unit spacing and step. At quarter spacing and step 0.1 they fell to 0.000251 and 0.000032. These are errors in a deterministic simulation. No camera has yet had to locate the center in a noisy image. [Return to the clocks of the grid.](#gs-refinement-main)
 
 ### A record written and a record revealed
 
@@ -206,6 +225,16 @@ For the circuit comparison every input wire carries its sign at time zero. Wirin
 If someone may inspect the freshly dealt cards before the timer starts, a stored parity bit settles the next shift’s question with one query. That changes the inputs available to the reader. Training a reader on independent *earlier* deals does nothing to pick the missing sign on a fresh deal. A secret key illustrates a different restriction. Encode a fair message $H$ as $C=HK$, where $K$ is a fresh, independent fair sign. Every message gives precisely the same law for $C$. The ciphertext alone carries zero Shannon information about the message even with unlimited time. Give the reader $K$ as well and the product $CK$ recovers $H$. This one-bit example has Shannon’s perfect-secrecy property. [\[94\]](#ref-shannon-secrecy)
 
 The card scores above follow exactly from the stated preparation. A score estimated from a finite run measures the performance of the reader actually tried and has sampling uncertainty. It takes a separate argument to show that no other permitted reader could do better. Xu and colleagues ask a related question about a specified family of probabilistic predictors. Their predictive $\mathcal V$-information is the reduction in the family’s best *expected logarithmic loss* when it receives the input. The card experiment scores right and wrong answers under a query deadline. A success percentage on that task cannot be read off as a value of predictive $\mathcal V$-information. [\[93\]](#ref-usable-info)
+
+#### When the calibration arrives after the spin {#late-calibration .unnumbered .unlisted}
+
+At tick 0 a technician sets a lever $x$, a reversing switch $k$ and an axis $b$ by independent fair choices. The first two are bits and the axis is $Z$ or $X$. The technician prepares one spin in the eigenstate labeled $x\oplus k$ along $b$ and keeps the two calibration labels $(b,k)$ with the trial number. An inspector knows the design at 0, receives only the spin at 1 and the matching labels at 2, and must either give $x$ or withhold at 3. Assume ideal delivery and operations. This is a version of discrimination with information supplied after measurement \[[125](#ref-late-information)\]. We ask how often the inspector can answer without ever making an error.
+
+With a quantum memory the inspector can keep the spin until 2, measure along $b$ and undo the reversal. A classical record suffices too if the axis arrives *before* the measurement. Suppose instead that the inspector must finish measuring at 1 and keep only a classical outcome. Measuring along $Z$ and answering only on the $Z$ trials succeeds on half the trials.
+
+To see why this is best, take any nonzero effect $E$ of the measurement at 1. For its outcome to settle the answer when the labels arrive, $E$ must give zero probability to one of the two candidate states in the announced basis. Positivity puts that vector in its kernel. A nonzero effect on a qubit cannot annihilate a vector from each of the two bases, since they would span the space. And for either basis the average state is $I/2$, so the outcome leaves the two axes equally likely. At most half its occurrences can yield an exact answer. The same argument applies to general outcome spaces by grouping outcomes according to the answers given for the four possible label pairs.
+
+For every setting there is a measurement that would settle the question. The inspector needs *one procedure* that can be followed from tick 0, with each choice made on the evidence then in hand. [Return to the deadline.](#reading-deadline)
 
 #### Which translator can reach the output in time? {#budgeted-decoders .unnumbered .unlisted}
 

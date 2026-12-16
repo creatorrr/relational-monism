@@ -254,6 +254,8 @@ A nonempty fiber contained in $E$ settles the claim within these premises. If $L
 
 Two useful set operations follow immediately. If a relay sends the deterministic message $z=f(y)$, every history giving $y$ also gives $z$. The fiber can grow as detail is dropped. If both records $y,z$ reach one reader, the surviving histories are the intersection of their two fibers. Independence is unnecessary for this intersection. On a common history space, one deterministic record can reproduce another by a mathematical translator exactly when its partition into fibers refines the other’s. That translator may take longer to run than the reader has.
 
+The last intersection assumes that the two records refer to the same history in the way claimed. If two unlabeled slips could have changed places, include both assignments among the histories before taking the intersection. A pair of reports that fit no history together calls at least one premise into question. A wrong pairing can explain the clash even when each report is accurate.
+
 #### What survived the stroke? {#pin-evidence .unnumbered .unlisted}
 
 Imagine arriving at the [pin boards](#pin-boards) after the catches have relaxed. You know the press made one full stroke with A locked. Leave A covered for a moment. The technician wrote 1 for a projecting pin and 0 for a recessed one. Her entry for B reads 1111. The pins now show 0101. You can infer that the first and third catches took the load. The entry about B alone was compatible with all sixteen load patterns. Had the technician written down both settings in advance, we could have predicted the loads before the boards met. Even the two entries together would leave open whether anyone closed the press.
@@ -261,6 +263,12 @@ Imagine arriving at the [pin boards](#pin-boards) after the catches have relaxed
 Now uncover A and cover the entry about B instead. A is locked at 1010. B could have started at 0111 and finished at the same 0101. The first catch would have gone free. The [pin equation](#pin-perspectives) leaves four possible load patterns. Either of the two recessed pins on B might already have been in or might have been pushed in during the stroke.
 
 Imagine fitting each catch with a strip that darkens when the catch bends. On a fresh trial we could test the difference between the routes by loading the first catch with B removed. Its strip would darken and B’s pins would stay where they were. In the original press the same contact pushed the pin and strained the catch. The pin and the preparation entry together let us infer the load. The strip would carry a trace of the strain itself.
+
+[]{#disabled-pin}Now follow just the second pin. Before the stroke the inspector sees it out, checks the wiring and keeps the trial number. The operator sets its partner under cover. During the scheduled stroke the drive either works normally ($s=1$) or is disabled ($s=0$). The inspector returns after release and sees only the retained extension $y$, with 1 for out. Let $a=1$ mean the partner projected. All four combinations are possible. The inspector knows which of two presses was used.
+
+In the first press, $y=1-sa$. In the second, a separate actuator pushes this pin in whenever the drive is disabled, giving $y=s(1-a)$. It never touches the pin on a working stroke. On both live alternatives the pin has exactly the same history of loads and positions in the two presses. Yet an extended pin certifies a working stroke against a recess only in the second. In the first it could have stood idle.
+
+Suppose we judge what the pin read on a working stroke solely by its response on that stroke and the corresponding working stroke with the partner changed. We must give the same verdict for both presses. If instead the decisive test is whether the inspector can certify a live recess from the final position, the verdicts differ. We cannot use both tests as definitions of the same thing. [Return to the untouched pin.](#pin-boards)
 
 #### Which uncertainty could change the answer? {#claim-defeating-histories .unnumbered .unlisted}
 
@@ -278,7 +286,7 @@ An attainable mark establishes $E$ exactly under $G$ when this set is empty. For
 
 The conclusion still depends on our grounds for the joint space. If an overlooked fault is found tomorrow, we must put it on the list and ask whether yesterday’s mark still settles the claim. For a graded test we can bound the false-affirmation rate across the credible apparatus models, including models in which a gap might occasionally light the lamp. That bound concerns the performance of the procedure. A light traced to this assembly can favor a connection even when a gap remains possible. How often would each housing light the lamp under the wirings still in question? If a switch might have reversed its indication, the technician could compare the display with a reading taken on the housing side of the switch. [Note H](#gauge-agreement-network) works through a shared fault that comparisons among the gauges can miss.
 
-Under the proposed readership principle, warrant for asserting that an organization exists requires an actual physical route carrying evidence about it. Write $W(r,e,E\mid G)$ for this warrant and $\Gamma$ for a route that actually delivered the evidence. The principle has the direction
+The proposed readership principle makes two claims. Establishing that an organization exists is itself a reading. And the reader’s warrant for that claim requires an actual physical route carrying evidence about it. The formula below states only the second claim. Write $W(r,e,E\mid G)$ for this warrant and $\Gamma$ for a route that actually delivered the evidence. The principle has the direction
 
 $$ W(r,e,E\mid G)\ \Longrightarrow\ \exists\Gamma\;\mathrm{Evidence}(\Gamma,E,r,e\mid G). $$
 

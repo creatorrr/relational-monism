@@ -90,6 +90,15 @@ Keep three equally spaced snapshots of the first catch, with the middle one take
 
 [Return to the two boards](#pin-boards) · [What survived the stroke?](#pin-evidence)
 
+[]{#zero-at-the-shaft}For the [difference meter](#try-it-find-the-blind-direction), let $L,R$ be the two edge displacements and $q$ the shaft displacement. Reset the meter and displace the edges slowly. An inspector watches the pointer settle, copies its value before release and keeps the entry. She knows the calibration $2q=L-R$ and can measure the holding forces but cannot see inside. Compare these two elastic energies for $k>0$,
+
+$$
+\frac{k}{2}(q-L)^2+\frac{k}{2}(q+R)^2
+=k\left(q-\frac{L-R}{2}\right)^2+k\left(\frac{L+R}{2}\right)^2.
+$$
+
+On the left, two springs act on the shaft. On the right, ideal levers let one spring respond to the difference at the shaft and another to the mean edge displacement alone. Both expressions give the same derivatives with respect to all three coordinates. At $L=R=d>0$ the free shaft settles at zero. In the first meter each spring pulls on it with force of magnitude $kd$. In the second, the spring on the shaft is relaxed. A record of the loads in the separate springs during the hold would distinguish the mechanisms. [Return to the sheet.](#try-it-find-the-blind-direction)
+
 ### What each spin can read about the other {#reciprocal-spin-reading}
 
 Prepare a spin $V$ pointing along $x$. A second spin $W$ can be prepared up or down along $z$. We want to know what the first can read about the second. Leave the initial state of the recipient fixed while varying the source. In a general experiment, write $\nu$ for that recipient state, $w$ for an allowed source state and $\mathcal E$ for the common joint evolution. Afterward the recipient retains

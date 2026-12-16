@@ -18,7 +18,9 @@ One shared pulse gives $(-A)(-B)=AB$. If both signs have just gone from plus to 
 
 We can ask how long each of our three possible records lasts. Give the two private clocks rates $\alpha$ and $\beta$, and the shared clock rate $\gamma$. From [(21)](#eq-parity-decay), the correlation of A with its starting sign decays as $\exp[-2(\alpha+\gamma)t]$. Both clocks that can flip A enter the rate. For B it is $\exp[-2(\beta+\gamma)t]$. For the product we get $\exp[-2(\alpha+\beta)t]$. We could run the shared clock as fast as we pleased. Its rate would still never appear in the lifetime of the product.
 
-The two-triple model of [Chapter 9](#ch-empty-memory) gives a sense of the size of the effect. After five time units, a receiver recovered individual starting signs about 53% of the time. Reading the agreement bit succeeded about 77% of the time. In [Chapter 8](#ch-outlives-parts) we followed a relationship as it changed carriers. Here we have deliberately entrusted a message to a relationship because the noise treats that relationship more gently than it treats either carrier.
+Why did we get 87 percent in [Chapter 9](#ch-empty-memory)? Our two signs here are the *products* on the wired triples 1, 2, 4 and 3, 5, 6. Each product reverses at rate 0.03. Now fit one more clock. At rate 0.25 it flips sites 4 and 3 together, one in each triple. Both products change sign at every tick of that clock.
+
+Cover the starting record again and try to recover it at time five. Either product on its own now gives the right starting sign only $(1+e^{-2.8})/2$ of the time, about 53%. Their agreement still gives the right answer to the question “Did the products agree at the start?” about 77% of the time, since $(1+e^{-0.6})/2$ is unchanged. Hearing the new clock tick tells you that each product has reversed. You can leave your pencil where it is in the column for agreement.
 
 ### Finding where the protection lies
 

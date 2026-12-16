@@ -44,9 +44,13 @@ I would say it did, while the first and third catches bore the load. Had we tuck
 
 If you came in now, you might well take B for the only reader. [Could you still work out which catches on A took the load?](#pin-evidence)
 
+Leave only the second pin on B out and close the press again against the same row on A. This time no tips touch. You watch the frame reach the stop. While the boards are together you can see where the projecting pin has gone. It occupies the very space its partner would have needed. When the boards come apart, the pin is still out. Someone who missed the stroke could find the same row on B if the press had stood idle all afternoon.
+
+You have grounds for saying that A’s second pin was recessed. Did B’s second pin itself read that recess? I am less sure. Turn the question around. Leave a pin on A projecting and tuck its partner away before the stroke. The catch stays unloaded. Whatever we decide about the untouched pin, we owe an account of the unloaded catch too. [A small change in the drive shows why your evidence cannot by itself decide the question.](#disabled-pin)
+
 ### Two readers of one sheet
 
-The two boards read one another. Let us now give two readers access to the very same motion. Imagine a flexible sheet with a spring-loaded meter at each of two fixtures. The left and right edges can rise or fall independently by one unit. One fixture drives its meter according to the sum of the two displacements. The other drives its meter according to their difference, left minus right. Their needles settle back to zero after the pulse. For now we look while the sheet is moving.
+At the first and third pins of our original trial we could feel a push. What happens when two pushes cancel? Imagine a flexible sheet with a spring-loaded meter at each of two fixtures. The left and right edges can rise or fall independently by one unit. One fixture drives its meter according to the sum of the two displacements. The other drives its meter according to their difference, left minus right. Their needles settle back to zero after the pulse. For now we look while the sheet is moving.
 
   ---------------------------------------------------------------------------------
   Motion of left edge   Motion of right edge   Sum meter         Difference meter
@@ -71,6 +75,8 @@ With just the sum reading of zero, what difference reading would you supply? The
 :::
 
 We have used the same sheet, the same four motions and the same instant of observation throughout. Each meter has three possible answers, because its two zeroes coincide. Which two motions coincide depends on which meter we read.
+
+Take the difference meter apart while both edges are held up. We might find two taut springs pulling equally hard in opposite directions on its shaft. We might instead find a linkage that takes the difference first, with a single relaxed spring at the shaft. The pointer alone cannot tell us whether the shaft had to bear those two pulls. [Even the forces at the handles can agree.](#zero-at-the-shaft)
 
 []{#pair-of-readings}Sometimes the very distinction we want disappears from *both* readings taken separately. Cover coin A in [Chapter 4](#ch-orders). We tossed A and B independently and set C to show the product of their signs. Whether A fell heads or tails, B alone gives us a fair toss. So does C alone. Bring B and C together and their agreement tells us A was heads, their disagreement that it was tails. A reading can be as small as the strain in one catch. To read this particular sign through these two windows we need a reader with access to both.
 

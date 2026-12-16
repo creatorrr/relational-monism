@@ -58,13 +58,15 @@ Rate–distortion theory gives the best tradeoff between information retention a
 
 ### A gate that writes and unwrites a record {#reversible-register}
 
-Suppose someone has written a bit $a$ in the first register. A gate leaves that register alone and flips the second bit $b$ whenever $a=1$. Apply it twice and every pair returns to its starting position. What the second register reads on the first pass depends on how it was prepared.
+Suppose someone has written a bit $a$ in the first register. A gate leaves that register alone and flips the second bit $b$ whenever $a=1$. Apply it twice and every pair returns to its starting position. What we can recover from the second register after the first pass depends on how it was prepared.
 
 $$ U(a,b)=(a,a\oplus b), \qquad U^{-1}=U. $$
 
 With a blank second register, the two possible inputs $(0,0)$ and $(1,0)$ leave different records there. Its trace distance for the two histories rises from zero to one. Pass the resulting pairs $(0,0)$ and $(1,1)$ through the same gate. The second register now shows zero for either history. The first still holds the bit that lets us reverse the operation. For a source drawn with a specified prior, the change $I(a;b_{\mathrm{out}})-I(a;b_{\mathrm{in}})$ measures gain or loss of information in the second register. With a fair source it is one bit on the first pass and minus one on the second. For a source with several distinctions, the information total alone cannot tell which of them survived.
 
 []{#transfer-to-a-fair-register}Prepare the second bit with an independent fair toss. For the controlled flip, its output is now fair under either source alternative, so the record distance stays zero. An exchange of the two bits on this same preparation gives distance one at the second register. We can read the source bit there even though the first register now holds the outcome of the toss. The reference spin in [Chapter 8](#ch-outlives-parts) lets us follow a similar transfer in which the evidence travels in a relationship between spins.
+
+There is a way to recover $a$ even in the fair controlled-flip trial. Let an observer copy the classical bit $b$ just before the gate acts, keep the copy and compare it with the output immediately afterwards. The exclusive or of the two entries is $b\oplus(b\oplus a)=a$. An observer who first arrives at the output lacks the earlier entry. Giving the first observer a memory changes what the observer can tell us, while the final bit in the register is still fair. [Note J](#note-j) treats the corresponding distinction in a trajectory.
 
 A retained record raises a further question about the wait between gates. Fix the source alternatives and the permitted readout. Let $d_R(t)$ be their record distance at time $t$. A record of specified strength $d_0>0$ survives for $\tau$ after acquisition at $t_0$ if
 

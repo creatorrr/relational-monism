@@ -108,7 +108,7 @@ These are the words to which the book gives a meaning of its own. Several were g
 : *[Chapter 12](#ch-look-alikes).* Two preparations are look-alikes for a reader when the reader’s records of them match, exactly or within a stated threshold. The relation involves the reader as well as the pair. Metamers in color vision are look-alikes for the eye under one lamp.
 
 [marginal]{#g-marginal .gterm}
-: *[Chapter 2](#ch-two-cards).* What one part shows on its own: its probabilities with everything the other parts might show added over. For quantum parts the marginal is the reduced state, which answers every question about that part alone and no question that involves another part.
+: *[Chapter 2](#ch-two-cards).* What one part shows on its own: its probabilities with everything the other parts might show added over. For quantum parts the marginal is the reduced state, which fixes the probabilities of all measurements on that part alone. Different joint states can have the same marginal.
 
 [memory]{#g-memory .gterm}
 : *[Chapter 9](#ch-empty-memory).* A device whose later readings track its earlier inputs, as shown by a test that uses inputs the reader does not already know and compares the readings with them afterwards. A device can be a memory while holding nothing in particular, and a state with no connected terms can sit in one.
@@ -141,7 +141,7 @@ These are the words to which the book gives a meaning of its own. Several were g
   *Sense 3, [Chapter 30](#ch-quality).* At a stated extent, a spring’s restoring relationship constrains its force at each extension. The spring has this relationship even at rest. For an embedded dynamical model we specify observables, a state, dynamics with any relevant history, and the surrounding couplings. The word includes the relationships that make a transformation available, whether or not it occurs. Weights of an ensemble, labels, coordinates and hierarchies are descriptions of an organization. Neither describing it nor observing it makes it an organization. The identity we claim is with the organization and with no description of it.
 
 [part]{#g-part .gterm}
-: *[Chapter 6](#ch-relationship-becomes-property).* Whatever a description treats as a unit that can be prepared and read on its own. The choice is ours and has to be reported. The atoms of a crystal and its modes of vibration are two choices of parts for the same matter, and they disagree about which parts are independent.
+: *[Chapter 6](#ch-relationship-becomes-property).* A unit distinguished within an organization for a stated physical comparison. Say what picks it out, such as a place of attachment or a pattern of motion. Whether a particular apparatus can prepare it or read it separately is a further question. The atoms of a crystal and its modes of vibration give different divisions of the same matter. A change of coordinates alone cannot give us a new handle on the crystal.
 
 [participation]{#g-participation .gterm}
 : *[Chapter 31](#ch-red-replacement-witness).* Taking part in the relationships that constitute a larger process. A participant need not be able to read the organization it takes part in, which is why silent change is possible.

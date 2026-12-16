@@ -70,6 +70,8 @@ We draw the grip toward ourselves until the gauge at the fixed hook reads three 
 
 Watch the spring nearest our hand. While it was getting longer, its *other end* was moving too. The ring has come a millimeter toward us. Our hand has come a further millimeter away from the ring. We can look straight down at the pencil marks and see where the two movements went. The grip is two millimeters from its starting place.
 
+Stand a piece of card in front of the middle of the ruler and try the pull again. Now you can’t see the ring. You can still say how far it went, provided you remember which springs we fitted and know that the ring was free to move. Take the card away. There it is at the millimeter mark. I find it quite easy to forget, looking at the covered ruler, how much I know about what’s underneath it.
+
 Three newtons have given us two millimeters. The stiffness of the whole pair is three divided by two, or 1.5 newtons per millimeter. It’s half the stiffness of either spring on its own. Measure between the outer ends and you include the stretch of both springs. Each gained its millimeter under the same pull.
 
 Suppose we put the pair away like that. There’s a loop to hold at either end. Somebody who wants an extra two millimeters under a pull of three newtons could take the pair out tomorrow and use it as a single spring. They might use it for years without giving the ring a thought.
@@ -116,7 +118,7 @@ $$
 
 If we took the pair apart to see which piece had those six newtons per millimeter, we’d be in for a long afternoon. The first spring on its own would give us three. So would the second. To recover the stiffness that interested us, we would have to pick the pieces up and put their ends together in a particular way. The pair had that stiffness for as long as the connection held, even during the minutes when both end pieces lay at rest.
 
-**Organization is the structure of physical relationships, including the constraints they exhibit.** For this pair we can say what the definition means down to the last millimeter. A rigid end piece makes two ends travel together. A free ring between the springs requires the pulls on it to balance when it’s at rest. Follow either requirement out to the handles and you can tell what a hand will feel there.
+**Organization is the structure of physical relationships, including the constraints they exhibit.** We can feel one of those constraints when we try to move just one end of a spring in the side-by-side pair. A rigid end piece makes two ends travel together. A free ring between the springs requires the pulls on it to balance when it’s at rest. Follow either requirement out to the handles and you can tell what a hand will feel there.
 
 Suppose we’d put the springs away joined end to end and slipped into the drawer a drawing of them fastened side by side. A builder could use that drawing to make the stiffer pair. Until somebody undoes the ring and attaches the ends to the two common pieces, the next pull on the actual pair will still go through the ring. A plan can be quite exact about a spring that nobody has built.
 

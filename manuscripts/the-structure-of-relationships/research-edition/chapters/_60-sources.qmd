@@ -127,4 +127,6 @@ The numbered works are cited in the text by their numbers. They give the mathema
 122. []{#ref-asano-display}Y. Asano, M. D. Fairchild and L. Blondé, [Observer variability experiment using a four-primary display and its relationship with physiological factors](https://doi.org/10.2352/CIC.2013.21.1.art00030), *21st Color and Imaging Conference* (2013).
 123. []{#ref-cumming-parker}B. G. Cumming and A. J. Parker, [Responses of primary visual cortical neurons to binocular disparity without depth perception](https://doi.org/10.1038/38487), *Nature* 389, 280–283 (1997).
 124. []{#ref-hu-victor}Q. Hu and J. D. Victor, [A set of high-order spatiotemporal stimuli that elicit motion and reverse-phi percepts](https://doi.org/10.1167/10.3.9), *Journal of Vision* 10(3), article 9 (2010).
+125. []{#ref-late-information}M. A. Ballester, S. Wehner and A. Winter, [State Discrimination with Post-Measurement Information](https://arxiv.org/abs/quant-ph/0608014), arXiv:quant-ph/0608014 (2006). The timing of the basis announcement and the restriction on quantum storage.
+126. []{#ref-magnetic-flux}R. P. Feynman, R. B. Leighton and M. Sands, [The Feynman Lectures on Physics, vol. II, chapter 1](https://www.feynmanlectures.caltech.edu/II_01.html), equation (1.8). Magnetic flux through a closed surface.
 :::
