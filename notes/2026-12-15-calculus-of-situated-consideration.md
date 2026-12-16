@@ -27,11 +27,11 @@ For set-based examples only, write $E\subseteq H$ for a claim and $q_E=\mathbf 1
 
 Separate three families:
 
-- $H_{\rm phys}$: histories admitted by a stated physical model, laws, preparation constraints and boundary conditions.
+- $H_{\mathrm{phys}}$: histories admitted by a stated physical model, laws, preparation constraints and boundary conditions.
 - $H_G$: possibilities compatible with the grounds G as understood by the specified reader, within a stated comparison universe. These may include physically impossible models if the reader's grounds or model are mistaken.
 - $\mathcal C$: paired comparisons or interventions admitted for a particular question; specify separately the pairs actually preparable by the available controls.
 
-An analyst's assumption that G is sound, that the actual candidate is among those considered, or that a particular pair is physically realizable must be explicit. No inference of truth in the world follows from an inconsistent or incomplete comparison universe. When the same model and sound grounds are stipulated, one can use $H_G\subseteq H_{\rm phys}$. This inclusion is conditional, not part of the definition of warrant.
+An analyst's assumption that G is sound, that the actual candidate is among those considered, or that a particular pair is physically realizable must be explicit. No inference of truth in the world follows from an inconsistent or incomplete comparison universe. When the same model and sound grounds are stipulated, one can use $H_G\subseteq H_{\mathrm{phys}}$. This inclusion is conditional, not part of the definition of warrant.
 
 A candidate model can have a physically distinguished time orientation or causal order; the notation H itself has none. We are not deriving time, spacetime, physical laws, parthood or agency here.
 
@@ -93,7 +93,7 @@ For physical experiments use a family of record laws $P_h^d$ on outcome spaces $
 Declare separately the extent of the claim $U_E$, that of the candidate response or reading $U_R$, the actual coupling regions $U_{K_\beta}$, the extent of the candidate reader over the inquiry $U_r$, and the extent of relevant grounds and their provenance $U_G$. Also specify any answer event, retention interval, external conditions, and omitted dependencies. A proposed full inquiry extent satisfies, in a common spacetime model,
 
 $$
-U_{\rm inquiry}\supseteq
+U_{\mathrm{inquiry}}\supseteq
 U_E\cup U_R\cup U_r\cup U_G\cup\bigcup_\beta U_{K_\beta},
 $$
 
@@ -278,7 +278,7 @@ The audit does not force an ontology without actors, causal relations, time or d
 A set-valued description is not necessarily a physical record. In a deterministic special case, a whole feasible protocol d has a record map $R_d:H_G\to Y_d$. In a probabilistic case it has a family of record laws $P_h^d$. A reader must choose a protocol using grounds and controls actually available, and a decision rule $\delta$ within its budget. In the simplest binary forced-answer task, a proposed standard is
 
 $$
-\inf_{(d,\delta)\ {\rm feasible}}
+\inf_{(d,\delta)\ {\mathrm{feasible}}}
 \sup_{h\in H_G}
 P_h^d[\delta(Y)\ne q_E(h)].
 $$

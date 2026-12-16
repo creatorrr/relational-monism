@@ -111,6 +111,8 @@ Physical identity takes us back to the red apple. The word “red” in tomorrow
 
 The readership principle asks how anyone could come to know about such an encounter. We can ask the same question about the arrow behind the paper. The cut in the magnet was already there. Someone who later inspects the severed connections has grounds for saying so. Someone shown only the drawing of the arrows still has to ask which arrangement produced it.
 
+::::
+
 ### Three rules of consideration {#rules-of-consideration}
 
 There is a way of going about these questions which I would like us to keep, even if none of my four claims turns out to be right. Think of the drawing of the magnet again. Before deciding what is true of the magnet, or what someone knows about it, let us put three things in the notebook.
@@ -142,6 +144,5 @@ Open
 Words
 : New: [inventory](#g-inventory), [object](#g-object), [record](#g-record), [reader](#g-reader), [organization](#g-organization), [identity conjecture](#g-identity-thesis), [physical exhaustiveness conjecture](#g-physical-exhaustiveness-conjecture), [readership principle](#g-readership-principle).
 :::
-::::
 
 [^sor-02-1]: *What a spin is.* A spin is the simplest thing in quantum physics that can give one of two results. Think of a tiny compass needle that, whenever it is checked against a chosen direction, is found pointing either with that direction or against it and never in between. In the drawing each arrow is one such needle, and “up” and “down” are its two possible results for the up-down direction.

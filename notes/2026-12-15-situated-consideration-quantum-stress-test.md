@@ -58,13 +58,13 @@ $$
 Its eigenvalues are $\pm1/\sqrt 2$, so $\|\Delta\|_1=\sqrt2$. For equal priors and a binary decision effect $0\le F\le 1$ designating guess 0, success is
 
 $$
-p_{\rm succ}(F)=\tfrac12[1+\operatorname{tr}(F\Delta)].
+p_{\mathrm{succ}}(F)=\tfrac12[1+\operatorname{tr}(F\Delta)].
 $$
 
 The largest trace is the sum of positive eigenvalues of $\Delta$; the positive spectral projector attains it. The optimal forced-answer error is
 
 $$
-p_{\rm err}^*=\frac12(1-1/\sqrt2)\simeq0.1464466.
+p_{\mathrm{err}}^*=\frac12(1-1/\sqrt2)\simeq0.1464466.
 $$
 
 This is the elementary binary Holevo–Helstrom calculation (see [Watrous][watrous], §3.1). A receiver with a smaller operation set cannot do better. Unambiguous discrimination with a possible inconclusive outcome is a different task, and additional copies enlarge the protocol. Neither is granted by the full mathematical state description.
@@ -129,7 +129,7 @@ $$
 \mathcal A(U_1)\subset\mathcal N\subset\mathcal A(U_2)
 $$
 
-with $\mathcal N$ type I (represented von Neumann algebras). This supports tensor-product-like independence of the inner algebra and a suitably separated external algebra, including product-state constructions under the corresponding hypotheses. It neither proves that an arbitrary such factor is unique nor grants a real reader independent control or the energy to prepare all such states. Spacelike commutativity alone is weaker than split independence. See [Fewster's expository treatment][split] and [curved-spacetime split result][split-curved].
+with $\mathcal N$ a type I factor (represented von Neumann algebras). This supports tensor-product-like independence of the inner algebra and a suitably separated external algebra, including product-state constructions under the corresponding hypotheses. It neither proves that an arbitrary such factor is unique nor grants a real reader independent control or the energy to prepare all such states. Spacelike commutativity alone is weaker than split independence. See [Fewster's expository treatment][split] and [curved-spacetime split result][split-curved].
 
 **Implication for rule 1.** The question "which organizations and interaction points?" is prior to, and does not assume, a product of independently preparable objects. A net and embeddings are natural additional structure for a QFT instance. Joint states and interactions must be specified at their proper extent. A point of interaction can be a compactly supported coupling region rather than a spatial point or an instantaneous local operation.
 
@@ -270,7 +270,7 @@ $$
 This is a relation among distinctions; PI is stronger than the second inclusion as an identity commitment. RI adds constitution and, for complete concrete form at the stated extent, the claim that organizational differences are qualitative differences. Two different proposed negations deserve separation.
 
 1. A selected physical aspect constitutes complete character while differences outside that aspect do not. A countermodel would have $O(h)\ne O(h')$ but $Q(h)=Q(h')$ at the same extent. The single spring of stiffness $k/2$ and two springs of stiffness k in series, under ideal quasistatic endpoint forces, give the same endpoint law. The organizations are the springs, joint, clamps, gauges and reader, and the reader's permitted controls/readouts are calibrated extension and endpoint force over the load/record interval. The effective stiffness is the same; the finer organization differs. This warrants sameness of stiffness, not sameness of *complete character*. A selected hue, mode or collective variable shared by differing fine forms is already compatible with the scale-specific conjecture. A substantive rival must specify its criterion of complete qualitative equivalence independently and fix its extent.
-2. A distinct physical aspect necessarily corresponds to organization. Even $\ker O=\ker Q$ (equivalently, a bijection between the images of the two descriptions) does not imply ontological identity. "A nature accompanies the form" or "the form realizes the quality" can suggest two things, a time order or a mechanism without specifying any. The rival and RI each owe grounds for constitution, not merely a relabeling or absence of a discriminating report. Beth definability or a decoder theorem does not close this gap.
+2. A distinct physical aspect necessarily corresponds to organization. Even $\ker O=\ker Q$ (equivalently, a bijection $f:O(H)\to Q(H)$ satisfying $Q(h)=f(O(h))$ for every $h\in H$) does not imply ontological identity. "A nature accompanies the form" or "the form realizes the quality" can suggest two things, a time order or a mechanism without specifying any. The rival and RI each owe grounds for constitution, not merely a relabeling or absence of a discriminating report. Beth definability or a decoder theorem does not close this gap.
 
 **Quantum extent stress test.** Let U and V be spacelike-separated regions in a fixed net and let $W\in\mathcal A(V)$ be a unitary. For $A\in\mathcal A(U)$, locality gives $W^*AW=A$. Define $\nu(B)=\omega(W^*BW)$ on a containing algebra. Then $\nu|_{\mathcal A(U)}=\omega|_{\mathcal A(U)}$, though the global state may differ if the chosen unitary changes it. The modeled alternatives are an operation in V or its absence with a fixed preparation; realizability of W by the available apparatus is a separate condition. The local reader has only permitted probes with induced effects in U and its available record by the answer event; neither remote outcome labels nor a later joint comparison are supplied. Local outcome laws for those effects agree. Include the external operation, causal structure and larger extent in the analyst's comparison, not as extra access for the reader. This is an algebraic no-signalling calculation for these effects, not a claim that all possible protocols with larger localization agree.
 

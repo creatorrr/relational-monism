@@ -184,7 +184,7 @@ A provisional scheme, at fixed declared comparison conditions, is to retain the 
 $$
 \mathfrak O_U=
 (\{ \mathcal A(V)\}_{V\in\mathcal V_U},
-\{\iota_{VW}\},\omega,\mathfrak D,\iota_{\rm emb},\mathcal K).
+\{\iota_{VW}\},\omega,\mathfrak D,\iota_{\mathrm{emb}},\mathcal K).
 $$
 
 The index family, inclusions, state or representation and dynamics, embedding/coupling data and permitted comparisons must be specified. Here $\mathcal V_U$ is a chosen family, not a claim that all physically meaningful parts are subregions. A state can be restricted along inclusions, and a modeled equivalence can require naturality of a family of algebra isomorphisms, preservation of the state and the other retained structure. But defining "same physical" to mean isomorphic under exactly this scheme would make PE true by construction for that modeling vocabulary. Whether the physical ontology is exhausted by the scheme is the question. Gauge redundancies and physically meaningful automorphisms need independent grounds, not just a group action.
@@ -217,7 +217,7 @@ The glossary's definition is "qualitative character: what a particular thing or 
 
 ### 4.1 Three assertions whose wording can blur together
 
-Let $C_{\rm concrete}$ stand for the particular concrete character of a specified occurrence, and let $C_{\rm phen}$ denote the phenomenal character under consideration, if any. These are descriptive roles, not posited distinct substances or extra physical degrees of freedom. Consider:
+Let $C_{\mathrm{concrete}}$ stand for the particular concrete character of a specified occurrence, and let $C_{\mathrm{phen}}$ denote the phenomenal character under consideration, if any. These are descriptive roles, not posited distinct substances or extra physical degrees of freedom. Consider:
 
 - Every physical occurrence has a particular way of being physical (concrete particularity).
 - In an experiential occurrence, what it is like is identical to a physical aspect of that occurrence (phenomenal physical identity).
@@ -323,7 +323,7 @@ A finite analogue makes the comparison explicit. Use two separated qubit factors
 What is the claimed target character?
 
 1. $Q_U$: character of the specified restricted organization at U.
-2. $Q_{\rm emb}$: character of a form at U including selected embedding/coupling relationships.
+2. $Q_{\mathrm{emb}}$: character of a form at U including selected embedding/coupling relationships.
 3. $Q_{UV}$: character of the wider joint form containing the cross-region constraints.
 
 If the O-description for (1) includes no differing structure beyond the fixed local state/net/dynamics and declared comparison, then RI predicts matching character for that specified local form. A differing embedding relation may alter (2); the definition of its constitutive extent determines whether it does. A changed joint correlation can alter (3). These are not necessarily competing answers about the same referent. There is no theorem that the character associated with seeing red is (1), (2) or (3). If the phrase "the quality at U" is allowed to change its referent after the test, no empirical outcome distinguishes the proposed hypotheses.
@@ -388,10 +388,10 @@ The first sentence identifies the establishment act as a reading. The second giv
 
 $$
 \begin{aligned}
-{\rm RP}_1:\ &{\rm Establish}(r,e,a,E)\Longrightarrow
-{\rm Reading}(a,\ldots),\\
-{\rm RP}_2:\ &W_{r,e}(E)\Longrightarrow
-\exists\Gamma\ {\rm EvidentialRoute}(\Gamma,E,r,e).
+{\mathrm{RP}}_1:\ &{\mathrm{Establish}}(r,e,a,E)\Longrightarrow
+{\mathrm{Reading}}(a,\ldots),\\
+{\mathrm{RP}}_2:\ &W_{r,e}(E)\Longrightarrow
+\exists\Gamma\ {\mathrm{EvidentialRoute}}(\Gamma,E,r,e).
 \end{aligned}
 $$
 
@@ -402,7 +402,7 @@ These are sketches of the claims, not a definition of establishment or warrant. 
 Use the manuscript's two calibrated springs. At time interval $J_0$ a technician measures $k_1$ and $k_2$ using prepared loads and gauges and records the values; another encounter records whether the springs are joined in series or parallel. At $J_1$ a later investigator opens the notebook and retains the entries; at $J_2$ they calculate the equivalent stiffness and give an answer. The assembly has not been stretched as an assembly during this history. The modeled relation for ideal series springs is
 
 $$
-k_{\rm eff}=(k_1^{-1}+k_2^{-1})^{-1},
+k_{\mathrm{eff}}=(k_1^{-1}+k_2^{-1})^{-1},
 $$
 
 and for parallel springs under their corresponding conditions it is $k_1+k_2$. The individual calibrations and connection entry warrant a prediction for a particular assembly only if the laws, calibration validity, trial or assembly identity and joint conditions are warranted.
@@ -466,22 +466,22 @@ For F, $P_F(Y=1)=\alpha p>0$ and $P_F(E\mid Y=1)=1$. These posteriors are illust
 
 Now compare three claims:
 
-1. $R_{\rm local}$: what registered at this pin on the actual live recess and the paired live projection, given the same local position and load histories.
+1. $R_{\mathrm{local}}$: what registered at this pin on the actual live recess and the paired live projection, given the same local position and load histories.
 2. $D$: the distinguishability of the A-setting alternatives under the declared class and weighting, summarized in this example by TV = p.
-3. $W_{\rm exact}(E)$: the inspector's ability to establish E from the final out record and the retained grounds, including the admitted disabled alternatives.
+3. $W_{\mathrm{exact}}(E)$: the inspector's ability to establish E from the final out record and the retained grounds, including the admitted disabled alternatives.
 
 The first comparison is held fixed by construction, the second agrees, the third differs. It is **not** true that the apparatuses have identical complete organization: the actuator and the failure-response laws differ. It is **not** true that the entire statistical experiments are identical: the two pairs of Bernoulli laws differ despite equal TV. It is **not** true that the exact claim is a statement only about local pin extension: it includes the live gate. The prior result therefore does not refute the proposal that reading is an actual registration; it refutes an attempted identification of that proposal with the stated exact-warrant criterion under the local invariance condition.
 
-A precise contradiction can be written with a binary verdict $V_{\rm read}$ for the pin on the live recess. Suppose both:
+A precise contradiction can be written with a binary verdict $V_{\mathrm{read}}$ for the pin on the live recess. Suppose both:
 
 $$
 \begin{aligned}
-\text{(A)}\ &V_{\rm read}\text{ is fixed solely by the stipulated actual and paired live local histories};\\
-\text{(B)}\ &V_{\rm read}=1\iff W_{\rm exact}(E)\text{ is available from this final extension and grounds}.
+\text{(A)}\ &V_{\mathrm{read}}\text{ is fixed solely by the stipulated actual and paired live local histories};\\
+\text{(B)}\ &V_{\mathrm{read}}=1\iff W_{\mathrm{exact}}(E)\text{ is available from this final extension and grounds}.
 \end{aligned}
 $$
 
-(A) requires $V_{\rm read}(L)=V_{\rm read}(F)$; (B) requires $V_{\rm read}(L)=0$, $V_{\rm read}(F)=1$. At least one criterion must be abandoned or changed. This is the existing December 14 result. Notice the asymmetric logical directions: if exact warrant is only *sufficient* for reading, the two could both count as readings; if it is only *necessary*, both could fail to count. The contradiction concerns the biconditional in (B) together with (A), not each direction by itself.
+(A) requires $V_{\mathrm{read}}(L)=V_{\mathrm{read}}(F)$; (B) requires $V_{\mathrm{read}}(L)=0$, $V_{\mathrm{read}}(F)=1$. At least one criterion must be abandoned or changed. This is the existing December 14 result. Notice the asymmetric logical directions: if exact warrant is only *sufficient* for reading, the two could both count as readings; if it is only *necessary*, both could fail to count. The contradiction concerns the biconditional in (B) together with (A), not each direction by itself.
 
 Several plausible directions remain open:
 
@@ -528,7 +528,7 @@ Here the logical part of the audit can be made exact under the stated interpreta
 At a fixed extent use the equivalences $\ker P,\ker O,\ker Q$ from §2. If organization and the relevant qualitative aspect are physical in the intended fixed-reference sense, matching P entails matching O and (given PI) Q. PE asserts $\ker O\subseteq\ker P$. PI entails $\ker P\subseteq\ker Q$ under that scope. Thus
 
 $$
-{\rm PE}\land{\rm PI}\Longrightarrow
+{\mathrm{PE}}\land{\mathrm{PI}}\Longrightarrow
 \ker O\subseteq\ker P\subseteq\ker Q
 \Longrightarrow \ker O\subseteq\ker Q.
 $$
@@ -538,7 +538,7 @@ This is relational determination of character. It does not give the reverse incl
 RI, as stated, identifies the aspect with *physical* relational organization. Hence RI entails PI. This is an entailment of the ontological claims as phrased, not an inference from kernel equality. The manuscript also gives the stronger consequence for complete character:
 
 $$
-{\rm RI}\Longrightarrow \ker O=\ker Q
+{\mathrm{RI}}\Longrightarrow \ker O=\ker Q
 $$
 
 at the matching complete extent and correspondence. A weaker formulation for selected features need not entail this equality; the equality concerns complete forms, not every hue or other partial feature.
@@ -546,7 +546,7 @@ at the matching complete extent and correspondence. A weaker formulation for sel
 If we add an independent complete-character premise
 
 $$
-{\rm FC}:\quad\ker Q\subseteq\ker P,
+{\mathrm{FC}}:\quad\ker Q\subseteq\ker P,
 $$
 
 i.e. matching complete character preserves every physical distinction at the fixed extent, then RI entails PE by transitivity:
@@ -621,11 +621,11 @@ For PE to follow from all-protocol indistinguishability one would need something
 
 $$
 P(h)\ne P(h')\Longrightarrow
-\exists d\in\mathcal D_{\rm all}
+\exists d\in\mathcal D_{\mathrm{all}}
 :\ P_h^d\ne P_{h'}^d
 $$
 
-and a premise that all those protocol differences are relational distinctions in the fixed O-description. The existence of $\mathcal D_{\rm all}$ as a well-specified comparison class, the physical realizability and extent of its protocols, and the separation axiom are substantive. One cannot infer them from RP, which starts with a warranted claim, not with an arbitrary physical difference. Even the separation axiom only asserts some distinguishable law for each pair; it does not give a single internal reader an attainable procedure, or conclusive identification on any actual trial. The exact core and quantum notes explain those further quantifier and resource distinctions.
+and a premise that all those protocol differences are relational distinctions in the fixed O-description. The existence of $\mathcal D_{\mathrm{all}}$ as a well-specified comparison class, the physical realizability and extent of its protocols, and the separation axiom are substantive. One cannot infer them from RP, which starts with a warranted claim, not with an arbitrary physical difference. Even the separation axiom only asserts some distinguishable law for each pair; it does not give a single internal reader an attainable procedure, or conclusive identification on any actual trial. The exact core and quantum notes explain those further quantifier and resource distinctions.
 
 ### 8.2 The asymmetry we must avoid
 
@@ -640,7 +640,7 @@ This does not undermine the book's argument for economy. It does distinguish it 
 From RP's route condition,
 
 $$
-W_r(E)\Longrightarrow\exists\Gamma\,{\rm EvidentialRoute}(\Gamma,E,r)
+W_r(E)\Longrightarrow\exists\Gamma\,{\mathrm{EvidentialRoute}}(\Gamma,E,r)
 $$
 
 one may infer its contrapositive: no qualifying route implies no such warrant (conditional on the principle). One cannot infer that E is false, that every true E admits a reader, that every physical distinction is readable, or that every physical distinction is relational. Even assuming factive warrant, $W_r(E)\Rightarrow E$, absence of warrant does not imply absence of truth. In a statistical-support standard, the relation between grounds and truth is different and must be declared.
