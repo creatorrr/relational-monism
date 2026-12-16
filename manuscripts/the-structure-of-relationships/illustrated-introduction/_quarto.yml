@@ -17,6 +17,7 @@ from: markdown-smart
 
 format:
   pdf:
+    title-meta: "The Structure of Relationships: Illustrated Introduction"
     pdf-engine: lualatex
     documentclass: scrreprt
     top-level-division: chapter

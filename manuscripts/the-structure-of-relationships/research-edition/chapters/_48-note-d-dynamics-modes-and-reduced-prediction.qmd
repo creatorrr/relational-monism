@@ -20,7 +20,7 @@ $$\begin{aligned}\dot K_S&=\sum_{\pi\in\Pi(S)}(-1)^{|\pi|-1}(|\pi|-1)!\\&\quad\t
 
 *In words.* The rate of change of a connected term comes from applying the product rule to its defining formula, so that each marginal in each product takes its turn to be differentiated. Because the marginal of a group depends on larger groups, the equations for the low orders involve the higher ones.
 
-Here $\dot\rho_B$ = $\operatorname{Tr}_{V\setminus B}\mathcal L(\rho)$, which you can express in the cumulant hierarchy by reconstruction. For a Hamiltonian with single-site terms and pair terms $V_{ij}$, the marginal obeys:
+Here $\dot\rho_B=\operatorname{Tr}_{V\setminus B}\mathcal L(\rho)$, which you can express in the cumulant hierarchy by reconstruction. For a Hamiltonian with single-site terms and pair terms $V_{ij}$, the marginal obeys:
 
 ::: {#eq-nd2 .display-equation}
 $$\begin{aligned}\dot\rho_S={}&-\frac{i}{\hbar}[H_S,\rho_S]\\&-\frac{i}{\hbar}\sum_{i\in S,\,j\notin S}\operatorname{Tr}_j[V_{ij},\rho_{S\cup\{j\}}].\end{aligned}$$ [(66)]{.eqno}
@@ -50,7 +50,7 @@ $$\begin{aligned}A_K(t)={}&\dot J(t)J(t)^{-1}\\&+J(t)\mathcal L_tJ(t)^{-1}.\end{
 
 The instantaneous eigenvalues need not give a lifetime. Use the propagator, or Floquet analysis if the dynamics have the necessary periodicity. In a finite Hamiltonian model, $\mathcal L$ has eigenvalues $-i(E_a-E_b)/\hbar$. A change of coordinates cannot cause exponential damping in a finite closed system.
 
-Use a fixed compression E, a fixed effective space, and a valid effective generator $\mathcal L_{\mathrm{eff}}$. Set $D=E\mathcal L-\mathcal L_{\mathrm{eff}}E$. Compare σ(t)=Eρ(t) with the effective prediction from the same initial σ. Their difference z satisfies $\dot z = \mathcal L_{\mathrm{eff}}z + D(\rho(t))$, with z(0)=0. Apply variation of constants and trace-norm contraction:
+Use a fixed compression E, a fixed effective space, and a valid effective generator $\mathcal L_{\mathrm{eff}}$. Set $D=E\mathcal L-\mathcal L_{\mathrm{eff}}E$. Compare $\sigma(t)=E\rho(t)$ with the effective prediction from the same initial $\sigma$. Their difference z satisfies $\dot z = \mathcal L_{\mathrm{eff}}z + D(\rho(t))$, with $z(0)=0$. Apply variation of constants and trace-norm contraction:
 
 ::: {#eq-nd5 .display-equation}
 $$\|z(t)\|_1\leq\int_0^t\|D(\rho(u))\|_1\,du\leq\epsilon t.$$ [(69)]{.eqno}

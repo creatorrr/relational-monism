@@ -1,3 +1,7 @@
 # Part I · The room, and what an inventory leaves out {#part-room}
 
 How many things are there in the room? Most of us could make a start on the count without stopping to ask what makes any of them a thing. The trouble begins when something comes apart in our hands, or stays put while the material it was made of disappears. A candle will do for the second case.
+
+[]{#fig-ladder}
+
+![The ladder of scales. We begin with a pair of records, then ask what changes when we bring in a third. On both rungs we can start by looking at all the records at one time.](media/file102.png){fig-alt="The first two rungs, two records and three, are highlighted. Higher rungs lead to several readers keeping a shared history. The strip beside the ladder distinguishes a state, a process and a history."}

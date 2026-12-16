@@ -12,7 +12,7 @@ Let’s ask for a few more minutes. Leave the flame burning and the notebook ope
 
 Slide the notebook toward the near end of the table. When your hands are clear and the book has come to rest, the table carries the same additional weight it carried a moment ago. In the model with a force sensor under each leg, the sum of the readings stays the same and their distribution changes. A mover who counted four legs when the book lay in the middle still counts four. You have changed what each of them is doing.
 
-You can feel the corresponding change from the chair. Provided the seat and your feet are your only supports, press your feet a little more firmly against the floor and the seat carries less of your weight. To explain what supported you we needed the floor. To explain how the chair itself bent, we had to return to the joints between seat and rails, where our simpler account first went wrong. [Chapter 6](#ch-relationship-becomes-property)
+You can feel the corresponding change from the chair. Provided the seat and your feet are your only supports, press your feet a little more firmly against the floor and the seat carries less of your weight. To explain what supported you we needed the floor. To explain how the chair itself bent, we had to return to [the joints between seat and rails](#ch-relationship-becomes-property), where our simpler account first went wrong.
 
 While you were shifting your weight, hot gases rose away from the wick. The flame kept its place by drawing new material from the candle and air from the room. Blow it out and you can still pick up the candle. The magnet offers a slower surprise. A detector in our model gave the same sign just before the cut and just afterward. Wait and read the two blocks in the same place and the freed block can have lost the direction the attached one still keeps. We could show what happened to the stored distinction without counting any spins. To find out who *used* it would take another step, connecting the readout to a device and changing what reached that device.
 
@@ -50,7 +50,7 @@ I’ll put a flower beside it. In the photograph on my screen a green star sprea
 
 Suppose I made the picture with a camera sensitive to ultraviolet light. I asked it to put green wherever the petal sent back more than a certain amount of light in a narrow band. You can read the whole answer off the screen. I keep just one bit per square in the picture. If you can pick out every green square on the screen, you could make me an exact copy of the pattern with a green pencil and some squared paper.
 
-Suppose a bird can pick out the star directly. We have good experimental grounds for taking such differences in sight seriously. Mary Caswell Stoddard and her colleagues trained wild hummingbirds to find a reward by distinguishing lights, including mixtures of ultraviolet and visible light [\[135\]](#ref-stoddard2020). I could learn to pick the right feeder from my screen. What grounds would I have for saying that I’d seen the flower as the bird saw it?
+Suppose a bird can pick out the star directly. We have good experimental grounds for taking such differences in sight seriously. Mary Caswell Stoddard and her colleagues trained wild hummingbirds to find a reward by distinguishing lights, including mixtures of ultraviolet and visible light [\[135\]](#ref-stoddard2020). I could learn to pick the right feeder from my screen. What grounds would I have for saying that I’d seen the flower as the bird saw it? Thomas Nagel asked what it’s like to be a bat [\[149\]](#ref-nagel1974). When I picture myself flying at dusk and finding my way by echoes, how much of the picture comes from what it’s like to be me? The green screen lets me try the bird’s task with my own eyes.
 
 There’s a stronger question. Suppose we could bring about every physical relationship constituting the bird’s seeing by some other means. Would that give us the character of the look? On the account I’ve argued for, yes. My green pencil copied the pattern down to the last square. I still have to find out what I’d have to copy to bring about that seeing.
 
@@ -86,10 +86,6 @@ If I insist on an answer every time, she can get one setting right for certain a
 
 How much did she have to keep from the moment when she tried the switches for herself? Imagine I slip the stop out of its slot while the screen is down. Next time both her lamps light she’ll have exactly the reading on which she used to be certain. Her grounds for certainty included a piece of brass she can no longer see.
 
-[]{#fig-ladder}
-
-![[Figure 110.]{.figno} The ladder of scales runs from a pair of records to several readers with a shared history. The strip beside it distinguishes a state at one time, a process and a history. Part I works with states on the first two rungs.](media/file102.png){fig-alt="The final ladder returns to two records at the foot of the scale. Higher rungs describe the larger histories into which those records can enter."}
-
 ### What remains if we disagree {#method-without-the-conjectures}
 
 Breuer asked how far a part can go in distinguishing states of the whole to which it belongs [\[22\]](#ref-breuer1995). Wolpert asked which questions a physical device can be set to answer correctly, including questions about its own answers [\[23\]](#ref-wolpert2008). The limits we met in [Chapter 15](#ch-part-records-whole) leave room for the morning’s work with the flower. You needed access to two sets of entries, your choices and the camera’s readings. How many of the events that went into making those choices did you have to reconstruct?
@@ -122,6 +118,12 @@ Kept
 : A record can outlast its carriers. To test its use, interrupt the route from this occasion while keeping the reader busy with a matched replay.
 : []{#final-notebook-availability}To say what a reader can establish, give it a history, a route to the record and time to do the work. [A hundred cards](#reading-deadline) put a price on the time. [Four gauges](#shared-gauge-setting) can agree while hiding a common error. [Two lamps](#seven-settings) can tell us exactly when to withhold an answer.
 : Quality is physical. I propose that the character of an encounter consists in its physical organization and that a subject is the organization of a continuing history. Several histories can share an encounter.
+
+Crossed out
+: *One line will do for the boundary of an object.* Try drawing it round [what holds a memory and what can read it](#ch-where-is-memory).
+: *Close ties mean strong support.* On [the crowded sheet](#ch-freedom) a close neighbor could keep a spot from forming.
+: *Each higher order buys a better prediction.* On [the same 495 trials](#cost-of-triples) the triples reduced the average miss and increased the largest. For [three turns of a card](#spending-a-reading) the useful orders stop at four.
+: *Give Mary another look and she can settle the visitor’s question.* Her first look has already changed the conditions of the second. [The alternative the visitor drew](#third-visitor) never entered Mary’s memory.
 
 Open
 : []{#trials-of-stakes-and-access}Can we find a collective record in advance and show that a reader uses it to keep itself working? Try the combined trial above and the [one-repair test](#stakes-reader-gate).

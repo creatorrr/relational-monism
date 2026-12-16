@@ -26,7 +26,7 @@ For a pair of exact readings we can dispense with the noise calculation. Write d
 
 []{#fig-composition}
 
-![[Figure 83.]{.figno} Two ways of connecting readers. In series the distance between records cannot grow. In parallel, independent Gaussian readings add their squared separations. Erasure devices follow yet another rule.](media/file82.png){fig-alt="The upper path passes one record through two stages in series. The lower path takes two independent readings of one input."}
+![[Figure 83.]{.figno} Two ways of connecting readers. In series the distance between records cannot grow. In parallel, independent Gaussian readings add their squared separations. Erasure devices follow yet another rule.](media/readers-in-series-and-parallel.svg){fig-alt="In series the final distance is bounded by the initial distance times the two contraction coefficients. In parallel the squared separations of independent Gaussian readings add."}
 
 ### Two boxes and one switch {#coupled-reading-chains}
 
@@ -125,7 +125,7 @@ We could copy the sign kept in a memory or imitate the statistics of a controlle
 
 []{#fig-translation-replacement}
 
-![[Figure 87.]{.figno} A translator and a replacement. The translator turns one record into another and may use outside resources. A replacement sits inside a physical organization and has to work through its interfaces.](media/file84.png){fig-alt="Two processes can feed a translator at left. The replacement at right has connections to six surrounding ports that the translation diagram omits."}
+![[Figure 87.]{.figno} A translator and a replacement. The translator turns one record into another and may use outside resources. A replacement sits inside a physical organization and has to work through its interfaces.](media/translation-and-replacement.svg){fig-alt="A translator uses resources to turn record A into record B. A replacement connects to six physical ports inside the same boundary."}
 
 []{#same-program-two-machines}Put the controller’s program on two computers. Suppose we have checked that, for every allowed input, they make the same updates to the program’s registers. We could pause either one at the same instruction and predict its next register value from the very same rule. An engineer following the signal through the chips would need two drawings. One machine might store a bit as a charge that needs refreshing and the other in a circuit that holds its setting while powered. Even a complete table of register updates leaves that difference open. The same limitation would apply to a proposed upload of a person. Agreement on everything the person can say or do would settle the comparison at that interface. To certify preservation of an encounter we would also have to establish which physical relationships make up the encounter and whether the second arrangement preserves them. [The workshop machines let us try the corresponding question about a history](#machine-history).
 

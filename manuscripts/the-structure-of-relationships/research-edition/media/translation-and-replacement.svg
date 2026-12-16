@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" role="img" aria-labelledby="title desc">
+  <title id="title">Translation and replacement</title>
+  <desc id="desc">A translator acts on a record. A replacement must connect to each of six ports in the surrounding apparatus.</desc>
+  <rect width="720" height="370" fill="white"/>
+  <g font-family="Liberation Sans, Arial, sans-serif" font-size="17" fill="#253e54" text-anchor="middle">
+    <text x="176" y="30" font-weight="bold" fill="#08736c" font-size="19">Translation</text>
+    <text x="539" y="30" font-weight="bold" fill="#664399" font-size="19">Replacement</text>
+    <path d="M360 14 V350" stroke="#c5d3dc" stroke-width="1.5" fill="none"/>
+    <rect x="32" y="61" width="124" height="54" rx="8" fill="#ddf1ed" stroke="#08736c" stroke-width="1.6"/>
+    <text x="94" y="94" font-weight="bold" fill="#08736c" font-size="16">Record A</text>
+    <rect x="196" y="61" width="124" height="54" rx="8" fill="#efe9f7" stroke="#664399" stroke-width="1.6"/>
+    <text x="258" y="94" font-weight="bold" fill="#664399" font-size="16">Record B</text>
+    <rect x="95" y="169" width="162" height="54" rx="8" fill="#f3f7fa" stroke="#90a6b8" stroke-width="1.6"/>
+    <text x="176" y="202" font-weight="bold" font-size="16">Translator</text>
+    <path d="M94 116 L138.3 165.0" stroke="#536e81" stroke-width="2.2" fill="none"/>
+    <path d="M141 168 l-3.7 -10.1 l-5.9 5.4 Z" fill="#536e81"/>
+    <path d="M211 168 L255.3 119.0" stroke="#536e81" stroke-width="2.2" fill="none"/>
+    <path d="M258 116 l-9.7 4.7 l5.9 5.4 Z" fill="#536e81"/>
+    <path d="M176 298 L176.0 228.0" stroke="#aa491c" stroke-width="2.2" fill="none"/>
+    <path d="M176 224 l-4.0 10.0 l8.0 0.0 Z" fill="#aa491c"/>
+    <text x="176" y="340" fill="#aa491c">External resources</text>
+    <ellipse cx="539" cy="181" rx="154" ry="134" fill="#faf9fc" stroke="#7552a3" stroke-width="2" stroke-dasharray="7 5"/>
+    <path d="M468 100 L539 181" stroke="#536e81" stroke-width="2" fill="none"/>
+    <circle cx="468" cy="100" r="16" fill="#08736c" stroke="white" stroke-width="1.5"/>
+    <path d="M610 100 L539 181" stroke="#536e81" stroke-width="2" fill="none"/>
+    <circle cx="610" cy="100" r="16" fill="#08736c" stroke="white" stroke-width="1.5"/>
+    <path d="M420 181 L539 181" stroke="#536e81" stroke-width="2" fill="none"/>
+    <circle cx="420" cy="181" r="16" fill="#08736c" stroke="white" stroke-width="1.5"/>
+    <path d="M658 181 L539 181" stroke="#536e81" stroke-width="2" fill="none"/>
+    <circle cx="658" cy="181" r="16" fill="#08736c" stroke="white" stroke-width="1.5"/>
+    <path d="M468 262 L539 181" stroke="#536e81" stroke-width="2" fill="none"/>
+    <circle cx="468" cy="262" r="16" fill="#08736c" stroke="white" stroke-width="1.5"/>
+    <path d="M610 262 L539 181" stroke="#536e81" stroke-width="2" fill="none"/>
+    <circle cx="610" cy="262" r="16" fill="#08736c" stroke="white" stroke-width="1.5"/>
+    <rect x="475" y="154" width="128" height="54" rx="8" fill="#efe9f7" stroke="#664399" stroke-width="1.6"/>
+    <text x="539" y="187" font-weight="bold" fill="#664399" font-size="16">New part</text>
+    <text x="539" y="346" fill="#664399">Physical interfaces</text>
+  </g>
+</svg>

@@ -8,7 +8,7 @@ For the methods, read through Part VII. You can use the four questions about mem
 
 For the argument about experience, begin with [Chapter 1](#definition-and-three-proposals) and [the springs](#ch-relationship-becomes-property). Then turn to [Part VIII](#ch-quality). When we put a replacement eye on trial, keep one question in mind. [Who compared the two looks?](#third-visitor)
 
-The mathematics of [connected correlations](#ch-orders), [channels](#ch-processes) and [statistical comparisons](#eq-deficiency) has a long history. The work I want you to judge here is how we use those tools together. Follow one record from the disturbance that writes it through a change of carrier to a decision that depends on it. Try to predict which distinctions a new reader will miss. [Chapter 26](#ch-reduced-description) shows where my first bet on how to make such predictions went wrong.
+The mathematics of [connected correlations](#ch-orders), [channels](#ch-processes) and [statistical comparisons](#eq-deficiency) has a long history. The work I want you to judge here is how we use those tools together. Follow one record from the disturbance that writes it through a change of carrier to a decision that depends on it. Try to predict which distinctions a new reader will miss. [I make my first bet in Chapter 4](#bet-on-order). [Chapter 26](#spending-a-reading) shows where it went wrong.
 
 ### Following one experiment
 

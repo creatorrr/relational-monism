@@ -14,7 +14,7 @@ Similar shapes can occur in readers with different powers of discrimination. The
 
 ### Comparison of record families
 
-Let A and B be finite families of records for the same alternatives h. Use d(ρ,σ)=‖ρ−σ‖₁/2 and physical translation channels T. The forward deficiency ε(A→B) is the infimum over T of $\sup_h d(T\rho_h^A,\rho_h^B)$. The same translator must work for all alternatives.
+Let A and B be finite families of records for the same alternatives h. Use $d(\rho,\sigma)=\|\rho-\sigma\|_1/2$ and physical translation channels T. The forward deficiency $\varepsilon(A\to B)$ is the infimum over T of $\sup_h d(T\rho_h^A,\rho_h^B)$. The same translator must work for all alternatives.
 
 The full set of CPTP maps in finite dimensions is compact, as is the full set of finite classical stochastic matrices of fixed size. Zero deficiency therefore gives exact simulation. If you restrict the translators, check that the optimum still exists.
 
@@ -30,13 +30,13 @@ The inequality holds if the class of admissible translators is closed under comp
 
 Exact simulation in both directions on the given family does not require an inverse on the full microscopic state space. A compression is lossless on a family exactly when recovery is possible on that family. A reference-assisted test of quantum channels, such as a norm of the channel difference, can give more information than comparisons on selected unentangled inputs.
 
-For a pair h,h′, the translated source records are within ε of the two target records. Contraction gives $d_B(h,h')\le d_A(h,h')+2\varepsilon$. Half the largest positive gap gives a lower bound on ε, without settling the full comparison. The directed profile keeps every positive gap and can assign prior or task weights.
+For a pair $h,h'$, the translated source records are within $\varepsilon$ of the two target records. Contraction gives $d_B(h,h')\le d_A(h,h')+2\varepsilon$. Half the largest positive gap gives a lower bound on $\varepsilon$, without settling the full comparison. The directed profile keeps every positive gap and can assign prior or task weights.
 
 Average-case deficiency uses $\sum_h\pi_h d(T\rho_h^A,\rho_h^B)$ in place of the worst-case error and still selects one translator for all alternatives. Averaging pairwise gaps does not give the average translation error. The individual distances can be symmetric even when substitution works in only one direction.
 
-Classical Blackwell comparison characterizes exact simulation using all bounded decision problems. With the total-variation (TV) normalization used here, a translator whose error is at most ε increases the expected loss of a simulated decision rule by at most ε when the loss takes values in \[0, 1\]. Apply the target decision rule to the simulated records and use the total-variation inequality for expectations.
+Classical Blackwell comparison characterizes exact simulation using all bounded decision problems. With the total-variation (TV) normalization used here, a translator whose error is at most $\varepsilon$ increases the expected loss of a simulated decision rule by at most $\varepsilon$ when the loss takes values in $[0,1]$. Apply the target decision rule to the simulated records and use the total-variation inequality for expectations.
 
-The two rows of the notch reader A are (3/4,1/4) and (0,1), in output order 0,1. The rows of B are (3/4,0,1/4) and (0,3/4,1/4), in output order 0,1,unknown. The best translator A→B for the worst case sends 0 to (1,0,0) and 1 to (0,3/5,2/5). The TV error is 3/20 in each row. [Chapter 27](#ch-same-knowledge) gives a lower bound that equals this error.
+The two rows of the notch reader A are (3/4,1/4) and (0,1), in output order 0,1. The rows of B are (3/4,0,1/4) and (0,3/4,1/4), in output order 0,1,unknown. The best translator $A\to B$ for the worst case sends 0 to (1,0,0) and 1 to (0,3/5,2/5). The TV error is 3/20 in each row. [Chapter 27](#ch-same-knowledge) gives a lower bound that equals this error.
 
 For write prior p, the optimal success curves are:
 
@@ -46,26 +46,26 @@ $$\begin{aligned}P_A(p)&=\tfrac34(1-p)\\&\quad+\max\{\tfrac14(1-p),p\},\\P_B(p)&
 
 *In words.* These are the best success rates of the two notch readers as the probability $p$ of a write varies. Each maximum is a decision: the reader guesses whichever history is more probable given what it saw. The two curves meet at $p = 1/2$ and are furthest apart, by 3/20, at $p = 1/5$.
 
-At p=1/5, the difference reaches 3/20, the full deficiency. At p=1/2, the posterior probabilities and weights are:
+At $p=1/5$, the difference reaches 3/20, the full deficiency. At $p=1/2$, the posterior probabilities and weights are:
 
   Reader   Posterior probabilities   Weights in the same order
   -------- ------------------------- ---------------------------
   A        0, 0.8                    0.375, 0.625
   B        0, 0.5, 1                 0.375, 0.25, 0.375
 
-For each reader, subtract the expected binary posterior entropy from one bit to get mutual information. For general p, the norm of the history term is 3p(1−p) for both readers. Even the entire norm curve cannot specify the binary statistical experiment. The record marginal and the signed grouped operator can, as in [Note F](#note-f).
+For each reader, subtract the expected binary posterior entropy from one bit to get mutual information. For general p, the norm of the history term is $3p(1-p)$ for both readers. Even the entire norm curve cannot specify the binary statistical experiment. The record marginal and the signed grouped operator can, as in [Note F](#note-f).
 
-For the Gaussian bench with independent detectors, d(D)=2Φ(D/(2σ))−1. For two multivariate normals with common positive definite covariance Σ, use the Mahalanobis separation in place of D/σ. It is $\sqrt{(m_1-m_0)^\mathsf{T}\Sigma^{-1}(m_1-m_0)}$. Projection onto the likelihood-ratio direction gives the formula. If blocks are conditionally independent, add the squared separations. If the errors are correlated, use the joint covariance.
+For the Gaussian bench with independent detectors, $d(D)=2\Phi(D/(2\sigma))-1$. For two multivariate normals with common positive definite covariance $\Sigma$, use the Mahalanobis separation in place of $D/\sigma$. It is $\sqrt{(m_1-m_0)^\mathsf{T}\Sigma^{-1}(m_1-m_0)}$. Projection onto the likelihood-ratio direction gives the formula. If blocks are conditionally independent, add the squared separations. If the errors are correlated, use the joint covariance.
 
-For row separation 0.116 and σ=0.05, d=0.7539512. Adding a detector with separation 1.08 gives a distance of one to the reported precision. Half the difference is 0.1230244, a lower bound on the full forward deficiency. The larger detector set includes the smaller set, so the reverse error is exactly zero.
+For row separation 0.116 and $\sigma=0.05$, $d=0.7539512$. Adding a detector with separation 1.08 gives a distance of one to the reported precision. Half the difference is 0.1230244, a lower bound on the full forward deficiency. The larger detector set includes the smaller set, so the reverse error is exactly zero.
 
 [Note G](#numerical-record) gives the limits on checking the reported directional losses of the eight readers.
 
-For a classical Markov kernel E, define η(E)=sup\_{p≠q}d(Ep,Eq)/d(p,q). The coefficient is in \[0, 1\]. Apply the bound for each kernel in sequence to get $\eta(F\circ E)\leq\eta(F)\eta(E)$. The same bound applies to the certainty for the Markov chain H→A→B→C with equal history priors. There must be no extra path from H to B or C.
+For a classical Markov kernel E, define $\eta(E)=\sup_{p\ne q} d(Ep,Eq)/d(p,q)$. The coefficient is in $[0,1]$. Apply the bound for each kernel in sequence to get $\eta(F\circ E)\leq\eta(F)\eta(E)$. The same bound applies to the certainty for the Markov chain $H\to A\to B\to C$ with equal history priors. There must be no extra path from H to B or C.
 
 Use pairs of density matrices to define the quantum CPTP contraction coefficient. It gives the corresponding bound for the specified single-system channels. If the reader can access references or side information, include them at its interface.
 
-A flagged erasure channel tells the reader when it has erased the record. If it keeps the record with probability r, its exact TV contraction is r. For independent erasures in series, the retention is r₁r₂. In parallel, two conditionally independent observations of the same bit keep it with probability 1−(1−r₁)(1−r₂). Neither formula describes Gaussian noise.
+A flagged erasure channel tells the reader when it has erased the record. If it keeps the record with probability r, its exact TV contraction is r. For independent erasures in series, the retention is $r_1r_2$. In parallel, two conditionally independent observations of the same bit keep it with probability $1-(1-r_1)(1-r_2)$. Neither formula describes Gaussian noise.
 
 ### How often would the gauge give the wrong answer? {#graded-record-tests}
 
@@ -264,19 +264,19 @@ For matching finite tensor decompositions, permute the sites and apply a product
 
 With all orders and strictly positive weights, $D_K=(\sum_S\alpha_{|S|}\|K_S-L_S\|_2^2)^{1/2}$ is a metric on the aligned coordinates of normalized states. Minimizing over a compact group of isometries gives a metric on the corresponding orbits.
 
-The Hilbert–Schmidt metric compares structures and has no general data-processing inequality. For example, use p=(1/2,1/2,0,0) and q=(0,0,1/2,1/2). Combine outcomes one and two, then outcomes three and four. The squared Euclidean distance increases from 1 to 2. Trace distance and operational deficiency have different guarantees.
+The Hilbert–Schmidt metric compares structures and has no general data-processing inequality. For example, use $p=(1/2,1/2,0,0)$ and $q=(0,0,1/2,1/2)$. Combine outcomes one and two, then outcomes three and four. The squared Euclidean distance increases from 1 to 2. Trace distance and operational deficiency have different guarantees.
 
 Consider connected cumulants of orders at least two on different supports S and T. Extend each operator by identities on the other sites and trace over a site in $S\setminus T$ or $T\setminus S$. One operator has zero partial trace there, so the Hilbert–Schmidt inner product is zero.
 
-Including the traceless part of each one-site operator gives an orthogonal grading into products of local spaces of traceless Hermitian operators. The identity is the zeroth sector. On the same support, two nonzero operators have signed cosine Tr(KL)/(‖K‖₂‖L‖₂). For example, GHZ± have equal proper marginals and opposite triple coherence cumulants.
+Including the traceless part of each one-site operator gives an orthogonal grading into products of local spaces of traceless Hermitian operators. The identity is the zeroth sector. On the same support, two nonzero operators have signed cosine $\operatorname{Tr}(KL)/(\|K\|_2\|L\|_2)$. For example, GHZ± have equal proper marginals and opposite triple coherence cumulants.
 
-Independence requires zero crossing terms, and complementarity requires incompatible measurements. The angle does not establish either. Readout features can also be orthogonal in an L² inner product that depends on the ensemble. For fair independent signs a and b, E\[a(ab)\]=E\[b\]=0, although both features use a. Changing the probabilities for b changes the overlap.
+Independence requires zero crossing terms, and complementarity requires incompatible measurements. The angle does not establish either. Readout features can also be orthogonal in an $L^2$ inner product that depends on the ensemble. For fair independent signs a and b, $\mathbb E[a(ab)]=\mathbb E[b]=0$, although both features use a. Changing the probabilities for b changes the overlap.
 
 For N qubits, expand $\rho=2^{-N}\sum_P t_P P$ with $t_P=\operatorname{Tr}(\rho P)$, where P ranges over products of Pauli matrices and identities. Let $A_k=\sum_{\mathrm{wt}(P)=k}t_P^2$ be the sector lengths \[[10](#ref-wyderka2019)\]. Orthogonality $\operatorname{Tr}(PQ)=2^N\delta_{PQ}$ gives $\sum_k A_k=2^N\operatorname{Tr}(\rho^2)$, a sum conserved under closed unitary evolution.
 
-For the partial SWAP, A₀=1, A₁=0, A₂=3(c⁴+s⁴), and A₃=6c²s². Their last two terms sum to A₂+A₃=3, with Tr ρ²=1/2. The two- and three-site moments equal the corresponding Pauli components of the connected residuals here because the one-spin states are maximally mixed.
+For the partial SWAP, $A_0=1$, $A_1=0$, $A_2=3(c^4+s^4)$, and $A_3=6c^2s^2$. Their last two terms sum to $A_2+A_3=3$, with $\operatorname{Tr}\rho^2=1/2$. The two- and three-site moments equal the corresponding Pauli components of the connected residuals here because the one-spin states are maximally mixed.
 
-In general, moment sectors and cumulant weights are different nonlinear coordinates. The conservation law applies to purity. It does not give an additive charge of connected correlations. We checked the sector formulas at 17 angles with the explicit 8×8 density matrix and all 64 Pauli products.
+In general, moment sectors and cumulant weights are different nonlinear coordinates. The conservation law applies to purity. It does not give an additive charge of connected correlations. We checked the sector formulas at 17 angles with the explicit $8\times8$ density matrix and all 64 Pauli products.
 
 Apply the same translation or rotation to all position arguments of a multilocal kernel and change the internal observable indices consistently. Consider differentiable dynamics that commute with translation and have a continuous family of translated stationary solutions. The derivative of a solution along translation is then a zero mode of the linearization. A grid, a boundary, or a physical reference can break this symmetry.
 
@@ -286,11 +286,11 @@ Moving the apparatus and object together can keep external relations that change
 
 ### Compatibility, boundaries and mixtures
 
-Let $P=Z_A Z_B Z_C$ and $Q=Z_C Z_D Z_E$ be commuting parity constraints. For \|a\|,\|b\|≤1, the state (I+aP+bQ+abPQ)/32 is positive. Its eigenvalues are (1+ap)(1+bq)/32 for $p,q\in\{\pm1\}$. The only possible nonzero connected terms above order one occur on ABC, CDE, and ABDE. Their coefficients in the normalized Pauli representation are a, b, and ab.
+Let $P=Z_A Z_B Z_C$ and $Q=Z_C Z_D Z_E$ be commuting parity constraints. For $|a|,|b|\le 1$, the state $(I+aP+bQ+abPQ)/32$ is positive. Its eigenvalues are $(1+ap)(1+bq)/32$ for $p,q\in\{\pm1\}$. The only possible nonzero connected terms above order one occur on ABC, CDE, and ABDE. Their coefficients in the normalized Pauli representation are a, b, and ab.
 
-No partition into two disjoint nonzero smaller cumulants contributes to these supports. In the exact case a=b=1, the joint preparation has a fourth-order relationship that neither constraint alone has. The construction gives a compatible preparation for these constraints, without specifying a general method for combining marginals. For the dynamics of connected devices, use channel or comb composition \[[47](#ref-chiribella2009)\].
+No partition into two disjoint nonzero smaller cumulants contributes to these supports. In the exact case $a=b=1$, the joint preparation has a fourth-order relationship that neither constraint alone has. The construction gives a compatible preparation for these constraints, without specifying a general method for combining marginals. For the dynamics of connected devices, use channel or comb composition \[[47](#ref-chiribella2009)\].
 
-Fix nonnegative cumulant weights w(S). Add a hyperedge’s weight to L(A) exactly when the edge crosses the cut. Each indicator is submodular: as membership grows, the increment from adding a site cannot increase. Check the cases where the site is the first, an intermediate, or the last member of the edge:
+Fix nonnegative cumulant weights $w(S)$. Add a hyperedge’s weight to $L(A)$ exactly when the edge crosses the cut. Each indicator is submodular: as membership grows, the increment from adding a site cannot increase. Check the cases where the site is the first, an intermediate, or the last member of the edge:
 
 ::: {#eq-nh3 .display-equation}
 $$\begin{aligned}&L(A\cup B)+L(A\cap B)\\&\quad\leq L(A)+L(B).\end{aligned}$$ [(77)]{.eqno}
@@ -300,7 +300,7 @@ $$\begin{aligned}&L(A\cup B)+L(A\cap B)\\&\quad\leq L(A)+L(B).\end{aligned}$$ [(
 
 For disjoint A and B, $L(A)+L(B)-L(A\cup B)$ is nonnegative. An edge that meets both sets but not the exterior contributes twice its weight. An edge that meets all three contributes once, and the other edges cancel. These weights compare the structures without specifying dynamics for joining them.
 
-Block mutual information across the cut is I(A:Aᶜ)=S(A)+S(Aᶜ)−S(V). Strong subadditivity makes it another symmetric submodular function. Compare it with leakage when different sites contain copies of the same fact. For $\mu_i\in[0,1]$, the threshold sets $A_\theta=\{i:\mu_i\ge\theta\}$ give this continuous relaxation:
+Block mutual information across the cut is $I(A:A^c)=S(A)+S(A^c)-S(V)$. Strong subadditivity makes it another symmetric submodular function. Compare it with leakage when different sites contain copies of the same fact. For $\mu_i\in[0,1]$, the threshold sets $A_\theta=\{i:\mu_i\ge\theta\}$ give this continuous relaxation:
 
 ::: {#eq-nh4 .display-equation}
 $$\begin{aligned}&\int_0^1 L(A_\theta)\,d\theta\\&\quad=\sum_S w(S)(\max_{i\in S}\mu_i-\min_{i\in S}\mu_i).\end{aligned}$$ [(78)]{.eqno}
@@ -320,25 +320,25 @@ $$\begin{aligned}K_{AB}(p)={}&pK_{AB}^0+(1-p)K_{AB}^1\\&+p(1-p)\Delta\rho_A\otim
 
 *In words.* The connected term of a mixture is the mixture of the connected terms plus one more piece. The extra piece is present whenever the two preparations differ on both sides, and it is produced by our not knowing which preparation was made. It is the term that makes a mixture of unrelated product states look correlated.
 
-For the product preparations $|00\rangle$ and $|11\rangle$, the norm of the mixture cumulant is 4p(1−p). Instead mix two fair ensembles, one with perfectly matching signs and one with perfectly opposite signs. Their separate norms are one, but the norm of an equal mixture is zero. In general the connected norm is neither convex nor concave.
+For the product preparations $|00\rangle$ and $|11\rangle$, the norm of the mixture cumulant is $4p(1-p)$. Instead mix two fair ensembles, one with perfectly matching signs and one with perfectly opposite signs. Their separate norms are one, but the norm of an equal mixture is zero. In general the connected norm is neither convex nor concave.
 
 The term from the conditional means is the operator form of total covariance. At higher order, the law of total cumulance separates conditional terms from relationships between conditional statistics. A partial trace of a history cumulant over H gives zero, so it cannot give the term from the conditional means.
 
 For comparison, trace distance is convex under simultaneous mixing of fixed conditional state families. Mutual information for a fixed classical channel is concave in the input prior.
 
-Let two policies have costs b₁,b₂ and expected performances v₁,v₂. Select between them independently with probability p to get the weighted averages. If the system permits this mixing, the best expected performance is concave as a function of the average budget b. This value need not equal the response to a fixed dose per trial.
+Let two policies have costs $b_1,b_2$ and expected performances $v_1,v_2$. Select between them independently with probability p to get the weighted averages. If the system permits this mixing, the best expected performance is concave as a function of the average budget b. This value need not equal the response to a fixed dose per trial.
 
 ### Changing the stakes at the notch
 
-In the wager of [Chapter 27](#ch-same-knowledge), the histories are equally probable. A correct answer earns one point; an incorrect answer costs λ. A pass scores zero. The reader gives an answer if q − λ(1 − q) is positive, where q is the posterior probability of the more probable history.
+In the wager of [Chapter 27](#ch-same-knowledge), the histories are equally probable. A correct answer earns one point; an incorrect answer costs $\lambda$. A pass scores zero. The reader gives an answer if $q-\lambda(1-q)$ is positive, where q is the posterior probability of the more probable history.
 
 Reader A sees an empty notch with probability 3/8 and posterior 1. It sees an occupied notch with probability 5/8 and posterior 4/5. Reader B sees corners that are not both occupied with probability 3/4 and posterior 1. It sees both corners occupied with probability 1/4 and posterior 1/2. The expected scores per trial are:
 
-  Penalty       Notch alone   Notch and corners
-  ----------- ------------- -------------------
-  0 ≤ λ ≤ 1       7/8 − λ/8           7/8 − λ/8
-  1 ≤ λ ≤ 4       7/8 − λ/8                 3/4
-  λ ≥ 4                 3/8                 3/4
+| Penalty | Notch alone | Notch and corners |
+|:---|---:|---:|
+| $0\le\lambda\le 1$ | $7/8-\lambda/8$ | $7/8-\lambda/8$ |
+| $1\le\lambda\le 4$ | $7/8-\lambda/8$ | $3/4$ |
+| $\lambda\ge 4$ | $3/8$ | $3/4$ |
 
 As $\lambda$ grows, an error eventually costs more than passing on every ambiguous case. Applying the rule to all six notches gives answer rates of 37.5% and 75%.
 
@@ -378,35 +378,35 @@ The maps use all the words in each table to show how simultaneous writes affect 
 
 ### Composing readers with a shared context {#composing-with-context}
 
-Chapter 28's two boxes can be modeled exactly. Let S be a fair sign independent of the error signs E₁ and E₂, with Eᵢ = −1 for a reversal. The records are Y = SE₁ and Z = YE₂. Let eᵢ = P(Eᵢ = −1) and q = P(E₁ = E₂ = −1). The final sign agrees with S precisely when E₁E₂ = +1, so
+Chapter 28's two boxes can be modeled exactly. Let S be a fair sign independent of the error signs $E_1$ and $E_2$, with $E_i=-1$ for a reversal. The records are $Y=SE_1$ and $Z=YE_2$. Let $e_i=P(E_i=-1)$ and $q=P(E_1=E_2=-1)$. The final sign agrees with S precisely when $E_1E_2=+1$, so
 
 ::: display-equation
 $$P(Z = S) = 1 - e_{1} - e_{2} + 2q$$
 :::
 
-The four joint probabilities are q, e₁−q, e₂−q and 1−e₁−e₂+q. Their nonnegativity gives max(0,e₁+e₂−1) ≤ q ≤ min(e₁,e₂). Every q in this interval is attainable by a joint switch preparation. The exact lower and upper bounds on final accuracy are therefore 1−e₁−e₂+2 max(0,e₁+e₂−1) and 1−\|e₁−e₂\|. For e₁=e₂=0.1 the interval is \[0.8,1\]. Independent switches give q=0.01 and accuracy 0.82; one shared switch gives q=0.1 and accuracy 1; disjoint reversals give q=0 and accuracy 0.8. Each stage's immediate input is fair and independent of that stage's reversal, even in the shared-switch case, because S is fair and independent of the error pair. Thus the marginal input-output tables are identical across the three wirings.
+The four joint probabilities are q, $e_1-q$, $e_2-q$ and $1-e_1-e_2+q$. Their nonnegativity gives $\max(0,e_1+e_2-1)\le q\le\min(e_1,e_2)$. Every q in this interval is attainable by a joint switch preparation. The exact lower and upper bounds on final accuracy are therefore $1-e_1-e_2+2\max(0,e_1+e_2-1)$ and $1-|e_1-e_2|$. For $e_1=e_2=0.1$ the interval is $[0.8,1]$. Independent switches give $q=0.01$ and accuracy 0.82; one shared switch gives $q=0.1$ and accuracy 1; disjoint reversals give $q=0$ and accuracy 0.8. Each stage's immediate input is fair and independent of that stage's reversal, even in the shared-switch case, because S is fair and independent of the error pair. Thus the marginal input-output tables are identical across the three wirings.
 
-Writing cᵢ=E\[Eᵢ\]=1−2eᵢ, the final reliability coefficient is E\[E₁E₂\]=c₁c₂+Cov(E₁,E₂). For n successive reversals, the coefficient is E\[∏ᵢ Eᵢ\]; it factors as ∏ᵢ cᵢ under independence, not in general. Higher-order error relationships can matter even when every pairwise covariance vanishes. For instance, choose E₁ and E₂ as independent fair signs and set E₃=E₁E₂. Each pair is independent, yet their product is +1 every time.
+Writing $c_i=\mathbb E[E_i]=1-2e_i$, the final reliability coefficient is $\mathbb E[E_1E_2]=c_1c_2+\operatorname{Cov}(E_1,E_2)$. For n successive reversals, the coefficient is $\mathbb E[\prod_i E_i]$; it factors as $\prod_i c_i$ under independence, not in general. Higher-order error relationships can matter even when every pairwise covariance vanishes. For instance, choose $E_1$ and $E_2$ as independent fair signs and set $E_3=E_1E_2$. Each pair is independent, yet their product is +1 every time.
 
 For general finite classical records with a shared context C, a two-stage model with conditionally independent transition noise has kernel $K(z\mid s)=\sum_{c,y} P(c\mid s)K_2(z\mid y,c)K_1(y\mid s,c)$. Marginalizing C separately in each kernel need not recover this expression. If additional dependence remains, retain the joint histories or refine C; the chain rule gives a joint kernel without imposing the conditional independence. Kernel composition is associative when interfaces retain the necessary state and context, with identity given by a faithful copy. In quantum models the corresponding composition of fixed CPTP maps is valid on their specified state spaces; correlated environments or shared quantum memories require a joint model, not separately fitted channels.
 
-For two hypotheses h,h′, the total variation distance of their classical record distributions cannot increase under a fixed stochastic kernel. The same contraction holds for trace distance under a fixed CPTP map. Thus a closed chain of readers cannot recover a distinction erased from the full state transmitted to it. A shared switch, side channel or memory makes it a different chain. With a fair independent mask N and Y=SN, I(S;Y)=I(S;N)=0 while I(S;Y,N)=1 bit. For any joint classical records A,B, I(S;A,B)−I(S;A)=I(S;B\|A)≥0 and this increment is bounded above by H(B\|A). For a binary extra record the increment is at most one bit, but it may supply the entire distinction. These are bounds on records available for inspection, not a guarantee that an actual apparatus has the couplings, time or decoder to use them.
+For two hypotheses $h,h'$, the total variation distance of their classical record distributions cannot increase under a fixed stochastic kernel. The same contraction holds for trace distance under a fixed CPTP map. Thus a closed chain of readers cannot recover a distinction erased from the full state transmitted to it. A shared switch, side channel or memory makes it a different chain. With a fair independent mask N and $Y=SN$, $I(S;Y)=I(S;N)=0$ while $I(S;Y,N)=1$ bit. For any joint classical records A,B, $I(S;A,B)-I(S;A)=I(S;B\mid A)\ge 0$ and this increment is bounded above by $H(B\mid A)$. For a binary extra record the increment is at most one bit, but it may supply the entire distinction. These are bounds on records available for inspection, not a guarantee that an actual apparatus has the couplings, time or decoder to use them.
 
 A useful test is to hold the local error rates fixed while switching the physical preparation among independent, common and mutually exclusive reversal schedules. Predict the joint table before reading the last sign. A second test supplies the mask record either live or from an independent trial with the same marginal distribution. The latter condition leaves both individual records fair but removes the perfect recovery. A difference between the conditions is evidence about the live route, not an increase of information along a closed channel. [Return to Chapter 28.](#coupled-reading-chains)
 
 ### When a physical transformation induces a record transformation {#induced-record-transforms}
 
-This is the finite deterministic form of the closure condition in [Chapter 11](#can-a-single-column-keep-itself-up-to-date), expressed for a physical record. Let X be a specified set of admissible physical preparations, R:X→Y a deterministic record map and T:X→X a physical transformation. There is a map t:R(X)→R(X) with $R\circ T=t\circ R$ if and only if R(x)=R(x′) implies R(Tx)=R(Tx′) for all x,x′ in X. Necessity follows by substitution. For sufficiency choose any x in each fiber $R^{-1}(y)$ and define t(y)=R(Tx); the condition makes the choice immaterial. The induced map is unique on R(X). This is a property of a fixed reader, domain and transformation, not of T alone.
+This is the finite deterministic form of the closure condition in [Chapter 11](#can-a-single-column-keep-itself-up-to-date), expressed for a physical record. Let X be a specified set of admissible physical preparations, $R:X\to Y$ a deterministic record map and $T:X\to X$ a physical transformation. There is a map $t:R(X)\to R(X)$ with $R\circ T=t\circ R$ if and only if $R(x)=R(x')$ implies $R(Tx)=R(Tx')$ for all $x,x'$ in X. Necessity follows by substitution. For sufficiency choose any x in each fiber $R^{-1}(y)$ and define $t(y)=R(Tx)$; the condition makes the choice immaterial. The induced map is unique on $R(X)$. This is a property of a fixed reader, domain and transformation, not of T alone.
 
-If T and U each induce t and u, then $T\circ U$ induces $t\circ u$. If T and its physical inverse both induce maps, their induced maps are inverse on R(X). For a group of admissible transformations the induced maps form a group action whenever every group member satisfies the fiber condition. For a specified set of transformations the condition may hold only on a smaller family of preparations. The two signs (a,b), a record of a and a swap $(a,b)\mapsto(b,a)$ give a counterexample: (1,1) and (1,−1) have the same initial record and different final records. Retaining both signs repairs the failure. The coarsest stable refinement of R's fibers (the largest equivalence relation contained in the original equality-of-record relation and stable under the allowed transformations) is constructed as follows. Let M be the monoid generated by the specified total transformations of X, including the identity. Identify x and x′ exactly when R(Tx)=R(Tx′) for every T in M. This is an equivalence relation, since equality is one for each T. It refines the initial record by taking T to be the identity. It is stable: if x and x′ agree in this sense and U is an allowed transformation, then R(TUx)=R(TUx′) for every T, since TU belongs to M. Conversely, if any stable equivalence refines the initial record, related x and x′ remain related under every T and hence give equal R(Tx) and R(Tx′). Every such equivalence is therefore contained in the one just constructed. The quotient by this largest relation retains exactly the distinctions needed for closure under M. For finite X it can be found by repeatedly splitting record classes whose members move to different classes under an allowed generator, until no split remains. It may require every original distinction, and the statement does not guarantee efficient physical access to them. This is the deterministic, freely composable case of the future-reading equivalence in [Chapter 26](#a-state-for-the-next-encounter). No equivalence to the full stochastic or adaptive-intervention problem is claimed.
+If T and U each induce t and u, then $T\circ U$ induces $t\circ u$. If T and its physical inverse both induce maps, their induced maps are inverse on $R(X)$. For a group of admissible transformations the induced maps form a group action whenever every group member satisfies the fiber condition. For a specified set of transformations the condition may hold only on a smaller family of preparations. The two signs (a,b), a record of a and a swap $(a,b)\mapsto(b,a)$ give a counterexample: (1,1) and $(1,-1)$ have the same initial record and different final records. Retaining both signs repairs the failure. The coarsest stable refinement of R's fibers (the largest equivalence relation contained in the original equality-of-record relation and stable under the allowed transformations) is constructed as follows. Let M be the monoid generated by the specified total transformations of X, including the identity. Identify x and $x'$ exactly when $R(Tx)=R(Tx')$ for every T in M. This is an equivalence relation, since equality is one for each T. It refines the initial record by taking T to be the identity. It is stable: if x and $x'$ agree in this sense and U is an allowed transformation, then $R(TUx)=R(TUx')$ for every T, since TU belongs to M. Conversely, if any stable equivalence refines the initial record, related x and $x'$ remain related under every T and hence give equal $R(Tx)$ and $R(Tx')$. Every such equivalence is therefore contained in the one just constructed. The quotient by this largest relation retains exactly the distinctions needed for closure under M. For finite X it can be found by repeatedly splitting record classes whose members move to different classes under an allowed generator, until no split remains. It may require every original distinction, and the statement does not guarantee efficient physical access to them. This is the deterministic, freely composable case of the future-reading equivalence in [Chapter 26](#a-state-for-the-next-encounter). No equivalence to the full stochastic or adaptive-intervention problem is claimed.
 
-For statistical records write Pₓ for the initial and Qₓ for the transformed record distributions. Seek a single physical stochastic kernel K with supₓ D(KPₓ,Qₓ)≤ε, where D is total variation distance. Contraction and the triangle inequality imply
+For statistical records write $P_x$ for the initial and $Q_x$ for the transformed record distributions. Seek a single physical stochastic kernel K with $\sup_x D(KP_x,Q_x)\le\varepsilon$, where D is total variation distance. Contraction and the triangle inequality imply
 
 ::: display-equation
 $$\varepsilon \geq \frac{1}{2}\sup\limits_{x,x'}\left\lbrack D\left( Q_{x},Q_{x'} \right) - D\left( P_{x},P_{x'} \right) \right\rbrack$$
 :::
 
-Identical initial records with perfectly distinguishable transformed records therefore force worst-case error at least 1/2. This bound is not sufficient for existence of a kernel in general. For finite classical models one can check feasibility with linear constraints on the entries of K, using auxiliary variables for absolute deviations; for finite quantum models trace distance and CPTP maps give the analogous contraction bound. If a sequence of fixed physical transformations has compatible approximate record maps with uniform errors εᵢ on the required domains, telescoping and contraction bound its cumulative simulation error by Σᵢ εᵢ (at most one in these distance conventions). This bound does not apply to independently fitted maps with unmodeled shared context.
+Identical initial records with perfectly distinguishable transformed records therefore force worst-case error at least 1/2. This bound is not sufficient for existence of a kernel in general. For finite classical models one can check feasibility with linear constraints on the entries of K, using auxiliary variables for absolute deviations; for finite quantum models trace distance and CPTP maps give the analogous contraction bound. If a sequence of fixed physical transformations has compatible approximate record maps with uniform errors $\varepsilon_i$ on the required domains, telescoping and contraction bound its cumulative simulation error by $\sum_i\varepsilon_i$ (at most one in these distance conventions). This bound does not apply to independently fitted maps with unmodeled shared context.
 
 For a visual experiment specify stimuli, recording extent, readout, transformations, calibration, error tolerance and held-out test preparations before measuring. Compare a record model with the same model augmented by the predicted missing route. The test is whether that added record enables prediction of the transformed reading and whether the real apparatus uses it under intervention. This supplies a noncircular test of a proposed physical form; identifying its entire character with that form remains the relational conjecture. [Return to Chapter 28.](#transforms-of-readings)
 

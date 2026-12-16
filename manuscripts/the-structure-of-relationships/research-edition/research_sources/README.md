@@ -17,9 +17,19 @@ python check_examples.py
 python check_switches.py ../media/three-lamps.svg
 ```
 
-The first script enumerates the seven allowed settings of the interlock and all 256 input rows of the two-round repair example. It also checks the mixture identities in Note J on finite sets of two-, three- and four-channel inputs with exact fractions. The general arguments are in the note.
+The first script checks the two deals in Note A by enumerating all 64 settings of the six relevant signs. It compares the three-card tables and scores every choice of three of the six. It also enumerates the seven allowed settings of the interlock and all 256 input rows of the two-round repair example. It checks the mixture identities in Note J on finite sets of two-, three- and four-channel inputs with exact fractions. The general arguments are in the note.
 
-The second tests all 4,140 partitions of the eight switch settings under 48 operations, then adds a reset. With the figure path supplied it checks the printed settings and all 24 lamp readings against the equations.
+The second tests all 4,140 partitions of the eight switch settings under 48 operations, then adds a reset. It checks the exchange of the outer settings, the counts before and after fitting the stop and the minimum number of classes for each prediction in Note L. With the figure path supplied it checks the printed settings and all 24 lamp readings against the equations.
+
+## Comparing the pair and triple forecasts
+
+From this directory, with NumPy and SciPy installed, run the following command to regenerate the comparison in Chapter 26 and Note L.
+
+```sh
+python check_forecasts.py
+```
+
+The script runs [the archived simulation](../../../../experiments/_sources/Gray-Scott_spot_refinement/spot_forecasts.py) with grid spacing 1 and time step 1. It uses the square symmetries, fits the two coordinates directly from all 299 calibration patterns and checks both fits by QR factorization. The triple fit is also checked by inclusion and exclusion. The summary covers all 495 four-disk patterns at time 2,000. An optional `--csv PATH` writes the individual errors. Figure 75 uses time step 0.1 and compares different estimators.
 
 ## Historical sources and verification
 

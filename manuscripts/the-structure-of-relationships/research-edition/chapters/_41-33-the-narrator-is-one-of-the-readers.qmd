@@ -38,7 +38,7 @@ Our term **[narrator](#g-narrator){.term}** names a physical role in this story.
 
 []{#fig-world-without-direction}
 
-![[Figure 105.]{.figno} Two hypothetical networks of readers. A local distinction goes on affecting a route to preference after its link to a reporting route is weakened. The reporting reader loses a direction of distinction and need not hold any record of the loss. A model of possible functional relationships, and not a reconstruction of any patient’s brain.](media/file98.png){fig-alt="A cut leaves a route to preference while removing a route to speech. Below, two distinctions collapse into the same band of reportable inputs."}
+![[Figure 105.]{.figno} Two hypothetical networks of readers. A local distinction goes on affecting a route to preference after its link to a reporting route is weakened. The reporting reader loses a direction of distinction and need not hold any record of the loss. A model of possible functional relationships, and not a reconstruction of any patient’s brain.](media/blind-direction.svg){fig-alt="When B loses its route to the report, two points with the same A but different B now give the same report. The vertical bands extend along the blind direction. B still reaches preference."}
 
 Give the narrator the job of reporting how the sheet moved. At first it gets both the sum and the difference of the movements at the edges. Disconnect the difference meter. A sheet that never tilts and a sheet that tilts freely while keeping the same sum can now give identical reports. There need be no little sign in the report that says *tilt missing*. One world lacked the variation. The other had it, and lacked a route that carried it to the report. Where two different states of the reader’s own organization yield the same record, they are self-metamers in the sense of [Chapter 15](#ch-part-records-whole).
 
@@ -134,7 +134,7 @@ Scale up the question. Could a country have a point of view? Schwitzgebel presse
 
 ### A history can have several heirs
 
-After a cut the one spot of [Chapter 17](#ch-possible-responses) became thirty-six. Trace any one of them back and you reach the same original spot. The proposal of the last chapter lets all thirty-six inherit that history. The fork in the path does not require choosing one rightful heir. An encounter may also enter several continuing processes at once, as an entry belongs to its writer’s history and later to the consultation that changes the maintenance call.
+After a cut the one spot of [Chapter 17](#ch-possible-responses) became thirty-six. Trace any one of them back and you reach the same original spot. The proposal of the last chapter lets all thirty-six inherit that history. Derek Parfit asked what we care about in survival when two people could each carry on from one person’s past [\[148\]](#ref-parfit1984). Even here on the sheet, asking which one is the original would miss something we can trace in every branch. An encounter may also enter several continuing processes at once, as an entry belongs to its writer’s history and later to the consultation that changes the maintenance call.
 
 When two continuing histories share a particular encounter, it happened once. We have to be careful about what they share.
 

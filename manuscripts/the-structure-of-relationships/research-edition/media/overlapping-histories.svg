@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" role="img" aria-labelledby="title desc">
+  <title id="title">Overlapping histories and available routes</title>
+  <desc id="desc">Two readers share parts of their histories. A current encounter can bring an event into a maintained reader while leaving other routes idle.</desc>
+  <rect width="720" height="330" fill="white"/>
+  <g font-family="Liberation Sans, Arial, sans-serif" font-size="17" fill="#253e54" text-anchor="middle">
+    <text x="184" y="29" font-weight="bold" font-size="19">Overlapping histories</text>
+    <text x="539" y="29" font-weight="bold" font-size="19">Maintained organization</text>
+    <circle cx="132" cy="161" r="103" fill="#ddf1ed" fill-opacity="0.65" stroke="#08736c" stroke-width="2"/>
+    <text x="96" y="99" font-weight="bold" fill="#08736c" font-size="16">Reader A</text>
+    <circle cx="228" cy="161" r="103" fill="#efe9f7" fill-opacity="0.65" stroke="#664399" stroke-width="2"/>
+    <text x="264" y="99" font-weight="bold" fill="#664399" font-size="16">Reader B</text>
+    <path d="M67 150 L106 214 L155 148 L199 190 L262 145 L282 209 M67 150 L155 148 M199 190 L282 209" stroke="#536e81" stroke-width="2" fill="none"/>
+    <circle cx="67" cy="150" r="7" fill="#253e54" stroke="white" stroke-width="1.5"/>
+    <circle cx="106" cy="214" r="7" fill="#253e54" stroke="white" stroke-width="1.5"/>
+    <circle cx="155" cy="148" r="7" fill="#253e54" stroke="white" stroke-width="1.5"/>
+    <circle cx="199" cy="190" r="7" fill="#253e54" stroke="white" stroke-width="1.5"/>
+    <circle cx="262" cy="145" r="7" fill="#253e54" stroke="white" stroke-width="1.5"/>
+    <circle cx="282" cy="209" r="7" fill="#253e54" stroke="white" stroke-width="1.5"/>
+    <ellipse cx="562" cy="161" rx="144" ry="115" fill="#e4f4f2" stroke="#08736c" stroke-width="2"/>
+    <ellipse cx="562" cy="139" rx="114" ry="65" fill="white" stroke="#664399" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="562" y="123" font-weight="bold" fill="#664399" font-size="16">Current encounter</text>
+    <text x="562" y="163" font-size="16">Current reading</text>
+    <text x="562" y="238" fill="#08736c" font-size="16">Idle routes</text>
+    <rect x="348" y="137" width="76" height="40" rx="8" fill="#fbeede" stroke="#aa491c" stroke-width="1.6"/>
+    <text x="386" y="163" font-weight="bold" fill="#aa491c" font-size="16">Event</text>
+    <path d="M425 157 L485.0 157.0" stroke="#aa491c" stroke-width="2.2" fill="none"/>
+    <path d="M489 157 l-10.0 -4.0 l-0.0 8.0 Z" fill="#aa491c"/>
+    <text x="180" y="305" font-size="16">The shared events happen once.</text>
+    <text x="538" y="305" font-size="16">Some routes stay available for later.</text>
+  </g>
+</svg>

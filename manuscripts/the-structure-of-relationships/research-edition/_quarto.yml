@@ -3,7 +3,7 @@ project:
   render: [manuscript.qmd]
   output-dir: _output
 
-title: "The Structure of Relationships — Research Edition"
+title: "The Structure of Relationships: Research Edition"
 subtitle: "How physical objects emerge, persist, remember and observe"
 author: Diwank Tomer
 date: '2026-12-16'
