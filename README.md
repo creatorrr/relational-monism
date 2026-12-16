@@ -2,7 +2,7 @@
 
 Studying the structure of relationships between physical systems as a novel ontological framework.
 
-[The Structure of Relationships · v1.2.0](docs/manuscripts/the-structure-of-relationships.md) · [Download both editions](https://github.com/creatorrr/relational-monism/releases/tag/manuscript-the-structure-of-relationships-v1.2.0)
+[The Structure of Relationships · v1.2.1](docs/manuscripts/the-structure-of-relationships.md) · [Download both editions](https://github.com/creatorrr/relational-monism/releases/tag/manuscript-the-structure-of-relationships-v1.2.1)
 
 ## Writing
 
