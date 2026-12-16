@@ -6,6 +6,10 @@
 
 This is a working agenda for *The Structure of Relationships*, opened 13 December 2026. [Chapter 1][commitments] gives the standing claims. Physical identity is a commitment. Physical exhaustiveness and relational identity are conjectures. Readership is a proposed principle. The tests below are proposals unless a linked source gives the result.
 
+**Methodological thread, 15 December (proposal).** The [calculus of situated consideration](2026-12-15-calculus-of-situated-consideration.md) formalizes the author's three rules independently of the four claims. The [quantum and AQFT stress test](2026-12-15-situated-consideration-quantum-stress-test.md) gives conditional results, counterexamples and explicit remaining obligations for Q01–Q11, especially the criterion of physical equivalence (Q04), exact versus statistical warrant (Q09–Q10), and the meaning of complete character and dependence between the claims (Q11). This does not resolve or reorder those questions.
+
+**Conjecture audit, 15 December (follow-up).** [Where the four claims stand](2026-12-15-conjecture-audit-after-situated-consideration.md) develops the remaining gaps in detail: physical versus descriptive relationships and a noncircular criterion of organizational equivalence (Q01–Q04); concrete versus phenomenal character and the possible dependence of PE on RI under a complete-character premise (Q11–Q12); constitutive extent under remote/global variation, effective equivalence and unused capacities (Q04, Q10–Q12); and the separate reading and evidential-route clauses of RP, tested against the pin failure line and indirect inference (Q05–Q09). The note includes explicit finite checks, a warning against inferring ontological equality from epistemic indistinguishability, and proposed deliverables for the existing questions. No question is resolved or reprioritized by this audit.
+
 ## Priorities
 
 The order is provisional. “Uses” points to earlier questions whose provisional answers can guide a test. Start the quantum work alongside the ordinary examples so that a rule about classical records never silently becomes a rule about all of physics.

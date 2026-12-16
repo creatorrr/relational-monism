@@ -111,6 +111,18 @@ Physical identity takes us back to the red apple. The word “red” in tomorrow
 
 The readership principle asks how anyone could come to know about such an encounter. We can ask the same question about the arrow behind the paper. The cut in the magnet was already there. Someone who later inspects the severed connections has grounds for saying so. Someone shown only the drawing of the arrows still has to ask which arrangement produced it.
 
+### Three rules of consideration {#rules-of-consideration}
+
+There is a way of going about these questions which I would like us to keep, even if none of my four claims turns out to be right. Think of the drawing of the magnet again. Before deciding what is true of the magnet, or what someone knows about it, let us put three things in the notebook.
+
+1. **Organizations and encounters.** Which organizations are involved, and where do they interact? Include the relevant interfaces and the relationships at those interfaces.
+2. **Reader and grounds.** Who or what is the reader under consideration? What degrees of freedom are available to it, and what grounds does it have for the claim in question?
+3. **Extent of the reading.** What is the full spatial and temporal extent of the reading? Include earlier preparations and records, intervening encounters and the later comparison where they matter. Distinguish these extents if they differ.
+
+The person behind the paper and the person looking at tomorrow's drawing are not in the same position. We need to specify each if we want to compare their grounds. If the question is whether any reading occurred, we can describe the proposed reader and extent without deciding the answer. If someone proposes grounds other than a physical reading, we can specify those too. These rules do not require the readership principle. They give us a way to examine it, along with the other claims.
+
+A small precaution will help us throughout. A sentence can contain more than the situation we have described. Its subject and object can suggest separate things; its verb can suggest a direction of action; an adverb can suggest an order or a manner not yet specified. Try leaving out the verb and the adverb for a moment. Write the quantities, the relationships between them and their extent. Which distinctions are still there? Which require another physical condition or another assumption? We can put the words back once we know what they stand for. The next few chapters will give us some very small arrangements in which to try this.
+
 For a while we will give ourselves the freedom to put a detector wherever we want and compare any two readings. [Chapter 12](#ch-look-alikes) asks what changes for someone whose view must fit through one particular window. We can begin with a gentler question. Can something be true of just two things together that looking at either one on its own would never let us discover?
 
 There are two blank cards at the back of the notebook. Suppose someone tosses a coin out of sight and writes the result on both. On another occasion they give each card a toss of its own. One pair comes back to you face down. The first card shows heads when you turn it over. The other is still where they left it.

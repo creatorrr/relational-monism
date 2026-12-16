@@ -22,6 +22,9 @@ For the current priorities in *The Structure of Relationships*, start with the [
 
 | Date | Note | Status | Tags |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Where the four claims stand after situated consideration](2026-12-15-conjecture-audit-after-situated-consideration.md) | open | foundations, parts, experience, reading, evidence, quantum |
+| 2026-12-15 | [Stress-testing situated consideration in quantum theory and AQFT](2026-12-15-situated-consideration-quantum-stress-test.md) | open | quantum, reading, evidence, parts, foundations |
+| 2026-12-15 | [Calculus of situated consideration](2026-12-15-calculus-of-situated-consideration.md) | open | reading, evidence, parts, causation, foundations |
 | 2026-12-14 | [When has a relationship been read?](2026-12-14-when-has-a-relationship-been-read.md) | open | reading, evidence, causation |
 | 2026-12-14 | [What did the camera read when the port was dark?](2026-12-14-what-did-the-camera-read.md) | open | reading, evidence, memory |
 | 2026-12-14 | [What can a comparison establish about its inputs?](2026-12-14-what-can-a-comparison-establish.md) | resolved | reading, evidence, memory |

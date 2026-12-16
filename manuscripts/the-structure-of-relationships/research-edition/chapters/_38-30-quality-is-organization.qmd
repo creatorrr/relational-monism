@@ -73,7 +73,7 @@ $$\mathfrak O=(\mathfrak A,\omega,\mathfrak D,\iota).$$ [(58)]{.eqno}
 :::
 
 - $\mathfrak{A}$, the algebra of observables[]{#xloc-algebra}[^sor-38-2], says what the degrees of freedom are and which quantities describe them.
-- $\omega$, the state, says what their actual configuration is.
+- $\omega$, the state, specifies the expectations and correlations of the represented observables. A quantum state need not assign a sharp value to every observable.
 - $\mathfrak{D}$, the dynamics, says which transformations are available, and includes the relevant history where the state at one time is not enough.
 - $\iota$, the embedding, says how the system sits in its surroundings and which actual couplings connect them.
 
@@ -157,7 +157,7 @@ Consider a memory wired so that a pair of signs $a$ and $b$ stores their product
 
 []{#what-made-the-lamp-light}Which caused the lamp to light, the two spins or their agreement? To change the agreement we must change at least one spin. If we reverse both, the lamp stays lit. If we reverse either one alone, the lamp goes out. Naming the agreement picks out the change that matters to this lamp whichever spin we touch. It would be a mistake to count the agreement as a second push arriving after the spins have done their work.
 
-The same question arises when someone says that seeing the apple led them to reach for it. If the quality of the encounter is its physical organization, the felt encounter and its physical realization do not have to compete for a turn at moving the hand. We still owe an account of what in that encounter guided the reach. The two-spin test suggests how demanding such an account would be. We would have to say which changes to seeing alter the reach, which leave it intact, and why that comparison holds across the different ways a person can see the apple.
+The same question arises when someone says that seeing the apple led them to reach for it. If the quality of the encounter is its physical organization, there is only one encounter here, not two candidates competing to move the hand. We still owe an account of what in that encounter guided the reach. The two-spin test suggests how demanding such an account would be. We would have to say which changes to seeing alter the reach, which leave it intact, and why that comparison holds across the different ways a person can see the apple.
 
 []{#fig-realized-scales}
 
@@ -194,6 +194,6 @@ Words
 
 [^sor-38-1]: *Decoherence.* A quantum system that interacts with its surroundings quickly loses the delicate features that distinguish a superposition from an ordinary mixture, because the surroundings carry the information away. This process, decoherence, is why large warm objects such as brains are described so well in everyday classical terms.
 
-[^sor-38-2]: *An algebra of observables.* Here “algebra” means a collection of measurable quantities that is closed under the natural operations: any two can be added or multiplied to give another quantity in the collection. Specifying it is one way to say which quantities an embedded dynamical model describes before assigning their state. The force and extension of a resting spring can also be described directly by the pairs of values its restoring constraint admits.
+[^sor-38-2]: *An algebra of observables.* Here “algebra” means a collection closed under addition, multiplication and the other algebraic operations. In the quantum case it is the full operator algebra that has this closure: the self-adjoint operators representing observables are not generally closed under multiplication. Specifying it is one way to say which quantities an embedded dynamical model describes before assigning their state. The force and extension of a resting spring can also be described directly by the pairs of values its restoring constraint admits.
 
 [^sor-38-3]: *The Bloch vector.* Every state of a single spin can be pictured as an arrow from the center of a ball of radius one. An arrow that reaches the surface is a spin pointing definitely in that direction. A shorter arrow is a less definite state, and no arrow at all is a completely random one. The chance that a detector reads + depends only on how much of the arrow lies along the detector’s axis.
