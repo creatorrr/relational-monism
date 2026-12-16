@@ -1,6 +1,6 @@
 ## 10. A hierarchy of processes {#ch-processes}
 
-Two little displays sit side by side on the steel table. Each shows a zero. We can copy those readings faithfully into the notebook and still have no idea whether the displays are wired to change together. For that we will need another entry. What did we put into the device, and what came out when we set it going?
+Two little displays sit side by side on the steel table, both showing zero. Are they wired to change together? I’d want a column at the left of the notebook page for what we put in, alongside the columns for what came out.
 
 We have two devices to try. In the first, someone tosses one fair coin. On heads both displays flip, and on tails both stay put. In the second, each display gets a toss of its own. Pick a single display in either device and its chances of ending on one are exactly even. Keep your eye on its neighbor too, and there is a result that can settle the matter on the spot. If the two zeroes become a one and a zero, they had separate tosses.
 
@@ -28,7 +28,7 @@ A channel, as we met it in [Chapter 6](#ch-relationship-becomes-property), gives
 
 ### The sign that a test can miss
 
-There is a small quantum device that makes clear how much care the input column deserves. It passes a spin in state $|0\rangle$ unchanged and puts a minus sign on $|1\rangle$. Set an empty device beside it for comparison. Prepare $|0\rangle$, then $|1\rangle$, and read both outputs along Z. Every probability agrees with the empty device. Multiplying a whole state vector by minus one makes no difference to any reading.
+Try filling the input column for a device that passes a spin in state $|0\rangle$ unchanged and puts a minus sign on $|1\rangle$. Set an empty device beside it for comparison. Prepare $|0\rangle$, then $|1\rangle$, and read both outputs along Z. Every probability agrees with the empty device. Multiplying a whole state vector by minus one makes no difference to any reading.
 
 Prepare a spin in the superposition proportional to $|0\rangle+|1\rangle$. The empty device leaves the two terms adding. The other returns the superposition proportional to $|0\rangle-|1\rangle$. Here the sign falls *between* the two terms. A reading along X distinguishes the outputs with certainty. Testing the two basis states was like filling in two lines of a notebook whose remaining lines concern infinitely many possible superpositions.
 

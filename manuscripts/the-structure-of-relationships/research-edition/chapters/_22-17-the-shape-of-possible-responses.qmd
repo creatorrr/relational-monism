@@ -2,7 +2,7 @@
 
 At time 2,000 the experiment seemed to have gone our way. We had cut a round spot at its center and later found a round spot on the sheet. If the first reading had been the last, we would have closed the notebook on a recovery. At time 4,000 there were two spots.
 
-To understand what failed here, consider the chair you are sitting on. Its four feet delimit an area on the floor. So long as the combined downward load of chair and occupant acts above that area, the chair can stay upright. Lean far enough toward one edge and that condition can fail. A drawing of the empty chair gives us very little sense of how far we might have to lean. We need the position, direction and magnitude of the change we intend to make. For the spot the corresponding question is how much product we can remove, from which cells, and how long we must wait to find out whether the spot recovered.
+How far can you lean in your chair? Look at the patch of floor between its four feet. The combined weight of the chair and its occupant must bear down inside that patch if all four feet are to stay firmly planted without help. A drawing of the empty chair won’t tell me how close you are to tipping. I need to know where you sit and how far you lean in which direction. For the spot I need to know how much product we took away, from which cells, and how long we waited before declaring it recovered.
 
 We entered two predictions before running the tests. A surviving spot should regain its starting size after a center cut or a side cut of equal dose. And we should find nowhere on a round spot the twelve distinct places at which another peak could be written on the seven-peak patch. We began at $k=0.066$ with our measurement times fixed in advance.
 
@@ -44,7 +44,7 @@ The ring in [Figure 45](#fig-response-geometry) lies entirely outside the spot y
 
 We could record changes at several times, estimate higher-order terms joining pulse history to groups of cells, and choose collective readouts to test on fresh pulses. That experiment remains open. Distance from the center already predicts the outcomes in this scan. A more elaborate procedure would have to improve upon it.
 
-By “recover” we might mean regaining shape, remaining at the same place, or remaining one spot. A cut can spare one of those properties and cost another. The correlations in the region where a spot ends up cannot by themselves tell us which property it kept. For that we need the before and after readings. In the next experiment the mark we made at the *old* center will be the most useful measurement on the sheet.
+Did the spot get its shape back? Did it stay in the same place? Was there still just one? One cut can give us a yes to the first question and a no to the second. We have to compare the readings before and after. In the next experiment the most useful mark on the sheet will be the one we made at the *old* center.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-16 .unnumbered .unlisted}

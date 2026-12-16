@@ -1,14 +1,14 @@
 ## Note A · The partition algebra and what it retains {#note-a}
 
-This note is about the hierarchy as a way of writing down a state. It shows that the connected terms contain exactly the information in the state, that each term is invisible to every proper subset of its sites, and that the norm of a term is the largest signal that any measurement on those sites can draw from it. [Chapter 4](#ch-orders) uses all three.[]{#xloc-note-a}
+How much of a state survives the subtraction in [Chapter 4](#ch-orders)? All of it, if we keep the whole hierarchy. Each connected term is invisible to every proper subset of its sites. Its trace norm gives the largest signal a measurement on those sites can draw from it under the bound below.[]{#xloc-note-a}
 
 :::: {#x-note-a .explainer}
 ::: {.unnumbered .unlisted}
 #### Note A in plain terms {#note-a-in-plain-terms .unnumbered .unlisted}
 
-Choose a state and name its parts. We can write that state down a piece at a time, starting with what each part does alone. The subtraction for pairs uses those single-part states. The subtraction for triples uses the singles and the pairs.
+Start with the single-part states. Subtract their product for pairs. For triples use both singles and pairs.
 
-The inverse formula puts the original state back together. Counting the entries checks how many coordinates the description needs. Each connected term for two or more sites disappears if we discard any one of its sites. Its trace norm tells us the largest absolute expectation it can contribute to a joint observable whose values lie between −1 and 1. Which observables a given apparatus can measure is a separate physical question.
+The inverse formula recovers the full state. Each connected term above order one disappears if we discard any one of its sites. Its trace norm bounds the absolute contribution it can make to the expectation of an observable with values between −1 and 1. Some observable attains the bound. Can our apparatus measure it?
 :::
 ::::
 
@@ -25,7 +25,7 @@ $$\sum_{\varnothing\ne S\subseteq V}\prod_{i\in S}(d_i^2-1)
 =\prod_i d_i^2-1.$$ [(60)]{.eqno}
 :::
 
-*In words.* The left side counts the independent numbers in all the connected terms, one batch for each group of sites. The right side counts the independent numbers in a state of the whole system. The two are equal, so the hierarchy has exactly as many free numbers as the state it describes. It loses nothing and adds nothing.
+*In words.* On the left we count independent numbers group by group. On the right we count them in the state of the whole system. The totals agree.
 
 This is also the dimension of the space of Hermitian operators with trace one. Positivity limits which points represent physical states without changing the dimension.
 

@@ -1,6 +1,6 @@
 ## Note F · The exact history identity and the limit of self-records {#note-f}
 
-This note proves the identity behind certainty: for two equally likely histories, the connected term between the label and the record has a norm equal to the distance between their conditional record states. It extends the identity to unequal odds and gives the counting limits on what a part can record, which are used in [Chapter 13](#ch-forget-or-reader) and [Chapter 15](#ch-part-records-whole).[]{#xloc-note-f}
+For two equally likely histories, the norm of the connected term between label and record equals the trace distance between the conditional record states. We prove that identity, extend it to unequal odds and derive the counting limits on a part’s records used in [Chapter 13](#ch-forget-or-reader) and [Chapter 15](#ch-part-records-whole).[]{#xloc-note-f}
 
 :::: {#x-note-f .explainer}
 ::: {.unnumbered .unlisted}

@@ -1,6 +1,6 @@
 ## 11. When two fading memories remember something together {#ch-two-fading-memories}
 
-Here is a place to put a message where a certain kind of noise can never touch it. The two sign displays on the table each have a private clock that reverses that display alone. A third clock can reverse them both at once. Set both signs to plus. Hold the private clocks still while the shared clock gives one tick. Now both read minus. Someone who comes in at this point can still tell you one thing that was true before the tick. The signs agreed.
+Each of the two sign displays on the table has a private clock that reverses its sign. A third clock reverses both signs at once. Set both to plus and hold the private clocks still. One tick of the shared clock and both read minus. A visitor arriving now could still tell you something about the signs before the tick. They agreed.
 
 Suppose that agreement *was* the message. Every tick of the shared clock would then change what a visitor saw while preserving what the visitor needed to learn.
 
@@ -24,7 +24,7 @@ Cover the starting record again and try to recover it at time five. Either produ
 
 ### Finding where the protection lies
 
-So far someone has let us see the wiring. What if we are allowed to inspect six spins and nobody tells us which ones share a disturbance?
+Cover the wiring. How could we tell which of six spins share a disturbance?
 
 Draw two arrows at right angles in the notebook and turn both a quarter turn clockwise. They still meet at a right angle. Turn only one and they now lie along the same line. This little drawing helps with a six-spin search in which a hidden triple underwent the same random rotation on every trial. All the other sites rotated independently. For a pair of spin-half particles the collective quantity preserved by a common rotation is the total spin. The singlet has total spin zero and the triplet total spin one[]{#xloc-singlet}[^sor-14-1]. A common rotation never mixes the two. An exchange observable, built from the pair’s X, Y and Z correlations together, tells them apart.
 
@@ -46,7 +46,7 @@ In the ordinary runs, knowing which observable to try helped more than making th
 
 ### Can a single column keep itself up to date?
 
-There is an unexpected economy in the original displays. Someone maintaining the product column can work out its next entry without knowing either sign. For a moment keep all three columns and check the claim against a run we can do by hand.
+Whoever keeps the product column can work out its next entry without knowing either sign. Keep all three columns for a moment and check that claim by hand.
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### Follow the same pulses in two notebooks {#follow-the-same-pulses-in-two-notebooks .unnumbered .unlisted}
@@ -114,7 +114,7 @@ Sometimes a discarded variable continues to influence what will happen. A record
 
 ### Who gets to see the two signs?
 
-To read the agreement bit we reached both displays, recorded their signs on the same trial, and multiplied. A lamp wired to light when the signs agree could do that job too. If the lamp stays lit when the displays are cleared, you can still recover the message. You cannot tell from that light whether both signs were plus or both were minus. Until now we have been free to look at either display ourselves. In the next part the reader has a definite place in the room. We begin with a row of 65 detectors that almost miss a distinction. A single additional detector in the right place can make it plain.
+To read the agreement bit we took both signs on the same trial and multiplied. We could wire a lamp to light when the signs agree. If it stays lit after the displays are cleared, the message survives. Look as long as you like at the lamp. Were the two signs plus or were they minus?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-10 .unnumbered .unlisted}

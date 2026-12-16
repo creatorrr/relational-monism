@@ -1,6 +1,6 @@
 ## 27. When do two readers know the same thing? {#ch-same-knowledge}
 
-There are two little displays on the worktable. Each shows a plus sign. If all we meant to keep until tomorrow was that sign, we could copy either one into the notebook and go home. But suppose these were our only two witnesses to something that happened yesterday. Would we be equally well off asking either of them?
+Both displays on the worktable show a plus. If that’s all we want to remember tomorrow, we can copy either sign into the notebook and go home. Suppose instead the displays are our only witnesses to something that happened yesterday. Would you be equally happy with either one?
 
 We can arrange for the two to agree every time we write a message. Give the left display a single spin and set it to the sign we want to keep, $h$. Give the right display two spins. Toss a fair coin to pick the first sign, $a$, and set the second to $ah$. This display reads their product. Since $a^2=1$, it always shows $h$. For a plus message, a toss of minus leaves us looking at a single plus on the left and two minuses on the right.
 
@@ -96,7 +96,7 @@ The cards pass under a little window that can uncover one chosen face per tick. 
 
 Give the reader one more tick. It can start with “even” in memory and switch between even and odd whenever it sees a minus. After a hundred distinct faces it answers correctly every time. Together the hundred faces determined the answer before either bell rang. What changed between the two trials was the chance to finish a reading. This is the [time restriction we left open beside the tray detectors](#reader-physical-budget).
 
-There is a second way to be late. Give every card its own wire, so that all hundred signs arrive at once. At each tick a little box may multiply two signs. Place enough boxes side by side and the first tick gives fifty pair products. A second tick joins pairs of those products. After six ticks a single output can depend on at most sixty-four of the original signs. Flip any of the remaining signs. The correct answer reverses and the output stays as it was. Since the signs were dealt by independent fair tosses, the best six-tick circuit gets half the deals right. On the seventh tick a tree of such boxes can give the parity of all hundred, on every deal. Both circuits received exactly the same evidence on their wires at the start.
+Could we meet the deadline by giving every card its own wire? Let all hundred signs arrive at once. At each tick a little box may multiply two signs. Place enough boxes side by side and the first tick gives fifty pair products. A second tick joins pairs of those products. After six ticks a single output can depend on at most sixty-four of the original signs. Flip any of the remaining signs. The correct answer reverses and the output stays as it was. Since the signs were dealt by independent fair tosses, the best six-tick circuit gets half the deals right. On the seventh tick a tree of such boxes can give the parity of all hundred, on every deal. Both circuits received exactly the same evidence on their wires at the start.
 
 Yesterday’s slip makes better sense now. Someone inspected yesterday’s cards, worked out the answer and put it where a later reader could find it in time. If we want to credit a device with doing the *whole* job within a deadline, we ought to ask who had the cards before its clock started. [Note L shows how to compare readers on the same budget and what changes if one receives a key or an earlier record.](#reading-budget-note)
 
@@ -173,7 +173,7 @@ Here a negative difference contributes zero. Half the largest entry gives the bo
 
 These six fractions come from an earlier review. The underlying arrays and program were unavailable for this book, so the numbers remain reported values. They describe how widely a loss spreads. To compute an *average translation error* we would instead choose one translator for all histories and average its errors under a stated prior. Even a complete profile of pairwise gaps would miss the difference at the notch, where every gap was zero.
 
-There is a comparison we’d like to make with fresh tray pairs. Set some pairs aside during calibration. From the rest, choose detectors using history terms, pair terms, position, or direct discrimination. Give each method the same numbers of trials and detectors and compare them on the reserved pairs. Joint signals and correlated noise are places where we’d expect the hierarchy to help. The experiment remains to be run.
+Here’s the test I’d try with fresh tray pairs. Set some aside during calibration. From the rest, choose detectors using history terms, pair terms, position, or direct discrimination. Give each method the same numbers of trials and detectors and compare them on the reserved pairs. Joint signals and correlated noise are places where we’d expect the hierarchy to help. The experiment remains to be run.
 
 ### A meter that sees what its neighbor misses
 
@@ -189,7 +189,7 @@ The matrix difference is positive semidefinite[]{#xloc-psd}[^sor-34-6]. [Note J]
 
 Put the two independent records side by side and their information matrices add. With equal gains and equal noise variances in our two meters, the sum is a multiple of the identity. The resulting archive can supply either original record by dropping the other column. What if the two archives never meet? Having the records somewhere in the room doesn’t give either meter a common history with its neighbor. We’ll return to that in [Chapter 32](#ch-horizons).
 
-The spot of [Chapter 23](#ch-reader-recovers) gives us a final reason to be precise. Just after the pulse it knows less about load and more about direction. Neither snapshot contains the other. Later, even while all the leading weights fall, a few tiny positive eigenvalues survive in the difference between successive matrices in the order tested. To say exactly which distinctions have faded we must name the directions, the alternatives and the tolerance. In practice there may be a simple way to keep what both readers saw. It involves a pair of cables. Where we plug them in is the subject of the next chapter.
+Just after the pulse, the spot in [Chapter 23](#ch-reader-recovers) distinguishes loads less well and directions better. Neither snapshot contains the other. Later, even while all the leading weights fall, a few tiny positive eigenvalues survive in the difference between successive matrices in the order tested. To say which distinctions have faded we must name the directions, the alternatives and the tolerance. In practice I’d be tempted to keep both readings. We have a pair of cables. Where shall we plug them in?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-26 .unnumbered .unlisted}

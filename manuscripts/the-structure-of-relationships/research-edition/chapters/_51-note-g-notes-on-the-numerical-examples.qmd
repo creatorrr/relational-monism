@@ -1,14 +1,14 @@
 ## Note G · Notes on the numerical examples {#note-g}
 
-This note says where the numbers in the book come from: which were recomputed from saved data, which were reproduced by running programs, and which are reported from earlier work and were not recomputed. File names refer to the source archive of the first-year edition, which holds the data and the programs. Nothing here is needed to follow the argument. It is needed to check it.[]{#xloc-note-g}
+To check a number in the text, start with the corresponding entry below. File names refer to the source archive of the first-year edition, which holds the data and programs.[]{#xloc-note-g}
 
 :::: {#x-note-g .explainer}
 ::: {.unnumbered .unlisted}
 #### Note G in plain terms {#note-g-in-plain-terms .unnumbered .unlisted}
 
-This note is the book’s audit trail. For each numerical result it says which of three kinds it is. Some were computed for the book directly from saved tables, and anyone with the files can repeat them. Some were reproduced by running the original programs. And some are reported from earlier work whose data we did not have, and are marked as reported.
+We obtained some numbers by doing new arithmetic on saved tables. For others we ran the original programs again. Where we give a number from earlier work without repeating the calculation, we mark it as reported.
 
-It also lists the experiments that are proposed and have not been run.
+You’ll also find experiments we’ve designed and have yet to run.
 :::
 ::::
 

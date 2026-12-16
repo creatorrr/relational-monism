@@ -30,13 +30,13 @@ Now fasten the same two springs side by side to the end fixtures. When we move t
 
 ![[Figure 13.]{.figno} The junction of two springs connected in series transmits a common force, and their extensions add. Springs connected in parallel share an extension, and their forces add at the fixtures.](media/file12.png){fig-alt="Figure 13. The junction of two springs connected in series transmits a common force, and their extensions add. Springs connected in parallel share an extension, and their forces add at the fixtures."}
 
-There is a useful distinction between the spring on the table and the spring drawn in the notebook. Cover one spring in the drawing of the series pair and its neighbor still feels its pull. Unhook it on the table and the force balance changes. In calculating the stiffness at the outside ends, we kept the joint physically connected. We required a joint position where the two forces balance and the two extensions add to the total. Once that requirement was met we could leave the position out of the entry about the end fixtures.
+Cover one spring in the drawing of the series pair. On the bench its neighbor still feels its pull. Now unhook it. The forces no longer balance as they did when we calculated the stiffness at the outer ends. We could leave the joint position out of our final entry only because we’d required a position at which the forces balance and the extensions add to the total.
 
 Leaving it out can hide a real difference. Two springs of two newtons per millimeter joined in series give the same outer law as a single spring of one newton per millimeter. Someone allowed to reach the joint can make a measurement that distinguishes them. Someone limited to slow pulls and measurements at the ends gets the same answers. If the job is to predict the extension under a steady load, either spring description will do. An account of what carries the load inside the case must say whether there is a junction. Oscillate the ends at different frequencies and we have another question, one on which the static agreement gives us no result.
 
 ### Two ways to describe a motion
 
-So far our spring has had all the time it needed to settle. Let it move now. Hang it horizontally between two identical pendulums, just long enough to fit between the bobs when they hang straight down. There are two things to watch. The bobs can travel across the room together, and the gap between them can open and close. In a small swing, these two motions have different rhythms. There is a way to see each on its own.
+We’ve given the spring time to settle after every pull. Let it move now. Hang it horizontally between two identical pendulums, just long enough to fit between the bobs when they hang straight down. Watch the bobs travel together, then watch the gap between them open and close. In a small swing these motions have different rhythms. We can arrange to see each on its own.
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### Worked example: Two coupled pendulums {#worked-example-two-coupled-pendulums .unnumbered .unlisted}
@@ -64,13 +64,13 @@ A light tap on the steel table excites modes that spread through the top and leg
 
 In the crystal’s thermal state the displacements of neighboring atoms are correlated. In the harmonic model that same state factorizes into independent mode states. Where we draw a boundary therefore depends on which units we count as **[parts](#g-part){.term}**. Sometimes we choose units we can prepare and read separately. That is a great convenience at the bench. Put a cover over the right bob and take away its handle. We have lost a way of setting the bob. Have we lost a bob?
 
-I shall distinguish the case for counting something as a part from the experiments we can perform on it. The spring still pulls on the bob under the cover. If I remove the bob instead, I change the motion of the one you can see. That gives us a reason for keeping the hidden bob in our account. It leaves us the harder question of which divisions of an unfamiliar system have equally good physical grounds.
+The spring still pulls on the bob under the cover. Take the bob away and you change the motion of the one we can see. That gives me a reason to count the hidden bob as a part even after I’ve lost independent access to it. Which divisions of an unfamiliar system have equally good physical grounds?
 
 Turning a spin detector lets us read the same site in another basis. Treating normal modes as units changes the sites themselves. A detector can couple to a mode spread over a crystal. A signal can travel its length while any one atom moves a tiny fraction of that distance. For a finite calculation we can cap the number of phonons each mode may hold and take cumulants of the mode states. With identical particles or continuous fields, neither a particle label nor a point on the page by itself guarantees separate preparation and measurement. In the next chapter we will specify the observables that make a part available.
 
 ### What can go inside one part
 
-There is an even simpler way to change units. Take A and B, keep their entire joint state, and give the pair one name, X. Everything we could prepare or read on A and B together is still available on X. How should we now enter its relationship with C? The rebuilding formula [(9)](#eq-reconstruct) gives the answer.
+Keep the entire joint state of A and B and give the pair one name, X. Everything we could prepare or read on A and B together is still available on X. How should we now enter its relationship with C? The rebuilding formula [(9)](#eq-reconstruct) gives the answer.
 
 ::: {#eq-grouping .display-equation}
 $$\begin{aligned}
@@ -139,26 +139,26 @@ What if a pair reading is already enough? A second study used a chain of six spi
 
 Keeping those two bits, the models predicted the later chance that neighboring spins would agree. At the original field strength the mean absolute error on test cases was 5.73 percentage points. A constant prediction missed by 7.38. With the readouts and prediction rules frozen and the field raised by 10%, the errors were 5.00 and 6.48 respectively. Even searching all 160 allowed choices of cut and readout gave no advantage on the test cases. The exhaustively selected choice missed by 6.34 and 5.69 percentage points in the two fields. At the chosen cut, leakage of 1.511 accompanied a trace distance of just 0.091. That is the spin-chain point in [Figure 11](#fig-bound).
 
-The comparison covers one Hamiltonian[]{#xloc-hamiltonian}[^sor-08-7], one time and one measurement basis. For this task, information beyond pairs failed to improve the prediction. Our six hidden displays offered no pair signal at all. Finding the best description of a large system will require tests of the predictions made with the variables and approximations we can afford. The number of subsets grows exponentially whichever order we hope will prove useful.
+The comparison covers one Hamiltonian[]{#xloc-hamiltonian}[^sor-08-7], one time and one measurement basis. Pairs did as well as the full hierarchy here. On the six hidden displays they gave no signal at all. For a larger system, with exponentially many subsets, I’d compare the predictions we can afford to make.
 
 ### Back at the chair
 
-For the end-to-end pull, the springs were one part. To feel what happened inside the pair we had to find their joint. The chair, likewise, can be one object in a load test and a frame of jointed rails in a vibration test. Suppose we want to know what a joint does to a vibration. Set one pair of sensors near it and another halfway along a rail. Unless the sensors in each pair are the same distance apart, the comparison entangles two questions. A difference might be due to the joint’s location or to the distance over which we tried to read the vibration. We need a way to vary those separately.
+We treated two springs as one in a load test. We can do the same with the chair. To follow a vibration through it I’d want to know where the rails meet. Put a pair of sensors near a joint and another halfway along a rail. Better check that the spacing is the same in both pairs. Otherwise, if the readings differ, should we blame the joint or the extra distance the vibration traveled?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-5 .unnumbered .unlisted}
 
 Kept
-: Two springs can agree at rest and part company on the first pull. Knowing the slope for each spring lets us predict the slope of the assembly once we know how they are joined.
+: The two springs agree at rest. Their slopes and the joint let us predict the pull of the pair.
 : A vibration shared by many atoms can be one independent mode. Where a relationship crosses a boundary depends on what we call a part.
-: Gathering sites into a group keeps their full state. A relationship among those sites can now be recorded as a property of one group.
+: Grouping sites keeps their full state. A tie within the group becomes a property of the group.
 : Acting separately on the groups and retaining every trial can only preserve or reduce the sizes of their connected terms.
 : Pairs of signs gave no clue to the two hidden triples. Once their products were known, two readings held all the dependence between the groups.
 
 Open
-: Triples earned their keep in one six-sign study. Five methods tied in the spin chain. Under what conditions do extra orders buy a better prediction? The working position in [Chapter 4](#ch-orders) depends on the answer.
-: A beam model can fail at a joint. How could we tell in advance when the smaller description deserves our trust?
-: If a relationship depends on both the positions of its members, how do we draw it on a map?
+: Triples helped with six signs. Five methods tied on the spin chain. When do higher orders improve a prediction, as we hoped in [Chapter 4](#ch-orders)?
+: When can we safely treat a jointed rail as a beam?
+: How do we map a relationship with two addresses?
 
 Words
 : New: [part](#g-part), [property](#g-property), [compression](#g-compression).

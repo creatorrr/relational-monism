@@ -1,8 +1,8 @@
 # Technical notes {#part-notes}
 
-These notes give the proofs, the conventions and the provenance behind the chapters. None of them is needed to follow the argument, and they can be read in any order. Each begins by saying what it is for and which chapters rely on it, and each displayed equation is followed by a sentence that says in words what it states.
+You can read the notes in any order. Come here for a proof, to check a convention or to find out where a number came from. Alongside the displayed equations you’ll find the argument in words.
 
-For the error across a cut, read [Note B](#note-b). [Note F](#note-f) works out how to tell two histories apart. [Note G](#note-g) gives the sources of the numerical results and lists the tests that have not been done. [Note J](#note-j) gives the reproduction of the blind-spot experiments, the geometry of response, the calculations for trajectories and reset, and the proposed tests of horizons.
+How much error can a cut introduce? See [Note B](#note-b). For the chances of telling two histories apart, try [Note F](#note-f). [Note G](#note-g) traces the numerical results to their sources and lists the tests still to run. For the blind spots, [Note J](#note-j) describes how we repeated the experiments. It also takes up the geometry of response, trajectories, reset and the proposed tests of horizons.
 
 [Note L](#note-l) develops the second hierarchy of irreducible information, the new operational bounds, and the follow-up calculations of the spot’s dynamics and records.
 

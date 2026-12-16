@@ -1,6 +1,6 @@
 # Part II · Finding objects inside relationships {#part-objects}
 
-It is possible to list every card in a preparation and still miss what the cards say together. Part I gave us a way to recover that missing information. Now suppose that nobody has told us what to count as an object. Could we use the relationships to make the list for ourselves? We will try the idea that an object is a knot, with close ties among its parts and weaker ties to what lies beyond. The steel table will give us a first clue. Instead of tracing its outline, we shall follow the weight of the notebook until it reaches the floor.
+Somebody handed us the cards and told us how many there were. Could we have worked out what to count as an object from the relationships alone? Let’s try the idea that an object is a knot, with close ties among its parts and weaker ties to what lies beyond. We’ll start at the steel table and follow the weight of the notebook down to the floor.
 
 []{#fig-ladder-2}
 
@@ -10,6 +10,6 @@ It is possible to list every card in a preparation and still miss what the cards
 
 The partition subtraction of [Chapter 4](#ch-orders) applies to any finite set of labeled parts. The trouble is what that small word *any* can cost. With six parts there are 57 subsets of size two or more. With sixty there are more than a billion billion. To describe a table leg we will need the idea of a connected term and the facts we have proved about it. We could never build that account by measuring every term in turn.
 
-So far the parts were given to us. Three coins were three units we could read. The tabletop need not come with that decision made. We could take its atoms as parts or take its patterns of vibration as parts, with different answers about which units are independent. A pair of coupled springs lets us make a similar choice on a workbench. We can measure the joint between them or treat the whole as one part and measure its stiffness at the outer ends.
+Even the list of parts needs some thought. Should we take the atoms of the tabletop, or its patterns of vibration? The choice can change which parts count as independent. We can try out a similar choice with two springs on a workbench. We can measure what happens at their joint or take the pair as one part and measure its stiffness at the outer ends.
 
-The bookkeeping that survives this change of scale will have to serve two kinds of reading. The spin detectors in [Chapter 3](#ch-two-spins) could face different ways, so their predictions required a density operator. Measuring the vertical force at a foot, the displacement of a pendulum, or the height of a peak in a tray gives a specified reading, much like turning over a card. For these readings ordinary probability tables suffice for the subtraction. Carrying the formula across tells us how to examine a relationship. The furniture will supply its own physics.
+The spin detectors in [Chapter 3](#ch-two-spins) could face different ways. We used a density operator to supply the predictions for all those settings. With the vertical force at a foot, the displacement of a pendulum or the height of a peak in a tray, we have already chosen what to measure. Ordinary probability tables will do for the subtraction.

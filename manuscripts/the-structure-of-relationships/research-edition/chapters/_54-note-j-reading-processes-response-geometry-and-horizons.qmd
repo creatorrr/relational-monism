@@ -1,14 +1,14 @@
 ## Note J · Reading processes, response geometry and horizons {#note-j}
 
-This note supports Parts VI and VIII. It defines distinguishability over a trajectory, separates the reset of a reader from the loss of its record, works the thermal reader, proves the ordering of Gaussian readers, bounds the error of the additive model, and documents the reproduction of the blind-spot experiments. The [two-switch calculation](#switch-trace-odds) asks which end of an unmarked record came first. The final examples return to the workshop to examine what counts as a shared history.[]{#xloc-note-j}
+The calculations for Parts VI and VIII follow a reading over time, work through the thermal reader, prove the ordering of Gaussian readers and bound the error of the additive model. We give the details of the blind-spot replications. The [two-switch calculation](#switch-trace-odds) asks which end of an unmarked record came first. The final examples return to the workshop to examine what counts as a shared history.[]{#xloc-note-j}
 
 :::: {#x-note-j .explainer}
 ::: {.unnumbered .unlisted}
 #### Note J in plain terms {#note-j-in-plain-terms .unnumbered .unlisted}
 
-This note backs up the chapters on perspective. It explains why keeping more of a reading’s history can never make a reader worse. It separates two things that are easily confused: a reader that has returned to its rested condition, and a reader that has only lost the trace of what it met.
+If you can keep the whole record, you can always ignore the early readings. What might you gain by using them? A second question calls for a fresh probe. Has the reader returned to its rested condition or merely lost the trace of what it met?
 
-It works out a needle in a warm fluid as the simplest reader with noise of its own. It proves the rule for when one perspective contains another, and states how wrong the simple additive model can be. It records exactly how the blind-spot experiments were rerun and how closely the results matched. In the spin example we can calculate which preparation leaves a readable mark. In the subject example we can ask whether a later probe actually uses two earlier marks.
+A needle in a warm fluid gives us a reader with noise of its own. For the spot we can ask when one perspective contains another and how far wrong a simple sum can go. In the spin example we can calculate which preparation leaves a readable mark. In the workshop we can ask whether a later probe actually uses two earlier marks.
 :::
 ::::
 

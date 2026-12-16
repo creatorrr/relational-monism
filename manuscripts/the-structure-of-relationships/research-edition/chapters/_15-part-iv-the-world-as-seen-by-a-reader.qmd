@@ -1,8 +1,8 @@
 # Part IV · The world as seen by a reader {#part-readers}
 
-Cover one of the two signs on the table. Their product still carries our message, but a visitor who can reach only the other sign sees a fair toss whichever message we wrote. For eleven chapters we have been free to uncover any sign we please. Now a reading must travel through an actual piece of apparatus. Where it sits, which quantity it responds to, how much noise accompanies its reading, and whether its wires can bring two readings together will determine what reaches it.
+Cover one of the signs on the table. A visitor with a view of the other sees a fair toss whichever message we wrote. For eleven chapters we’ve been free to lift covers and look. Now I’d like to leave the cover in place and see how much a reader can tell from where it sits.
 
-Our third working position gives that limitation a sharp form. What a system holds for a particular reader is what that reader can tell apart. We will put two readers on the same system and see how far we can carry this statement.
+Our third working position is that what a system holds for a particular reader is what that reader can tell apart. We’ll give two readers different views of the same system.
 
 []{#fig-ladder-4}
 
@@ -10,10 +10,10 @@ Our third working position gives that limitation a sharp form. What a system hol
 
 ### From the system on the page to the apparatus that reads it
 
-To make this change we can keep the subtraction and the trace distance we have already learned. We apply them to the records the apparatus actually makes. Someone might put one detector beside each display and give them separate clocks. Before multiplying the two signs, a reader would need a way to tell which readings belonged to the same tick. The lines we drew across the two-card notebook did that job for us.
+Imagine a detector beside each display, each with its own clock. Before we multiply two signs, how do we know they belong to the same tick? A line across a page of the two-card notebook took care of that for us. Now we have to find out how the apparatus keeps the readings together. We can use the same subtraction and trace distance on the records it actually makes.
 
-We will need three computer experiments. In a simulated field of the Swift–Hohenberg type, peaks form stable layouts, rather like a tray with high places we can inspect. We will put readers on that tray, return to the square lattice of thermally agitated spins that represents the room’s magnet, and then use the tray as a register that accepts an input and keeps a record of it. [Note G](#note-g) distinguishes numbers we recalculated from results reported by the original investigators.
+In a computer simulation of a Swift–Hohenberg field, peaks settle into stable layouts. Think of a tray with high places we can inspect. We’ll put readers on the tray, pay a visit to the square lattice of thermally agitated spins that stands in for our magnet, then go back to the tray to see how well it keeps a record. [Note G](#note-g) distinguishes numbers we recalculated from results reported by the original investigators.
 
 The readings in these models are classical, as they were for the cards. A probability table over patterns with entries zero and one has the same connected statistics as its diagonal density operator. Part I’s formulas apply directly. For continuous amplitudes we calculate connected functions of the quantities the detector actually measures. The argument here needs no entanglement.
 
-One last feature of a reader is easy to overlook. A disturbance can give a system a response worth reading while that response is dying away. Reservoir computing exploits this transient motion to produce a later readout \[[18](#ref-maass2002), [19](#ref-fernando2003)\]. In [Chapter 23](#ch-reader-recovers) and [Chapter 24](#ch-recovered-or-gone) we will have occasion to ask how long a record lasts, when its keeper can read again, and what two readings at different times can disclose together.
+Sometimes the best time to take a reading is while the response to a disturbance is dying away. Reservoir computing exploits this transient motion to produce a later readout \[[18](#ref-maass2002), [19](#ref-fernando2003)\]. In [Chapter 23](#ch-reader-recovers) and [Chapter 24](#ch-recovered-or-gone) we’ll ask how long a record lasts, when its keeper can read again, and what two readings at different times can disclose together.

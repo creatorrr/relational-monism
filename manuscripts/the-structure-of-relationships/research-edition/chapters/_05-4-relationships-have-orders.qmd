@@ -70,7 +70,7 @@ $$\begin{aligned}K_S=\sum_{\pi\in\Pi(S)} &(-1)^{|\pi|-1}(|\pi|-1)!\\ &\times\big
 
 For any number of groups, the coefficient $(-1)^{|\pi|-1}(|\pi|-1)!$ corrects the overcounting. Start with three labels and the formula writes out just what we worked through in [(7)](#eq-triple-cumulant). With three fair copies of one toss the pairs are correlated and the third-order term vanishes. With the three parity coins the pairs all look independent and the third-order term survives. These are simple instances of what is often called redundancy in the copies and synergy in the parity rule \[[2](#ref-williams2010)\].
 
-There is a reason for keeping this rather particular set of numbers. Put them all in the notebook and someone can run the procedure backwards. For a single part keep its original state. For every group of parts keep its connected term. To recover a joint state, form the products of the terms for each partition and *add* them.
+Give someone the single-part states and the connected term for every larger group. They can run the subtraction backwards. To recover the joint state, form the products for each partition and *add* them.
 
 ::: {#eq-reconstruct .display-equation}
 $$\begin{gathered}\rho_S=\sum_{\pi\in\Pi(S)}\bigotimes_{B\in\pi}K_B,\\ K_{\{i\}}=\rho_i.\end{gathered}$$ [(9)]{.eqno}
@@ -104,7 +104,7 @@ Once we have chosen the parts and specified their joint state, writing down the 
 
 ### Putting the two signs to work
 
-There is still the matter of the minus signs on our first page. A −1/8 entry could never be a probability with which to draw a card. Yet the signs in the subtraction give us a way to design two quite ordinary preparations. One will use only the positive entries. The other will use the magnitudes of the negative ones. We could tell the preparations apart without error if we saw the whole draw. Anyone under the old restriction of a hand covering one sign would be stuck.
+What are we to do with a minus sign on the first page? We can hardly draw a card with probability −1/8. We can, though, make two ordinary decks. Use the positive entries for one and the magnitudes of the negative entries for the other. With a view of the whole draw we could always tell which deck it came from. Cover one sign and we’d be stuck.
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### Making two decks from one residual {#making-two-decks-from-one-residual .unnumbered .unlisted}
@@ -132,7 +132,7 @@ There is a practical interpretation of the trace norm as well. Give a measuremen
 
 ### A sheet of paper between the coins
 
-Set the three coins out again and stand a sheet of paper between A and the other two. Across that sheet every pair of coins looks independent. Yet the sign on this side and the product of the two signs on the far side must agree under our positive-product rule. Is the paper a good place to say that one object ends and another begins? We have a fresh reason to ask what a boundary cuts. The next part takes us back to the legs of the steel table, where there is a weight we can follow to the floor.
+Set the three coins out again and stand a sheet of paper between A and the other two. Across that sheet every pair of coins looks independent. Yet the sign on this side and the product of the two signs on the far side must agree under our positive-product rule. Is the paper a good place to say that one object ends and another begins?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-3 .unnumbered .unlisted}

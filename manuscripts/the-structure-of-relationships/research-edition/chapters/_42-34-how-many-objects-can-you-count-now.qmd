@@ -2,7 +2,7 @@
 
 The person who came to pack the room could still work from the list we made on the first page. There is a chair, a steel table, a notebook, a bar magnet and a candle. Give the candle a moment to cool after blowing it out. Close the notebook before lifting it. The list was a good answer to the question the mover had in mind.
 
-Suppose we get a little longer in the room. Leave the flame burning and the notebook open where someone can read the first line. For a few minutes nothing need be carried away. We came here to learn how a flame could stay where it was while its material went elsewhere, and how a line written in the evening could move a hand the following morning. There is now enough on the table to account for both kinds of persistence. It will help to feel how differently they work.
+Let’s ask for a few more minutes. Leave the flame burning and the notebook open at the first line. I’d like to put two puzzles we began with side by side. How does the flame stay where it is while its material goes elsewhere? How can a line written in the evening move a hand the next morning?
 
 []{#fig-room-end}
 
@@ -34,11 +34,11 @@ When the book is shut there is a line on its paper. When it is open the line is 
 
 ### The trial we still owe the idea
 
-These little arrangements were deliberately built so that we knew where to find the message. We would like to try discovering the relevant form in a system where that advantage is gone. The most revealing experiment we have designed would bring storage, transfer and use into the same trial. We have yet to run it.
+I knew where to look for the message because we built these devices to keep it there. Could we find the form that matters without that advantage? Here’s the experiment I’d most like to run. It would bring storage, transfer and use into the same trial.
 
 First keep an independent record of the inputs. Give the connected hierarchy a stated choice of variables and fix which parts a reader may consult. Use an initial set of trials to select one collective variable and its physical readout. Fix that choice too. Only now introduce a fresh message. Can the system keep or transfer it while its carriers change? The independent record lets someone afterward decide whether the right message got through.
 
-There is a second question which the inspector’s success cannot settle. Let the live record guide an action that can help the reader itself keep working. Replace just that input with a matched replay from an earlier trial. The activity can continue; what has changed is the connection to this occasion. Restore the live connection for a stated time, give the device another new input, disturb it again, and ask whether it can make a fresh record. Keeping an old message and recovering the capacity to record a new one are separate achievements.
+Could the reader use the record to keep itself working? Let the live record guide an action that might help. Replace just that input with a matched replay from an earlier trial. The device can go on acting even though it has lost the connection to this occasion. Restore the live connection for a stated time, give the device a fresh input and disturb it again. Can it still make a new record?
 
 Give simpler correlation measures and standard reduced models the same resources, inputs and access at every stage. A simpler method that does as well earns the job. A higher-order description earns its extra cost if it finds a usable readout the alternatives miss. We would learn from either result something that our deliberately constructed displays cannot tell us.
 
@@ -66,19 +66,19 @@ This difference matters when the questions get personal. Could someone physicall
 
 ### What remains if we disagree {#method-without-the-conjectures}
 
-There were [three rules in the first chapter](#rules-of-consideration) which the visitor need not have accepted any of our philosophical claims to use. Name the organizations and their points of interaction. Name the reader, its available degrees of freedom and its grounds. Give the reading its full extent in space and time. Even a visitor who doubts the readership principle can ask whether there is another kind of warrant, and what grounds there are for saying so.
+I’d like the visitor to try the [three rules we used in the first chapter](#rules-of-consideration) even if we disagree on every philosophical claim in the book. Who met whom, where and in what order? Who’s asking, what could they do and what grounds have they for an answer? How far in space and time did the reading extend? If a record crossed that interval, what wrote it, what kept it, and how do we know which occasion it belongs to?
 
 We might return to the apple to examine a rival to physical identity or relational identity. Before saying that an organization *produces* its quality, ask whether the two expressions name different things or one occurrence described twice. What would production amount to in either case? Before saying that a thing *possesses* a nature beyond its relationships, ask what distinction is at issue, apart from a difference between descriptions. If the visitor and I cannot specify that distinction yet, the difficulty is ours as well as theirs. An unfinished objection is no proof of my conjecture.
 
-The same precaution served us with the coins. The product of three signs is positive; no direction of determination occurs in that statement. We had grounds for a direction in our account of the preparation. Those grounds were another part of the situation, not a consequence of the way we wrote the equation. We should be at least as careful when the nouns are a person, a quality and a knowledge of it.
+Think of the coins. The product of the three signs is positive. Which sign did we set last? The equation is silent. We knew the order because we knew how the coins were prepared. I’d like to be at least as careful when the nouns are a person, a quality and the person’s knowledge of it.
 
-These are rules for our inquiry, not further conjectures about what exists. The visitor is free to propose other entities, relationships, kinds of warrant or grounds for a distinction. The method asks us to make the proposal explicit rather than to settle it by the choice of a noun or verb. If our four claims fail, these questions remain useful, including for finding out where the claims failed.
+The visitor is welcome to suggest another kind of entity or another ground for a claim. I want to be able to tell what we disagree about without having the choice of a noun or a verb settle it for us. If all four of my claims fail, I’d still use those questions to find out where I went wrong.
 
 ### The page you turn
 
-There is one more reading to make. The first line of the notebook says “Turn to page three.” You can take your eyes off the words while your fingers separate the leaves. For a moment the instruction has to remain available somewhere else. Page three lies open in front of you.
+The first line of the notebook says “Turn to page three.” You take your eyes off the words while your fingers separate the leaves. For a moment the instruction has to stay with you somewhere else. Page three lies open in front of you.
 
-Suppose the line had said “Turn to page four.” The book would feel the same in your hand. Its weight on the four legs would hardly deserve a second thought. Your fingers would nevertheless have one more leaf to turn. Change the marks and you can discover which instruction you read. Take away the light *before* you read and you can test the route from the paper to your eyes. Ask you to wait *after* you read and we can find out for how long the words still guide your hand.
+Suppose the line had said “Turn to page four.” The book would feel the same in your hand. Its weight on the four legs would hardly deserve a second thought. Your fingers would turn one more leaf. If changing that one word changes where you stop, I have evidence that you followed the instruction. I could switch off the light *before* you read to test the route from the paper to your eyes. Or I could ask you to wait *after* you read. How long will the words still guide your hand?
 
 You could pencil a line tonight for the person you will be tomorrow. The paper keeps a little of what happened here. It could never contain everything that went into writing the line. The chair and the light helped you to write. Your need for their support does not make them parts of your body. Following a continuing history means discerning which words, movements and memories can become jointly available to the person who returns.
 

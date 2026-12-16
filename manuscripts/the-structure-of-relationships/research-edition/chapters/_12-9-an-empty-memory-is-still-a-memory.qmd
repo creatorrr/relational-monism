@@ -1,6 +1,6 @@
 ## 9. An empty memory is still a memory {#ch-empty-memory}
 
-Suppose I hand you a sign display and say that it remembers what I put into it. Today it shows a plus. Yesterday, I tell you, I gave it a plus. It would be reasonable to wonder what it would have shown today if I had given it a minus. An apparatus that always displays plus could satisfy everything you have seen so far. To find out what it can remember we must vary the message.
+I hand you a display showing a plus. “A good memory,” I tell you. “I gave it a plus yesterday.” You might reasonably ask what it would be showing today if I’d given it a minus. For all you’ve seen so far, I could have painted the plus on.
 
 Bring the six displays of [Chapter 6](#ch-relationship-becomes-property) back to the table. Number them 1 through 6. There are two reasons to group these signs, and we know enough about the apparatus to give the two different answers. The original preparation correlated the product on 1, 2, 3 with the product on 4, 5, 6. Mark the first of these triples lightly in pencil. All that the pencil marks tell us is how the signs were prepared.
 
@@ -54,7 +54,7 @@ Someone knowing the intended answers in advance might score well even if the dev
 
 []{#unused-write-path}Suppose the two boxes spend the whole morning at zero. In one, the wire that brings a write pulse to the memory is sound. In the other, its tip is just clear of the contact. No pulse comes that morning. A film of the displays would be the same down to the last frame. And yet, all morning, there was something you could have done with the first box that you could not have done with the second.
 
-This is what it means to say that the first box has a *disposition* to take a new value. The wire, the contact and the supply are there on the quiet morning. They make a difference to what a write pulse would do under those conditions. No imaginary pulse needs to travel down the wire. A later inspection can give us grounds for believing that the path was intact, just as a new write can test whether it is intact now. In the six displays the paths are working, and we can go one better. We know enough about the clocks to work out how long the earlier sign should remain readable.
+The wire, the contact and the supply are there on the quiet morning. They determine what a write pulse would do if one came along. That’s the sense in which the first box has a *disposition* to take a new value. A later inspection can give us grounds for believing that the path was intact, just as a new write can test whether it is intact now. On the six displays the paths work. We know enough about the clocks to work out how long the earlier sign should remain readable.
 
 ### Which clocks set the lifetime?
 
@@ -80,11 +80,11 @@ A Pauli X operation exchanges the two Z-axis signs. Compare a device that applie
 For one wired triple, compare the states \|+++⟩\_X and \|−−−⟩\_X. A single X operation multiplies the first state by $+1$ and the second by $-1$. A pair applies those factors twice, so it leaves both states and any superposition of them unchanged. A single slow flip, by contrast, changes the relative phase between the two components.
 :::
 
-The device maker can now give the buyer a precise answer about the sign. It stayed readable for a measured length of time under the disturbances we tried. To promise a lifetime for a relative phase, the maker needs a second test whose readings depend on that phase. One set of sites can earn different lifetimes for the two things it carries.
+The maker can now tell the buyer how long a sign stayed readable under the disturbances we tried. To promise a lifetime for a relative phase on the same sites, the maker needs a test sensitive to that phase.
 
 Noiseless subsystems and information-preserving structures give a general theory of which quantum or classical degrees of freedom a channel protects \[[13](#ref-blumekohout2008)\]. Connected terms can suggest a promising variable and an accessible place to look for it. The input labels, the later readings, and the intervening disturbances still have to be supplied by the memory experiment.
 
-We have followed the fate of one earlier distinction to one later readout. There is another relationship in full view on the bench. Given the same starting signs, one ring of a shared clock changes two outputs together. That relationship belongs to the rule that takes inputs to outputs. We will need a hierarchy for a process to describe it.
+One tick of a shared clock changes two outputs together. Where does that tie show up in the rule that takes inputs to outputs?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-8 .unnumbered .unlisted}
@@ -93,11 +93,11 @@ Kept
 : The first preparation favored the triple 1, 2, 3. The wiring protected 1, 2, 4. To keep a message we needed to know which flips could reach its product.
 : Six independent fair signs gave no clue to the capacity of the empty device. Comparing later readings with hidden input labels revealed what it could remember.
 : For independent Poisson clocks, the signed agreement with the earlier parity decays at twice the combined rate of the clocks that flip an odd number of its signs.
-: Knowing how long a sign survives leaves the lifetime of an encoded relative phase to a further test.
+: An encoded phase needs its own test.
 
 Open
-: One clock can coordinate two outputs whose starting signs were independent. Where is that relationship recorded in a description of the process?
-: Could two memories that suffer the same disturbance hold a message between them that neither could keep alone?
+: Can a description of the process show why initially independent signs flip together?
+: What could two memories keep together that neither could keep alone?
 
 Words
 : New: [memory](#g-memory).

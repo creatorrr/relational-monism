@@ -32,7 +32,7 @@ Uncover both coins behind the sheet. When their signs match, what does the first
 
 Knowing the two signs behind the sheet tells us what the single coin says. So the sheet cuts through a relationship, even though we could check every pair and never find one that crossed it. In any group whose total parity is fixed, the product on one side of a nonempty cut determines the product on the other. For three or more fair signs with that one constraint, every cross-boundary pair can look independent.
 
-Here is the reward for drawing the *whole* hypergraph. When no nonzero term crosses between A and B, each piece of the sum in [(9)](#eq-reconstruct) can be assembled entirely on one side or the other. The sum separates, and the joint state equals the product of the two marginals. Conversely, a product state has zero connected terms on every set that crosses the division. The connected pieces of the complete diagram are thus the smallest independent blocks. Finding them can require every order of the hierarchy.
+When no nonzero term crosses between A and B, each piece of the sum in [(9)](#eq-reconstruct) can be assembled entirely on one side or the other. The sum separates, and the joint state equals the product of the two marginals. Conversely, a product state has zero connected terms on every set that crosses the division. The connected pieces of the complete diagram are thus the smallest independent blocks. Finding them can require every order of the hierarchy.
 
 ### The cost of treating two sides independently
 
@@ -54,7 +54,7 @@ $$\begin{aligned}2\delta(A:B)&=\|\rho-\rho_A\otimes\rho_B\|_1\\&\leq\min\{2,e^{L
 
 On the left is twice the worst error in probability. The right is a ceiling. Two states can differ in trace norm by at most 2, hence the minimum in that expression. At small $L$, $e^L-1$ is close to $L$[]{#xloc-exponential-small}[^sor-07-2], so the worst probability error is at most about $L/2$. A small total leakage lets us approximate the two sides as independent to a stated accuracy.
 
-It is easy to give that certificate more credit than it deserves. We have to add all the terms or put a separate upper bound on the ones we omit. Looking only at pairs and triples could miss one large six-site term. And as the leakage grows the exponential ceiling soon reaches 2. Beyond that point the calculation permits every value of the distance, right up to one.
+Suppose we stop adding after pairs and triples. One large six-site term could undo our estimate. We have to add every term or bound the ones we leave out. Even then, as the leakage grows, the exponential ceiling soon reaches 2. At that point the bound permits every value of the distance up to one.
 
 []{#fig-bound}
 
@@ -72,7 +72,7 @@ For a set of two or more sites the connected term survives multiplied by the pro
 
 ### Twenty records of one event
 
-There is a reason why a large leakage can coexist with a small error. Suppose we toss for one rare bit and write the result on twenty slips. If ten slips go to you and ten to me, every one of yours agrees with every one of mine. The sum counts a hundred pair terms across the boundary. How many observations make us agree?
+A large leakage can go with a surprisingly small error. Toss once for a rare bit and write the result on twenty slips. You get ten slips and I get ten. Every one of yours agrees with every one of mine. The sum counts a hundred pair terms across the boundary. How many times did we toss?
 
 ::: {.unnumbered .unlisted .inset .worked}
 #### Worked example: Count copies or compare the information? {#worked-example-count-copies-or-compare-the-information .unnumbered .unlisted}
@@ -98,7 +98,7 @@ The four scales at the table tell us what reaches the floor at each foot. Even a
 
 Consider once more the small block in the magnet. Cover the picture of the surrounding arrows and they still influence the spins inside. Switch off the links that cross the edge of the block and the dynamics change. To predict the consequence we need evidence about how those spins evolve with their neighbors disconnected. [Chapter 1](#ch-how-many-objects) predicted that a cut block could start with its uncut twin’s direction and lose it sooner. Comparing the two blocks after a wait is a test of support. Testing whether something *uses* the reading would call for a device able to act on it.
 
-The line drawn here answers which parts vary together. Where a fact can be read, what maintains it, and which process makes use of it can take us to three further boundaries. [Chapter 14](#ch-where-is-memory) puts them side by side. For the present there is something closer to hand to settle. So far we have been given the parts and asked how to group them. Under the seat of the chair is a wooden rail. Whether we treat it as one part depends on what we are going to ask of the chair.
+We drew a line around the parts that vary together. We may need quite different lines to enclose the places where a fact can be read, the parts that maintain it and the process that uses it. [Chapter 14](#ch-where-is-memory) puts them side by side. For now, reach under the seat of the chair. There’s a wooden rail. What made us count it as one part?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-4 .unnumbered .unlisted}

@@ -1,6 +1,6 @@
 ## 14. Where is the memory, really? {#ch-where-is-memory}
 
-It is time to collect on the prediction we made when the bar magnet first came into the room. We thought that a little block left among its neighbors would keep its direction longer than an otherwise identical block cut loose. One detail matters before we begin counting. In the room we watched one arrow through a little window. In the trial that tests the cut we will count the majority inside the block. Both are ways of asking about a direction. They do not give the same evidence.
+We made a prediction about the bar magnet when it first came into the room. A little block left among its neighbors should keep its direction longer than an otherwise identical block cut loose. In the room we watched a single arrow through a window. For the cutting experiment we’ll count the majority inside the block. One arrow can turn while the majority holds.
 
 In the computer magnet the arrows are spins on a square lattice[]{#xloc-lattice-model}[^sor-18-1]. Neighbors favor alignment while thermal agitation can reverse an arrow. Time is measured in sweeps. In one sweep each spin is offered, on average, one opportunity to flip, which it need not take.
 
@@ -32,7 +32,7 @@ With four plus signs the majority is positive and the product is positive. Rever
 
 In a 16-spin model, parity falls to the test threshold after an estimated 0.60 sweeps. The majority takes about 274. With 144 spins, parity reaches the threshold sooner still, after roughly 0.05 sweeps. The majority remained above threshold as far as the last reading at 60,000 sweeps. In these runs the larger magnet kept one memory longer and lost the other sooner. [How closely can we date the crossing?](#room-magnet-trial)
 
-There is another wrinkle in the question “What is the parity?” We ought to ask *when*. Someone who sees 143 spins can guess the last one and give the present parity correctly about 96.5% of the time. In a separate test a decoder saw all 144 spins after ten sweeps and was asked for the *initial* parity. It succeeded just 51.6% of the time. A nearly complete view is quite useful for the present-tense question. A complete view ten sweeps late supplies almost nothing for the past-tense one.
+“What is the parity?” I’d want to ask, “When?” Someone who sees 143 spins can guess the last one and give the *present* parity correctly about 96.5% of the time. In a separate test a decoder saw all 144 spins after ten sweeps. Asked for the *initial* parity, it got 51.6% right. The last spin was far less costly to miss than the first ten sweeps.
 
 []{#source-order-and-redundant-readout}How many windows can tell the story, and how many signs carry it at the source? These are two counts we can vary separately. In [the clock experiment](#ch-empty-memory), the product of three signs survived each fast flip of a pair within the triple. With fair independent starting signs, any two left the original product completely open. Suppose we wire a device to read all three, then send its answer to a dozen lamps. Twelve visitors can now read the product from one lamp apiece. The kind of redundancy Zurek asks us to look for concerns those visitors’ access to the answer. Before any of the lamps could tell a visitor the sign, the first device had to bring three readings together. The source can keep a collective fact and its displays can each carry an ordinary copy.
 
@@ -52,7 +52,7 @@ A **[boundary](#g-boundary){.term}** needs a qualifier. The **[extent](#g-extent
 
 Several regions may supply equally good readings. Something outside the region that maintains a record, and well beyond where the reader sits, may be necessary for its continued supply. Conversely, removing a spare part from inside may leave no immediate trace. To establish necessity, we have to compare interventions under different conditions. A single integration score for the material cannot give the boundaries of a memory, a vibration and a thermal mode that all involve overlapping parts of that material. The proposed boundary belongs with a readout, an intervention, the physical resources and the interval of time we mean.
 
-The magnet offered many places to read one fact. Next we will find a rather different arrangement on the tray. There it is one place, a notch, that can give evidence about two others.
+Many small windows can give us the same news about the magnet. Back at the tray, one window at a notch can give us news of two other places.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-13 .unnumbered .unlisted}

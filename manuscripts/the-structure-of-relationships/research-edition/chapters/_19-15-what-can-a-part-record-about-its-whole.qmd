@@ -2,7 +2,7 @@
 
 Suppose someone has ticked a small box in the margin of your notebook to tell you that there is a mark overleaf. You can learn one fact about the next page without turning it. The tick gives no description of the mark. It can do its job perfectly while leaving almost the entire page a mystery.
 
-We used a window in [Chapter 13](#ch-forget-or-reader) to read a part of the field from outside. Now we have occasion to watch the field write its own version of that tick. The place that receives it is a notch between two corners of the tray. How much of what happened elsewhere could anyone learn by looking only there?
+We used a window in [Chapter 13](#ch-forget-or-reader) to read a part of the field from outside. This time the field writes its own version of the tick. The place that receives it is a notch between two corners of the tray. How much of what happened elsewhere could anyone learn by looking only there?
 
 ### Reading a peak nobody wrote
 
@@ -60,7 +60,7 @@ Under uniform layout weights, the six adjacent corner pairs have negative terms 
 
 ![[Figure 35.]{.figno} One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero.](media/file34.png){fig-alt="Figure 35. One register under two weightings. With every input equally likely the hierarchy is sparse. With every distinct output equally likely the terms through fourth order are all nonzero."}
 
-The two maps came from the same register. An analyst can give every saved layout equal weight without touching a tray. An apparatus that performs twelve independent fair writes samples according to the multiplicities supplied by the preparation itself. Either set of weights can be meaningful. To use one of the maps as evidence about the physical arrangement we have to know how the weights arose. We will need this distinction in [Chapter 30](#ch-quality).
+Both maps came from the same register. At my desk I can give every saved layout equal weight. At the tray, twelve independent fair writes favor layouts we can make in many ways. To say what either map tells us about the apparatus, we have to say where its weights came from. We’ll meet that difficulty again in [Chapter 30](#ch-quality).
 
 ### What the notch can rule out {#spring-ch-register}
 
@@ -179,7 +179,7 @@ What a particular part can read depends on its physical couplings. Many spins co
 
 A person reporting on themselves is making a physical record too. Another internal reader could register a distinction the reporting process missed. If their records reach a common reader in time, that reader can sometimes answer a question neither could answer alone. How much else it can report depends on what survives the meeting and on the size of its own record. This is a limit on *specified alternatives under specified access*. A two-position switch can report its own position perfectly. The gap that matters for the rest of the book is between being in a physical state and possessing a record adequate to identify that state among all the alternatives in question.
 
-We have asked how much the notebook can keep on one page. The mark on that page can last through a night with no visitor. Beside it the flame persists by a quite different means, taking in fresh material while the old goes on its way. Could a record help sustain a pattern whose material is always passing through it?
+The mark in the notebook can last all night with no visitor. Beside it the flame keeps its shape by taking in fresh material as the old goes on its way. Could a record help sustain a pattern whose material is always passing through it?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-14 .unnumbered .unlisted}

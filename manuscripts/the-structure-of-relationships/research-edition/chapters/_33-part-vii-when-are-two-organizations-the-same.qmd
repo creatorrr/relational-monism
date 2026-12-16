@@ -1,8 +1,8 @@
 # Part VII · When are two organizations the same? {#part-same}
 
-Imagine replacing a meter on the bench. Yesterday one needle gave the reading. Today a different device gives exactly the same number. The person copying the numbers into the notebook can go on working. The person who has to connect the new meter would do well to ask a few more questions. Will the two agree at the next setting? Does the new one draw its power through the same contact? Can anything we learned from the old one still reach us through the new?
+Yesterday a needle gave us the reading. Today a replacement meter gives exactly the same number. I could copy it into the notebook and go on with my day. If I had to wire the meter in, I’d want to know a little more. Does it draw power through the same contact? Will the numbers still agree at the next setting?
 
-All three chapters here turn on what it takes for one thing to stand in for another. We’ll start with records we can check ourselves, at the little notch on the patch. By the time we come back to the springs, we’ll be able to work out the stiffness of an assembly its maker has never stretched. We’ll also know the one entry in the notebook whose loss would cost us that answer.
+What would it take for one meter to stand in for the other? We can start with records we know how to check, at the little notch on the patch.
 
 []{#fig-ladder-7}
 
@@ -10,8 +10,8 @@ All three chapters here turn on what it takes for one thing to stand in for anot
 
 ### What carries over when we put two readers on the bench?
 
-The notch, the trays and the two meters are all at their familiar scales. Up to now we’ve usually followed a distinction through one reader. Its conditional record distance told us how well that reader could tell two histories apart. Adding a second reader brings a surprise. Two instruments can give the same certainty at even odds and the same rescaled history-cumulant norm at *every* prior. Yet changing the odds can make one of them a considerably better witness.
+With one reader we used the distance between its conditional records to find out how well it could tell two histories apart. Now give the job to two instruments. They can score the same certainty at even odds and the same rescaled history-cumulant norm at *every* prior. Change the odds and one may prove a considerably better witness.
 
 Give the first instrument’s record to someone with no opportunity to peek at the source. Can they generate the second instrument’s distribution of records for each preparation, using the same rule whichever preparation we chose? We call that **[translation](#g-translation){.term}**. At the notch the extra windows let one reader carry out the translation exactly. The one-window reader has to take a guess about the view it missed.
 
-For a translation we can give the instrument its own clock, coin and power supply. When we fit it *in place* of another component it must help make the next record, through the connections available to it there. That is the harder job. It is also the one we need to understand before we ask, in Part VIII, what a replacement would have to preserve to keep the character of an experience.
+To translate a record, an instrument can have its own clock, coin and power supply. Fit it *in place* of another component and it has to help make the next record through whatever connections it finds there. Keep that harder job in mind for Part VIII, when we ask what a replacement would have to preserve to keep the character of an experience.

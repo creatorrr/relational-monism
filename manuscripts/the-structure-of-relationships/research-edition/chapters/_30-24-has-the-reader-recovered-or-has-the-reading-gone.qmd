@@ -1,8 +1,8 @@
 ## 24. Has the reader recovered, or has the reading gone? {#ch-recovered-or-gone}
 
-You have spoken into the telephone and waited for its microphone diaphragm to come to rest. The diaphragm’s present position gives you little reason to guess the word. It is tempting to take the silence as evidence for something else as well, namely that the microphone is ready to pick up the next word. To establish readiness, someone would have to speak again.
+Say a word into the telephone. Wait for the microphone diaphragm to come to rest. Could you tell from its position which word you spoke? For that matter, could you tell whether the microphone was ready to pick up the next one?
 
-What a reader remembers about a sound and how well it can record another are quite independent questions. A meter can have forgotten which way it was pushed while retaining a perfectly measurable impairment from the push. We can arrange to catch that impairment in the act.
+You might try speaking again. A meter can lose all trace of which way it was pushed and still be measurably the worse for the push. Let’s see how we’d find out.
 
 ### A meter that tires
 
@@ -36,7 +36,7 @@ Across all trials, the best guess from the final count is right 52% of the time.
 
 ### Three tests
 
-There are three different reference readings we could use here. Choosing one determines what we will learn from the experiment.
+What should we compare the reading with? We have three choices, each answering a different question.
 
 First, let the reader meet one of two histories and look at its present record. The certainty tells us how well the record still distinguishes the histories. This was the test we made with the shading patterns.
 
@@ -159,7 +159,7 @@ To measure what addition misses before extinction, choose every other disk for s
 
 At every time in the table more than 99% of the variation can be described additively. Much of the second-order contribution comes from source pairs sixty degrees apart. These terms describe the output under interventions. They do not measure coupling between settled spots. The small remainder matters most where the leading responses cancel, as they nearly do for the two patterns whose labels were hardest to replace.
 
-The table describes the best additive fit to the complete set of sixty-four patterns. To show that a higher-order description buys better predictions on new patterns, we would need to fit the corrections on fewer trials and predict nearly blind pairs we had held back. That test remains open. We can, however, pursue another clue. The spot keeps much of its displacement long after its shape has recovered. What happens if we record just where it is and try to predict what comes next?
+We used all sixty-four patterns to fit the additive model. If we want to know whether the higher-order corrections improve predictions on fresh patterns, we should set aside some nearly blind pairs and fit the corrections on the remaining trials. We haven’t run that test. In the trials we did run, the spot holds on to much of its displacement long after its shape recovers. How well could we predict its future if we wrote down just where it was?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-23 .unnumbered .unlisted}

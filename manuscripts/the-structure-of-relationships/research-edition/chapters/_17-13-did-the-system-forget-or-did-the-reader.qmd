@@ -1,6 +1,6 @@
 ## 13. Did the system forget, or did the reader? {#ch-forget-or-reader}
 
-There is a peak on the tray and we would like to know who put it there. That sounds like an easy piece of history to recover. We have the notebook in which the experimenter marked every pulse. But the tray offers two routes to the same peak. Someone could have pulsed the notch itself, or pulsed the two corners on either side and let them raise the notch between them. How much of that history can a reader recover from the tray alone?
+Who put that peak in the notch? The experimenter’s notebook would tell us. It lists every pulse. I’d like to shut the notebook and try to find out from the tray. Someone could have pulsed the notch itself, or pulsed the two corners on either side and let them raise the notch between them.
 
 Prepare two copies of the seven-peak patch and pulse the same two corners on both. On one copy give an extra pulse at the intervening notch. Label that preparation 1 in the notebook and its partner 0. Repeat at each of the six notches. There are now six pairs to test, and two quite different apparatuses with which to test them. One marks the positions of peaks. The other reads the field value in every cell.
 
@@ -42,7 +42,7 @@ The first term accounts for the trials with 0 on the back, the second for those 
 $$\begin{gathered}K_{H:S}=\tfrac14 Z_H\otimes(\rho_0-\rho_1),\\\boxed{\|K_{H:S}\|_1=\tfrac12\|\rho_0-\rho_1\|_1.}\end{gathered}$$ [(32)]{.eqno}
 :::
 
-Here is the promised connection. The trace norm of the grouped residual between $H$ and $S$ equals the trace distance between the two conditional system states. To do the calculation for a physical reader, use the two conditional *records* it makes. Their distance is the reader’s **[certainty](#g-certainty){.term}** about this pair of histories. In the original studies you will find it under the name grouped history norm.
+The trace norm of the grouped residual between $H$ and $S$ equals the trace distance between the two conditional system states. To do the calculation for a physical reader, use the two conditional *records* it makes. Their distance is the reader’s **[certainty](#g-certainty){.term}** about this pair of histories. In the original studies you will find it under the name grouped history norm.
 
 With equal odds, the Helstrom limit on the probability of a correct guess gives
 
@@ -93,7 +93,7 @@ For a sharp example let $H$ choose between even and odd parity of three signs. T
 
 #### Two histories and an equilibrium state {#thermal-readings-and-history .unnumbered .unlisted}
 
-We can ask a further question of the same two histories. Imagine hiding the history label in a long, isolated chain of spins. Give one reader a single spin and another the whole chain. Both have to guess which preparation we used. A common reversible evolution preserves the trace distance between the two whole-chain states. At one spin the two preparations may eventually give indistinguishable readings. That could mean both give “up” half the time. It could equally mean both give “up” every time.
+Imagine hiding the history label in a long, isolated chain of spins. Give one reader a single spin and another the whole chain. Both have to guess which preparation we used. A common reversible evolution preserves the trace distance between the two whole-chain states. At one spin the two preparations may eventually give indistinguishable readings. That could mean both give “up” half the time. It could equally mean both give “up” every time.
 
 Which result, if either, would tell us that the spin had *thermalised*? Suppose both preparations occupy the same narrow range of energy per spin and agree on the other relevant conserved quantities. Use the chain’s Hamiltonian to calculate the probability of “up” in an equilibrium ensemble with those constraints. At several specified late times, estimate the up frequency for *each preparation* on fresh trials. Compare each frequency with the thermal value. The two preparations can agree with each other every time and both miss it.
 
@@ -111,7 +111,7 @@ We can test reach on the tray directly. Cover the field except for a five-by-fiv
 
 About the uniformly weighted bench of 2,041 layouts, a corner window gets roughly 3.8 bits and a notch window about 3.5. A window on the central seven peaks gives only about 1.9. The central peak is present in every tray, far from the writes whose outcomes vary. In this patch, placing a window near the edge can tell us more than looking at the middle.
 
-Several windows together might recover something none could report alone, the question for [Chapter 15](#ch-part-records-whole). First we will take up the opposite case. Many little windows in the magnet can give a good reading of the same direction. Does a place where you can find the memory also keep it there? And when a reader loses the ability to name the past, has it regained the ability to register whatever comes next? [Chapter 24](#ch-recovered-or-gone) gives three tests for the latter distinction.
+[Chapter 15](#ch-part-records-whole) asks what several windows can tell us together. [Chapter 24](#ch-recovered-or-gone) gives three tests for telling the loss of a memory from recovery of the capacity to read again. Just now I’d like to go back to the little window in the magnet. Does the place where we found the memory also keep it there?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-12 .unnumbered .unlisted}

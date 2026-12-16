@@ -16,7 +16,7 @@ Leave the old pages as they are, turn both dials to X and start again with fresh
 
 ### What the plus sign keeps
 
-We can now read the notation for the Bell pair with an idea of what it must account for. Physicists write $|0\rangle$ for up along Z and $|1\rangle$ for down along Z[]{#xloc-ket}[^sor-04-2]. These two states are called orthogonal. An instrument set to Z can tell them apart without error. Two symbols side by side, as in $|00\rangle$ or $|11\rangle$, describe both spins. Here is the state we used.
+Physicists write $|0\rangle$ for up along Z and $|1\rangle$ for down along Z[]{#xloc-ket}[^sor-04-2]. These two states are called orthogonal. An instrument set to Z can tell them apart without error. Two symbols side by side, as in $|00\rangle$ or $|11\rangle$, describe both spins. For our Bell pair we write
 
 ::: {#eq-bell .display-equation}
 $$|\Phi^+\rangle=\frac{|00\rangle+|11\rangle}{\sqrt 2}.$$ [(1)]{.eqno}
@@ -66,7 +66,7 @@ $$S(\rho)=-\operatorname{Tr}(\rho\log_2\rho).$$ [(2)]{.eqno}
 
 For either spin in the Bell pair the best choice of direction still gives a fair coin. Its entropy is one bit. The pair as a whole, though, has been prepared in *one definite state*, the vector in our formula. Physicists call this a pure state. There is a joint measurement that recognizes it with certainty, so the entropy of the whole pair is zero. When we chose Z, we asked a question whose answers *were* random, even of this pure state. The question a pair is prepared to answer with certainty and the question on a dial need not be the same one.
 
-This gives us a way to measure a tie among parts. Add the uncertainties of all the parts considered separately and see how much of the sum we lose when we account for the whole together.
+How much extra uncertainty did we count by taking the parts one at a time? Add up the uncertainties of the separate parts and subtract the uncertainty of the whole.
 
 ::: {#eq-total-correlation .display-equation}
 $$C(\rho)=\sum_i S(\rho_i)-S(\rho).$$ [(3)]{.eqno}
@@ -74,7 +74,7 @@ $$C(\rho)=\sum_i S(\rho_i)-S(\rho).$$ [(3)]{.eqno}
 
 For independent parts the entropies add and the difference is zero. For our Bell pair it is 1 + 1 − 0 = 2 bits. With two parts this measure is called quantum mutual information. With more it is called total correlation. The two bits here describe a property of the preparation. The actual page we filled with both dials at Z gave us one random bit on a trial, written twice.
 
-There is a question this number cannot settle. Suppose one lab prepares a hundred qubits as fifty separate Bell pairs. Another prepares a hundred qubits in a single GHZ state[]{#xloc-ghz}[^sor-04-5], a superposition of all zeros and all ones with equal positive coefficients. In each lab, the whole is pure. In each, a qubit considered on its own is a fair coin. The arithmetic gives 100 bits of total correlation for each preparation. If all a lab sends us is that number, what chance have we of finding out whether each qubit belongs to a private pair or to a shared tie of a hundred? For that we must keep more of what the instruments can read.
+Suppose one lab prepares a hundred qubits as fifty separate Bell pairs. Another prepares a hundred qubits in a single GHZ state[]{#xloc-ghz}[^sor-04-5], a superposition of all zeros and all ones with equal positive coefficients. In each lab, the whole is pure. In each, a qubit considered on its own is a fair coin. The arithmetic gives 100 bits of total correlation for each preparation. Which readings would tell us whether a qubit belonged to a private pair or to a shared tie of a hundred?
 
 ### Subtracting what the parts supply separately
 
@@ -104,7 +104,7 @@ On the left, the trace[]{#xloc-trace}[^sor-04-8] pairs $K_{AB}$ with the measure
 
 Physicists call this a **[connected](#g-connected){.term}** statistic. Here it keeps what is left in a joint measurement after subtracting the contribution of independently prepared parts. At higher orders the subtraction has to account for smaller *groups* of parts as well. With both instruments set to Z our Bell pair gives a connected statistic of 1. It gives 1 at X and −1 at Y. The mixture gives 1 at Z and 0 at X. A single $K_{AB}$ for each preparation accounts for every one of its pages.
 
-With just two parts, we have all we need to put the state back together. We take the product of the marginals and add $K_{AB}$. Three parts give us a new question. Suppose we could find no trace of a relationship on *any* page for two parts. Is there still anything that a third part could let us read? We can settle that at our table with three coins and a hand to cover one of them.
+For two parts we can recover the whole state by adding $K_{AB}$ to the product of the marginals. Suppose now there are three parts, with no trace of a relationship on *any* page for two of them. Could uncovering the third tell us anything new? For this experiment we need three coins and a hand to cover one of them.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-2 .unnumbered .unlisted}

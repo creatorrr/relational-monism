@@ -24,7 +24,7 @@ format:
     mainfont: Liberation Serif
     fontsize: 11pt
     linestretch: 1.26
-    geometry: [paperwidth=8in, paperheight=10.5in, hmargin=0.80in, top=0.72in, bottom=0.73in]
+    geometry: [paperwidth=8in, paperheight=10.5in, hmargin=0.80in, top=0.72in, bottom=0.73in, footskip=28pt]
     filters: [../typesetting/boxes.lua]
     include-in-header:
       - file: ../typesetting/pdf.tex

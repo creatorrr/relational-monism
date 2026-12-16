@@ -1,6 +1,6 @@
 # Part VI · The shape of a perspective {#part-perspective}
 
-When a disturbance reaches the chemical spot, the spot moves. Long after its outline has settled again, it may still be sitting a little to one side of its old position. Someone who knew where to look might recover a piece of the history from that displacement. Which piece? We will make a prediction before we apply the disturbance. By the end of this part we can ask whether the order-by-order description we first tried in [Chapter 4](#ch-orders) was worth its cost.
+After a cut the spot may settle a little to one side of its old position. Which cuts could we tell apart from that displacement? This time we’ll put a prediction in the notebook before we touch the spot. I’d like to find out whether the order-by-order description we tried in [Chapter 4](#ch-orders) earns its keep.
 
 []{#fig-ladder-6}
 
@@ -8,12 +8,12 @@ When a disturbance reaches the chemical spot, the spot moves. Long after its out
 
 ### Bridge: from a pattern we read to a pattern that reads
 
-In the earlier experiment an array of detectors read the spot. This time let us leave the detectors out for a moment. Take the spot in its usual resting condition and choose two disturbances we could apply. Would the spot respond differently to them? We can ask this for a whole family of disturbances, even on a day when we leave the spot in peace.
+Start by leaving out the array of detectors. Choose two disturbances we could apply to the resting spot. Would the spot respond differently to them? We can ask that question for a whole family of disturbances on a day when we leave the spot in peace.
 
 The structure of the differences the spot can register under those conditions is its **[perspective](#g-perspective){.term}** on the disturbances. Now let one of them reach the spot. Insofar as its response distinguishes that disturbance from others, the spot itself has made a reading. If we put the detectors back, we have a second reading to account for.
 
-We can make the comparison with the same equations for the spot and the same measure of certainty we used for the array. We choose where to put the detectors and when to take a reading. The array tells *us* how much of the disturbance we can recover through those choices. To find out whether the spot itself can use the displacement, we have to follow what it does next.
+We choose where the detectors sit and when they take their readings. With the same equations and the same measure of certainty we can ask how much of the disturbance reaches *us* through that array. To find out whether the spot uses its displacement, we have to follow what it does next.
 
-[Chapter 19](#ch-use) gave a test of use, and so far the spot has yet to pass it. Even a component with no such use can respond differently to two disturbances. It is that physical difference, available during an encounter or for a time afterward, that earns the word *reading* here.
+So far the spot has yet to pass the test of use in [Chapter 19](#ch-use). I’m willing to call its response a *reading* when the encounter leaves a physical distinction in the spot, however briefly. We can ask separately whether anything in the spot makes use of it.
 
-A tuning fork will give us a reading we can hear as it fades. A telephone lets us listen again after its microphone has come to rest. Between them lies the question we will eventually put to the spot. What has recovered, and what has happened to the evidence?
+Listen to a tuning fork as the sound dies away. Then consider a telephone that lets us play back a voice long after the microphone has come to rest. What has recovered, and where has the evidence gone?

@@ -1,8 +1,8 @@
 ## 22. The freedom to remain oneself {#ch-freedom}
 
-There are twenty ways to put three neighbors around the center of our six-site ring. Each neighbor is sixteen cells from the center. The pulse written at the center is the same in every trial. Yet only six of the twenty leave a center the reader can still find at time 4,000. The distinction tempting us here is an ordinary one. There is sometimes room to get away from a crowd.
+Put three neighbors around the center of our six-site ring. You have twenty ways to do it, each neighbor sixteen cells from the center. Give the center exactly the same pulse each time. At time 4,000 the reader can still find it in just six of the twenty trials. Did those six leave it room to get away?
 
-Let us first be precise about what “still find” means. We return to the archived register in [Chapter 20](#ch-own-observations), take only trials in which the center was written, and give all the chosen pulses simultaneously. The six ring sites now have 64 possible arrangements. A center is read as present if a detected spot’s center lies within four cells of the original mark.
+By “find it” I mean that the reader detects a spot whose center lies within four cells of the original mark. Take the trials from [Chapter 20](#ch-own-observations) in which the center was written. All the chosen pulses were given simultaneously. That leaves 64 arrangements of the six ring sites.
 
   Ring sites written   Center reading present   Trials
   -------------------- ------------------------ --------
@@ -61,7 +61,7 @@ An arrow in a diagram of influences is often such an average. Its size can chang
 
 ### Interfering with the motion
 
-There are two things special about three consecutive neighbors. They all stand to one side of the center, and they also stand close to one another. Perhaps the center can retreat. Perhaps the neighbors impede each other’s growth. Our score contains both possibilities. A follow-up simulation at sixteen cells changed the center’s freedom of movement while applying all pulses together as before.
+Three consecutive neighbors all stand to one side of the center. They also stand close to one another. That might let the center retreat, or the neighbors might impede one another’s growth. The score allows both explanations. In a follow-up simulation at sixteen cells we varied the center’s freedom of movement, again applying all pulses together.
 
 Left free, a center facing three consecutive neighbors moved away from them. By the reading time it had retreated about 3.5 cells and was still moving. That placed it just inside the window. Pin its product field to the original mark, leaving the fuel field free, and the center is lost. Conversely, the center facing two neighbors together and one apart ordinarily died. Carry it one cell away from the crowd and it survived. A pinned center with just one or two neighbors survived, too.
 
@@ -128,7 +128,7 @@ This also revises our interpretation of boundaries from [Chapter 5](#ch-where-ob
 
 The earlier circles measured visibility, supply and enclosure. The limit we have reached today lies in the range of possible changes. It depends on the medium, the disturbance, the available modes and whether a spot is still forming. A memory bit also has more than one way to come through a change. During the SWAP in [Chapter 8](#ch-outlives-parts), moving the record to another carrier preserved the message. A detector aimed at the old carrier lost it. A reader has to keep or renew its relation to what it observes through such a transformation.
 
-A flame that bends can keep burning, and the bend can tell us something about the draft. A flame that goes out cannot be relit by retrieving a picture of its former shape. Likewise one change in the spot can allow it to persist, record a disturbance, and move it beyond the reach of the observer who first read it. Whether the organization might use such a trace to maintain its own reader is still the proposal in [Chapter 20](#ch-own-observations). Next we ask which features a recovering reader retains and which earlier distinctions it can no longer register.
+Think of a flame bending in a draft. The bend may let it keep burning. It can also tell us which way the air was moving. In the spot, a single movement can preserve the spot, record the disturbance and carry the record out of sight of the reader. Whether the spot could use that trace to maintain its own reader is still the open question of [Chapter 20](#ch-own-observations).
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-21 .unnumbered .unlisted}

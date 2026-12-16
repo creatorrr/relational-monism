@@ -1,6 +1,6 @@
 ## Note L · Two hierarchies, physical limits and the spot’s slow dynamics {#note-l}
 
-This note supplies the calculations behind the fourth card ([Chapter 4](#ch-orders)), the limits on hiding a quantum state, the two hierarchies of the register, the comparison of binary readers, and the new explanation of the late spot record. The original numerical follow-up is in `research_sources/SoR_left_on_the_table.zip`; its numbered scripts and original output files are preserved unmodified. These are calculations on the supplied models, not new observations of a biological or laboratory specimen.
+Here are the calculations for the fourth card ([Chapter 4](#ch-orders)), the limits on hiding a quantum state, the two hierarchies of the register, the comparison of binary readers and the forecasts of the spot’s late position. The original numerical follow-up is in `research_sources/SoR_left_on_the_table.zip`. We’ve kept the numbered scripts and their output files intact. The results here come from calculations on the supplied models.
 
 ### What smaller marginals determine
 

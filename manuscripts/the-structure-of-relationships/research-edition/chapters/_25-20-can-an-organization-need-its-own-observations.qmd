@@ -1,6 +1,6 @@
 ## 20. Can an organization need its own observations? {#ch-own-observations}
 
-Imagine feeding good information to a controller until it keeps every bit entrusted to it, then finding that the sensor itself is wearing out. Protecting the bit and keeping the sensor capable of a fresh reading are two separate achievements. The last chapter established the first. What would it take to establish the second? We will look for the beginnings of an answer among fed spots, where one spot can acquire a mark in relation to another.
+Suppose the controller saves every bit we give it, all the while wearing out the sensor. The last chapter gave us a test of how well the controller protects a bit. What would count as protecting the capacity to take the next reading? We’ll look among fed spots, where one spot can leave a mark on another.
 
 ### Reading seven places on the sheet
 
@@ -54,22 +54,22 @@ A proposed device has a gate taking input from one of two registers. A stored ad
 
 We can work out an ideal case. Let either side be equally likely to fail. Assume the calibration identifies it correctly and the repair works. If left loose, the contact soon reads zero for every input. Give the device one repair pulse, then send fresh instructions through both registers in an unpredictable order, including a zero and a one on each side. Check what the device reads and which commands it carries out. With its own address it can repair the right contact every time. Give it the address recorded on an independent trial and it still spends one pulse, but repairs the right contact only half the time. The failure shows up the next time a one has to pass through the loose contact. Those fractions follow from the assumptions. We have yet to measure them in a device.
 
-This is one sense in which a reading can have *stakes*. By acting on it, the reader can preserve a capacity on which its own next round of reading and acting depends. The comparison has a budget of one pulse and a deadline at the next set of instructions. An equally well timed replay that preserves the capacity just as often would count against the proposed role of the live address under those conditions. A strip of wax pressed by the loose contact could also register which side failed. Left in the case without any connection to the coils, it contributes nothing to the repair. We have given *better for this reader* a meaning we can check. Whether anything feels bad to the reader is a further question, one that will matter when we come to [a person reporting on pain](#stakes-pain-readers).
+One thing at *stake* in this reading is the capacity to take and use the next one. The comparison has a budget of one pulse and a deadline at the next set of instructions. An equally well timed replay that preserves the capacity just as often would count against the proposed role of the live address under those conditions. A strip of wax pressed by the loose contact could also register which side failed. Left in the case without any connection to the coils, it contributes nothing to the repair. We have given *better for this reader* a meaning we can check. Whether anything feels bad to the reader is a further question, one that will matter when we come to [a person reporting on pain](#stakes-pain-readers).
 
 []{#fig-loop}
 
 ![[Figure 52.]{.figno} The loop we are looking for. A distinction is acquired and retained as a record, the record changes an action, and the action helps to maintain the capacity to acquire the next distinction. The proposed interventions test each arrow.](media/file51.png){fig-alt="Figure 52. The loop we are looking for. A distinction is acquired and retained as a record, the record changes an action, and the action helps to maintain the capacity to acquire the next distinction. The proposed interventions test each arrow."}
 
-We can now specify the result we are seeking. The system must acquire a record and take an action that depends on it. The continued capacity of its reader must in turn depend on that action. A matched intervention on the record should degrade the reader’s capacity to make and use a new reading. The supply test established what keeps a spot present. Replay established use of an observation by a controller. The crowded register established a collective influence on formation. The pilot adds evidence for a neighbor’s effect on tolerance of a cut. The proposed maintenance loop in [Figure 52](#fig-loop) still awaits an instance.
+In the loop in [Figure 52](#fig-loop) the system acts on a record and so keeps its capacity to take and use a fresh reading. A matched intervention on the record should impair that capacity. We’ve tested supply to a spot, use of an observation by a controller and the effect of neighbors on growth and injury. We’re still looking for an instance of the whole loop.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-19 .unnumbered .unlisted}
 
 Kept
-: The seven-site register recovered every word at spacings of at least 18 cells. Simultaneous neighboring writes made a written site harder to read at shorter spacings. Three neighbors had outcomes that depended on the rest of the arrangement.
+: The seven-site register recovered every word at spacings of at least 18 cells. At closer spacings the outcome with three neighbors depended on their arrangement.
 : In the pilot, an established neighbor about 19 to 21 cells away increased the dose a spot could survive.
 
 Open
-: Would survival of a second cut follow an exchanged gap? We expect it might. Would a system with a stored address keep its own reader able to make and use new records? Both tests are proposals.
-: A matched record intervention has yet to establish that any organization examined here needs its own observations. We still have to explain why three forming neighbors have such different effects.
+: Would survival follow the exchanged gap? Could using an address keep a reader working? Both tests remain to be run.
+: We have yet to show by intervention that a system here needs its own observations. Why do three forming neighbors have such different effects?
 :::

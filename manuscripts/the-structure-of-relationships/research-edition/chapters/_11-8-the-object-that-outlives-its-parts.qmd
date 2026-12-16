@@ -84,7 +84,7 @@ Use a separate set of eight trials for each time. At the start, the probability 
 
 At the beginning B and C are independently prepared, and the chance of a pass is one in four. As the exchanged weight $\sin^2(gt)$ rises to one, the pass probability rises to one. In particular a score above one half requires entanglement with the reference. A full exchange that preserves the Bell relationship transfers an arbitrary unknown qubit state. We can certify the transmission without knowing which state a future sender will choose.
 
-There is a question to settle *before* we score such a receiver. What may it touch? A receiver given all three spins could reverse the exchange and recover the original signal from A, without showing that C had received anything. In a longer spin chain the receiver might have to gather amplitude from several specified sites into one qubit to run the joint test. The allowed sites and the decoding operation are part of the result.
+Which spins may the receiver touch? We’d better settle that *before* we score it. A receiver given all three spins could reverse the exchange and recover the original signal from A, without showing that C had received anything. In a longer spin chain the receiver might have to gather amplitude from several specified sites into one qubit to run the joint test. The allowed sites and the decoding operation are part of the result.
 
 Quantum states can travel along a chain of spins that stay in place \[[11](#ref-bose2003)\]. In a different physical setting, a dark-state polariton can store quantum information coherently in a collective excitation of many atoms \[[12](#ref-fleischhauer2000)\]. In either kind of arrangement a single-site detector may miss much of what is available. In simulations of 40 variations of a chain of 36 spins, a receiver reading a wave-shaped mode across the last 12 spins achieved mean Bell overlap 0.882. The best single site achieved 0.473. These are model results. To test a receiver on a device or in a numerical study, choose or train it first, then score it on fresh inputs.
 
@@ -122,11 +122,11 @@ For **informational persistence**, specify the earlier distinction and who can s
 For **dynamical persistence**, keep the law and try its predictions under changes of starting condition, time or perturbation. A law that predicts a beam’s sag and eventual fracture can stay accurate right through the loss of the beam.
 :::
 
-The three senses of **[persistence](#g-persistence){.term}** come apart even in a library. The shelves may keep their arrangement, a record entrusted to them may go missing, and a rule for moving records may still predict exactly where to look for the ones that remain.
+Consider three kinds of **[persistence](#g-persistence){.term}** in a library. The shelves can stay put, a book can go missing and the shelving rule can still tell us where to look for every book that remains.
 
-To compare forms we must say which shapes count as the same. To test information we must specify the earlier distinction, its **[carriers](#g-carrier){.term}**, and the receiver permitted to read them. A claim about the **[route](#g-route){.term}** asks for an intervention along the way. The complete hierarchy can tell us the state at the moment we record it. Even a perfect account of that moment leaves open how the system got there.
+Which shapes count as the same? For a message, which distinction are we following, on which **[carriers](#g-carrier){.term}**, and what may the receiver touch? To test the **[route](#g-route){.term}** we can intervene along the way. Even the complete hierarchy at a single instant leaves open how the system got there.
 
-We had proposed that an object is what persists. Before applying that idea we now have to say what we intend to follow. Keeping a distinction offers an especially good test of our care. Tomorrow’s reader can be sitting beside a perfectly working memory whose contents, viewed alone, look exactly like noise.
+Viewed on its own, a perfectly good memory for a message can look like noise.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-7 .unnumbered .unlisted}
@@ -134,13 +134,13 @@ We had proposed that an object is what persists. Before applying that idea we no
 Kept
 : The Bell relationship passes from AB to BC while each spin by itself keeps giving fair readings. In the middle a joint reading of all three spins supplies information unavailable from either pair alone.
 : The two pair norms add to 3/2 throughout this exchange. The sum including the triple rises and falls. Counting squared Pauli moments instead gives a conserved total whose distribution among orders changes.
-: An untouched reference lets the receiver test whether the sender’s state arrived. An intervention in the middle can distinguish two routes that gave identical records.
+: A reference kept out of the exchange lets us test for arrival. An intervention can distinguish routes.
 : A flame can keep its shape, a receiver can keep a message, and a law can keep predicting even the decay of the thing it describes.
 
 Open
-: How can we tell a memory for random inputs from a device that generates fresh noise with the same frequencies?
+: How can we tell a memory for random inputs from a source of fresh noise?
 : If a clock makes two signs flip together, what could they keep through every ring?
-: We found a hierarchy in the relationships inside a state. What relationships might belong to a process?
+: Can we build a hierarchy for a process?
 
 Words
 : New: [persistence](#g-persistence), [carrier](#g-carrier), [route](#g-route), [reference](#g-reference); revised: [object](#g-object) (sense 3).

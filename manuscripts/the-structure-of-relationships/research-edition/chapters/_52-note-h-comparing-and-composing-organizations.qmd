@@ -1,12 +1,12 @@
 ## Note H · Comparing and composing organizations {#note-h}
 
-This note collects the mathematics of Part VII: the comparison of readers by translation, the geometry of connected terms, what happens to leakage and to connected terms when systems are merged or mixed, the notch under different stakes, and the arrows of [Chapter 32](#ch-horizons).[]{#xloc-note-h}
+Part VII asks how to compare two readers. We work out the geometry of the connected terms, follow the terms and the leakage through mergers and mixtures, then return to the notch under different stakes and the arrows in [Chapter 32](#ch-horizons).[]{#xloc-note-h}
 
 :::: {#x-note-h .explainer}
 ::: {.unnumbered .unlisted}
 #### Note H in plain terms {#note-h-in-plain-terms .unnumbered .unlisted}
 
-The first part makes exact the idea that one reader knows at least as much as another: the second reader’s records can be manufactured from the first’s. It gives the error bound for chaining two translators and works the notch example in full. [The gauge on the spring housing](#graded-record-tests) lets us ask how often the reader would miss a real connection or report one across a gap.
+Can we use the first reader’s records to reproduce the second reader’s distribution of records for every preparation, with one rule for all of them? We can calculate the cost of doing two such translations in succession and work through the whole example at the notch. [The gauge on the spring housing](#graded-record-tests) lets us ask how often the reader would miss a real connection or report one across a gap.
 
 Similar shapes can occur in readers with different powers of discrimination. The sections on geometry and mixtures compare these shapes and show how a common choice of preparation can make unrelated parts appear correlated. The last parts give the details of the wager at the notch and of the arrows that show which write affects which reading.
 :::

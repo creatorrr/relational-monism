@@ -1,6 +1,6 @@
 ## 23. A reader that recovers {#ch-reader-recovers}
 
-A spot can recover its familiar outline and still carry a clue to what disturbed it. We have seen it shift on the chemical sheet. To find out what someone could learn from that shift, imagine two records of the same experiment, each beginning with an undisturbed spot in exactly the same place.
+Lay two records of the experiment side by side. At the start of each, the spot is at rest in exactly the same place.
 
 In the first run a small disk of shade appears on one side. In our model, shade means that the reservoir concentration is lowered inside the disk. The spot loses some material and moves away. At time 100 we lift the shade. The missing mass returns, leaving the spot a little way from where it started.
 
@@ -135,7 +135,7 @@ For this prediction the sum of the weak responses was enough. We have been wager
 
 ### The perspective changes while the spot heals
 
-We can now watch the perspective change as the spot heals. At each reading time take the principal directions of $g(t)$, the disturbance patterns that are most or least visible. On a perfectly circular ring, lowering all twelve disks together changes total load. Two independent patterns give directional imbalance, the vector we used in [Chapter 22](#ch-freedom). Two others elongate the spot in different orientations. The square grid mixes these patterns a little.
+To follow the change in perspective as the spot heals, take at each reading time the principal directions of $g(t)$, the disturbance patterns that are most or least visible. On a perfectly circular ring, lowering all twelve disks together changes total load. Two independent patterns give directional imbalance, the vector we used in [Chapter 22](#ch-freedom). Two others elongate the spot in different orientations. The square grid mixes these patterns a little.
 
 Call a direction resolved when a disturbance of strength 0.1 along it gives certainty of at least one half. At 100 and 150 the load, two imbalances and two elongations give the reader five resolved directions. At 300 only the imbalances survive the threshold. Patterns with four or more variations around the ring are weak at every time tested. Most of the faint threefold signal comes from a triangle on the grid falling short of equilateral. That contribution would disappear on a perfectly symmetric sheet.
 
@@ -163,7 +163,7 @@ At the end of the pulse, judging from the centroid, you could reasonably have sa
 
 Between about 125 and 250 a later snapshot improves some distinctions and weakens others. From about 300 the leading weights all decline. Yet the difference between successive late matrices has tiny positive components along certain weak directions. [Note J](#note-j) gives their size. In [Chapter 27](#ch-same-knowledge) those small components will matter to the precise question of whether the later perspective is contained in the earlier one.
 
-Someone who keeps an early reading can consult it after the distortions fade. Someone who arrives late sees a spot with its familiar outline. There is a second question to ask of that apparently recovered spot. If it meets another disturbance now, will it respond as it did the first time?
+If you kept an early reading, you can consult it after the distortions fade. Arrive late and you’ll see the familiar outline. Give the spot another disturbance now. Will it respond as it did the first time?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-22 .unnumbered .unlisted}

@@ -1,12 +1,12 @@
 ## Note D · Dynamics, modes and reduced prediction {#note-d}
 
-This note covers how the hierarchy changes in time, why its lifetimes are those of the underlying dynamics whatever coordinates are used, and how large an error a smaller description can make. It supports [Chapter 10](#ch-processes) and [Chapter 11](#ch-two-fading-memories).[]{#xloc-note-d}
+Can a change of coordinates give a system a new lifetime? The calculations for [Chapter 10](#ch-processes) and [Chapter 11](#ch-two-fading-memories) follow the hierarchy in time. They show which rates come from the dynamics and how much error we risk when we keep only part of the description.[]{#xloc-note-d}
 
 :::: {#x-note-d .explainer}
 ::: {.unnumbered .unlisted}
 #### Note D in plain terms {#note-d-in-plain-terms .unnumbered .unlisted}
 
-It follows a connected term as the system evolves. With pair interactions, the equation for a group can call for a state on one more site. Closing the equations early takes a physical assumption about the terms that remain.
+Pick a connected term and follow it in time. With pair interactions, the equation for a group can call for a state on one more site. Closing the equations early takes a physical assumption about the terms that remain.
 
 It shows that describing a system by its hierarchy cannot change how fast things decay, since the physics fixes that. And it gives a test for any smaller description: follow the full system and the smaller description side by side, and the gap between them grows no faster than a quantity called the defect. If the defect is zero the smaller description is exact.
 :::

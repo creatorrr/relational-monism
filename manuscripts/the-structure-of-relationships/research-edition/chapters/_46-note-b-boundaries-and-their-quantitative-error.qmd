@@ -1,6 +1,6 @@
 ## Note B · Boundaries and their quantitative error {#note-b}
 
-This note proves the theorem of [Chapter 5](#ch-where-object-ends). If no connected term crosses a line, the two sides are independent. If the crossing terms are small, the two sides are nearly independent, with an explicit bound on the error.[]{#xloc-note-b}
+The boundary theorem in [Chapter 5](#ch-where-object-ends) has an exact and an approximate form. If no connected term crosses the line, the two sides are independent. When some terms cross, we can put an upper bound on the error of treating the sides as independent.[]{#xloc-note-b}
 
 :::: {#x-note-b .explainer}
 ::: {.unnumbered .unlisted}

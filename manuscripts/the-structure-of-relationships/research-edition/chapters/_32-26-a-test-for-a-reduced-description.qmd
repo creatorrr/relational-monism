@@ -19,7 +19,7 @@ Why was that one move so destructive? Each turn changes the sign of the product.
 
 A carpenter has the same reason to ask how a chair will be used. A simple model might predict which legs carry a weight at the middle of the seat while saying very little about the pieces of wood. Slide the weight toward a corner. If the prediction breaks down, the carpenter has a reason to examine the joints. A particular failure has told her where more detail might pay.
 
-In [Chapter 4](#ch-orders) we proposed to recover such detail in a particular sequence, working up from pairs of parts to triples and larger groups. Twenty-odd chapters later, we have examples in hand. We can separate what that proposal discovered from what it promised.
+In [Chapter 4](#ch-orders) we proposed to recover that detail in order, starting with pairs, then triples and larger groups. How much of the work did we need to do?
 
 ### The method
 
@@ -57,7 +57,7 @@ For the late position of the spot on the original grid, the two coordinates of i
 
 Two promising questions still await a fair trial. Given equal budgets, would the hierarchy pick better detectors in a continuous field? Could it find a useful object in a field without anyone pointing to the neighborhood first? The examples in hand establish neither result.
 
-We can now cross out the wager in its general form. A description deserves the extra terms when they improve a prediction that matters. Simply knowing how high the expansion goes gives us no such assurance.
+I’d cross out the wager in its general form. An extra term earns its place when it improves a prediction we care about. The order of the term alone can’t tell us that.
 
 Crossing out the wager still leaves us its discoveries. The connected hierarchy made precise what it means for a relationship to belong to no part on its own, and what an account by parts leaves out. It gave us an exact test for independence in states and processes. Two sides are independent precisely when no connected term crosses between them.
 
@@ -83,9 +83,9 @@ Suppose for now that our display can only read signs. Compare two memories that 
 
 ### What an object is
 
-This gives us a way to recognize an **[object](#g-object){.term}**. Choose a scale and a stretch of time. At that scale, an object is an organization identified by the distinctions it keeps and what they let us predict or test. To visit it again we need at least one distinction to persist between visits. A fleeting relationship has an organization too, for as long as it lasts. An object that lasts much longer may replace every microscopic part, or depend on a continuing exchange with its surroundings. We may read its record at a single point while it takes a much larger system to keep the record there.
+Choose a scale and a stretch of time. At that scale, an **[object](#g-object){.term}** is an organization identified by the distinctions it keeps and what they let us predict or test. To visit it again we need at least one distinction to persist between visits. A fleeting relationship has an organization too, for as long as it lasts. An object that lasts much longer may replace every microscopic part, or depend on a continuing exchange with its surroundings. We may read its record at a single point while it takes a much larger system to keep the record there.
 
-Think back to the inventory we started with. A single question earned an object one line on that list. The knot of relationships told us how far its correlations reached. Persistence told us what it kept. The four extents gave us several boundaries, and the edge of survivable change told us how far we could press an organization before losing it. We can now say what each of those observations contributes. The two memories will ask something harder. When their messages agree, in what respect have we found the same thing twice?
+Go back to the inventory of the room. We gave each object one line. How much space should we leave now for what holds it together, how long it lasts and what changes it could survive? Even if we knew all that about the two memories, I’d still like to ask one question. When their messages agree, in what respect have we found the same thing twice?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-25 .unnumbered .unlisted}

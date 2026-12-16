@@ -2,7 +2,7 @@
 
 Lay a ruler along the steel table. Put one detector at the 2 cm mark and another at 6 cm. Give the table a light tap and read both detectors at the same instant. Keep the pair of readings together in the notebook. An average at 2 cm and an average at 6 cm would tell us something about each place, yet leave us unable to say whether a high reading at one tended to come with a high reading at the other.
 
-On the coins, A and B could keep their names wherever we put them. Here there is an experiment in the difference between 2 cm and 6 cm. Perhaps it matters that the sensors are four centimeters apart. Perhaps it matters that their midpoint is here, away from the edge and the joint. We shall want a separate answer to each question.
+We could put the coins A and B anywhere on the table. Here the marks at 2 cm and 6 cm give us two experiments. We can keep the sensors four centimeters apart and slide the pair toward a joint. Or we can leave the midpoint where it is and move the sensors farther apart.
 
 ### A quantity with two addresses
 
@@ -72,7 +72,7 @@ All the kernels we have used to describe a state concern what we could read at t
 
 A correlation map and a record of disturbances can certainly suggest a place to put another detector. Once we have chosen that place, we can collect fresh trials there. To compare selections made from pairs with selections made from triples we give each method the same detector budget. [Chapter 15](#ch-part-records-whole) makes such a comparison on a twelve-site patch. Its ranking can depend on the preparation. Even a complete correlation diagram by itself cannot tell us the direction in which physical influences run.
 
-The table stays where it is while a disturbance can travel along its length. Suppose the detector at the far end picks up a pulse just after the one near us does. Someone could have tapped each end in turn. To test for a pulse traveling through the table, we could tap our end at times chosen afresh and check whether the far detector follows with the expected delay. That test depends on what other paths the tap can take to the detector. In the next part we will keep a witness out of the exchange and see what the two can tell us together.
+The table stays where it is while a disturbance can travel along its length. Suppose the detector at the far end picks up a pulse just after the one near us does. Someone could have tapped each end in turn. To test for a pulse traveling through the table, we could tap our end at times chosen afresh and check whether the far detector follows with the expected delay. That test depends on what other paths the tap can take to the detector.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-6 .unnumbered .unlisted}

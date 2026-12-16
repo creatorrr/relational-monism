@@ -3,7 +3,7 @@
 
 ### Why begin in a room?
 
-The room gives us things we can return to after a difficult stretch of physics. The chair and the steel table let us follow a load to the floor. The magnet offers a direction that many small parts help to hold. The flame outlasts the material going through it. The pencil mark in the notebook keeps a record, and the person at the table is the first reader of that record. By the last chapter we will know enough to ask how a line someone wrote yesterday becomes part of what someone does today.
+If the physics gets difficult, it helps to walk back into the room. You can follow a load from the chair or the steel table to the floor. You can look at the magnet and ask how many of its parts it takes to hold one direction steady. The flame outlasts the material passing through it. A pencil mark can outlast your memory of making it. How does a line you wrote yesterday become part of what you do today?
 
 [Chapter 1 defines *organization*](#definition-and-three-proposals), states physical identity, and puts forward two conjectures and a principle of readership. A spring has a physical relationship between its extension and its restoring force. The relationship constrains which values those quantities can have together. In the magnet the couplings between spins affect the chances of different outcomes. Both belong to organization, the structure of physical relationships, including the constraints they exhibit. We can follow those relationships in a state at one time, through a change or across a shared history.
 
@@ -61,11 +61,11 @@ Certain ordinary words acquire precise meanings here, among them *object*, *reco
 
 Algebra, graphs, and a first course in calculus are sufficient for the chapters. Probability and quantum mechanics get introductions when the argument first needs them. In the prose, an equation answers a question, and the text tells you what its answer means. A short box may offer a prediction. A longer worked example gives you the steps to check with a pencil. A small table of eight possible outcomes can often settle a point that would take a page to argue in words.
 
-The technical notes contain the derivations and the provenance of the numerical results. They distinguish calculations rerun from saved data or programs from findings reported by investigators whose code was unavailable. For the calculation of how closely a quantum state can meet two competing demands on its parts, see [Note M](#note-m).
+The technical notes give the derivations. They also tell you which numbers we recalculated from saved data, which programs we ran again and which results we took from earlier reports. [Note M](#note-m) works out how closely a quantum state can meet two competing demands on its parts.
 
 #### Seven questions about quality {#seven-questions-about-quality .unnumbered .unlisted}
 
-Readers coming back from the apple sometimes ask where an experiment could settle a disagreement with the book. The answer depends on what both sides have promised to hold fixed.
+Where could an experiment settle a disagreement about the apple? A good deal depends on what both sides agree to hold fixed.
 
   ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
   Question                                                                                            What follows, and what we could check

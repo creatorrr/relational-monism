@@ -20,7 +20,7 @@ It would be reasonable to look for an internal scar on the strength of those res
 
 For every settled side-cut spot an uncut spot was prepared at exactly its position on the grid. That gave us equal positions and different histories. Let both evolve for another 2,000 units, then compare their two concentration fields cell by cell. The distances ranged from 0.000028 to 0.00039. The stated detectors need a distance of 0.0361 for a 90% chance of telling a pair apart. Even the largest measured difference would require about ninety times less noise.
 
-There are two ways to report a reader’s performance in this experiment. The earlier percentages came from classifying 120 trials. The following table asks the ideal binary question of [Chapter 13](#ch-forget-or-reader). A reader receives one of two specified records with equal prior probability. Its detector has Gaussian noise, with $\sigma=0.0141$. How reliably can it identify that pair’s history?
+The earlier percentages came from classifying 120 trials. The following table asks the ideal binary question of [Chapter 13](#ch-forget-or-reader). A reader receives one of two specified records with equal prior probability. Its detector has Gaussian noise, with $\sigma=0.0141$. How reliably can it identify that pair’s history?
 
   Comparison                           Certainty
   ------------------------------------ ---------------------------
@@ -38,7 +38,7 @@ Fine details in an aligned image can carry the imprint of where on the grid the 
 
 One proposed extension would estimate the connected terms joining the history label to a cell or group of cells. Select readouts from the largest terms, then test them on fresh cuts under the same position control. A term might suggest a good readout to an outside observer even if the undisturbed spot has no mechanism of internal memory. That test has yet to be run.
 
-We can now see the cost of a choice that once seemed harmless. If our description treats the same shape at two positions as one thing, it discards the displacement. A description that retains the position against a reference keeps the record. Naming the two possible cuts tells us which histories we want to distinguish. It gives us no mark for where the spot began. A pencil mark on the grid can. A wave’s phase likewise needs a clock, and a spin direction a field or detector axis. In each case the reader has to reach the reference as well as the thing being read. A visitor arriving after the spot had healed could use a mark made at its old center. If all the visitor had was the final picture, a spot grown at that very place would still be a candidate for what happened. We have found what the spot allows an observer to learn about the cut. To establish that the spot acts on the trace would take a change in what the spot goes on to do.
+Give a late visitor the final picture. How could they rule out a spot that grew in just that place? Naming the two cuts tells them which histories interest us. A pencil mark at the old center gives them something they can measure from. If we count the same shape in two places as the same result, we throw away the very displacement that kept the record. A wave’s phase likewise needs a clock, and a spin direction a field or detector axis. The reader needs access to the reference as well as to the thing being read.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-17 .unnumbered .unlisted}

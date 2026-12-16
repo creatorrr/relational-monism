@@ -2,7 +2,7 @@
 
 The technician has left a question for whoever takes the morning shift. A small case lies on the steel table, with a metal handle at each end. The notebook says there are two springs inside. Yesterday she measured them, fastened them together, and closed the case. The handles haven’t been pulled since. Beside “stiffness of assembled pair” she has left a blank.
 
-There is a perfectly good reason to hesitate over that blank. Yesterday’s measurements were made on two separate things. Today’s question concerns a third thing, the assembly they now form. Nothing on the page purports to be a measurement of it. All the same, we can know what it would do. The most important entry on the page contains no number at all.
+I’d hesitate over that blank. Yesterday she measured two separate springs. Today I’m being asked about a third thing, the assembly they form. The entry I need most contains no number at all.
 
 The first spring stretched one millimeter under a tensile load of three newtons. So did the second. The page identifies both springs, the measurement standards and the linear range over which extension was proportional to load. Beneath these entries the technician has written “connected end to end.” Those four words put yesterday’s measurements to work.
 
@@ -28,7 +28,7 @@ To *establish* the stiffness of this case takes the calculation and grounds for 
 Suppose the two calibrations are perfectly legible. The only words we can no longer make out are the ones describing the joint. Both an end-to-end and a side-by-side arrangement would fit in the case. How much of our answer can we still enter?
 :::
 
-We now have two good calculations. In series, the stiffness is one and a half. Side by side, both springs would stretch a millimeter if the handles moved a millimeter apart. Each would pull with three newtons and the two pulls would add to six. Rereading the calibration more carefully won’t choose between them. The missing words did a job none of the numbers can do.
+The series calculation gives one and a half. Side by side, both springs would stretch a millimeter if the handles moved a millimeter apart. Each would pull with three newtons, giving six between them. I could check the arithmetic all morning without finding a way to choose between the answers.
 
 We can recover this knowledge in several ways. Open the case and inspect the junction. Find an independent record kept by someone else who did the work. Or pull the handles a measured distance apart and read the force. Under suitable conditions, any of these can settle the stiffness at the ends in the linear regime. They answer different *further* questions. A more exact reading of the end force, for example, might still leave the position of a hidden joint in doubt. [Chapter 27](#ch-same-knowledge) developed the test for what a record settles. [Note M applies it to a connection whose existence can be established while its position remains uncertain.](#spring-warrant)
 
@@ -124,11 +124,11 @@ To see what a line can hide, draw two numbers standing for two rocks and join th
 
 Our **[physical exhaustiveness conjecture](#g-physical-exhaustiveness-conjecture){.term}** says that wherever two assemblies differ physically, some relationship or constraint must differ too. Here we can name one. In the pair, the load passes from one spring to the next at the junction. A defect there could show up under stress. That load path is there while the lid is shut. In [Chapter 30](#four-tip-jig) we’ll meet two jigs whose tips give identical measurements with a pair of calipers. Only one fits the frame on the bench.
 
-There is one encounter with this apparatus we have so far left out. You could learn its stiffness by pulling the handles yourself. You could also learn it by reading 1.5 on the page. The answer you give a colleague might be word for word the same. In the first case you feel pressure build against your fingers, adjust your grip and feel the spring answer the movement. In the second, your eyes travel over a mark whose meaning you remember. It would be odd to say you’d had the same experience twice.
+How did you learn the stiffness of the pair? You might have pulled the handles yourself or read 1.5 on the page. You could give a colleague the same answer word for word. In one case you felt the pressure build against your fingers, adjusted your grip and felt the spring answer the movement. In the other your eyes traveled over a mark whose meaning you remembered. It would be odd to say you’d had the same experience twice.
 
-Our ontological commitment is that the quality of these encounters is physical. The relational conjecture proposes that quality is physical relational organization. On that account, relationships making up a specified encounter can matter to its character even when you have no occasion to describe it.
+I take the quality of each encounter to be physical. My conjecture is that quality is physical relational organization. On that account, a relationship can matter to the character of an encounter even if you never have occasion to describe it.
 
-So on the morning page there is room for both the number and the ground for writing it. The four zeros that the rulers and gauges gave us beside the two resting springs in Chapter 6 fixed a point. A measured extension revealed a slope. Today it was the technician’s record of a joint that let us answer for a device nobody had tried. The next time a lamp lights for two quite different memories, we’ll have a better question to ask than whether the light came on.
+In Chapter 6 the four zeros we wrote beside the resting springs fixed a point. A measured extension revealed a slope. Today a few words about a joint let us answer for an assembly nobody had pulled. I’d leave room on the morning page for those words beside the number.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-28 .unnumbered .unlisted}

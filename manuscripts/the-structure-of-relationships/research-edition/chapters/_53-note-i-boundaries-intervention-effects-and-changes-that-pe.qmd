@@ -1,6 +1,6 @@
 ## Note I · Boundaries, intervention effects and changes that persist {#note-i}
 
-This note supports Part V. It gives the balance of material in a moving region, separates a statistical boundary from physical support, proves that connected terms are signed causal contrasts when the inputs are randomized, and records the checks on the sixty-four crowd patterns.[]{#xloc-note-i}
+For the spots in Part V we need a material balance in a moving region and a way to distinguish a statistical boundary from physical support. We also derive the signed causal contrasts for randomized inputs and give the checks on all sixty-four crowd patterns.[]{#xloc-note-i}
 
 :::: {#x-note-i .explainer}
 ::: {.unnumbered .unlisted}

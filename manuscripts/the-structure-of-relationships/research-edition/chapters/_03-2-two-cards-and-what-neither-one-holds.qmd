@@ -37,25 +37,25 @@ To recover A’s chance of showing H, cover the second letter and add the first 
 
 ### How many observations?
 
-We have found agreement without a message traveling from A to B. The writer took both letters from one toss. A notebook and a photocopy agree for the same reason. Instruments fed by the same signal can do it too. The question to ask before counting their readings as independent trials is what separate events they observed.
+The two cards agree for the same reason a notebook and its photocopy agree. The writer took both letters from one toss. No message had to go from A to B.
 
-If the person across the table hands you a hundred photocopies of one measurement, the stack contains one observation. This will matter again in [Chapter 5](#ch-where-object-ends), when counting a common record over and over makes a measure of the tie between two regions look much larger than it is. We will need to know both which readings belong together and where they came from.
+A hundred copies of one measurement give us one observation. In [Chapter 5](#ch-where-object-ends) we’ll see how counting copies can make the tie between two regions look much stronger than it is.
 
 ### A page to leave open
 
-The card’s history has survived in ink. How would you tell where a history went in something that can recover its shape after you disturb it? The flame in our room is one reminder that matter can keep moving through a pattern. In [Chapter 16](#ch-spot-needs-supply) we make a small spot on a sheet where chemicals react, a relative of that flame. I want to leave one set of observations here in the notebook so we can come back to it with an idea of what needs explaining.
+Ink can keep a record for years. Where would you look for one in something that recovers its shape after a disturbance? In [Chapter 16](#ch-spot-needs-supply) we grow a spot on a simulated sheet where two chemicals react. Here are a few readings I’d like to keep on this page until we get there.
 
 On one trial we disturb the spot weakly on one side. On another we touch it in two places, sixty degrees to either side of the first. Together the two touches push the spot in the same net direction as the single touch. They also change its shape differently. Soon afterwards a detector can tell the two treatments apart about 79% of the time. After the spot recovers it scores 50.4%, about what we would expect from guessing.
 
 We might write in the margin that the spot has forgotten the disturbance. But at that same late time, if the choice is between a disturbance on one side and one on the *opposite* side, the detector is right 99.7% of the time. In [Chapter 23](#ch-reader-recovers) weak calibration pulses applied beforehand predict most of this pattern before any of the test trials has run.
 
-What survived the wait? Was it something we could find in one piece of the spot, in its shape as a whole, or in where it sat on the sheet? Our cards have given us one reason to keep the question open. A reading can be perfectly good for its own small patch and still miss a distinction that a different reading would reveal.
+What survived the wait? Could we find it in a small patch, in the shape of the spot or in where it sat on the sheet?
 
 ### When the reading has a dial
 
-There is a complication we can meet without leaving the table. Behind the surface of the bar magnet are spins, the tiny magnetic parts we drew as arrows. For the cards there was only one way to ask for the letter on a face. For a spin, the instrument has a choice of direction. Along one direction a spin can give an answer with certainty, along a perpendicular direction a coin toss. Two preparations that agree on a page of readings made with both dials upright may part company as soon as we turn the dials sideways.
+Look over at the bar magnet. Beneath its surface are the spins we drew as little arrows. A card has one letter on its face. To ask a spin for a sign we have to decide which way to point the instrument. We can prepare a spin to give a certain answer in one direction and a fair toss in a direction at right angles to it.
 
-We can carry our bookkeeping to that experiment almost as it stands. Keep the readings from one trial together. Find the chances each part gives on its own, and subtract what those chances predict under independence. The difference is that we need a description capable of supplying a whole page for *each* choice of settings. Next we will prepare one pair of spins by dealing two matching results, just as with the copied cards. Along one direction it agrees every time. A second preparation will agree along that direction *and* along another. Both looked alike on the first page. It is the second page that will make us ask what kind of relationship we had.
+Give each pair of instrument settings a page of its own. On each page we can do just what we did with the cards. Keep the readings from one trial together, work out the chances for each part and subtract what those chances predict under independence. Now prepare two batches of spin pairs. In one we deal matching results as we did with the cards. In the other we arrange a second kind of agreement. With the dials upright the pages look alike. Turn both dials sideways.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-1 .unnumbered .unlisted}
@@ -66,9 +66,9 @@ Kept
 : A common source can make records agree without either acting on the other. A hundred copies of one observation still count as one observation.
 
 Open
-: The chemical spot seems to lose the distinction between one touch and two while retaining which side was touched. Where could that difference persist?
-: How do we keep a residual for a pair of spins when each instrument has a choice of settings?
-: Could three records hold something that no two of them hold?
+: The spot seems to keep the side we touched. Where does it keep it?
+: How do we enter the residual when we can turn the spin detectors?
+: Can three records together tell us something no pair can?
 
 Words
 : New: [marginal](#g-marginal), [residual](#g-residual), [relationship](#g-relationship).

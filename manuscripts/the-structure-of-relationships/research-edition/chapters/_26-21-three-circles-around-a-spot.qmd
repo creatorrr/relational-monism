@@ -2,15 +2,15 @@
 
 Suppose a draft from the window makes the candle flame bend. The flame is still burning. A detector aimed at the place where its tip was a moment ago could report that the light had gone. Draw the outline on a photograph taken before the draft and you can see how an honest instrument might make this mistake. It has kept its eye on the mark you gave it.
 
-There is evidence of just this problem in the seven-site register. At a spacing of 14 cells, one set of trials yielded 165 missing readings at written sites. A separate count over the sheet found eighteen more spots than there were occupied reading sites. Spots survived outside the monitored sites. Did one of them come from the window that just went dark? The totals leave that question open. We would need a record of where that particular spot went.
+With the seven sites of the register spaced 14 cells apart, one set of trials yielded 165 missing readings at written sites. A separate count over the sheet found eighteen more spots than there were occupied reading sites. Spots survived outside the monitored sites. Did one of them come from the window that just went dark? The totals leave that question open. We would need a record of where that particular spot went.
 
-Before returning to a crowd of moving spots, it is worth looking carefully at one that stays put. With an isolated spot at $k=0.067$ we can work outward from the center and draw a series of circles. The first marks what we can see. The next asks where the visible material is being made. The largest describes how the spot draws on the sheet around it. They share a center and answer different questions.
+Start with one isolated spot at $k=0.067$. Draw three circles around its center. The first marks what we can see, the next where the visible material is being made, and the largest how far the spot draws on the sheet around it.
 
 ### Following the product
 
 Start with a concentration reading at the center and move the detector outward. At a radius of 3.9 cells the product concentration falls to half the central value. That is a good working definition of a visible edge. Is the busy part of the spot at the middle of that circle, where the concentration is greatest?
 
-There is another measurement we can make at each cell. Subtract local removal of product from local production. Do the corresponding accounting for fuel from the reservoir and fuel used by the reaction. [Chapter 16](#ch-spot-needs-supply) gives the two balances
+At each cell subtract the amount of product removed from the amount made. Do the corresponding accounting for fuel from the reservoir and fuel used by the reaction. [Chapter 16](#ch-spot-needs-supply) gives the two balances
 
 ::: {#eq-sources .display-equation}
 $$\begin{aligned}
@@ -51,7 +51,7 @@ If the flame bends or the spot travels, a budget for a region that follows it ne
 
 In the magnet of [Chapter 14](#ch-where-is-memory), correlation, readout, support and function had their own extents. The spot gives related questions about a physical pattern. Its half-height radius marks one readout. The seventeen-cell region and the seven-cell dish are two measures of support under different conditions. A functional extent would require a process using the spot as a record. So far no such use has been established here.
 
-The hard case is the spot that has to move to stay alive. We shall return to the three neighbors at equal distances and deliberately constrain the center’s movement. That experiment gives an edge drawn in the space of changes an organization can survive.
+What if the spot has to move to stay alive? We can put its three neighbors back at equal distances and try holding the center in place.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-20 .unnumbered .unlisted}

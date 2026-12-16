@@ -1,12 +1,12 @@
 ## Note E · Process boundaries and reference-assisted tests {#note-e}
 
-This note treats processes. It says when a channel is a product of independent channels, what a Choi operator can and cannot certify, and works the partial swap of [Chapter 8](#ch-outlives-parts) exactly.[]{#xloc-note-e}
+When does a channel split into independent channels? A Choi operator lets us answer that question. The partial swap in [Chapter 8](#ch-outlives-parts) gives us a case we can work out exactly.[]{#xloc-note-e}
 
 :::: {#x-note-e .explainer}
 ::: {.unnumbered .unlisted}
 #### Note E in plain terms {#note-e-in-plain-terms .unnumbered .unlisted}
 
-A process can be studied with the tools made for states, by letting it act on half of a correlated pair and examining the pair afterward. This note says what such a test shows and what it does not.
+Let the process act on half of a correlated pair and examine the pair afterward. Now we can use the tools we developed for states. How much about the process does this test certify?
 
 If the joint channel factors, the two parts act independently at the chosen interface. A shared random drive can tie their outputs together. To find out whether changing one input changes the other output, we can intervene on one side at a time. The note then works out exactly the example of a state handed from one spin to another, in which the relationship with a bystander passes through a stage where all three hold it.
 :::

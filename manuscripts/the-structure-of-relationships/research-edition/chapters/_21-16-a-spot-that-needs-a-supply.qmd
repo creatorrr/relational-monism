@@ -2,7 +2,7 @@
 
 A flame can burn longer than the material that is burning in it. From the chair you can see both halves of this curious arrangement. Wax has melted around the wick. Some goes up the wick, turns to vapor near its tip and reacts with oxygen. Hot gas rises past the tip and leaves. If the wick goes out, you can still pick up the candle. The wax that remains has survived something the flame did not.
 
-For a closer look at those two lifetimes, we need a pattern whose incoming and outgoing material we can measure. Imagine a flat sheet with a little round place near the middle where one chemical is concentrated. The region is our **spot**. It may look as motionless as the seven-peak patch we wrote earlier. Its continued existence depends on something that picture leaves out.
+Imagine a flat sheet with a little round place near the middle where one chemical is concentrated. That’s our **spot**. It looks as still as the seven-peak patch. Here we can keep accounts of the material going in and coming out.
 
 ### Following the material
 
@@ -51,9 +51,9 @@ Consider two copies of the same spot at the instant before an interruption. The 
 
 Shorter interruptions and partial reductions narrowed the question. At both settings, keeping the reservoir at 97% of its ordinary concentration sustained one spot at the stated reading time. At 96% the spot was lost. As with the small block removed from the magnet in [Chapter 14](#ch-where-is-memory), a change outside the place where we are looking changed what happened there. The block forgot its direction sooner. Here the spot itself disappeared. [Chapter 21](#ch-three-circles) measures the region from which support arrives.
 
-This is a fed **[organization](#g-organization){.term}**. Its continuing exchange with the sheet belongs in the account of what maintains it. An inventory of the spot’s outline would miss that exchange. The magnet has a physical organization too. Its direction and the flame’s burning depend on different relationships.
+I’ll call the spot a fed **[organization](#g-organization){.term}**. To account for what keeps it there we have to follow its exchange with the sheet. A tracing of the outline would miss the exchange altogether.
 
-A single image records position and shape. A hierarchy calculated over an ensemble of images describes statistics at the chosen time. To identify what maintains a spot, we label the histories of interventions and compare their consequences, as in [Chapter 13](#ch-forget-or-reader). The consequence we count matters. Five spots that stayed single gave us five survival records. To learn whether they could keep a written bit for that long, we would have to write different bits at the start and find a reading that still separated them at the end. Even if the shape recovers after a cut, the two written histories might now look alike. Next we will leave the reservoir running and remove some product from the spot itself.
+A photograph gives us position and shape. With a collection of photographs we could work out a hierarchy of correlations at the chosen time. To find out what keeps a spot there we need to know which intervention went with which picture, as in [Chapter 13](#ch-forget-or-reader). And we have to decide what to count. Five spots that stayed single gave us five records of survival. Could each have kept a bit for that long? We’d have to write different bits at the start and find a reading that still separated them at the end.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-15 .unnumbered .unlisted}

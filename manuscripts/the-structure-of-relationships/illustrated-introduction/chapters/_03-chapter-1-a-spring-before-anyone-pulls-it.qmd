@@ -20,17 +20,15 @@ We put the first spring on the hook and bring the grip up to its free loop, just
 
 The gauge reads zero. On a sheet of paper we can enter two measurements for the spring. Extra length, zero millimeters. Pull, zero newtons. We give the second spring its own turn on the bench and mark where its free end rests. Its entries are zero and zero too.
 
-There’s something reassuring about the four zeros on the page. Someone arriving in the morning could rest each spring on the bench just as we did and get the same readings. A week from now we might have a whole page of zeros, every one as reliable as the first.
-
-If that person needs the spring that pulls harder when stretched a little, they still won’t know which one to take. Another week of readings like these won’t help them choose.
+Leave the four zeros for the morning shift to check. By the end of the week we’d have a page of zeros, every one of them right. Which spring should they take if they need the one that pulls harder at a small stretch?
 
 We move the grip a millimeter.
 
-From one fine line on the ruler to the next, the fingers holding the grip have hardly anywhere to go. We move slowly and hold the first spring there long enough for the gauge to settle. One newton. It takes a little effort to keep the grip on its mark. As we ease it back toward the pencil line, the effort lets up and the pointer falls to zero.
+You hold the grip at the next fine line on the ruler while I bend down to read the gauge. One newton. As you ease the grip back to the pencil mark, the effort lets up and the pointer falls to zero.
 
-The second spring takes two newtons for the same millimeter. Holding the grip, you can feel the difference while I bend down to read the gauge. You’ve moved the same distance, but to stay there you have to keep up twice the pull. Let the grip come slowly home again and the last of that effort goes out of your hand.
+Now try the second spring. I’m still waiting for the pointer to settle when you can already feel the difference. To hold the grip that same millimeter from its mark takes twice the pull. Two newtons.
 
-The pointer settles at the same zero the first spring left behind. We can put the springs back in the drawer knowing which one to reach for tomorrow. It took a few seconds’ work to find out. The bench had to carry the load while you held the grip and I read the dial. I want to understand what the springs already had yesterday, before either of us took hold of a loop.
+Back in the drawer each spring will be at rest. Tomorrow we’ll know which one to take out. What did the springs have yesterday, before either of us took hold of a loop?
 
 ## The point and the line
 
@@ -50,7 +48,7 @@ $$
 
 The forces are equal in size. You felt the reason for the minus sign in your fingers.
 
-Each spring goes back into the drawer at the point where its line passes through zero. The rest of the line describes situations we *could* put it in. We got to choose how far to draw the grip. Once we’d chosen where to stop, it was the spring that settled how hard we had to pull to stay there. Try holding the second spring steadily at the extra millimeter with the one newton that did the job for the first. Your hand will come back toward the spring’s resting mark. With one newton it settles only half a millimeter away.
+We put each spring away at the point where its line goes through zero. The rest of the line describes situations we *could* put it in. We’re free to choose where to stop along the ruler. Try choosing the pull as well. Hold the second spring at the extra millimeter with the one newton that did the job for the first. The grip will draw your hand back. At one newton it settles only half a millimeter from the mark.
 
 ::: {#figure-1 .scientific-diagram}
 ![*Figure 1. The dots mark the readings we took. The dashed guide shows where we could stop next time. At half a millimeter the lines predict a pull of half a newton for the first spring and a whole newton for the second.*](book_art/ch1.png){fig-alt="Graph of holding force in newtons against extension in millimeters. Straight lines with slopes of 1 and 2 newtons per millimeter share the measured origin. At 1 millimeter, measured points lie at 1 and 2 newtons respectively. At half a millimeter, the lines predict 0.5 and 1 newton." fig-pos="H"}
@@ -58,7 +56,7 @@ Each spring goes back into the drawer at the point where its line passes through
 
 When you let go, the wire keeps its coils. The material will still give under strain as it did a moment ago. Together those facts fix how much pull it will take to hold the end at each mark. Unless the spring is damaged, you can come back tomorrow and use the same line.
 
-We can change the stiffness at the bench in a way that lets us see just where the difference comes from. This time we’ll need two springs *alike*.
+For the next experiment we’ll need two springs *alike*. I’d like you to try making a stiffer spring out of them.
 
 ## The little joining ring
 
@@ -68,9 +66,9 @@ The hook by the gauge stays where it was, as far as we can tell with our ruler. 
 
 We draw the grip toward ourselves until the gauge at the fixed hook reads three newtons. At this load, the spring nearest the hook gains one millimeter. We know that from its calibration, and we can see it in the small movement of the joining ring along the ruler. The other spring pulls on that ring from the other side. Once the ring has come to rest, the pulls on it must balance. A harder pull from either side would set it moving again. So the spring nearest our hand carries the same three newtons, and it gains a millimeter of its own.
 
-Watch the spring nearest our hand. While it was getting longer, its *other end* was moving too. The ring has come a millimeter toward us. Our hand has come a further millimeter away from the ring. We can look straight down at the pencil marks and see where the two movements went. The grip is two millimeters from its starting place.
+Watch the spring nearest your hand. While it was getting longer, its *other end* was moving too. The ring came a millimeter toward you and your hand moved a further millimeter away from the ring. Look down at the ruler. The grip is two millimeters from where it started.
 
-Stand a piece of card in front of the middle of the ruler and try the pull again. Now you can’t see the ring. You can still say how far it went, provided you remember which springs we fitted and know that the ring was free to move. Take the card away. There it is at the millimeter mark. I find it quite easy to forget, looking at the covered ruler, how much I know about what’s underneath it.
+Stand a piece of card in front of the middle of the ruler and try the pull again. How far did the ring go this time? A millimeter, you might say, quite rightly. Think how much you had to know about what was behind the card to be so sure. Which springs did we fit? Was the ring free to move?
 
 Three newtons have given us two millimeters. The stiffness of the whole pair is three divided by two, or 1.5 newtons per millimeter. It’s half the stiffness of either spring on its own. Measure between the outer ends and you include the stretch of both springs. Each gained its millimeter under the same pull.
 
@@ -82,7 +80,7 @@ If the ring came loose, they’d soon discover how much it did. Their hand could
 
 There is another way to fasten this pair. We slip the loops out of the joining ring and lay the springs side by side. The two left loops go onto a rigid end piece attached to the gauge. The two right loops go onto a matching piece that we can draw along the bench.
 
-From above, it’s a small enough change. The same length of coiled wire lies on the bench. We’ve done nothing to heat it or wind it tighter, and all the turns are still there. Yesterday’s measurements of the individual springs still hold. We’re even using the same gauge. What we’ve changed is where each end can go when we move the grip.
+From above, it’s a small enough change. All the turns of wire are still there. We’ve done nothing to heat the wire or wind it tighter. Our measurements of each spring still hold. What we’ve changed is where each end can go when we move the grip.
 
 This time we draw the grip one millimeter from its new resting mark. The left end of each spring stays at the fixed piece. Both right ends travel with our hand. By the time the grip reaches the next mark, each spring has gained the full millimeter.
 
@@ -90,9 +88,9 @@ It takes three newtons to hold one of these springs at that extension. As we hol
 
 End to end, that same one-millimeter trip would give half a millimeter to each spring and take 1.5 newtons. With the springs side by side you feel four times the pull at the same extension. Your hand can tell the difference long before you’ve learned the words *series* and *parallel*.
 
-We could have given somebody every measurement we made earlier in the day on the individual springs. Ask them now how much force it takes to draw the grip a millimeter, and there’s still one thing they’d need to know. Which way did we join the ends?
+Give somebody every measurement we took on the individual springs. Ask how much force it takes to draw the grip a millimeter. They’d have a question for us. “Which way did you join the ends?”
 
-With that much information they could work out every slow pull in the range we calibrated, without ever laying a hand on the grip.
+With that one detail they could work out every slow pull in the range we calibrated.
 
 Call the individual stiffnesses *k₁* and *k₂*. In the end-to-end pair, the same load goes through both springs. Each contributes some extra length for every newton of pull. The reciprocal of stiffness tells us how many millimeters a newton buys. Those are the quantities we add.
 
@@ -116,7 +114,7 @@ $$
 
 ## What the assembly has
 
-If we took the pair apart to see which piece had those six newtons per millimeter, we’d be in for a long afternoon. The first spring on its own would give us three. So would the second. To recover the stiffness that interested us, we would have to pick the pieces up and put their ends together in a particular way. The pair had that stiffness for as long as the connection held, even during the minutes when both end pieces lay at rest.
+Take the pair apart and look for the six newtons per millimeter. The first spring gives you three. So does the second. To get the six back you have to put the ends together in a particular way. The pair had that stiffness for as long as the connection held, even when both end pieces lay at rest.
 
 **Organization is the structure of physical relationships, including the constraints they exhibit.** We can feel one of those constraints when we try to move just one end of a spring in the side-by-side pair. A rigid end piece makes two ends travel together. A free ring between the springs requires the pulls on it to balance when it’s at rest. Follow either requirement out to the handles and you can tell what a hand will feel there.
 
@@ -124,12 +122,12 @@ Suppose we’d put the springs away joined end to end and slipped into the drawe
 
 When I began with the problem of seeing red, one of the words I kept coming back to was *emergent*. At this bench I can say what I mean by it. The assembled pair has a stiffness neither spring has alone. I can work out how that stiffness arises and put a finger on the joint I’d have to change to get a different value. I wanted to be able to do as much for seeing.
 
-At rest our first two springs gave us the same reading, zero. A small stretch brought out the difference in their slopes. With our second pair even the slopes of the individual springs agreed. What made the two assemblies pull differently was the joint. My conjecture is that wherever there is a physical difference, some physical relationship or constraint also differs. It can be there long before anyone finds it, even if its effects lie beyond the reach of any instrument we possess.
+The first two springs looked alike on the gauge until we stretched them. The second two pulled alike even then. To account for the difference between the assemblies we had to look at the joint. I suspect we could go on in this fashion. Wherever there is a physical difference, I think some physical relationship or constraint differs, even if the difference lies beyond the reach of any instrument we possess.
 
-Imagine we built a third pair of springs, matching the second pair in every physical relationship and constraint, at the extent and over the interval we have decided to compare. We would need more than the agreement of our two gauges to establish such a match. If my conjecture about physical differences is right, there could be no difference left in their physical constitution. And since I take the character of a thing to be physical, there could be no difference left in that character either. I can say as much before I settle on what it is about the springs that constitutes their character.
+Imagine making a copy of the pair. For the hour the two assemblies lie in the drawer, suppose they match in *every* physical relationship and constraint over the whole extent we’re comparing. Two gauges could hardly establish all that. But suppose it’s true. On my conjecture the match would leave no room for a difference in physical constitution. And since I take the character of a thing to be physical, it would leave no room for a difference in character either.
 
-There’s a further claim I want to make about the hour the assembled springs lie untouched in the drawer. We could trace what gave the pair its elastic character all the way through the wire and the fittings. All along the way there were physical requirements on what could move, what it would take to make it move, and how far a change at one end would reach. My proposal is that the elastic character of this pair consists in those relationships. I think that holds for the character of a physical event too, right up to the moment when you open your eyes and see the red of an apple. The spring gives me a small case in which I know what I mean by that claim.
+That still leaves the question I care most about. What does the elastic character of the pair consist in? My answer is the relationships themselves, down through the fittings and the wire. They determine what can move, how much effort it takes and how far a change at one end reaches. I think the same answer holds for the character of a physical event, right up to the moment you open your eyes and see the red of an apple. The springs give me a small case in which I know what I mean by that answer.
 
-Back at our bench the springs are still side by side. For one last pull, you take the grip and I stand where I can see the gauge. You draw the springs out a millimeter and hold them there. I can see your fingers tighten around the grip. From where I stand I would have a hard time judging the force by that movement alone. But the pull has traveled through both springs to the fixed hook, and just above the hook a pointer has come to rest at six.
+One last pull. You draw the side-by-side springs out a millimeter and hold them there. I can see your fingers tighten around the grip. I’d have a hard time judging the force by that movement alone. But the pull has traveled through both springs to the fixed hook, and just above it the pointer has come to rest at six.
 
 You ease the grip back to its pencil mark. By the time you look up, the gauge reads zero again. You felt how hard the springs pulled. To tell you what the pointer showed while you were holding them, I have to tell you what I saw.

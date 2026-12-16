@@ -2,7 +2,7 @@
 
 From your chair the two square trays are easy to tell apart. Each has a peak in the center and six more around it, like a little relief map. One has six additional peaks farther out. You could name that tray before anyone had finished counting them.
 
-The person who hands you the instrument makes your task harder. A screen goes up, one tray is slid out of sight, and on your side of the screen there appears a row of 65 numbers. Each number comes from a detector. The detectors form a straight line through the central peak. The same tray is behind the screen. All you can see now is its readout.
+A screen goes up. Someone slides one of the trays behind it and hands you a row of 65 numbers. The detectors that produced those numbers lie on a straight line through the central peak. Which tray are you looking at now?
 
 []{#fig-look-alikes}
 
@@ -118,13 +118,13 @@ Our row of detectors comes with restrictions the minimum does not include. Locat
 
 []{#reader-physical-budget}Time alone can make the difference. Suppose the right action depends on whether a hundred cards carry an even or an odd number of minus signs, and the instrument can uncover only one card each second. One bit of memory may be plenty. Through the ninety-ninth second, either sign could still be under the last card. Even if all hundred signs arrived at once, it would take a physical circuit with time to combine them into an answer. [Chapter 27 gives the reader freedom to choose the cards and asks what that freedom buys.](#reading-deadline)
 
-There is another way to lose information on the route out. Let a lamp or a motor publish a report $Y$ based entirely on the internal record $R$. Then $X\to R\to Y$ gives $I(X{:}Y)\le I(X{:}R)$[]{#xloc-mutual-information}[^sor-16-4]. The public report cannot contain more information about $X$ than its sole source. A report drawing on another memory or on a direct glimpse of $X$ can escape that bound. The scheduled copy and the relay in [Chapter 8](#ch-outlives-parts) remind us to check the route.
+Suppose a lamp or a motor gives an outward sign $Y$ based entirely on the internal record $R$. Then $X\to R\to Y$ gives $I(X{:}Y)\le I(X{:}R)$[]{#xloc-mutual-information}[^sor-16-4]. The public report cannot contain more information about $X$ than its sole source. A report drawing on another memory or on a direct glimpse of $X$ can escape that bound. The scheduled copy and the relay in [Chapter 8](#ch-outlives-parts) remind us to check the route.
 
 ### The time of a reading
 
 From across the room two notebook pages can each show one dark patch. A closer reader can discover a drawing on one and a paragraph on the other. Looking finer is one way to gain a distinction. Looking twice can be another. [Chapter 24](#ch-recovered-or-gone) will give us two histories that agree in their records at each of two times taken on its own and can be identified perfectly by a reader that keeps both readings together. A trajectory requires access and memory beyond what a snapshot affords.
 
-For the moment we can stay with the tray. Two write histories can leave exactly the same layout of peaks. Somewhere in the settled field a finer reader might still find which history occurred. To decide whether the distinction survived we will have to put two readers on the *same* field at the same time.
+Look again at the tray. Two different ways of writing can leave exactly the same layout of peaks. Could a finer reader find a trace of which one we used? Give both readers the *same* field at the same time.
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-11 .unnumbered .unlisted}

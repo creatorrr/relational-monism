@@ -1,8 +1,8 @@
 # Part III · What survives when the matter changes {#part-survives}
 
-By the time we return to the candle, the material in the flame when we first sat down has passed out into the room. We can still point to the same flame. A complete description of which parts are related *now* would tell us a great deal about what we are pointing at. How could it tell us what stayed, or whether anything this flame holds came from the flame we saw before?
+The material that was in the flame when we first sat down has long since gone out into the room. We can still point to the same flame. What exactly stayed?
 
-We have been trying the idea that an object is a knot of relationships. Over the next four chapters we will try a second idea alongside it, that an object is something that persists. A shape that endures, a message that arrives, and a law that keeps predicting the next change will give us different ways of putting that idea to the test.
+Alongside the idea of an object as a knot of relationships, I’d like to try a second idea. An object is something that persists. We could follow the shape of the flame, a message on its way across the table or a law that keeps predicting the next change. I doubt we’d mean quite the same thing by persistence in all three cases.
 
 []{#fig-ladder-3}
 
@@ -10,8 +10,8 @@ We have been trying the idea that an object is a knot of relationships. Over the
 
 ### Bridge: from a state to a process
 
-We can go back to three spins and six signs for the next experiments. The new difficulty is time. Even if we knew the hierarchy of the present state without error, the road by which it got here would be open to question. Many earlier preparations can end with the same readings.
+Three spins will do for one experiment, six signs for another. In either, we could know the entire hierarchy of relationships now and still have several accounts of how the apparatus came to be that way.
 
-To test a claim of transfer we will keep a reference out of the exchange and compare it with what arrives. To establish the route we can intervene at an intermediate point and see whether the change goes on to reach the receiver. In each case the extra evidence is something a snapshot could never supply on its own.
+To test for transfer we’ll keep a reference out of the exchange and compare it with what arrives. If we suspect the message took a particular route, we can intervene along the way and look for the effect at the receiver.
 
-The same partition subtraction we used on states will apply to a process once we have specified what can be put in and read out. The exact theorem about independent boundaries then carries over as well. We can bring that mathematics with us. The test of a history begins with an earlier record that someone took the trouble to keep.
+Once we specify what can be put in and read out, the partition subtraction we used on states applies to a process too. So does the theorem about independent boundaries. The test of a history begins with an earlier record that someone took the trouble to keep.

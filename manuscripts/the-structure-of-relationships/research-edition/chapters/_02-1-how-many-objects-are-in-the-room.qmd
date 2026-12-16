@@ -8,7 +8,7 @@ We begin here because you and I can point to the thing that puzzles us. We can f
 
 The character of that red belongs to the physical encounter itself. I take that as a starting point. What I propose to find out is whether it consists in the relationships that make the encounter what it is. It is a long way from a candle to an argument about seeing red. At the flame, though, we can already ask what an explanation of this kind owes us. Wax and air reach one another in a particular place. If their meeting matters to the flame, there ought to be some way to tell.[]{#room-promise}
 
-We can spend a little time in the room before we have to decide what to make of that thought. By the time we leave, we will be able to ask where a magnet gets its steady direction. We will even have a way to tell whether a line you penciled in the notebook tonight moved your hand tomorrow. For each question we will imagine one small change and follow its consequences. I will work through the first one. When a question comes along that you would like to pursue a little further, there will be opportunities for that too. [There is a guide to the argument and the mathematics at the back.](#room-reading-guide)
+What keeps the magnet pointing one way? How could we tell whether a line you penciled in the notebook tonight moved your hand tomorrow? In each case we’ll try making one small change and follow its consequences. [There is a guide to the argument and the mathematics at the back.](#room-reading-guide)
 
 ### What belongs on the list
 
@@ -30,7 +30,7 @@ The notebook presses down on the table. The floor holds it up. Between the book 
 
 With the notebook in the middle of a level table with four identical, symmetrically placed supports, the increases are all equal. Now slide the book toward the right and let go. It weighs what it weighed a moment ago. Yet the readings on the right have gone up and those on the left have gone down. Add the four increases above the empty-table readings and you get the same weight as before. Which foot gets how much of it depends on where the book lies.
 
-There is a way to feel the distinction from the chair. If the seat and the floor between them carry all your weight, pressing your feet harder against the floor will ease the pressure on the seat. Someone with a scale under the seat could report the change quite accurately. To understand how you stayed where you were, they would have to look under your feet as well.
+Try it from your chair. With all your weight resting on the seat and the floor, press your feet harder against the floor. You can feel the pressure ease on the seat. Someone with a scale under the seat could tell you quite accurately how much weight you’d lost there. To see how you managed to stay where you were, they’d have to look under your feet.
 
 ::: {.unnumbered .unlisted .inset .mathbox}
 #### If you’d like to check the four scales {#room-table-arithmetic .unnumbered .unlisted}
@@ -82,7 +82,7 @@ Now you turn to page three. Did the line you wrote last night have anything to d
 
 Give yourself a second possible morning. Everything is as before, down to your habit, except that the line says “Turn to page four.” If your hand now goes one page farther, the extra movement is evidence for what those marks did. There was something to learn from changing just one word that we could never have learned from any number of mornings spent watching you turn to page three.
 
-We have come by a few distinctions we will need. The agreement of one arrow with the direction of the magnet is a *correlation*. Our glimpse through the hole is a *readout*. Finding its *support* took us out beyond the hole to the neighboring spins. A *function* of the line you left on the paper is to guide tomorrow’s hand to the intended page. To discover whether it served that function, we followed the hand.
+The agreement of one arrow with the direction of the magnet is a *correlation*. Our glimpse through the hole is a *readout*. Finding its *support* took us out beyond the hole to the neighboring spins. A *function* of the line you left on the paper is to guide tomorrow’s hand to the intended page. To discover whether it served that function, we followed the hand.
 
 :::: {#definition-and-three-proposals}
 ### One definition, a commitment and three proposals {#four-commitments}
@@ -115,7 +115,7 @@ The readership principle asks how anyone could come to know about such an encoun
 
 ### Three rules of consideration {#rules-of-consideration}
 
-There is a way of going about these questions which I would like us to keep, even if none of my four claims turns out to be right. Think of the drawing of the magnet again. Before deciding what is true of the magnet, or what someone knows about it, let us put three things in the notebook.
+Even if all four of my claims prove wrong, I’d like to keep one habit of inquiry. Think of the drawing of the magnet. Before deciding what’s true of the magnet, or what someone knows about it, I’d put three things in the notebook.
 
 1. **Organizations and encounters.** What took part? Where did the parts meet, and in what order? Include whatever passed between them.
 2. **Reader and grounds.** Who is asking, what can they observe or do, and what grounds have they for an answer? If the question is whether something else made a reading, give its opportunities too.
