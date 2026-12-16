@@ -2,7 +2,9 @@
 
 **Start with [Q01](#q01-parts-and-extents).** Give two descriptions of the same pair of pendulums. Can we change which quantities count as parts and still say exactly what the hand on the left bob can do? Take the answer to the [pin press][handoff] before deciding whether the pin that stayed still read anything.
 
-**Current question, 14 December.** [Q05](#q05-a-reading-on-this-occasion) asks what would count as exercising a capacity on a particular trial. The [press][silent] and [camera][camera] leave one choice especially clear. If a working apparatus checks for a signal and none arrives, which distinction has it read?
+**Current question, 15 December.** Can [the readings available inside a whole](2026-12-15-can-readings-pick-out-parts.md) pick out its parts without presupposing them? Start with the hammer and the two qubits. [Q07](#q07-readings-inside-a-whole) asks the related question of distinguishing wholes after a choice of parts.
+
+**Still open, 14 December.** [Q05](#q05-a-reading-on-this-occasion) asks what would count as exercising a capacity on a particular trial. The [press][silent] and [camera][camera] leave one choice especially clear. If a working apparatus checks for a signal and none arrives, which distinction has it read?
 
 This is a working agenda for *The Structure of Relationships*, opened 13 December 2026. [Chapter 1][commitments] gives the standing claims. Physical identity is a commitment. Physical exhaustiveness and relational identity are conjectures. Readership is a proposed principle. The tests below are proposals unless a linked source gives the result.
 
@@ -36,6 +38,8 @@ Keep the IDs stable when priorities change. Give each investigation a [dated not
 
 ### Q01. Parts and extents
 
+[One hammer or two?](2026-12-15-can-readings-pick-out-parts.md) Distinguishing blows, identifying their source and recovering a division into parts are separate tasks. The proposed test translates the operations as well as the states. A [finite reconstruction with two handles](2026-12-15-two-hidden-spring-extensions.md) works for two independent cubic contributions. Three can leave a continuous ambiguity.
+
 The [working decision on independent access](2026-12-13-must-a-part-be-accessible.md) separates picking out a unit, reaching it with an instrument and testing what it contributes. A [graph of elementary moves](2026-12-13-must-a-part-be-accessible.md#which-parts-can-the-elementary-moves-reveal) can pick out coordinates in a special case, even when observing every other move hides them. Which groupings count as physical units remains open.
 
 [Note M][restrictions] already gives descriptions over extents and maps that restrict a larger account to a smaller one. Hiding the second spring on a drawing leaves its pull on the first intact. Unhooking it changes the assembly. The maps tell us how restrictions compose once we have chosen them. What makes a choice physically meaningful?
@@ -46,6 +50,8 @@ In [Chapter 6][modes] the two displacements and the two normal modes determine o
 
 ### Q02. Admissible alternatives
 
+[What keeps the gate open?](2026-12-15-what-keeps-the-gate-open.md) Compare an analysis that omits a row, a lock and an external controller. A solved table at the ports can lose the distinction between a wire and a jumper.
+
 For the [spring at rest][spring], the point $(0,0)$ fits every stiffness. The alternatives depend on what we allow the clamp to do. What fixes the admissible set $\mathsf B_U$ in each case? Identify the roles of the law, the particular assembly and the conditions held fixed.
 
 Try the [jammed pin][press-test]. List what fits the assembly, what an operator can vary independently and what the technician’s evidence leaves open. A preparation repeated by habit and one enforced by the apparatus can give identical notebooks. Which alternatives should decide whether a reading occurred?
@@ -53,6 +59,8 @@ Try the [jammed pin][press-test]. List what fits the assembly, what an operator 
 [Moving a reference](2026-12-14-did-the-first-pin-read-the-second.md#which-relation-does-the-reference-select) changes what the apparatus tests. Distinguish the allowed preparations, the source question, the physical operation pairing two trials and the weights of those trials. Giving a later inspector the reference can change the verdict available to that inspector without changing the encounter.
 
 ### Q03. Physical relationships
+
+[The field in an empty ball](2026-12-15-what-can-adjoin-a-field.md) gives a one-way test based on physically compatible continuations. The law constrains the whole. What does it establish about the organization of a part?
 
 The [relationship entry][relationship] starts from statistics of records. [Organization][organization] also includes the unloaded spring’s force law. Give a criterion that admits the slope and explains why a predicate invented for a particular choice of coordinates might fail. Distinguish the spring’s behavior from the equation we use to describe it. State what would defeat the criterion.
 
@@ -89,6 +97,8 @@ Loss of a distinction alone cannot orient the record. For a sharper test, replac
 A [request that can come early](2026-12-14-can-the-calibration-wait.md#a-request-that-can-come-early) separates the time assigned by the analyst from the timing evidence available to the reader. The example assumes a direction for memory and asks what the reader can tell within it.
 
 ### Q07. Readings inside a whole
+
+[The Bell pair](2026-12-15-can-readings-pick-out-parts.md#a-relationship-invisible-to-either-participant-alone) separates single-part discrimination, a joint distinction and an actual later comparison. The answer for an arbitrary family of internal procedures remains open.
 
 Fix the physical equivalence from Q04 and specify the protocols available to parts of the whole, including groups of parts. Say which probes are already available and which would mean building a different apparatus. For every physically distinct pair of candidate wholes, does **some** such protocol give different record laws? A different protocol may work for each pair. This asks more than exhaustiveness, which requires some relationship to differ and says nothing about access to it. Whether [one reader can assemble all the answers in time][deadline] is a further question.
 
@@ -130,6 +140,8 @@ Try two checks.
 ## What the comparisons would establish
 
 ### Q11. Identity and dependence
+
+[The working judgment on complete character](2026-12-15-what-complete-character-commits-us-to.md) gives a conditional dependency between the conjectures. What independently supports it at one fixed extent?
 
 [Chapter 30][claims] allows the visitor to accept exhaustiveness and still put the character of the jig in an intrinsic nature. A law pairing each organization with a quality could also fit every report. State what kind of argument could favor identity if the predictions coincide. For a [replacement][red], specify whether the test compares complete organization, an effective form or only the records at an interface.
 

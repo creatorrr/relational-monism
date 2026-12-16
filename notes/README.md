@@ -22,6 +22,11 @@ For the current priorities in *The Structure of Relationships*, start with the [
 
 | Date | Note | Status | Tags |
 | --- | --- | --- | --- |
+| 2026-12-15 | [Can readings pick out the parts of a whole?](2026-12-15-can-readings-pick-out-parts.md) | open | parts, reading, quantum |
+| 2026-12-15 | [Can the forces at two handles reveal two hidden extensions?](2026-12-15-two-hidden-spring-extensions.md) | open | parts, reading, constraints |
+| 2026-12-15 | [What does complete character commit us to?](2026-12-15-what-complete-character-commits-us-to.md) | open | identity, evidence, parts |
+| 2026-12-15 | [What can adjoin a field in an empty region?](2026-12-15-what-can-adjoin-a-field.md) | open | parts, constraints, evidence |
+| 2026-12-15 | [What keeps the gate open?](2026-12-15-what-keeps-the-gate-open.md) | open | parts, evidence, causation |
 | 2026-12-15 | [Where the four claims stand after situated consideration](2026-12-15-conjecture-audit-after-situated-consideration.md) | open | foundations, parts, experience, reading, evidence, quantum |
 | 2026-12-15 | [Stress-testing situated consideration in quantum theory and AQFT](2026-12-15-situated-consideration-quantum-stress-test.md) | open | quantum, reading, evidence, parts, foundations |
 | 2026-12-15 | [Calculus of situated consideration](2026-12-15-calculus-of-situated-consideration.md) | open | reading, evidence, parts, causation, foundations |
