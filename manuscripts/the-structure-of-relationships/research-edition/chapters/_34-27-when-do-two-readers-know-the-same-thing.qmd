@@ -136,9 +136,38 @@ If we already know there is a spring, the question might be which of two stiffne
 A gauge with error bounded by $\varepsilon$ in either direction gives each prediction an interval of radius $\varepsilon$. When $|x_0|\,|k_1-k_2|>2\varepsilon$ the intervals come apart. If the specified extension and the bound can be trusted, every attainable reading then identifies the stiffness. Even when the intervals overlap, a reading out near one end can belong to only one of them. To say how often we might get such a reading would take a law for the gauge noise. A bound alone gives us the range.
 :::
 
+### What did she have to write down? {#six-cards}
+
+Suppose the technician has left a slip of paper under the gauge. I recognize her handwriting. All she’s written is *yes*. We were going to ask her whether the two ends of the case were connected. I hope that was the question she answered.
+
+I’d like to know how much she’d have to tell us if we could put off choosing the question until after she’d gone home. We can work this out exactly with six white cards. Three bear triangles, one in red, one in blue and one in green. The other three bear circles in the same inks. We have a sample of each ink and an outline of each shape.
+
+She takes one card from the box, writes us a note and puts the card away. Tomorrow I’ll pick up one of the ink samples and ask you whether it matches the color on her card. All you’ll have to go on is her note and the sample I pick. Let’s suppose the matches are exact and we can all tell the inks apart.
+
+How many different notes does she need? She could write the name of the ink. Could she get away with two notes, say a plus and a minus? At least two inks would have to get the same sign. Suppose they were red and blue. I pick up the red sample. The sign in your hand is the same in both cases, and so is the sample in mine. What answer can you give me?
+
+Here are the answers, with a 1 for each match. The last column shows what you’d have to tell me if I could pick up an outline instead.
+
+  Card             Red, blue, green   Triangle, circle
+  ---------------- ------------------ ------------------
+  Red triangle     1 0 0              1 0
+  Red circle       1 0 0              0 1
+  Blue triangle    0 1 0              1 0
+  Blue circle      0 1 0              0 1
+  Green triangle   0 0 1              1 0
+  Green circle     0 0 1              0 1
+
+Cover the names of the cards. With just the inks there are three different rows of answers. With just the outlines there are two. If I’m free to take either kind of sample, every row differs from every other one. She’ll need six distinguishable notes. Once I’ve asked my question and you’ve made the comparison, a slip bearing just *yes* or *no* can carry the whole answer to someone on the other side of the door.
+
+We can also work our way back from the far side of the door. Suppose the person there keeps the answers and checks them afterward against a list of all thirty trials, one for each pairing of card and sample. Every answer was right. Suppose she always writes the same note for a given card and you always give the same answer for a given note and sample. Nothing else about the card reaches you. Whoever checked your answers can now say something about the notes without having seen a single one. They must have distinguished all six cards. We still don’t know whether she drew the figures or numbered the cards.
+
+The row of answers to a given set of comparisons is a **[comparison profile](#g-comparison-profile){.term}**. It gives us the [state we needed for the next encounter](#a-state-for-the-next-encounter) in a particularly simple case. [Note H shows what we can infer when some of the trials are missing.](#comparison-profiles)
+
+In [Chapter 31](#ch-red-replacement-witness) we’ll be interested in what a person has seen. The technician could copy a number stamped on the back of each card. You could look it up in a key and pass our test. Before crediting the sight of the red triangle with carrying any of these distinctions, I’d want to know which way up she held the card.
+
 ### How much of the bench disappears through a narrow window?
 
-With noise, the same reading can remain possible for two trays even when it strongly favors one. Go back to the seven-peak and thirteen-peak trays in [Chapter 12](#ch-look-alikes). Along the central row the average records are only 0.116 apart. Noise of 0.05 leaves a certainty of about 0.754. At a single detector off that row the averages are 1.08 apart. Adding its reading brings certainty almost to one. We can throw the extra reading away. Could someone working from the row alone put it back?
+A sign shared by the red and blue cards spoiled our guarantee. How much would we have to lose if we were willing to take a chance on an occasional mistake? Go back to the seven-peak and thirteen-peak trays in [Chapter 12](#ch-look-alikes). Along the central row the average records are only 0.116 apart. Noise of 0.05 leaves a certainty of about 0.754. At a single detector off that row the averages are 1.08 apart. Adding its reading brings certainty almost to one. We can throw the extra reading away. Could someone working from the row alone put it back?
 
 Even without finding the best translator we can put a lower bound on its error. A channel cannot enlarge trace distance. If our translation misses by at most $\varepsilon$ for each history, it can miss the distance between two histories by at most $2\varepsilon$, by the triangle inequality[]{#xloc-triangle-inequality}[^sor-34-5]. Writing $d_A$ and $d_B$ for the distances each reader sees, we have
 
@@ -173,7 +202,7 @@ Here a negative difference contributes zero. Half the largest entry gives the bo
 
 []{#fig-loss-profiles}
 
-![[Figure 82.]{.figno} The fraction of the target reader’s distinguishable pairs that are lost in translating from the source reader, in each direction.](media/file81.png){fig-alt="The center-to-corner loss fraction is 45%, against 8% in reverse. The other paired bars also show unequal losses in opposite directions."}
+![[Figure 82.]{.figno} The fraction of the target reader’s distinguishable pairs that are lost in translating from the source reader, in each direction.](media/file81.png){fig-alt="The center-to-corner loss fraction is 45%, against 9% in reverse. The other paired bars also show unequal losses in opposite directions."}
 
 These six reported fractions describe how widely a loss spreads. We lack the pair arrays needed to check them. Even a complete profile of pairwise gaps would miss the difference at the notch, where every gap was zero.
 
@@ -203,6 +232,7 @@ Kept
 : Reader A knows at least what reader B knows if B’s records can be produced from A’s by a translator with no other access. The least achievable worst-case error is the deficiency. At the notch it is 0 one way and 0.15 the other.
 : What the corners add is knowledge of when the notch can be trusted. Pair terms with the history are zero for every extra site, and the triple terms pick out the right ones in all six cases. We will meet the same question at the spring bench, where [a mark on a selector tells us how much to trust two green lamps](#spring-latch-odds).
 : A force reading can establish a connection if every credible account of that reading contains one. A decoder that promises an answer for every reading has to meet the same test on every trial.
+: A note written before we choose a comparison must distinguish every pair of cards that any allowed comparison can separate. Afterward a single yes or no can carry the answer.
 : For Gaussian readers of a free vector source, one perspective contains another exactly when the difference of their information matrices is positive semidefinite. The two meters contain each other in neither direction.
 
 Open

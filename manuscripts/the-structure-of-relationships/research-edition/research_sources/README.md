@@ -10,16 +10,19 @@ This index records how to trace the computations in Technical Notes G–M. The [
 
 ## Repeating the finite checks
 
-Run these commands from this directory with Python 3.10 or later. Both scripts use the standard library.
+Run these commands from this directory with Python 3.10 or later. All three scripts use the standard library.
 
 ```sh
 python check_examples.py
 python check_switches.py ../media/three-lamps.svg
+python check_reading.py
 ```
 
 The first script checks the two deals in Note A by enumerating all 64 settings of the six relevant signs. It compares the three-card tables and scores every choice of three of the six. It also enumerates the seven allowed settings of the interlock and all 256 input rows of the two-round repair example. It checks the mixture identities in Note J on finite sets of two-, three- and four-channel inputs with exact fractions. The general arguments are in the note.
 
 The second tests all 4,140 partitions of the eight switch settings under 48 operations, then adds a reset. It checks the exchange of the outer settings, the counts before and after fitting the stop and the minimum number of classes for each prediction in Note L. With the figure path supplied it checks the printed settings and all 24 lamp readings against the equations.
+
+The third script checks the finite examples added in v1.3.0. It enumerates all 203 partitions for the six cards in Chapter 27, compares all four settings of a pair of switches with the smaller diagonal sample, and verifies the two plate patterns and a known hole count. The two-ended record, reversible count and one-bit question are in Note F, the eighty slips and rival rule in Note G, the profiles in Note H, the coordinate change and noisy records in Note J, and the two geometries in Note K. Inputs and weights are specified in the file. These are mathematical checks on illustrative examples. They supply no human or neural observations.
 
 ## Comparing the pair and triple forecasts
 

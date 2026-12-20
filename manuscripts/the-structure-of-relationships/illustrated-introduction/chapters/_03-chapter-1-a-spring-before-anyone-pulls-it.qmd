@@ -124,12 +124,20 @@ When I began with the problem of seeing red, one of the words I kept coming back
 
 Each wire brought something to the job. The way the metal holds together, the thickness of the wire and the turns we gave it all went into those three newtons per millimeter. Even the stiffness of a single spring takes some assembling.
 
+I send the figures for the side-by-side pair to a friend in the next workshop and ask her to make me a copy. Hers gives six newtons at the millimeter mark. Halfway there it gives three. We can stop the grip anywhere along that first millimeter and get the same steady pull from either pair.
+
+“Where did you find two springs just alike?” I ask her.
+
+“I couldn’t,” she says. “Take them off and try them.”
+
+One takes two newtons to stretch a millimeter, the other four. With the ends guided so that both springs gain the same length, the pulls add up to just what I asked for. I look again at the figures I sent her. Every one of them was a measurement at the handles.
+
 I think that wherever two things differ physically, some physical relationship or constraint differs. I go a step further. The elastic character of this pair consists in those relationships, right down through the fittings and the wire.
 
 “You’ve told me what the springs *would* do,” you say. “I can see the red *now*.”
 
 So you can. There’s a difference we can try out here at the bench. Even with the drawer shut I can tell you how hard the grip would press against your fingers. For you to feel that pressure, something has to happen between your fingers and the grip.
 
-One last pull. You draw the side-by-side springs out a millimeter and hold them there. I can see your fingers tighten around the grip. I’d have a hard time judging the force by that movement alone. But the pull has traveled through both springs to the fixed hook, and just above it the pointer has come to rest at six.
+One last pull on our original pair. You draw the side-by-side springs out a millimeter and hold them there. I can see your fingers tighten around the grip. I’d have a hard time judging the force by that movement alone. But the pull has traveled through both springs to the fixed hook, and just above it the pointer has come to rest at six.
 
 You ease the grip back to its pencil mark. By the time you look up, the gauge reads zero again. You felt how hard the springs pulled. To tell you what the pointer showed while you were holding them, I have to tell you what I saw.

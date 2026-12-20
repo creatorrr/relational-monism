@@ -62,6 +62,38 @@ Each row of the register gives the initial write word and twelve readings after 
 This checks the discrete rule at the beginning and recorded end of each trial. It leaves open what the continuous field did between them and what a different pulse shape or material would do.
 :::
 
+### A small sample of the settled layouts {#layout-reconstruction}
+
+Each column in [the pile of eighty slips](#eighty-slips) refers to one site throughout. We withhold the map showing which sites are neighbors. The following check uses the discrete rule verified above to generate the examples. It requires no new run of the field.
+
+Number the sites from 0 to 11 around the ring, with even numbers for corners. Keep the outputs for the $1+12+66+1=80$ inputs with zero, one, two or twelve sites written. For each group of $k$ columns, list the patterns seen in that group at least once. A proposed layout passes if its pattern on every group appears on that group’s list. Different slips may supply the entries for different groups.
+
+| Columns inspected together | Groups | Layouts passing |
+|:--|--:|--:|
+| Two | 66 | 4,096 |
+| Three | 220 | 2,041 |
+| Four | 495 | 80 |
+
+We can account for the whole table by looking at what a pair of writes can do. An empty slip and the single writes supply all the patterns with at most one mark in the columns under inspection. The full slip supplies all the marks we want whenever every inspected column needs one. That settles the pairs.
+
+On three columns we still need the patterns with two marks. Write the two sites. The only way to get an unwanted third mark is to force a notch by writing both its corners. In those six groups the missing pattern is forbidden by the rule, whatever else is written. This is why the tally of triples recovers the [full list of possible outputs](#spring-ch-register).
+
+Four columns can test for *three* marks beside a blank. Only one kind of slip in our pile could supply them. It has two neighboring corners written and a peak at the intervening notch. Thus a proposal containing a blank must have every triple of its marks in that arrangement. Four or more marks cannot satisfy this condition. Among any four sites there are either three corners or at least two notches. Choose a triple containing those three corners or those two notches. Inspect those three marks together with the blank. The full slip fails at the blank and no other slip supplies the three marks. An empty notch between two occupied corners also fails any four-column test that includes those three sites. The only proposals left are the full slip, the six arrangements of three marks and the allowed layouts with at most two marks. All occur in the pile.
+
+#### How much did we have to know about the ring? {.unnumbered .unlisted}
+
+For a sample of valid layouts this procedure recovers the exact set of allowed words under two conditions. Each forbidden word must show its fault in at least one inspected group, where its pattern occurs in no allowed word. Also, every pattern allowed on an inspected group must occur there in the sample. The first condition excludes all invalid words once the lists are complete. The second keeps all valid words. Each is necessary. Missing even one allowed pattern loses a word exhibiting it. If all allowed patterns are present, a forbidden word whose fault lies beyond the inspected groups gets through.
+
+Suppose we supply the six corner–notch–corner windows. Seven slips suffice. Write down every binary triple $(a,b,c)$ except $(1,0,1)$ and, for each, repeat the block $(a,b,c,b)$ three times around the ring, starting at corner 0. Every window sees the seven permitted triples, since its corners appear either as $a,c$ or as $c,a$. Turn the same seven slips over to someone who insists on checking *all* the triples and only those seven layouts pass. The extra inspections now impose the repetitions we happened to put on the slips.
+
+#### Predicting a tray we held back {.unnumbered .unlisted}
+
+A list of possible layouts leaves us a choice of how to assign them to inputs. For the eighty-slip calculation, read each missing pattern of two ones and a zero as a rule forcing a mark at the zero position whenever those two ones occur. Keep all the input marks and add only the marks forced by the six rules, continuing until nothing further changes. This predicts all 4,016 remaining outputs of the discrete model.
+
+A rival rule makes the same additions and then fills notch 7 whenever notches 1, 3 and 5 are all filled. It fits all eighty examples and changes the prediction on 376 of the remaining inputs. Even reversibility would be easy to misjudge. Each of the eighty outputs has a different input in the sample. In the full model, writing all six corners gives the all-occupied layout for every one of the 64 choices of notch writes.
+
+The [research sources](#numerical-record) include `check_reading.py`, which checks the three counts, both prediction rules and the seven-slip example. [Return to the question of which writes produced a peak.](#what-inputs-produced-the-settled-peak)
+
 ### Cumulant calculations on the saved registers
 
 We reconstructed the twelve-site map and compared it with the saved readings. For each occupied site take the sign $+1$, for each empty site $-1$.
@@ -177,4 +209,4 @@ Record the first cut, the local concentration fields, the gap, and survival at t
 
 **Chapters using this note**
 
-[Chapter 1](#ch-how-many-objects) · [Chapter 8](#ch-outlives-parts) · [Chapter 11](#ch-two-fading-memories) · [Chapter 12](#ch-look-alikes) · [Chapter 14](#ch-where-is-memory) · [Chapter 20](#ch-own-observations).
+[Chapter 1](#ch-how-many-objects) · [Chapter 8](#ch-outlives-parts) · [Chapter 11](#ch-two-fading-memories) · [Chapter 12](#ch-look-alikes) · [Chapter 14](#ch-where-is-memory) · [Chapter 15](#ch-part-records-whole) · [Chapter 20](#ch-own-observations).

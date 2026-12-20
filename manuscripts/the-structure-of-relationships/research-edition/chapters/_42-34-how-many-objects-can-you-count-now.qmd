@@ -96,6 +96,20 @@ To find out how steadily you match the red of the apple from day to day, we’ll
 
 Suppose she shows me two looks that agree in every respect I’ve listed, and gives me good grounds for thinking the hue changed. She’s found a mistake in my list. I need her in the other chair. [The reader’s guide gives us seven questions to try together.](#seven-questions-about-quality)
 
+::: {.unnumbered .unlisted .inset .worked}
+#### What would differ? Who could tell? {#what-would-differ .unnumbered .unlisted}
+
+The visitor has brought a recording. A string quartet plays eight bars and then I hear the eight bars again. “Did they play that twice?”
+
+I’m on the point of saying yes. She asks if I’d be prepared to pay the players for a second take on the strength of what I’ve heard. An editor could have used the first take twice. For that matter, the quartet could have played it half a dozen times while the editor was making up her mind to do just that.
+
+On one page write down what we agree happened. I heard the passage twice. On the facing page put the question we still have about the musicians. The word *twice* has stayed put while the stretch of history we’re counting in has changed. To check the second page I’d be glad of an independent, continuous record of the session.
+
+Here’s how I’d use the two pages at the apple. Copy the words *the same red*. Under them put what’s to be the same, in which two looks, and for how long. Give the visitor room to draw her own outline. What would have to differ for one of us to be wrong? On the facing page trace how either of us could find out. Include what looking again would do to the very thing we wanted to check.
+
+We can sometimes settle a dispute by putting the right heading on each page. Sometimes we have a perfectly good question about the players and only a recording of the edited performance. Leave room for that possibility when we turn back to Mary.
+:::
+
 This book, too, has a place in the room. The account I’ve given of the world is one of the things a few of its inhabitants have been able to put together inside it. You can trace an entry back to a calculation, change a preparation and try to get the result again. Sometimes we discovered a limit on what we could find out. Each time we managed that, we knew a little more about the world, including the part of it that was doing the looking.
 
 I’d like to understand the world. I don’t expect to finish.
@@ -115,6 +129,7 @@ When you tell someone, “I turned to page four,” the account is another event
 
 Kept
 : A whole can hold a distinction that every part taken separately misses. Where we find a correlation, where a reader can recover the distinction, what supports it and what uses it can give us four different outlines.
+: [Six cards](#six-cards) taught us how much must have reached a comparison. A single *yes* could be all that left it.
 : A record can outlast its carriers. To test its use, interrupt the route from this occasion while keeping the reader busy with a matched replay.
 : []{#final-notebook-availability}To say what a reader can establish, give it a history, a route to the record and time to do the work. [A hundred cards](#reading-deadline) put a price on the time. [Four gauges](#shared-gauge-setting) can agree while hiding a common error. [Two lamps](#seven-settings) can tell us exactly when to withhold an answer.
 : Quality is physical. I propose that the character of an encounter consists in its physical organization and that a subject is the organization of a continuing history. Several histories can share an encounter.
@@ -123,6 +138,7 @@ Crossed out
 : *One line will do for the boundary of an object.* Try drawing it round [what holds a memory and what can read it](#ch-where-is-memory).
 : *Close ties mean strong support.* On [the crowded sheet](#ch-freedom) a close neighbor could keep a spot from forming.
 : *Each higher order buys a better prediction.* On [the same 495 trials](#cost-of-triples) the triples reduced the average miss and increased the largest. For [three turns of a card](#spending-a-reading) the useful orders stop at four.
+: *If I could recognize the color, I could call it up.* [The clerk](#samples-put-away) could settle every match in the shop after the paint had run out.
 : *Give Mary another look and she can settle the visitor’s question.* Her first look has already changed the conditions of the second. [The alternative the visitor drew](#third-visitor) never entered Mary’s memory.
 
 Open

@@ -35,6 +35,9 @@ These are the words to which the book gives a meaning of its own. Several were g
 [closure]{#g-closure .gterm}
 : *[Chapter 11](#ch-two-fading-memories).* A smaller description has closure when it predicts its own changes without consulting what was left out. Closure is necessary for a description to stand alone and is not sufficient for it to be worth having, since a description that keeps nothing is perfectly closed.
 
+[comparison profile]{#g-comparison-profile .gterm}
+: *[Chapter 27](#six-cards).* The row of answers one case gives against a specified set of references. Two cases with different rows must leave distinguishable records if the same record of each case is to support every comparison by a fixed rule. [A missing comparison](#comparison-profiles) can leave the bound undecided.
+
 [compression]{#g-compression .gterm}
 : *[Chapter 6](#ch-relationship-becomes-property).* A description that keeps fewer variables than it was given. It is good for a task if the variables kept still supply what the task needs. Grouping parts is not compression, because grouping loses nothing.
 

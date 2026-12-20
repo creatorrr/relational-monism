@@ -91,6 +91,16 @@ A larger receiver that can reproduce all the measurements of a smaller one can a
 
 For a sharp example let $H$ choose between even and odd parity of three signs. Toss the first two fairly and fix the third to obtain the required parity. Every single reading and every pair has the same distribution for either history. A reader of one or two coins has certainty zero. All three together have certainty one. The only nonzero history term joins the label to three physical signs, at order four. Now give a small circuit access to all three. It multiplies the signs and writes the product to a fresh bit. Someone with access to just that bit can name the history. The whole acquired no new information. The circuit changed where an existing distinction could be read.
 
+#### Two photographs of one switch {#two-photos .unnumbered .unlisted}
+
+So far we’ve looked in several places at once. I can play the same game at one place if you’ll give me a second. I photograph a switch twice, a second apart. Between the exposures a coin toss decides whether I flip it. I paste the pictures side by side on a card, the earlier one on the left. All you can see in either picture is whether the switch points up or down. On the back I put a 1 if I flipped the switch and a 0 if I left it alone.
+
+I repeat the experiment from both starting positions until I have one card for each of the four possible pairs of pictures. I draw a card at random and show you the front with my thumb over the right picture. If the switch you can see points up, I could be holding either of two cards. One has a 1 on the back, the other a 0. You have the same difficulty if the switch points down, or if I cover the left picture instead. When I lift my thumb you can tell me what I wrote without turning the card over.
+
+Suppose I had always started the switch pointing down. Now you could cover the first photograph. The second alone would tell you whether I flipped the switch. Try reading these cards from right to left. Which photograph gives the answer? It’s still the one on the right. I can get a pack in which the left photograph gives the answer. From the original four I pick the two on which the switch *finished* pointing down.
+
+The two photographs lie side by side. The exposures were a second apart. Had you been watching it through a window instead, you’d have needed some trace of the first position when the time came to compare it with the second. [Note F works out the certainties and adds a third photograph.](#gate-two-ends)
+
 #### Two histories and an equilibrium state {#thermal-readings-and-history .unnumbered .unlisted}
 
 Imagine hiding the history label in a long, isolated chain of spins. Give one reader a single spin and another the whole chain. Both have to guess which preparation we used. A common reversible evolution preserves the trace distance between the two whole-chain states. At one spin the two preparations may eventually give indistinguishable readings. That could mean both give “up” half the time. It could equally mean both give “up” every time.
@@ -119,6 +129,7 @@ About the uniformly weighted bench of 2,041 layouts, a corner window gets roughl
 Kept
 : The maps of peaks gave identical records by time 50. At time 2,400 the full-field reader still met 90% at four of the six notches. A claim of loss needs a system, a description and a reader.
 : For equally likely binary histories the grouped history norm equals the conditional trace distance. The best possible guess succeeds with probability (1 + certainty)/2.
+: Two photographs taken a second apart can settle a question to which either photograph alone gives us even odds.
 : History terms help locate a record held across several variables. A process can compute a collective quantity and write it where one local reader can see it.
 
 Open

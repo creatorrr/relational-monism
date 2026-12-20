@@ -26,6 +26,8 @@ She saw the streak. She remembers where it ended. She can tell me.
 
 I’ve begun all three sentences with the same word. How far through Mary would I have to follow the effects of the light to get to the end of each sentence?
 
+The apple is there for Mary to see. Is the seeing there for Mary? I could take you to be asking whose look it was. I’ve already given you her name. You might be asking whether she noticed herself looking. For all I’ve told you, Mary’s entire attention could have been taken up with finding the end of the streak.
+
 I’ll call the physical organization through which Mary gives me her account of the look the **[narrator](#g-narrator){.term}**. It can share a good deal of its machinery with the seeing. Block’s distinction between phenomenal and access consciousness bears on what a look makes available for further use [\[64\]](#ref-block1995).
 
 To **[realize](#g-realization){.term}** a quality is to be the organization whose character it is. To [read](#g-reading){.term} it is to acquire distinctions about it through a physical interaction. The seeing, the guidance of the pencil and the telling can all [participate](#g-participation){.term} in a larger encounter. A **[witness](#g-witness){.term}** is a further organization that reads the first. You can be a witness to something you did a moment ago.
@@ -167,15 +169,19 @@ Draw an outline round Mary’s visual cortex and follow it for the duration of t
 
 “Then the whole question,” she says, “is how much of what you’ve put inside that outline belongs to the seeing.”
 
+We could draw a second outline, wide enough to follow Mary’s hand as the pencil moves and her eyes as they follow its point. The movement can change where she looks next. The two of us can agree on just how the hand and the eyes keep one another on course and still disagree about whether that return journey by way of the pencil belongs to the look. [Both outlines](#three-outlines) can pick out something real in the one afternoon.
+
 I go back to the board and draw a loop round the three switches. It’s exactly the outline I’d draw for the agreements, exactly the one I’d draw for the third lamp. I’ve settled which switches to include and left open which relationships I mean.
 
 Suppose I identify the look with the entire cortical organization I outlined, down to the disputed molecular relationship. The visitor establishes that her smaller set of relationships constitutes everything about the look and survives a change in that molecule. What would I give up?
 
-I’d cross out my outline. I’d keep the identity. She’d have told me, much more precisely than I could tell her, what the look consists in.
+I’d cross out “the look” beside my outline. I’d keep the identity. She’d have told me, much more precisely than I could tell her, what the look consists in.
+
+Once I’ve specified a physical form completely, I take its whole character to be that form. Why should I now have to go through the list of relationships a second time to pick out the ones that give it its character? I did have to make a selection when I wrote *the seeing* beside my outline. Even if I got it right for this occasion, I’d have more work to do to say what every seeing of this kind must have in common.
 
 Could the very form that constitutes the seeing change while everything about what it’s like stayed the same? My answer is no. Take the way the yellow tapers between those two stretches of red. Give Mary a look in which the yellow runs right across the apple and you’ve changed what she sees, even if she forgets it before you ask. Now make the difference in the taper she sees as small as you please. My answer holds even when the difference is too fine for any later comparison to recover.
 
-Why identify the character of the look with its physical form? Think of the jig again. The very arrangement of the tips that makes it right-handed accounts for its fit. When Mary guides the pencil along the narrowing streak, I take the edge she sees to be physically at work in guiding her hand. If we could trace the organization of that seeing in detail, we could ask which of its relationships does the work. If the look merely accompanies this process, why should the edge Mary sees agree so faithfully with the one her hand follows? The visitor and I agree that one account of the edge should do both jobs.
+Why identify the character of the look with its physical form? Think of the jig again. The very arrangement of the tips that makes it right-handed accounts for its fit. When Mary guides the pencil along the narrowing streak, I take the edge she sees to be physically at work in guiding her hand. If we could trace the organization of that seeing in detail, we could ask which of its relationships does the work. A strict law linking two things could guarantee that the edge Mary sees agrees with the one her hand follows. The visitor and I think we can give a single account of the edge that will do both jobs.
 
 “Suppose I leave Mary every way of noticing a change,” she says. “Where else will you look for the effect of my replacement?”
 
@@ -227,11 +233,19 @@ Which two things has she compared? During the first look something has to happen
 
 Give her perfect recall. Now make the substitution between looks. She can compare the second look with the first down to the finest detail. The visitor wants to compare the second look with the one Mary would have had *the second time*, after the very same first look, if we’d left the circuit alone. No improvement in Mary’s memory supplies that missing occasion.
 
-Even in the ordinary business of matching two reds, there’s a good reason to ask what the comparison kept. Go back to the two leftmost switches on the board. Look through a window at the left switch alone. Then look at the lamp that gives their agreement. Each reading sorts the same four preparations into two pairs. Try to find a pair that stays together when we go from one reading to the other.
+[]{#the-red-we-pick-out}I bring out [the red triangle](#six-cards) and put the point of the pencil well inside it. This time I’m asking about the red of this very look. You can tell just which bit of the card I mean. How much of your seeing have I pointed to?
+
+I could cut a small hole in a sheet of paper and let you see just that patch. Now you’re looking at a spot of red in a hole. I’ve given you another look. Even if I leave the card alone, asking you to attend to the color might change what happens while you look. I can wait until I go home tonight and single out the color in my account of the afternoon. That last bit of work is mine.
+
+It would be a curious mistake to conclude that, until I got home, there was nothing about your seeing that distinguished the red of the triangle from the white around it. Remember [the angle at the corner nearest the candle](#abstraction-is-physical). We can be very precise about one relationship in a figure without ever cutting an angle out of the page.
+
+Let’s run the card experiment again with you in the technician’s chair. This time we’ll keep the backs blank and show you the faces in an order you can’t anticipate. A record of your look is the only clue I’ll have to the card. If I can always give the right answer, whichever of the three ink samples I pick tomorrow, I know the record distinguishes at least three cases. Here’s something I’d still like to find out. Do the red triangle and the red circle leave the same record? They can agree in every answer about the ink without agreeing in that respect.
+
+How much does it help to know the number of distinctions a record preserves? Go back to the two leftmost switches on the board. Look through a window at the left switch alone. Then look at the lamp that gives their agreement. Each reading sorts the same four preparations into two pairs. Try to find a pair that stays together when we go from one reading to the other.
 
 ![[Figure 98.]{.figno} The left window and the agreement lamp are both exact. Each splits both pairs made by the other.](media/readout-classes.png){#diagram-same-red-classes fig-alt="The window groups both settings that start with plus and both that start with minus. The lamp groups the two equal settings on one diagonal and the two unequal settings on the other."}
 
-With noise in the reading even an excellent match needs care. Pick three chips in a row along a fine gradation of reds. Mary might have trouble telling neighbors apart and easily distinguish the two ends. Two small steps can carry her across a difference she can see.
+There’s a further difficulty with the word *match*. Pick three chips in a row along a fine gradation of reds. Suppose Mary calls the first two a match, and the last two a match. When I show her the two ends she says they differ. Can I put a label on each chip so that two labels agree exactly when Mary said the chips matched? The middle chip would have to bear the same label as each of the others. I’d lose her third answer.
 
 Suppose I claim that a particular pattern of activity in Mary’s visual pathway fixes the hue she sees. Before she looks again I’ll specify the cells, the relationships and the interval, and give an independent reason to trust a particular test of hue. Let her eyes adjust to different lights on separate trials. Find cases where my pattern recurs. If her matches to fresh samples give us good grounds for a difference in hue, my proposal fails. I might want to include the preceding minute of adaptation. I’m quite free to try that. I’ll need a fresh page in the notebook.
 
@@ -275,11 +289,19 @@ Suppose two unfamiliar chips bear exactly the same relations to every landmark M
 
 []{#graded-color-comparisons}Genji Kawakita and colleagues asked people to judge the similarity of 93 colors. Could they match the colors across groups using only the pattern of judgments? They kept the stimulus labels aside to check the answer. They recovered the correspondence between groups with typical color vision. The method failed between a typical group and a group with color-vision differences. Even a unique fit would leave open how alike the looks were for two particular people. [\[104\]](#ref-kawakita-color)
 
+I’d like to make a second map without consulting the chips Mary chose. Suppose I propose a physical account of her seeing from which I can work out which pairs of colors ought to look closest. I’ll have to say what I counted as a difference. [The technician and I](#four-terminals) managed to disagree over that at a board with only four sockets. Let me commit myself to the map and its predictions before you show me her answers on fresh pairs. Where the maps differ, we can ask how much I’ve missed about the looking and how much about the work of comparing. [Even the symmetries of a map can leave more than one choice of distance.](#ring-and-chord)
+
 []{#bar-for-two-observers}I’d like to try a prediction about Mary and her friend individually. Asano and colleagues measured differences between people making color matches on a four-primary display [\[122\]](#ref-asano-display). Suppose we find two mixtures that match for Mary and differ appreciably for her friend. Find a second pair with the advantage reversed. Use independently controlled four-primary pixels to draw a tilted bar in one mixture against a surround in the other, checking the matches right across the bar. Change pairs and the advantage should change hands. [Note J gives the controls and scoring.](#spectral-bar)
 
 Let Mary keep her calibration sheets. Ask her to circle the pair on which she expects to do little better than chance. Only then do we toss a coin for the tilt of each bar. At the end of the afternoon we can check her prediction about her own sight against her scores on the two sets of trials.
 
-We can give the pencil a trial of its own. On a display let a streak differ from its surround in both hue and brightness. Calibrate the two differences separately for Mary. At first they end at the same place. Now let one run on a little farther, sometimes the change in hue, sometimes the change in brightness. On some trials Mary adjusts a line beside the streak to match the length of the color. On others she puts the point of her pencil where the color runs out. Before we separate the ends, the visitor and I must each say which endpoint we expect Mary to follow in each task. If the two answers come apart we’ll know what went wrong with an account that gave them a single guide.
+[]{#where-the-streak-ends}We can give the pencil a trial of its own. I’d put a narrow yellow streak on a red field on a display. Along part of its length the streak would be both yellower and brighter than its surroundings. I’d calibrate those differences separately for Mary. At first the color and the brightness would run out at the same place. Then I’d let one run a little farther, sometimes the color, sometimes the brightness.
+
+On some trials Mary would adjust a line beside the streak to match the length of the color. On others she’d put the point of her pencil where the color runs out. Before we separate the ends, the visitor and I must each say which end we expect Mary to follow in each task, and how accurately. If we think we have identified a form that settles her choice, we’ll write down just what has to match from trial to trial, how closely, and over what stretch of the look. We’ll try the prediction on fresh trials.
+
+The point of the pencil worries me. I can see it quite well from Mary’s chair. So can Mary. We could have her point with a stylus on a drawing tablet inside a dark box. A sheet of glass over the box would reflect the image of the streak so it appeared to lie on the tablet. We’d light up a tiny point at the tip of the stylus on some trials and leave it dark on others. We’d have the tablet’s record in either case. Would she follow the same endpoint?
+
+Suppose both our accounts predict the adjustment of the line equally well. Mine says Mary will follow the end of the color with her pencil too. The visitor expects the brightness to guide her hand when she can see the tip, and the color when the tip is hidden. We’d check that she can locate the lit tip accurately and allow for the extra scatter we might get with the light off. If Mary bears the visitor out, I’ve lost my bet about the guidance of a hand. I’d still want a check on how long the streak *looked* that didn’t depend on where the hand stopped. We could flash a small mark beside the streak and ask Mary whether the color ran past it. Even that little flash might catch her eye.
 
 Cohen and Dennett press the difficulty of finding empirical grounds for a difference in experience stripped of every functional consequence [\[60\]](#ref-cohen2011). Mary can discover a limit on her ability to tell us which way a bar leans. How much of the seeing has she accounted for by finding that limit?
 
@@ -305,6 +327,7 @@ I can see it too. I thought I’d find out what stopped your hand the first time
 Kept
 : What it’s like to see the red consists in the organization of the seeing. A change in that form changes the look even when the narrator misses it. The same tissue can sustain several forms. A change in one can leave another intact.
 : The pair of agreement lamps settles every question about the settings preserved by a common reversal. The third lamp reads a relationship the reversal changes.
+: Singling out the red is something a reader does. Which differences in the seeing must have reached that reader depends on the comparison and on how the answers got there.
 : A direction on the chart can survive a glint on the peel. To predict which mixture will look colorless we need to know more, and we need Mary to check the chart.
 : Seeing, noticing and remembering can overlap. A later witness has no work to do to give a completed look its character.
 

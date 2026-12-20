@@ -86,7 +86,31 @@ Two complete hierarchies are **[congruent](#g-congruence){.term}** when all thei
 
 A smaller window gives us a practical check. Translate the whole description, then read through the window. Now read the original through its corresponding window first and translate the reading. Both routes should give the same account. If we call one terminal “left” when comparing the housing and call the other terminal “left” when comparing the junction, the two comparisons cannot describe the same assembly. Even a consistent match at both handles can leave the joint unknown. One spring and a series pair can exert the same force there. To claim the whole assemblies match we need to include the intervening connections. [Note M gives the conditions for the whole and its windows.](#spring-clock)
 
-Sometimes we’ve earned less than exact matching and would like a measure of closeness. On a common space the Hilbert–Schmidt inner product[]{#xloc-hilbert-schmidt}[^sor-35-3] $\mathrm{Tr}(K^\dagger L)$ compares the alignment of two operators. Connected terms on different sets of parts are orthogonal after extension by identities on the missing parts, because their partial traces vanish. The two GHZ states that differ in the sign of their superposition have exactly opposite third-order terms. This geometric comparison has its own job. Hilbert–Schmidt distance can grow when the description is coarsened. The trace distance used to ask what a reader can discriminate cannot grow under a physical channel.
+### Which board would you give her? {#four-terminals}
+
+On the way back to the tray we pass three little boards the technician has left on the bench. Each has four sockets in a row. On the first board she’s put a plug in each of the first two sockets. On the second she’s filled the row. On the third she’s left just the second socket empty.
+
+She wants a spare for the first board. Which of the other two would you give her?
+
+  Board     First     Second     Third     Fourth
+  --------- --------- ---------- --------- ---------
+  A         In        In         Out       Out
+  B         In        In         In        In
+  C         In        Out        In        In
+
+I’d hand her B. She can pull the last two plugs and be done. On C she’d have to pull the very same two plugs and fill the second socket as well. Perhaps one of the plugs is a nuisance to get out. You can charge as much as you like for the trouble at each socket. So long as we add up the charges and each is positive, I’ve saved her the charge at the second one.
+
+She hands me B back. All four sockets run to a common counter. Every plug that’s in adds one to the reading. She’s been looking for a board that will give her as nearly as possible the reading she had on A. She can tolerate an error of one.
+
+I pass her C.
+
+You and I could agree to the last wire about what was on the bench. We could even agree that every plug was worth just as much as every other. To get my answer I counted the places where the entries differed. She took the difference between the two counts. On her instrument a missing plug at the second socket makes up for an extra one at the third. It never occurred to me to let it do that.
+
+[Note K works out which judgments survive every choice of charges.](#weights-on-sockets) There we’ll also try doing away with the choice of *what* to compare, by admitting every property we can specify. There’s remarkably little left of the ordering when we’ve done it.
+
+### How close are the readings?
+
+We have the same choice to make with the spins. To measure how closely two connected terms line up on a common space, we can use the Hilbert–Schmidt inner product[]{#xloc-hilbert-schmidt}[^sor-35-3] $\mathrm{Tr}(K^\dagger L)$ of their operators. Connected terms on different sets of parts are orthogonal after extension by identities on the missing parts, because their partial traces vanish. The two GHZ states that differ in the sign of their superposition have exactly opposite third-order terms. This geometric comparison has its own job. Hilbert–Schmidt distance can grow when the description is coarsened. The trace distance used to ask what a reader can discriminate cannot grow under a physical channel.
 
 When even the matching between alternatives is unknown, Gromov–Wasserstein comparison uses the distances *within* each set and stated probability weights to find a correspondence \[[49](#ref-memoli2011)\]. Those are real restrictions on the conclusion. We have seen equal distances between unlike record laws at the notch and changed geometry on a patch whose archive was reweighted.
 

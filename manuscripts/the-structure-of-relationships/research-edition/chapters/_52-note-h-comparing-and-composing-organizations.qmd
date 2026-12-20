@@ -6,7 +6,7 @@ Part VII asks how to compare two readers. We work out the geometry of the connec
 ::: {.unnumbered .unlisted}
 #### Note H in plain terms {#note-h-in-plain-terms .unnumbered .unlisted}
 
-Can we use the first reader’s records to reproduce the second reader’s distribution of records for every preparation, with one rule for all of them? We can calculate the cost of doing two such translations in succession and work through the whole example at the notch. [The gauge on the spring housing](#graded-record-tests) lets us ask how often the reader would miss a real connection or report one across a gap.
+Can we use the first reader’s records to reproduce the second reader’s distribution of records for every preparation, with one rule for all of them? We can calculate the cost of doing two such translations in succession and work through the whole example at the notch. With [the six cards](#comparison-profiles), we work backward from a comparison to what each witness must have kept. [The gauge on the spring housing](#graded-record-tests) lets us ask how often the reader would miss a real connection or report one across a gap.
 
 Similar shapes can occur in readers with different powers of discrimination. The sections on geometry and mixtures compare these shapes and show how a common choice of preparation can make unrelated parts appear correlated. The last parts give the details of the wager at the notch and of the arrows that show which write affects which reading.
 :::
@@ -66,6 +66,49 @@ For a classical Markov kernel E, define $\eta(E)=\sup_{p\ne q} d(Ep,Eq)/d(p,q)$.
 Use pairs of density matrices to define the quantum CPTP contraction coefficient. It gives the corresponding bound for the specified single-system channels. If the reader can access references or side information, include them at its interface.
 
 A flagged erasure channel tells the reader when it has erased the record. If it keeps the record with probability r, its exact TV contraction is r. For independent erasures in series, the retention is $r_1r_2$. In parallel, two conditionally independent observations of the same bit keep it with probability $1-(1-r_1)(1-r_2)$. Neither formula describes Gaussian noise.
+
+### What reaches a comparison? {#comparison-profiles}
+
+In [the game with six cards](#six-cards) we can require the right answer on every trial. First consider a single question $q$ about a family $E$ of cases, with record $R$. An unrestricted deterministic decoder can recover $q$ from the record exactly when
+
+$$
+R(e)=R(e')\quad\Longrightarrow\quad q(e)=q(e')
+\qquad(e,e'\in E).
+$$
+
+A decoder must give one answer at each record. Conversely, for any attained record, take the answer from any case that gave that record. The implication makes the choice immaterial. This is the [test on every record fiber](#single-mark).
+
+Now keep two records on separate routes until they meet. Let $x$ be the card and $y$ the sample. Require a fixed answer $C(x,y)$ for every pair in the nonempty product $X\times Y$. The card supplies a record $f(x)$ and the sample a record $g(y)$. These are all the inputs to a fixed rule $h$. We want
+
+$$
+C(x,y)=h(f(x),g(y)).
+$$
+
+Write $P(x)$ for the comparison profile of $x$, the row whose entry at $y$ is $C(x,y)$. If $f(x)=f(x')$, supply the same $g(y)$ for each card. The answers agree for every $y$. Applying the record test to the whole row gives
+
+$$
+P=d\circ f
+$$
+
+for some decoder $d$ on the attained records. The same argument on the other route shows that $g$ must distinguish different columns.
+
+These bounds can both be attained. Give each distinct row one name and each distinct column one name. Upon receiving the two names, take any row and column bearing them and use the entry where they meet. Substituting another representative of the row leaves that entry unchanged. So does substituting another representative of the column. We have the coarsest sufficient partition on each side.
+
+For an exact test of equality on a common set, compare two different inputs $x,x'$ against $x$. Only the first matches. Every input therefore needs its own record on the first route, and likewise on the second. A single lamp can still carry the whole result. If it lights on disagreement of two switches, its light leaves up–down and down–up possible. A dark lamp leaves up–up and down–down possible. The lamp settles the relationship while each individual setting remains open.
+
+#### What happens to a missing entry?
+
+A notebook with only two entries, red against red and blue against blue, can be copied perfectly by a device that always answers yes. On this family even constant incoming records suffice. Two observed rows must have different records if they disagree at a sample tested with both. A blank cell gives no answer. Agreement on all shared columns can even fail to be transitive. Suppose the first and third rows disagree on red, the middle row lacks that entry and all three agree on blue. If those are the only columns, grouping each pair that agrees wherever tested would put the first and third rows together.
+
+The physical preparations matter here. Repeating a card is easy. Repeating a look at it is a claim about which features of two encounters can be treated as the same. A fresh sample could alter a memory. A second route from the card could help the person reading the note. Either would demand an account of what reaches the comparison before using the bound. Noisy answers call for [tests of record laws](#graded-record-tests).
+
+#### Keeping more than one answer
+
+When several questions can be asked of the same record, take the tuple of their answers. Two cases share a class precisely when they agree on every component. Adding a question can split a class. On the cards, every pairing of ink and shape occurs, giving six classes together. Remove the green circle and five suffice even though there are still three inks and two shapes.
+
+Of the 203 partitions of the six cards, eight preserve the ink answers. Each of three pairs can be kept together or split. For shape, each of two triples can be partitioned in five ways, giving 25. Only the partition into six singletons serves both. These counts allow any decoding rule. The reader who can consult a single entry by a deadline may never have the whole row available at once.
+
+A sufficient record stays sufficient if we append any further entry and ignore it. Even the smallest adequate record could be a copy made later. A unique serial number can retrieve every answer in a completed archive if we have the key. We still have to establish how the entry came to be about this particular card. [Return to the slip under the gauge.](#six-cards)
 
 ### How often would the gauge give the wrong answer? {#graded-record-tests}
 

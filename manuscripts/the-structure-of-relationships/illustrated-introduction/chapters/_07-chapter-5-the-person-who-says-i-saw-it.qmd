@@ -55,7 +55,13 @@ Perhaps you said “broad end on the left” to yourself before shutting your ey
 
 Try giving the job to two people. You see the apple and tell a friend behind a screen which side the broad end is on. Only then do I draw the word and play it through her headphones. Remembering what you said, she presses the correct button, left or right. She could get all four answers right without ever seeing the apple.
 
-With a good enough notebook I could work out the right movement for every trial afterward. But the book could have been lying shut at the far end of the kitchen when you made your choice. Somewhere in you the sight of the fruit and the word I spoke had already met in time to move your hand.
+How little could you tell her and still be sure she could do it? Instead of speaking you slip her a scrap of paper under the screen. Whatever you write on it is her only clue to which way the apple lies. Can you get away with leaving the paper blank?
+
+You can whenever the broad end is on the left, if you’ve agreed between you what a blank means. But when I put the broad end on the right you’ll have to make a mark. Otherwise I could play “broad” on both occasions. She’d be sitting there with the same blank scrap in her hand, hearing the same voice say the same word, needing to press a different button. A dot will do. You can spare yourself the trouble of drawing the apple.
+
+From the doorway a visitor can see just her hand. She presses the button on the right. Even if I tell the visitor she got it right, he can’t tell me whether you made the dot. A dot and the word “broad” would have sent her hand to the right. So would a blank slip and the word “narrow.”
+
+Think back to when you did the whole job yourself. If I’d kept a record of the way the apple lay and the word I played, I could work out the right movement for every trial afterward. But the notebook could have been lying shut at the far end of the kitchen when you made your choice. Somewhere in you the sight of the fruit and the word I spoke had already met in time to move your hand.
 
 ## How much of an afternoon belongs to you?
 
@@ -87,6 +93,8 @@ I put a piece of tracing paper over the drawing and go round a group of cells th
 
 Which drawing have I got you in? I could spend a long time moving the pencil line back and forth a hair’s breadth. So far I’ve seen little reason to think that one outline takes in the real person and the others take in lesser imitations.
 
+Suppose I can work out from the smallest drawing which side you’ll point to when you hear “narrow.” I can do as well with either of the others. I know just where to lay the small sheet over the big one to find the part I need. We could go on arguing about where to draw the line long after we’d settled which way your hand would go.
+
 Move the line inward until it passes between what remains of the look and the activity that makes use of it when I say “narrow.” Even if the smaller drawing still contains the record that let you point, part of the route by which it guided your hand now lies outside the line. Your hand, of course, goes on its way. To find out whether you need that part of the route we’d have to interrupt the work going on there.
 
 Widen the drawing and we might take in a cell that lets the group do something it couldn’t do before. A single connection was enough at the switch bench. Farther out we might add whole stretches without improving our predictions about your next movement. I’d like to find where those stretches begin. If we did the same study for what you see, what you remember and what you say, we might draw three quite different lines.
@@ -101,7 +109,7 @@ Suppose somebody drew me at the table and drew an arrow from my hand to the pape
 ![*Figure 9. The loop on the left unfolds into a succession of encounters on the right. The trace of one look can influence the next.*](book_art/feedback-history.png){fig-alt="On the left, a reader and a record are linked by arrows in both directions. On the right, a look leaves a trace, the trace influences the next look, and the sequence continues." fig-pos="H"}
 :::
 
-Something similar can happen while you sit quietly looking at the apple. You see red. A moment later you notice that you've been looking at the red, and then you may wonder how you noticed it. Each occurrence gives something to the next. The character of the first look was there before any of the later looks came along. You don't have to wait for a final observer to make it real. And when you go back to the apple, you may see something you missed before because of what you've just done. The reader has a history of its own.
+Something similar can happen while you sit quietly looking at the apple. You notice that you’ve been looking at the red. Your eyes go back to the place where the streak gets thin. This time you follow it a little farther. The noticing has made a difference to the course of your look while you’re still having it. If I’d dropped my pencil and you’d turned to see what made the noise, you might never have given the first look another thought. You’d still have seen the red.
 
 ::: {#plate-6 .art-plate}
 ![*The fleck*](plates/print/chapter5.jpg){fig-alt="Two black right angles face one another across ivory space. One bears red, the other blue. A tiny yellow square lies between them." fig-pos="H" width="100%"}

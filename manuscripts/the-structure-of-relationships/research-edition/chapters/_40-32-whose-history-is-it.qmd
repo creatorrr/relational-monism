@@ -80,6 +80,12 @@ Knowing which way to read the strip gives us no measure of how long the writing 
 
 Try a tune on the same loudspeaker. Hold the last note fixed and change the note leading into it. What had sounded like a rise can become a fall. Give the two notes more and more time apart. When do you find yourself having to call the first back to mind? We can vary the pause and ask separately when the movement is lost and how long you can still pick out the first note.
 
+[]{#score-and-history}If I write the two notes on a stave, you can see the rise at a glance. You can read the music backward, too. Does the tune rise or fall? There’s a small trap here. I can run my finger from right to left along a score of what you heard yesterday. To give you a falling interval yesterday I’d have had to do something about the loudspeaker.
+
+We can take the whole four-dimensional extent of yesterday’s performance, including the air in the room and the stretch of your life in which you heard it. We can describe the performance without a second time in which the history itself unfolds. The interval between the notes belongs to the history. So does the way the first note enters your hearing of the second, if it does. On paper I’ve had access to both ends of the interval all along. What put them in reach of one another in you?
+
+[The two photographs of a register](#two-photos) give us a small case where we can answer a question from the pair that we couldn’t answer from either one. We still had to bring the photographs together to do it.
+
 We can ask how much of the past is at work in a sentence too. Yulia Lerner and her colleagues rearranged a recorded story by words, sentences or paragraphs. In some parts of the auditory cortex the blood oxygen signal followed even the thoroughly scrambled material reliably across listeners. Elsewhere it took whole sentences or longer stretches in order to get reliable agreement [\[136\]](#ref-lerner2011). That experiment measures a dependence on the preceding story. How long a passage each listener heard as a whole is a further question.
 
 I see no reason to assign one width to the present. The edge of the moving door, a tune, an unfolding sentence and an ache can each draw on a different stretch of the same afternoon. To find the extent of any one of them we have to ask which earlier differences still enter the encounter, which can be recalled later and which have simply left us changed.
@@ -128,6 +134,10 @@ Return to Mary as she looks at the apple. Imagine we can follow the activity of 
 Mary has not moved. Nobody has cut a connection or written a second memory. Wherever the outlines include the same physical cells, couplings and events, they include the very same ones. The physical state of the common parts must agree, whichever outline we start from. For any particular record or relationship defined entirely there, we can work it out from the larger extent and restrict it, or examine it at the smaller extent directly. Both must give the same answer. Note J gives the precise restriction law. It does not identify three independent experiences or require a mechanism that makes their shared events agree.
 
 ![[Figure 102.]{.figno} Three extents of one encounter. The events and relationships within their common parts are shared, not copied.](media/nested-readers.png){#diagram-nested-readers alt="Figure 102. Three nested boundaries surround the same look, memory, report and shared connections." fig-alt="Figure 102. Three nested boundaries surround the same look, memory, report and shared connections."}
+
+Suppose you and I disagree about where to put the tracing paper and agree, trial by trial, about every [color comparison on the six cards](#six-cards). We have a chance to find out how much hangs on our disagreement. Work out the answers from the records on each sheet, using the same samples and the same time limit. If all three preserve the same rows of answers, we can settle that much about the comparisons before settling the dispute about the outline. One sheet might still leave out the route by which Mary reaches for the card she wants.
+
+I’d keep all three sheets. What stopped us from going farther on one of them might tell us where to look on the next.
 
 When I first asked where my own experience lived, I gave the word *my* a free pass. I had the look to account for and there I was, somewhere farther along, waiting to receive it.
 

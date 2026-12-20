@@ -110,6 +110,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 13. Did the system forget, or did the reader? {#chapter-13.-did-the-system-forget-or-did-the-reader .unnumbered .unlisted}
 
+- [Two photographs of one switch](#two-photos) (worked example)
 - [The error function](#xloc-erf) (note)
 :::
 
@@ -122,6 +123,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 15. What can a part record about its whole? {#chapter-15.-what-can-a-part-record-about-its-whole .unnumbered .unlisted}
 
+- [What eighty slips can tell us](#eighty-slips) (reconstructing the set of layouts)
 - [Conditional entropy](#xloc-conditional-entropy) (note)
 :::
 
@@ -140,6 +142,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 23. A reader that recovers {#chapter-23.-a-reader-that-recovers .unnumbered .unlisted}
 
+- [Two star seals](#two-seals) and [five pins](#five-pins) (which feature was read?)
 - [Which board read the other?](#pin-boards) (two boards in a press)
 - [Controllability and observability](#xloc-controllability) (note)
 - [Fisher information](#xloc-fisher) (note)
@@ -161,6 +164,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 27. When do two readers know the same thing? {#chapter-27.-when-do-two-readers-know-the-same-thing .unnumbered .unlisted}
 
+- [Six cards](#six-cards) and [the comparison profile](#comparison-profiles) (worked example and proof)
 - [Prior probability](#xloc-prior) (note)
 - [Total-variation distance](#xloc-total-variation) (note)
 - [Infimum](#xloc-infimum) (note)
@@ -172,6 +176,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 28. Joining, moving and matching organizations {#chapter-28.-joining-moving-and-matching-organizations .unnumbered .unlisted}
 
+- [Which board would you give her?](#four-terminals) (two measures of resemblance)
 - [Mahalanobis distance](#xloc-mahalanobis) (note)
 - [Submodularity](#xloc-submodular) (note)
 - [An angle between two tables](#xloc-hilbert-schmidt) (note)
@@ -182,14 +187,23 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 30. Quality is organization {#chapter-30.-quality-is-organization .unnumbered .unlisted}
 
+- [How far down does character go?](#how-far-character-reaches) (the proposed boundary)
 - [Decoherence](#xloc-decoherence) (note)
 - [An algebra of observables](#xloc-algebra) (note)
 - [The Bloch vector](#xloc-bloch) (note)
 :::
 
 ::: {.unnumbered .unlisted}
+### Chapter 31. Red, a replacement, and the witness {#chapter-31-red-and-the-witness .unnumbered .unlisted}
+
+- [The red we pick out](#the-red-we-pick-out) (the pencil point and the whole look)
+- [Where the streak ends](#where-the-streak-ends) (a proposed test)
+:::
+
+::: {.unnumbered .unlisted}
 ### Chapter 32. Whose history is it? {#chapter-32-switch-traces .unnumbered .unlisted}
 
+- [Reading a tune backward](#score-and-history) (order in a history)
 - [How long does a sound last?](#present-interval) (the door, the tune and the sentence)
 - [Which end of the strip came first?](#try-the-strip) (worked reading in Note J)
 :::
@@ -197,6 +211,8 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 33. The narrator is one of the readers {#chapter-33.-the-narrator-is-one-of-the-readers .unnumbered .unlisted}
 
+- [With the samples put away](#samples-put-away) (recognition and imagery)
+- [Two afternoons](#two-afternoons) (a question about adding scores)
 - [What happened before the answer?](#comparison-interrupted) (tracing a comparison)
 - [Metacognitive](#xloc-metacognition) (note)
 :::
@@ -204,6 +220,7 @@ The chapter notes explain the mathematics at the point where it first enters a c
 ::: {.unnumbered .unlisted}
 ### Chapter 34. How many objects can you count now? {#chapter-34.-how-many-objects-can-you-count-now .unnumbered .unlisted}
 
+- [What would differ? Who could tell?](#what-would-differ) (an exercise for the visitor)
 - [When can I trust an answer?](#seven-settings) (the stop on the switchboard)
 - [The dependence thesis](#xloc-supervenience) (note)
 :::

@@ -63,7 +63,7 @@ A sensor at a foot tells us what force reaches the floor there. The bending forc
 
 ### Crossing relationships versus physical support
 
-Keep the weights $w(S)=\|K_S\|_1$ fixed. The cut $L(A)$ and the convex extension $V(\mu)$ in [Note H](#note-h) give a membership objective. A single hyperedge contributes its weight when it crosses the cut. For a candidate exterior site i, $$L(A)$-L(A\cup\{i\})$ is the sum of weights of the edges containing i with all remaining sites in A, minus those with all remaining sites outside A. Edges with both kinds of remaining sites cancel. This is a cut difference, not a chemical potential or an interaction energy.
+Keep the weights $w(S)=\|K_S\|_1$ fixed. The cut $L(A)$ and the convex extension $V(\mu)$ in [Note H](#note-h) give a membership objective. A single hyperedge contributes its weight when it crosses the cut. For a candidate exterior site i, $L(A)-L(A\cup\{i\})$ is the sum of weights of the edges containing i with all remaining sites in A, minus those with all remaining sites outside A. Edges with both kinds of remaining sites cancel. This is a cut difference, not a chemical potential or an interaction energy.
 
 For a subgradient g of V at $\mu$, put $f=-g$. Translation invariance of V on the unrestricted real membership space gives $\sum_i f_i=0$, and positive homogeneity gives $\sum_i\mu_i f_i=-V$. At a binary mask, choose zero contributions from constant edges; each crossing edge puts a negative contribution at its internal maximum and an equal positive contribution at its exterior minimum. Ties admit many choices of allocation. The two totals are $\pm L(A)$, and their equality is an accounting identity. This is distinct from the physically signed net sources and currents of the previous section.
 

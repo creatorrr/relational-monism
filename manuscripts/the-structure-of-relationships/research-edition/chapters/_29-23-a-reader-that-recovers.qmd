@@ -28,9 +28,17 @@ Consider the last syllable of a word spoken into a recording telephone. The micr
 
 Imagine putting the instrument on the object that struck the stone. We would prepare the striker the same way on each trial and ask which stones we could tell apart from its recoil. The force acts on both bodies. Which one can tell us about the other depends on what we prepared, what could vary and where we put the instrument. [With a pair of spins we can work out how one keeps a perfect record while the other keeps none.](#reciprocal-spin-reading)
 
+[]{#two-seals}Suppose you find two brass seals on the table. Both bear the same five-pointed star. Either would fit the impression in a piece of wax beside them. You ask which seal I used. I used both.
+
+I laid one face down on the warm wax, put a thick steel plate across its back and pressed down on the plate with the second seal. I could feel the wax give a little under my hand. If I’d pressed harder with the upper seal I could have sunk the star deeper into the wax. What if I’d turned the upper seal a quarter turn instead?
+
+Let the steel plate be rigid and keep the lower seal from turning. With the same load straight down, the star in the wax stays just where it was. Turn the lower seal and the star turns with it. We can trace the load through both seals. We have to go right down to the little ridges against the wax to see which way the star will point. [Later we’ll ask what someone who found the wax alone could establish.](#wax-and-warrant)
+
+Suppose we could move each point of the star separately and feel the push on it as it went into the wax. How much could we learn about the surface underneath? There’s a toy that will save us the trouble of making such a seal.
+
 ### Which board read the other? {#pin-boards}
 
-You may have seen a toy with several hundred pins that slide through a board. Press your hand against their ends and on the other side you can see the curve of your palm and the lengths of your fingers. Take your hand away and the pins stay where you left them.
+You may have seen one of these toys, with several hundred pins that slide through a board. Press your hand against their ends and on the other side you can see the curve of your palm and the lengths of your fingers. Take your hand away and the pins stay where you left them.
 
 Imagine fitting two such boards face to face in a press. A single row of four pins on each board will do. Count the pairs from the same end of the table. On board A, lock the first and third pins out and the other two in. On B, start with all four out and leave them free to slide. The press stops when there is room for just one pin to project at each position. Wherever two pins project, the pin on A pushes its partner all the way in.
 
@@ -47,6 +55,20 @@ If you came in now, you might well take B for the only reader. [Could you still 
 Leave only the second pin on B out and close the press again against the same row on A. This time no tips touch. You watch the frame reach the stop. While the boards are together you can see where the projecting pin has gone. It occupies the very space its partner would have needed. When the boards come apart, the pin is still out. Someone who missed the stroke could find the same row on B if the press had stood idle all afternoon.
 
 You have grounds for saying that A’s second pin was recessed. Did B’s second pin itself read that recess? I am less sure. Turn the question around. Leave a pin on A projecting and tuck its partner away before the stroke. The catch stays unloaded. Whatever we decide about the untouched pin, we owe an account of the unloaded catch too. [A small change in the drive shows why your evidence cannot by itself decide the question.](#disabled-pin)
+
+::: {.unnumbered .unlisted .inset .tryit}
+#### What came through the plates? {#five-pins .unnumbered .unlisted}
+
+The machinist has a quick way of comparing two plates drilled for the same job. She clamps one on top of the other. Above them is a guide with a row of five equally spaced pins, one for each place where a hole can be drilled. A separate spring pushes each pin straight down until it meets solid metal or comes out underneath.
+
+From where you sit you can see only the tips that come through a screen below the plates. At the end of the stroke the first and third tips stick out. Could the two plates have different patterns of holes?
+
+They could. Each has a hole at 1 and another at 3. The upper one might also have a hole at 4 and the lower one at 5. If you could see the heads of the pins you’d find the fourth had gone farther down than the fifth.
+
+Now the machinist checks the job numbers. Her drilling record says she made exactly two holes in each plate. You can certify the match from your chair. What did the record add? It ruled out an extra hole anywhere on either plate, even at a position where the pin never reached the lower one.
+
+What pairs the hole at position 1 on the upper plate with the hole at position 1 below? You can put a finger on it. The pin you feel under the screen passes through both. [Turn one plate end for end. Which holes are we comparing now?](#plate-correspondence)
+:::
 
 ### Two readers of one sheet
 
@@ -112,7 +134,7 @@ All the calibration results needed for that comparison sit in $g(t)$. Give it th
 $$d(a,b)=\operatorname{erf}\!\left(\frac{\sqrt J}{2\sqrt 2}\right).$$ [(45)]{.eqno}
 :::
 
-The conversion is the Gaussian formula from [Chapter 13](#ch-forget-or-reader), with $\sqrt J$ for the separation in noise units. A certainty of 0.01, or 1%, means 50.5% correct for equally likely alternatives. A reader that accurate would have very little evidence on which to replace a missing label.
+The conversion is the Gaussian formula from [Chapter 13](#ch-forget-or-reader), with $\sqrt J$ for the separation in noise units. A certainty of 0.01, or 1%, means 50.5% correct for equally likely alternatives. A reader that accurate would have very little evidence on which to replace a missing label. At the other extreme, [a reader right 999 times in a thousand can still fail a test for an exact copy.](#common-bit)
 
 Freeze the calibration and its prediction rule. Now increase the shade at each active disk to 0.1, five times its calibration strength. There are twenty-two fresh comparisons. Eight isolate angular patterns. Fourteen compare randomly chosen groups of disks. Before looking at the simulated fields, predict certainty for each comparison at times 150, 600 and 2,000. We have given the prediction sixty-six chances to go wrong.
 

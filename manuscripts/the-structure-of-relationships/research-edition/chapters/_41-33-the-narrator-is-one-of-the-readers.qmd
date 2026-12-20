@@ -76,6 +76,20 @@ Move the interruption back into the second look. Keep the earlier trace from mee
 
 What held the trace, what still varies with it, who can read it and what that reader does with it are [the four questions we asked about a memory](#ch-where-is-memory). This time the reader is giving an account of her own sight.
 
+### With the samples put away {#samples-put-away}
+
+I have a little trouble with an experiment you can try without Mary’s help. I put away the card with the red triangle and try to call up the color. I can think about that triangle for as long as I like. I’m much less sure I can get the red right.
+
+Even that last sentence says a little more than I know how to check. Suppose you ask me how far off I was. What did I use for the comparison? If I take the card out again I have a lovely sample. I may find it very hard indeed, with that red in front of me, to recover just what I’d managed a moment ago with the drawer shut.
+
+It’s tempting to say that my memory has kept very little. Let me give you a reason for hesitating. Imagine a paint shop that takes back the first tin and keeps a specification of the paint. Bring in a second tin. For every paint the shop sells, the clerk can use the specification and a sample from the new tin to tell you exactly whether it matches the old one. How good must the specification be?
+
+If two different paints could leave the same entry in the book, bring back a sample of the first. The clerk would be looking at the same entry and the same sample on two occasions that required opposite answers. So the specification must distinguish every paint in the shop. Now ask the clerk to paint a little square of the old color on a piece of paper. The last tin of it went out this morning. Do we have the ingredients to mix any more?
+
+I can’t claim the clerk’s score for my memory. What I can do with a fresh sample beside me puts one kind of demand on what I’ve kept. Making the sample puts another. Even if I could do both, I might have no words that would enable you to do it too. You’d be entitled to ask what paints you had on your side of the counter.
+
+[The argument about the clerk](#comparison-profiles) tells us where a distinction had to survive. It leaves open how a person could tell that a distinction had slipped away.
+
 ### How would a reader know it had lost something?
 
 []{#monitor-test}Place a lamp beside the difference meter and arrange for a tilt to light it. The lamp is dark. Perhaps the sheet lay flat. Perhaps someone unplugged the meter. Watch it on a second perfectly calm day and the ambiguity remains. The failure of a channel and a zero on a healthy channel can say precisely the same thing.
@@ -145,6 +159,16 @@ We’ve traced the route by which the workshop takes care of an aching hand. To 
 Dustin Crummett asks how to count harms if several subjects within one person have welfare at stake [\[101\]](#ref-stakes-overlap). Two outlines through one and the same ache give us no grounds for adding it twice. What evidence would we have for two?
 
 Suppose a change brought one process relief and left another still suffering. That would give us a second outcome to attend to. A second transcription of the report adds no such evidence. Meanwhile we can spare the hand. The [repair pulse](#stakes-reader-gate) gave us a measure of continued function. It supplied neither a count of sufferers nor a unit in which to add their losses.
+
+::: {.unnumbered .unlisted .inset .worked}
+#### Two afternoons {#two-afternoons .unnumbered .unlisted}
+
+On Monday the hand hurts severely for an hour and is comfortable for the next. On Tuesday it hurts moderately for both hours. The worker puts the three conditions in order without hesitation. Can we tell which afternoon was worse for her?
+
+Allow me even to add up the scores for the two hours. With 0 for comfort, 1 for moderate pain and 3 for severe pain, Monday comes to 3 and Tuesday to 2. Give severe pain a score of one and a half. Tuesday still comes to 2. Now Monday comes to less.
+
+She agreed to the order. I supplied the distances. She may have plenty more to tell me about those two afternoons before I have much business doing the addition.
+:::
 
 “I saw the door open.” How much of the morning got into those words? What else did the morning change? I’d like to go back to the notebook one last time and leave it open for you.
 

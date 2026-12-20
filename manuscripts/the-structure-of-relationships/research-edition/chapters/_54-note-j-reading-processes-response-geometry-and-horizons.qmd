@@ -78,7 +78,9 @@ Let $a_i$ and $b_i$ be 1 for a pin that projects before the stroke and 0 for a r
 
 $$c_i=a_i b_i,\qquad b'_i=(1-a_i)b_i,\qquad b_i=b'_i+c_i.$$
 
-Where A projects, B’s initial bit is transferred to the load pattern on A. B’s pin ends up recessed either way. Where A is recessed, the bit stays on B. The last equality accounts for each bit once across those two sets of quantities. It says nothing about marks elsewhere in the apparatus.
+Where A projects, B’s initial bit is transferred to the load pattern on A. B’s pin ends up recessed either way. Where A is recessed, the bit stays on B. The last equality accounts for each bit once across those two sets of quantities. It says nothing about marks elsewhere in the apparatus. [Can a change of coordinates alone give us an equation for a transfer?](#write-in-coordinates)
+
+At a contact the two tips receive equal and opposite impulses from one another. To compute the change in momentum of either pin we must include the impulses from its support as well. An unloaded catch could have been ready throughout an idle afternoon. A gauge that tests the load during a confirmed stroke can write a zero then. The gauge has had a definite encounter with the catch. Whether the untouched tip itself read the recess remains the question in [Chapter 23](#pin-boards).
 
 If $k$ of A’s pins project, their loads specify $k$ of B’s starting bits and leave $4-k$ free. That gives $2^k$ groups of $2^{4-k}$ patterns each. A counter of loaded catches distinguishes $k+1$ totals. For $a=1010$ the separate loads distinguish four cases, the count three and the locked positions one. A total of one leaves open which catch took the load.
 
@@ -98,6 +100,32 @@ $$
 $$
 
 On the left, two springs act on the shaft. On the right, ideal levers let one spring respond to the difference at the shaft and another to the mean edge displacement alone. Both expressions give the same derivatives with respect to all three coordinates. At $L=R=d>0$ the free shaft settles at zero. In the first meter each spring pulls on it with force of magnitude $kd$. In the second, the spring on the shaft is relaxed. A record of the loads in the separate springs during the hold would distinguish the mechanisms. [Return to the sheet.](#try-it-find-the-blind-direction)
+
+#### What the guide supplies {#plate-correspondence .unnumbered .unlisted}
+
+For each of the [two drilled plates](#five-pins), list the pins whose axes pass through holes. Call the lists $U$ and $L$. Include a lower hole even if the upper plate stops the pin. After a complete stroke with the guide in place, free travel and no bending, the tips visible below give $T=U\cap L$. If $|U|=|L|=k$ is known, $|T|=k$ settles equality because $T$ is a subset of both lists. The two tips in the example tell us less on their own. The fraction of occupied positions common to both plates, $|T|/|U\cup L|$, could be $2/4$ or $2/2$ in the two arrangements we considered.
+
+What pairs a hole in one plate with a hole in the other? With the guide in place we can follow a single axis through the two levels. Turn the lower plate end for end in its plane and the guide pairs position $i$ on the upper plate with the old position $6-i$ below. We have to know the mounting to infer a match in the machinist’s numbering.
+
+There is a limit to what we learn from the bare fact of a shared connection. Take any finite list of pairs of sites, one site from each plate. In a wiring diagram, give each listed pair a junction of its own and connect just its two sites to it. Two sites across the plates now have a junction in common exactly when we put them on the list. To defend a comparison by position we need the evidence about alignment that the straight pins gave us. [Return to the machinist’s two plates.](#five-pins)
+
+#### A reading without an exact copy {#common-bit .unnumbered .unlisted}
+
+Imagine a switch driving a lamp through a relay that occasionally sticks on. Write down the bits of the switch and lamp in that order. Give the pairs $00$, $01$, $10$ and $11$ probabilities $499/1000$, $1/1000$, $0$ and $500/1000$. The lamp agrees with the switch with probability $999/1000$. Its chances of lighting under the two switch settings are $1/500$ and $1$, so the certainty is $499/500$.
+
+Could someone at the switch and someone at the lamp each put down a bit, using just the value in front of them, and be sure of writing the same answer? Call their respective rules $f$ and $g$. The pair $00$ requires $f(0)=g(0)$. The occasional $01$ requires $f(0)=g(1)$, and $11$ requires $f(1)=g(1)$. Only a constant answer survives. Demanding a shared, perfectly recoverable distinction would exclude this very reliable reading. And even exact agreement would leave us to trace the coupling, as we did with [the two seals](#two-seals).
+
+[Return to the certainty of the camera reading.](#eq-certainty-from-j)
+
+#### A write on paper {#write-in-coordinates .unnumbered .unlisted}
+
+Two isolated switches $A,B$ stay where they are while a clock bit $C$ flips. Replace $B$ in the description by $V=B\oplus CA$, where the product is ordinary multiplication and $\oplus$ adds bits modulo two. The change is reversible since $B=V\oplus CA$. One tick gives
+
+$$V'=B\oplus (1-C)A=V\oplus A.$$
+
+Start with $B=C=0$ and the new coordinate goes from blank to a perfect copy of $A$. Where could we pick up the copy? The wire from the second switch still carries $B=0$. At $C=1$ a flip of the first switch alone changes both $A$ and $V$. A device that actually formed $V$ would need a route to the first switch or to equivalent evidence. Carry the preparation and readout operations through the change of coordinates and the apparent write into the second switch disappears.
+
+[Return to the load in a catch](#pin-perspectives) · [Compare the physical action of the gate](#reversible-register)
 
 ### What each spin can read about the other {#reciprocal-spin-reading}
 

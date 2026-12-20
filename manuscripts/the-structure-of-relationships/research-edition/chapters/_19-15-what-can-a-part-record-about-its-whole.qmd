@@ -93,9 +93,23 @@ What of the fourth-order connected terms that all appeared with uniform layout w
 
 Leave all six corners and two notches empty. The four remaining notches give sixteen allowed layouts. In either preparation, take a little probability from each of the eight with an odd number of filled notches and add the same amount apiece to the eight with an even number. Take less than the smallest of the sixteen probabilities. Every table on three sites leaves out at least one of the four notches. Sum over that notch and the changes cancel in pairs. A reader of all the triples could miss the change entirely. A reader of the four notches together could find it.
 
-### What inputs produced the settled peak?
+### What eighty slips can tell us {#eighty-slips}
 
-Lay each input page beside its output page again. Let $W$ be the notch write, $L$ and $R$ the corner writes. The rule we have learned can be carried out with an additive score and a threshold. Set $N=1$ when $2W+L+R\geq2$, and zero otherwise. An exact polynomial giving the same value on those binary inputs is $W+LR-WLR$. In that representation a cubic term is necessary. The threshold representation performed the same operation with a weighted sum. Its degree depends on what we permit the readout to do. [Note L](#note-l) works out both versions.
+In the notebook I can put a mark at each of two neighboring corners and leave the notch between them empty. There it is on the page. What grounds have we for saying that the tray could never settle that way?
+
+We’ve been able to consult all 4,096 trials. Suppose we had only a handful of the answers. In a calculation with the twelve-site rule, I kept the layouts for no writes, every single write, every pair of writes and a write at every site. That gave me eighty slips. I put them in a pile with the same site in the same column all the way down. You can do the next part without knowing which columns belong to corners, or even that the sites form a ring.
+
+Pick a proposed layout. Find a slip that agrees with it in the first three columns. Now look at the first, second and fourth. You’re free to use a different slip. Carry on through all 220 choices of three columns. If you can always find a slip, keep the proposal.
+
+Of the 4,096 proposals, 2,041 pass. They’re precisely the settled layouts of our model. We’ve recovered the entire list from eighty examples. How much better could we do with *four* columns at a time?
+
+Take a tray with three alternate corners occupied and every other site empty. No two of the occupied corners are neighbors, so the tray can stay that way. Look up those three corners in the pile. The slip with marks everywhere gives us the three marks we want. Include a fourth corner in the inspection and we need it blank. The only slip that gave us the first three marks has a mark there too.
+
+The four-column test loses that tray. In fact it loses *every* layout outside the pile of eighty. When I say “I can’t find that pattern on any slip,” you can check my claim by looking through the pile. When I say “You couldn’t get that pattern on the tray,” I owe you an argument about the tray. In the twelve-site model the settling rule gives us just such an argument for the missing triples. [Note G gives the check, a smaller pile of seven slips and a rival rule that agrees on all eighty.](#layout-reconstruction)
+
+### What inputs produced the settled peak? {#what-inputs-produced-the-settled-peak}
+
+Even a complete list of settled layouts leaves out which writes led to which layout. Lay each input page beside its output page again. Let $W$ be the notch write, $L$ and $R$ the corner writes. The rule we have learned can be carried out with an additive score and a threshold. Set $N=1$ when $2W+L+R\geq2$, and zero otherwise. An exact polynomial giving the same value on those binary inputs is $W+LR-WLR$. In that representation a cubic term is necessary. The threshold representation performed the same operation with a weighted sum. Its degree depends on what we permit the readout to do. [Note L](#note-l) works out both versions.
 
 Under the randomized writes a final corner has a pair term of norm one with its initial write. All other terms connecting that output to up to three initial bits vanish. A final notch has a term of norm 0.75 with its own write and 0.25 with each neighboring corner’s. Three terms join it to two writes at a time, and one joins it to all three. Each has norm 0.25. The remaining terms from second to fourth order are zero.
 
@@ -125,7 +139,7 @@ For a single readout of a quantum register of dimension $d$, the bound is $\min(
 
 Breuer proved a limit on a proper part’s complete measurement of its own system \[[22](#ref-breuer1995)\]. Wolpert studied wider limits of physical inference devices \[[23](#ref-wolpert2008)\]. These results bound the assignment. Within the bound we still need to examine what relationships the part can actually acquire and which its dynamics will preserve.
 
-### What a person can report from a disappearing page
+### What a person can report from a disappearing page {#what-a-person-can-report-from-a-disappearing-page}
 
 Consider a test where it matters enormously *which* assignment we give the reader. In George Sperling’s 1960 experiments a card carrying twelve letters in three rows could be flashed for fifty milliseconds. Asked afterward for a whole report, observers gave a little over four symbols on average. In another condition, a tone sounded after the card disappeared and specified one of the three rows. The observer could not know which row to attend to beforehand. In the twelve-symbol displays, 76% of the requested symbols were reported correctly \[[24](#ref-sperling1960)\]. With a delayed cue, the benefit diminished as the rich short-lived record faded toward the capacity of immediate report.
 
@@ -133,7 +147,7 @@ Consider a test where it matters enormously *which* assignment we give the reade
 
 ![[Figure 39.]{.figno} A schematic partial-report trial. A twelve-letter array is flashed and removed; a tone subsequently selects one row. The whole report and the partial report ask for different records. The letters are illustrative, not the original experimental stimulus.](media/file38.png){fig-alt="A grid of three rows of four letters disappears. After a blank, one of three cues selects the row to report."}
 
-The tone selected one row on a given trial. Adding the three possible partial reports as if one person had made all three on that trial would give a fictitious whole report. What we can conclude is that the family of immediate partial-report tests reached more distinctions than the whole-report count by itself suggested. Changing access changed what the reporting process could recover.
+The tone selected one row on a given trial. Adding the three possible partial reports as if one person had made all three on that trial would give a fictitious whole report. What we can conclude is that the family of immediate partial-report tests reached more distinctions than the whole-report count by itself suggested. Changing access changed what the reporting process could recover. [Note F asks how well a device with room for one bit can do when the question comes late.](#one-bit-late-question)
 
 This performance difference leaves a philosophical question open. Did the cue select an already experienced portion of the scene, or did the selection help form the experience later reported? The data alone do not measure the capacity of every internal reader or show that all twelve symbols were consciously experienced at once. An account on which experience can exceed report and an account on which access helps constitute experience must both explain the performance. We return to them in [Chapter 31](#ch-red-replacement-witness).
 
@@ -188,6 +202,7 @@ Kept
 : In 12,288 checked cases an unwritten notch recorded the AND of its corner writes. A 1 identifies both writes. A 0 leaves which corner was empty open.
 : The recorded patterns let a connected-term search find the neighboring sites and their joint dependence. Pair scores would also have located the two corners of each notch in this register.
 : Changing how layouts are weighted changes statistical connections, including their signs. Uniform-layout weighting filled every zero through fourth order. The six forbidden triples still exclude exactly the same words under either law.
+: In a sample of eighty layouts, checking all triples recovered the full list of 2,041. Checking four sites at a time admitted only the eighty we started with.
 : A classical record with $r$ outcomes achieves at most $r/M$ success on $M$ equally likely labels, even with noise. Self-metamers are permitted whole states giving identical records to a specified internal reader.
 : A system can be in a state while its records of itself leave some of its distinctions unresolved.
 

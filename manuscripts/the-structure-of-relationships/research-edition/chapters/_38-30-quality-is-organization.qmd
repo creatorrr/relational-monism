@@ -93,6 +93,12 @@ An **[encounter](#g-encounter){.term}** is an actual physical interaction betwee
 
 A detector can spend years in a drawer and still have a definite [perspective](#g-perspective) on the spins we could bring to it. Its capacity depends on how we set it, which spins we compare and how they would meet it. In this respect the detector is like the [spring at rest](#spring-ch-law). We can say what it would take to get two different answers before we have had either one.
 
+[]{#the-sign-itself}Suppose I claim to have found a perfect reader of the sign in the socket. When you ask me to show you the record I point to the sign itself. I can promise you agreement on every trial.
+
+Let a fair coin decide which sign to write. We both know the rule and the writer never slips. You watched the toss and I had my back turned. For me there’s a bit of uncertainty about the sign, for you none at all. Tell me how the coin fell and that last bit goes too. What has the memory lost?
+
+We could call the very realization of the sign the identity case of reading. The reader and the read coincide. I like the economy of that suggestion. There’s no need to put anybody in the socket to whom the sign is present. But I get the same economy by saying the memory holds a sign. To claim a reading in the sense in which we’ve been using the word, even a reading by the memory of its own state, I’d still have to show you where a distinction registers and how it gets there.
+
 The physical distinctions accessible to a reader form its **[accessible quality-space](#g-accessible-quality-space){.term}**. Its geometry is one aspect of the organization, a picture of what differences can get through that interface. How many of the relationships constituting the original encounter the picture leaves out will depend on the reader. An encounter can have character without being the experience of a unified subject. [Chapter 32](#ch-horizons) takes up the additional question of belonging.
 
 ### What would entitle us to say that it happened?
@@ -101,7 +107,13 @@ Suppose one researcher calls two fields the same because their centers agree. A 
 
 A particular record can settle a claim that this same reader could miss on other occasions. In [Chapter 27](#ch-same-knowledge) the calibrated force reading excluded a gap in a housing whose only other credible force path was an elastic link. A mechanical stop capable of supplying the same force would narrow the claim. [Note M](#note-m) gives both the single-record condition and the stronger every-record condition. Give a second researcher the calibration, the time of the trial and the proposed route from housing to gauge. They can check what reached the first reader and try the alternatives the reading was supposed to exclude. They can also ask which predictions survive a change of instrument, whether one gauge’s records can be translated into the other’s, and which distinctions both gauges miss.
 
-[]{#wax-and-warrant}Suppose someone presses a brass seal into warm wax and closes the box. Under ordinary workshop conditions the wax cools and keeps the impression. Suppose each box received the impression of a brass seal, and the star and crescent were the only seals in the workshop. A clear star identifies which seal was used. Now admit a second way to get precisely that mark. Someone might have cast the wax in a star-shaped mold. The reader can still identify the shape on the box. To enter “pressed by hand” in the notebook, the reader would need evidence that could distinguish pressing from casting. Even a dated inventory of the tools available that day might help. The two green lamps in [the spring trial](#two-gauge-displays) left the same kind of question about their wiring. Nor could the impression, however sharp, tell us what it felt like to the hand on the seal. For that we would have to investigate the physical encounter of pressing. Identifying a mark and identifying the character of someone’s encounter are claims about different events.
+[]{#wax-and-warrant}This time let’s leave one of [the two star seals](#two-seals) out of the workshop. We have one star and one crescent. If the wax on the lid of each box was stamped with one of those two seals, a clear star tells us which one met it.
+
+I reach the bottom of the inventory and find an entry for a star-shaped mold. It was available the day the boxes were closed. Wax cast in it would carry exactly the mark we see. I’d taken the two seals to exhaust the possibilities on the strength of that inventory. Now that I’ve read the last line I can still enter “star” beside the box. I’ll have to cross out “stamped.” [The two green lamps](#two-gauge-displays) left us a similar question about their wiring.
+
+I’d like to extend the argument for the [readership principle](#g-readership-principle) beyond the question of what exists. How did I establish *which* seal was used, or *how* the wax came by its shape? I needed the inventory and grounds for trusting its date. Even the inference I drew from those marks on the page took place here in the room. So would an erroneous inference. In claiming to have established a fact about a physical organization I propose to account for the route by which the evidence reached me and to show how it bears on that particular fact.
+
+Even if I saw you press the star into warm wax, how much could I tell from the cooled impression about the way it felt to you? I’d have to follow the pressure the other way, into your hand.
 
 An erased line cost the morning shift its grounds for choosing between two spring calculations. A copy kept before the erasure could give those grounds back, if we could trace it to the entry about this assembly. A spot, too, can move before anyone asks which way it went, and a later reader may learn of its motion through someone else’s instrument. Exhaustiveness says the two histories must differ in some relationship or constraint if they differ physically. Whether any reader could register that difference is a further question about access. Whether a particular reader acquired evidence of one remains a question about what physically reached it.
 
@@ -121,9 +133,9 @@ A sensor on one weight does something simpler. When the weight moves, the sensor
 
 Russell held that science tells us the structure of the world. Newman replied that an arbitrary set of the right size can be assigned relations with a specified abstract structure \[[51](#ref-newman1928)\]. The triangle makes the force of that reply easy to feel. Arranging marks into a graph will never make a set of weights bear a load. The weights have actual couplings, constraints and dynamics. A pull tells us something about which proposed correspondence fits their behavior. It does not have to bring the springs into existence. The Bell pair similarly has joint relationships left undetermined by its component states. Labelling two spins with the names of vertices could never give them those relationships.
 
-I take a further position about the marks we made on the page.
-
 []{#abstraction-is-physical}Draw a second triangle, larger than the first, and a third with quite different angles. I put one word beside all three. My act of grouping the drawings has a physical realization as particular as any pencil mark. I can set aside their sizes, positions and the angles at the corners. That’s what the abstraction buys me. I see no need for a second domain where a triangle without a size or a place can live.
+
+Suppose I tell you that the first drawing represents an equilateral triangle in the plane. You can tell me the angle at the corner nearest the candle. Sixty degrees. You don’t even have to know which corner that is. An abstraction can leave you quite unable to reproduce the particular drawing and give you everything you need to settle a question about it.
 
 Here’s a drawing I can make quite easily. Put three switches on the page. Write *opposite* between the first two and again between the last two. Now join the outside switches and write *opposite* there too. The first two instructions make the outside switches agree. The third asks them to disagree. The pencil has done everything I asked of it. [The switches can’t.](#matching-extents)
 
@@ -133,7 +145,7 @@ Chalmers’s structure-and-dynamics objection, developed by Alter [\[52\]](#ref-
 
 []{#evidence-identity-alternatives}Imagine a visitor who has watched every trial and accepts every reading. She agrees with us about which physical form occurs when someone sees red. She holds that the form and the quality are two things bound together by a strict law of nature. Another visitor places character in an intrinsic nature underlying the relationships, and holds that this hidden nature accompanies them in a way that preserves every possible reading. Suppose the three of us agree down to the last probability on every report, discrimination and intervention. What could we ask a new instrument to tell us that would decide the matter?
 
-I see no work here for a separate quality or a hidden bearer to do. The very organization I take to be the look guides the hand and gives rise to the report. If we agree down to the last probability, the two visitors can keep their accounts through every trial. Where we disagree is over what is there doing the work.
+On those terms the two visitors can keep their accounts through every trial. We could work together to find out which physical form fixes the look and [reserve the question of identity](#what-the-visitor-can-check). I go further because the very organization I take to be the look guides the hand and gives rise to the report. I see no work here for a separate quality or a hidden bearer to do. I do have to make good on the identification. A list of everything that moves in a person’s head while the hand reaches for an apple would give me a great deal to choose from.
 
 U. T. Place and J. J. C. Smart argued for identifying experiences with brain processes \[[145](#ref-place1956), [146](#ref-smart1959)\]. Saul Kripke raised a difficulty for such identities. Suppose the word *pain* and the name of a particular brain process each keep their reference as we consider how things might have been. If they name one thing, they can never come apart. How, then, can we seem to imagine them apart? Heat presents itself to me by way of a sensation. I can imagine some other cause giving me that sensation in the absence of heat. Now try to imagine having the very same painful feeling in the absence of the pain. In explaining why pain seems separable from a proposed physical process, we’ve lost the easy distinction between a thing and the way it feels [\[147\]](#ref-kripke1980).
 
@@ -183,7 +195,17 @@ We can take two films of the running machine and lay one exactly over the other.
 
 I count the stop in the organization of the machine equipped for both inputs. The narrower process along the working path can be identical on the two runs. If my account of the ache includes the capacity of the spare, I’m committed to a difference in the ache on the first run. I owe Maudlin grounds for including it. Showing what would have happened on the second run establishes the capacity and leaves that debt outstanding.
 
-My account also has affinities with panqualityism and panpsychism \[[56](#ref-sep-panpsychism)\]. Where I part company with categorical forms of Russellian monism \[[57](#ref-sep-russellian)\] is over what constitutes character. On those accounts it lies in the intrinsic natures underlying the relationships physics describes. I locate it in the physical organization itself. Which relationships, then, make the apple look red?
+### How far down does character go? {#how-far-character-reaches}
+
+I can ask whether anything in the room has any character at all. Even my puzzlement about it has a character. How much farther can I get on the strength of that one example?
+
+Suppose you grant me the puzzlement and the look of the apple and draw the line well short of the memory in the socket. Perhaps you think that for there to be anything it’s like to undergo an encounter, what happens in one part of an animal must be available for use across much of the rest. That availability could admit degrees and we might find it in quite unfamiliar creatures. You need give human beings no special place.
+
+Imagine that tomorrow you show me exactly how I come to notice that I’m seeing red. You can tell me where to interrupt the process, and how to restore it. I’ll want to know what else the interruption does. If I lose the means of noticing the look, what grounds have we for saying that the look has gone? Even if we can establish that much, how would we go about establishing the absence of *any* character in what remains?
+
+I owe you an argument too. My proposal extends to the memory in the socket. I take the character of each physical organization to consist in its relationships. I can’t get there simply by asking, for instance, why red should have a character and radio waves have none. In the space of a few words I’ve gone from the way the apple looks to me to a wave traveling across the room. I could compare the light on its way to my eye with the radio wave. Or I could follow each through its encounter with a receiver. Where in the first comparison would I find the look of the apple?
+
+My account has affinities with panqualityism and panpsychism \[[56](#ref-sep-panpsychism)\]. Where I part company with categorical forms of Russellian monism \[[57](#ref-sep-russellian)\] is over what constitutes character. On those accounts it lies in the intrinsic natures underlying the relationships physics describes. I locate it in the physical organization itself. Which relationships, then, make the apple look red?
 
 ::: {.unnumbered .unlisted .notebook}
 #### In the notebook {#in-the-notebook-29 .unnumbered .unlisted}
@@ -192,6 +214,9 @@ Kept
 : I identify the character of an occurrence with its physical organization. Physical exhaustiveness is the further conjecture that any physical difference requires a difference in a relationship or constraint.
 : A drawing and a machine have different constraints. A machine and a substitute can share a form under some operations and part company under others.
 : A capacity can belong to the machine today even if nothing calls on it until tomorrow.
+
+Crossed out
+: I learned where someone lost the means of noticing a look and put the end of the look there too. I need evidence for that second entry.
 
 Open
 : What would give us grounds for counting an idle route among the relationships that constitute an ache?

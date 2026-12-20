@@ -8,7 +8,7 @@ For two equally likely histories, the norm of the connected term between label a
 
 Suppose two histories start at equal odds. A reader who must guess which occurred can do better than a coin toss if the histories leave different records. The trace distance between their record states gives twice the best guesser’s advantage over one half.
 
-The same distance is the norm of the connected term between the history label and the record. With unequal odds the formulas change. The counting argument below also shows how many alternatives a small register can identify. A reversible gate gives a case in which the reader acquires a distinction and later loses it while the joint system retains it.
+The same distance is the norm of the connected term between the history label and the record. With unequal odds the formulas change. The counting argument below also shows how many alternatives a small register can identify. A reversible gate gives a case in which the reader acquires a distinction and later loses it while the joint system retains it. We can [count how many settings would change a reading at the other end](#reversal-count) and [work out which of three photographs to keep](#three-sections).
 :::
 ::::
 
@@ -62,7 +62,7 @@ Suppose someone has written a bit $a$ in the first register. A gate leaves that 
 
 $$ U(a,b)=(a,a\oplus b), \qquad U^{-1}=U. $$
 
-With a blank second register, the two possible inputs $(0,0)$ and $(1,0)$ leave different records there. Its trace distance for the two histories rises from zero to one. Pass the resulting pairs $(0,0)$ and $(1,1)$ through the same gate. The second register now shows zero for either history. The first still holds the bit that lets us reverse the operation. For a source drawn with a specified prior, the change $I(a;b_{\mathrm{out}})-I(a;b_{\mathrm{in}})$ measures gain or loss of information in the second register. With a fair source it is one bit on the first pass and minus one on the second. For a source with several distinctions, the information total alone cannot tell which of them survived.
+With a blank second register, the two possible inputs $(0,0)$ and $(1,0)$ leave different records there. Its trace distance for the two histories rises from zero to one. Pass the resulting pairs $(0,0)$ and $(1,1)$ through the same gate. The second register now shows zero for either history. The first still holds the bit that lets us reverse the operation. Leaving the apparatus idle would give precisely the same map from the initial pair to the final pair. Only the run with the two gate operations puts a copy in the second register in between. For a source drawn with a specified prior, the change $I(a;b_{\mathrm{out}})-I(a;b_{\mathrm{in}})$ measures gain or loss of information in the second register. With a fair source it is one bit on the first pass and minus one on the second. For a source with several distinctions, the information total alone cannot tell which of them survived.
 
 []{#transfer-to-a-fair-register}Prepare the second bit with an independent fair toss. For the controlled flip, its output is now fair under either source alternative, so the record distance stays zero. An exchange of the two bits on this same preparation gives distance one at the second register. We can read the source bit there even though the first register now holds the outcome of the toss. The reference spin in [Chapter 8](#ch-outlives-parts) lets us follow a similar transfer in which the evidence travels in a relationship between spins.
 
@@ -74,11 +74,55 @@ $$ \inf_{t_0\le t\le t_0+\tau} d_R(t)\ge d_0. $$
 
 Allow the ideal isolated register to sit idle and its distance stays one for as long as we choose. This reversible model permits recording and retention with no positive minimum entropy production. For a warm memory exposed to noise we would have to specify the error we can tolerate, the time it must survive and how the device is refreshed. Preparing a blank register for the next run also has a physical history. Bennett examines the role of that preparation in reversible measurement. [\[113\]](#ref-reversible-measurement)
 
-To reverse the first trial, start with the correlated output of that trial. Starting again with a blank register simply repeats the forward experiment. Can we give a reading experiment a description that survives physical time reversal? Write $\lambda$ for its preparations, couplings, readouts and the boundaries at which they apply. If $\mathsf T$ maps the physical histories of a model $\mathcal M$ to those of its reversed model, a proposed reading criterion could be tested for covariance,
+#### The two ends of the record {#gate-two-ends .unnumbered .unlisted}
+
+Let $L$ and $R$ be the positions of the switch in the [two photographs in Chapter 13](#two-photos), down for 0 and up for 1. The sign on the back is the control bit $a$ in the gate above. On every card $a=L\oplus R$. In each row below take all the permitted cards with equal weight. Both values of $a$ then have equal odds. Each column gives the certainty about $a$ available to the indicated reader.
+
+| Cards in the pack | $L$ alone | $R$ alone | Both |
+|:--|--:|--:|--:|
+| Left picture always down | 0 | 1 | 1 |
+| Right picture always down | 1 | 0 | 1 |
+| All four cards | 0 | 0 | 1 |
+
+In the first row, reading $R$ lets us solve for $a$ because we already know $L$. Reading the equation from the other end lets us solve for $L$ given $a$ and $R$. Neither exchanging the names of the ends nor solving for a different unknown can turn the first pack of cards into the second.
+
+To reverse a run of the gate that started with the second bit blank, start with the correlated output of that run. Starting again with a blank register simply repeats the forward experiment. Can we give a reading experiment a description that survives physical time reversal? Write $\lambda$ for its preparations, couplings, readouts and the boundaries at which they apply. If $\mathsf T$ maps the physical histories of a model $\mathcal M$ to those of its reversed model, a proposed reading criterion could be tested for covariance,
 
 $$ \mathrm{Read}_{\mathcal M}(V,W;\lambda)\quad\overset{?}{\Longleftrightarrow}\quad\mathrm{Read}_{\mathsf T\mathcal M}(\mathsf T V,\mathsf T W;\mathsf T\lambda). $$
 
 The transformed conditions must put the blank register and the correlated pair at their respective reversed boundaries. Measured along the opposite traversal, the same one-bit gain is a one-bit loss. Specifying which register receives a distinction tells us where to look. Understanding why working readers ordinarily keep records of earlier events requires a history of how those registers were prepared, protected and used. Whether a single criterion describes both traversals in a noisy reader remains open. [Return to the recovering reader](#reading-in-reverse).
+
+#### A count that survives reversal {#reversal-count .unnumbered .unlisted}
+
+Here is one question about the two ends that has the same answer whichever way we go. In a finite device let $A$ have $n$ settings and $B$ have $m$ at either end. Admit every combination at each end and let the rule between ends be a bijection. In the particular run before us $B$ has value $i$ on the left and $j$ on the right. Keep $B$ at $i$ on the left. How many settings of $A$ there would give us something other than $j$ on the right?
+
+Count the complete runs with those two values of $B$ and call their number $N(i,j)$. Exactly that many of the $n$ settings keep the answer $j$. Now hold $B$ at $j$ on the right and solve for the left end. The very same runs are being counted. Each has a different right-hand setting of $A$ by the bijection. In either direction the number giving a *different* answer across the device is
+
+$$ n-N(i,j). $$
+
+We have counted settings. Several may give the same changed answer. There is no guarantee that a named contrast survives reversal, that the settings have equal chances or that we can physically impose them. Restricting the preparation can remove settings at one end. The arithmetic check covers all 1,464 bijections for the ordered sizes $2\times2$, $2\times3$ and $3\times2$, with 8,736 choices of bijection and run.
+
+#### A third photograph {#three-sections .unnumbered .unlisted}
+
+Use two independent fair bits $u,v$ to control successive flips. Take three photographs $L,M,R$, so $M=L\oplus u$ and $R=M\oplus v$. Arrange for the initial position to copy $v$. For instance, make both tosses at the outset and use the second toss to set both the initial position and the second control. The condition $L=v$ is equivalent to $R=u$. The three pictures consequently show $v$, $u\oplus v$ and $u$.
+
+| Question | $L$ | $M$ | $R$ |
+|:--|--:|--:|--:|
+| Which $u$? | 0 | 0 | 1 |
+| Which $v$? | 1 | 0 | 0 |
+| Do they differ? | 0 | 1 | 0 |
+
+Again the entries are certainties. Each photograph carries one fair bit. For the comparison I would take the middle picture in preference to either of the other two. You could match my score if I gave you both ends. The arrangement that put $v$ in the first picture matters to this conclusion. No observation of a future toss was required.
+
+#### A question chosen after the record is made {#one-bit-late-question .unnumbered .unlisted}
+
+Now we can choose our own rule for what to keep. Give a device the two bits $u,v$ above. It may retain one classical bit as its only evidence about the pair. Then draw one of the three questions in the table with equal chances, independently of the inputs. How often can the device get the answer right?
+
+Write the three correct answers beside each pair, with 1 for “different” in the last column. The four rows are 000, 011, 101 and 110. The bit divides these rows into two piles. For each pile we can give just one answer to each question. Take the majority in its column, breaking ties either way.
+
+Any two rows disagree in two places, so a pile of two costs at least two mistakes. In a pile of three every column splits two to one, costing three mistakes in all. Put all four in one pile and each column costs two. Our best arrangement is to leave one row by itself and put the other three together. We get nine of the twelve equally likely answers right, or 75%. A random choice among strategies cannot improve the best average. Give us the question first and we can keep the answer itself, scoring 100%.
+
+There are 16 ways to assign a bit to the four inputs. For each value of the bit we choose one of eight triples of answers, giving 64 ways of answering. Eight of the 1,024 deterministic strategies attain the delayed bound. The file `check_reading.py` in the research sources checks these counts and the two tables above. This calculation concerns a device with a stipulated memory. [Return to the disappearing page in Chapter 15.](#what-a-person-can-report-from-a-disappearing-page)
 
 #### When a machine learns to decline a guess {#narrator-limits-worked .unnumbered .unlisted}
 
@@ -94,4 +138,4 @@ In the human case, different theories give quite different reasons to follow a d
 
 **Chapters using this note**
 
-[Chapter 9](#ch-empty-memory) · [Chapter 13](#ch-forget-or-reader) · [Chapter 24](#ch-recovered-or-gone) · [Chapter 27](#ch-same-knowledge) · [Chapter 33](#ch-narrator).
+[Chapter 9](#ch-empty-memory) · [Chapter 13](#ch-forget-or-reader) · [Chapter 15](#ch-part-records-whole) · [Chapter 24](#ch-recovered-or-gone) · [Chapter 27](#ch-same-knowledge) · [Chapter 33](#ch-narrator).

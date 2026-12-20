@@ -72,6 +72,31 @@ In either trial the net side flux vanishes. Could the lower end have flux $BS$ a
 
 Physical exhaustiveness proposes that wherever two situations differ physically, some physical relationship or constraint also differs. To use local descriptions to test that idea, we must give independent grounds for counting two realizations as physically different and for the proposed way of comparing their relationships. If our descriptions span only a cover, what would settle complete agreement is a single compatible correspondence preserving all the cross-part constraints. If every difference in the complete organization makes the organizations at some extent in the family noncongruent, we can write the conjecture as $s\not\equiv_{\mathrm{phys}}s'\Rightarrow\exists U:\mathcal O_U(s)\not\cong\mathcal O_U(s')$. Without that premise we must compare the whole family with its restrictions. Defining physical sameness from the start as agreement of our chosen charts would remove the question we set out to investigate. [Return to the argument about physical exhaustiveness.](#three-claims-together)
 
+#### What survives every choice of charges? {#weights-on-sockets}
+
+Keep the alignment of the sockets on [the technician’s boards](#four-terminals). Let $D(A,B)$ be the set of sites at which the two entries differ. Let $w(D)$ be the sum of the charges on a set $D$ of sites. For any two such sets on a finite board,
+
+$$
+ D \subseteq E \quad\Longleftrightarrow\quad
+ w(D)\leq w(E)\quad\text{for every choice of positive charges.}
+$$
+
+Inclusion gives the inequality term by term. If we find even one site in $D$ outside $E$, we can put a larger charge on it than on all the other sites together. This proves the converse. Strict inclusion gives strict inequality for every such choice. It’s enough to know which sockets disagree. We haven’t had to price a single one.
+
+The counter measures $|n(A)-n(B)|$, where $n$ is the number of occupied sockets. It gives distances 2 and 1 from A to B and C, respectively. Counting the mismatches gives 2 and 3. Both rules give metrics on these three boards. With a fourth board having the same count as A and a different arrangement, the counter would assign zero distance to two distinct arrangements.
+
+Could we keep the first rule and compare every property, so nobody has to pick the sites? Take three pairwise noncongruent forms A, B and C. “Congruent to B” distinguishes A from B while grouping A with C. “Congruent to C” makes the opposite split. Allow both properties and neither disagreement set can include the other. This happens for every such triple. Keeping every predicate leaves this test unable to rank any of them.
+
+#### How far round the ring? {#ring-and-chord}
+
+Let six identical stations have just the adjacencies of an undirected cycle. We can pick out the station opposite any given one. We cannot use those links to pick a first station or a direction around the ring. Count links along the shortest path from a station and the three nonzero distances are $1,2,3$. Put the stations at the vertices of a regular hexagon of side one and measure along chords. Drop a perpendicular from the center to a side and the same three distances work out to $1,\sqrt{3},2$. Every rotation and reflection of the ring preserves both sets of distances. Which one would help us predict a delay? I’d want to know where the signal travels.
+
+A symmetry of the given structure must leave an invariant distance unchanged. Group unordered pairs of distinct stations together when a symmetry carries one pair to the other. If two groups are distinct, assign distance one on the first group and two on all other distinct pairs, with zero on the diagonal. This is an invariant metric. The longest side of a triangle is at most twice the shortest positive length. Giving the second group priority instead reverses their ranking. Invariance alone settles the ties within each group and leaves these rankings open.
+
+There’s a separate trap in the word *match*. A yes or no comparison on one set can be written as equality of labels precisely when matching is reflexive, symmetric and transitive. In that case label each item by its equivalence class. On a scale marked 0, 1, 2 with a tolerance of one, the neighbors match and the endpoints don’t. Equality of [whole rows of answers](#comparison-profiles) still defines classes. It’s a different test.
+
+[Return to the boards](#four-terminals) or to [the judgments about the colored chips](#graded-color-comparisons).
+
 #### What could distinguish two accounts? {#testing-rival-forms}
 
 Let $p$ range over a specified family $\mathcal P$ of physically available protocols. Two theories predict record laws $P_1^p$ and $P_2^p$. Their operational separation on that family is $\Delta_{\mathcal P}=\sup_{p\in\mathcal P}d_{\mathrm{TV}}(P_1^p,P_2^p)$. A positive value means at least one protocol gives different predictions. A zero value means that every protocol in the family gives identical laws. An observation of positive likelihood under both theories then has Bayes factor one, so the observer’s prior odds stay where they were.
