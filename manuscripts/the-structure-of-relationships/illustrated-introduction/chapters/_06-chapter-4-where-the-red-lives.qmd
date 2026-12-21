@@ -34,15 +34,31 @@ My proposal is that *quality is physical relational organization*. By organizati
 
 You might think the red lies in a further physical property the cells have in themselves. Could that property give you a different look while every physical relationship and constraint stayed the same? If so, I’d have to give up both my conjecture about physical differences and my account of the red. If the property always goes along with the relationships, we might agree on the result of every experiment we could devise. In that case our experiments would leave the disagreement between us intact.
 
-A different objection would send me back to the bench. Perhaps a particular pattern of activity survives quite extensive changes elsewhere in the brain. We could say where to look for the pattern and what to expect when it changes. I’d be delighted to find such a pattern for hue. If that one feature of the organization turned out to constitute the *whole* character of the look, I’d have to revise my proposal. I could still hold that the look is physical.
+Suppose I draw a line on a map of your brain around the activity I think makes up the look. You find a much smaller pattern in there that survives quite extensive changes in the rest. I’d be delighted if you could show me that the pattern was what gave the streak its hue. And if you went on to show that the relationships in that smaller pattern made up the *whole* character of the look, I’d rub out my line and let you draw it. We’d agree about what a look consists in. I’d been taking in too much.
 
 Take the scrap of paper at my elbow. I can draw three triangles on it and use the same word for all three. One is so small I have trouble keeping the pencil lines apart. Another takes up most of the page. The word “triangle” lets us talk about what the three have in common without having to keep their sizes in mind. Thinking of a triangle while leaving its size aside is something your brain can do. The activity in your brain has a size of its own, happens at a particular time, and makes a difference to what you draw next.
 
 I can leave the size out of my account of a triangle. Try leaving it out of the pencil mark.
 
+The middle-sized triangle has three unequal sides. I drew it with a blunt pencil. I slide the ruler up to the bottom edge and ask you how long that side is.
+
+“Inside or outside?”
+
+I hadn’t noticed I’d given you a choice. We agree to run down the middle of each stroke and take the corners where those lines meet. Measure the two shorter sides and divide the shorter length by the longer. Write the answer on the back and pass me the drawing face up. What have we added to the triangle? Turn the paper over and you can show me exactly what we’ve added to the page.
+
 I shade in the big triangle with a red pencil. The color comes out a little unevenly. When I ask you whether the red is anything like the red on the apple, you have a perfectly reasonable question for me. “Which bit?” I put the point down in the middle of the triangle. There’s a little hollow in the paper where I’ve pressed too hard, so you can find the very spot I mean even after I lift the pencil.
 
 How much of your look did I point to? You could see the red running out to the three edges, the white paper beyond them and my hand in the way of one corner. I can punch a little hole in a card, lay it over the drawing and show you just the red by the dent. Now I’ve given you another look. I’d like to know what the two have in common. I took rather a lot for granted when I thought I could put the point of a pencil on it.
+
+I lift the card. Suppose I point to the red triangle and ask you to find me another one like it. You come back with a red circle and a blue triangle. “Which will do?” If you’d brought me a perfect copy I’d have taken it gratefully, leaving you none the wiser about which of those two I’d have accepted.
+
+Ludwig Wittgenstein wondered what shape a sample of green ought to be. I could cut all three corners off my sample of red and you could still take it to the shop to buy me another pencil. If you were taking it to a glazier to have a piece of glass cut to fit, you’d want those corners back.
+
+I’ve come to think of *abstraction* as a relationship. Take the figures you wrote on the back. As an account of the triangle they give me the proportions of two sides and leave out how long either one was. They’re also a specimen of your handwriting. A typed copy would tell me just as much about those two sides. I’d have lost the very thing that might have told me who wrote the answer.
+
+What about the red? Even with one apple and a single look I’ve picked out one thing to ask you about. Did your eyes do any of that picking out for themselves?
+
+Suppose we find a group of cells in your visual system that responds alike to two stretches of red, one in the light and one in the shadow of your fingers. The yellow gives a different response. I can use those readings to sort the patches. I’d like to know what use *you* make of the distinction. Does it help you follow the streak into the shade? If so, that very sorting might be part of what it was like to see the apple in the first place.
 
 At the kitchen table you knew the color of the apple with your eyes shut. When you opened them, light from the streak set up relationships among living cells that had been absent a moment before. I’d like to know those relationships well enough to do what we did with the springs. I’d like to put down on paper, in advance, what changing one of them would do to the look of the apple.
 
@@ -93,7 +109,7 @@ So I’d want to try the parts of the new eye together, all the way to the cells
 
 Set three switches in a row, all pointing up. The first lamp lights when the left and middle switches agree. The second lights when the middle and right switches agree. Both lamps are lit.
 
-Flip the left switch and the first lamp goes dark. Someone watching only the second lamp has no way of telling that you touched anything. Put the left switch back up and flip the one on the right. Now it’s the watcher at the second lamp who gets the news. The first lamp stays lit.
+Flip the left switch and the first lamp goes dark. Someone watching only the second lamp has no way of telling that you touched anything. Put the left switch back up. Both lamps are lit again. Flip the one on the right. Now it’s the watcher at the second lamp who gets the news. The first lamp stays lit.
 
 Give the three switches the signs *a*, *b* and *c*, with +1 for up and −1 for down. Two signs multiply to +1 when they agree. Write +1 for a lit lamp, and the two lamps read
 
@@ -108,29 +124,39 @@ Start with all three up again, and turn them all down together. When the switche
 
 Leave the switches hidden and watch both lamps. Suppose they’re dark. The left switch disagrees with the middle one and so does the right. That settles something about the two outside switches. They point the same way.
 
-Exchange the left and middle settings. The first lamp stays dark. Now the two that used to be on the outside meet at the second lamp, and it lights. You knew exactly what both lamps would do without knowing which way a single switch pointed.
+I exchange the left and middle settings. Once I’m through, the first lamp is dark again. The two settings that used to be on the outside meet at the second lamp, and it lights. You knew how I’d leave both lamps without knowing which way a single switch pointed.
 
 Between them the lamps settle every question about the settings whose answer survives turning all three switches over together. Try choosing which way the middle one points. The lights tell you where to put the other two. Choose the other way and you turn all three over. That uses up the possibilities.
 
-I fit one more lamp. It lights when an even number of switches point down toward the foot of the board. With all three up, all three lamps shine. Turn all the switches down together and the new lamp goes out.
+How much might you miss by looking away? Start with all three switches up and turn them down one at a time, from left to right. First one lamp goes dark. As you turn down the middle switch the light comes back on in the first lamp and goes out in the second. After the last turn both lamps shine. Take a photograph of the lamps at the start and another at the finish. You have the same pair of bright lights in both.
+
+I fit one more lamp. It lights when an even number of switches point down toward the foot of the board. With all three up, all three lamps shine. With all three down, the new lamp is dark.
 
 Now what would you like the makers of the eye to keep? If they tell us which signals will reach the next cells under the kitchen light, can they work out what those cells will receive when you step into daylight? We could have them write down the answer before you move.
 
-Here’s a harder question. Let the makers change a little of the material in your visual cortex while preserving all your powers of comparison. Imagine two drawings of the very moment you glance at the apple, one showing what would happen with the old material, the other with the new. Both drawings are in front of me. In either case you get one look. Where would you have got the other look to compare it with?
+Let the makers go a little farther. They offer to replace some of the material in your visual cortex and leave you all your powers of comparison. I’m tempted to put that down in my notebook as a promise that you’ll go on giving me the same answers.
 
-Suppose the change leaves you every bit as ready to say “red,” pick a matching chip and point to the yellow patch. Could the look itself be exactly the same? I think it could, if the change leaves intact the relationships that make up that look. Change one of those relationships and something about the look changes, however faithfully you give the old answers.
+I make a fresh mark with the red pencil and hold it up beside the apple. Suppose you tell me the two reds match nicely. I rub in a little blue. You look again. “Well, they don’t now.” I’d be rather worried about your powers of comparison if you went on saying yes.
+
+Now give the makers a switch between the old circuit and the new. Imagine the streak looking alternately red and blue to you as they throw the switch back and forth. Could you watch closely, remember what you’d just seen and never notice a thing? How could so much change in your look and so little in what you made of it?
+
+Suppose instead they have to choose one circuit and leave it in. I have two drawings of the very moment you glance at the apple, one showing what would happen with the old material, the other with the new. Both drawings are in front of me. In either case you get one look. Where would you have got the other look to compare it with?
+
+Give the makers two afternoons, one for each arrangement. They claim they can do much better than predict that you’ll say “red,” pick a matching chip and point to the yellow patch. They can follow your comparison of the apple with the pencil mark all the way through, even while your eyes travel from one to the other. Suppose they establish an exact match in the physical organization of the comparison on the two occasions. On my proposal they’ve settled something I’d dearly love to know. What it was like to make *that comparison* was the same both times, even if you never had a chance to compare the two afternoons yourself.
+
+Does that take in the whole of what it was like to see the apple? You can tell me perfectly well which look you mean while I’m still trying to find out what belongs in the drawing of it. I think a change in any relationship that makes up that look changes something about the look, however faithfully you give the old answers.
 
 You might put a finger on a pattern the two drawings share and say, “There. That’s the whole of what it was like.” I owe you as good a reason for including anything else as you owe me for stopping there.
 
 ## The same red
 
-This time you really do look twice. You put the apple down for a while. When you pick it up again, a little less of the red is in the shade of your fingers. Is it the same red you saw before?
+Put the drawings away. This time the comparison between two looks is yours to make. You study the streak and put the apple down for a while. When you pick it up again, a little less of the red is in the shade of your fingers. Is it the same red you saw before?
 
 Even if you could remember the first look perfectly well, it’s already done something to your eyes. They’ve had time to adjust to the light. To find out what a replacement did to your second look I’d want to compare it with the second look you’d have had if we’d left everything alone. Remembering the first one can’t give you that.
 
 I pull the scrap of paper toward us again. Take the small triangle and the large one. Each has three corners. They had that much in common while the paper lay face down on the table, before either of us counted.
 
-Trace one outline and lay it over the other. The outlines won’t coincide. Yet there’s a question about both drawings we could settle quite exactly with the paper face down again. Suppose I tell you I made all three sides of each triangle equal. Every angle ought to be sixty degrees. I haven’t told you the length of a single line.
+Trace one outline and lay it over the other. The outlines won’t coincide. Suppose I tell you that for the small triangle and the big one I meant to draw figures with all three sides equal. Every angle in the figures I meant to draw is sixty degrees. I haven’t told you the length of a single line. To find out how well I did with the pencil, you’ll want the ruler again.
 
 I could make two more triangles of the same size and shape, with raised edges, and let you feel them with your eyes closed. This time it matters what your fingers can register. The edges might feel the same even if one triangle is red and the other is black.
 
@@ -138,11 +164,19 @@ With the paper face down, put my red pencil away too. Now I can get stuck on a q
 
 You could fetch a handful of red pencils, make a mark with each on a fresh sheet and ask me to pick out the red I used. Even if I could do it every time, think how much help you’d have given me. You’d have supplied all the reds, right down to the one I had such trouble bringing to mind.
 
+If I say I’m picturing a red triangle, I don’t have to fetch the drawing to find out whether to call my image red. If I say I’ve got the red of *that pencil* just right, there’s a good reason to fetch it. I might be in for a surprise.
+
 When you tell me the two looks at the apple were alike in hue, I have your answer at the far end of a comparison. How do I know the comparison kept every difference in hue? Even a perfect match in hue would leave open how alike the two looks were in other respects.
 
 Suppose I pick out a pattern of activity during your first look and say that, for you in this light, it settles the hue. Before you look again I ought to tell you just which activity to compare and how I’d find out whether the hue had changed. If my pattern recurs and you see a different hue by a test we trust, I can try including more of what went on. That gives me a new proposal. The first one failed.
 
 Try putting a small patch of color beside the streak. Which looks more orange? Two reds you’d called alike might come apart with that patch beside them. Or we could let your eyes adjust to a different light before asking again. As with the two lamps, I’d like to say beforehand which changes we’ll try and where in the visual pathway the first response will let us predict the next.
+
+How far could I get with a list of your answers alone? Imagine six cards with a different patch of color on each and a number on the back. You have a friend show you the patches two at a time, in no particular order, until you’ve seen every pair. Whenever you say the two look much alike, she puts their numbers down together. She sends me the list and the cards, each in a sealed envelope bearing its number.
+
+Suppose each number has just two companions on the list. I take an envelope, lay one of its companions beside it and look up the second envelope’s other companion. I might get back to the first envelope in three steps, leaving three out. Say this time I get all the way round to the sixth before the list sends me back to the first. I’ve made a ring, with each envelope between its two companions. I haven’t opened a single one.
+
+Which way round should the ring go? Where’s the red, if there is one? Before calling this a chart of hues I’d like to try some fresh pairs, changing how light or dark the patches are and what we put beside them. And there’s a question I’d still have if the chart worked beautifully. I put the envelopes side by side. Did you ever have occasion to put all six colors together?
 
 I don’t yet know what physical feature makes two looks alike in hue. Finding one that would tell us when the likeness will last would be a start.
 

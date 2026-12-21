@@ -4,6 +4,8 @@ You can read the notes in any order. Come here for a proof, to check a conventio
 
 How much error can a cut introduce? See [Note B](#note-b). For the chances of telling two histories apart, try [Note F](#note-f). [Note G](#note-g) traces the numerical results to their sources and lists the tests still to run. For the blind spots, [Note J](#note-j) describes how we repeated the experiments. It also takes up the geometry of response, trajectories, reset and the proposed tests of horizons.
 
+If you’d like to try recovering a shape from a list of comparisons, [start with twelve records and a lamp](#cycle-from-encounters). For the difference between an angle we can read from the apparatus and one we get by choosing how to score an answer, compare [the four heaters](#heat-and-angle) with [the questions the technician can answer](#angles-of-questions).
+
 [Note L](#note-l) develops the second hierarchy of irreducible information, the new operational bounds, and the follow-up calculations of the spot’s dynamics and records.
 
 [Note M](#note-m) follows the examples back to the chapters that introduce them. To check how a junction changes the stiffness in [Chapter 6](#ch-relationship-becomes-property), see [the calculation for two joined springs](#spring-composition). The [ring count](#spring-support) separates excluded layouts from changes in the odds of an allowed layout in [Chapter 15](#ch-part-records-whole). The [Bell-pair proof](#spring-bell) gives the least discrepancy when two overlapping requirements in [Chapter 28](#ch-joining-moving-matching) cannot both be met. The note closes by tracing [what surviving calibration and connection records can establish](#spring-warrant) in [Chapter 29](#ch-spring).

@@ -8,6 +8,8 @@ Part VII asks how to compare two readers. We work out the geometry of the connec
 
 Can we use the first reader’s records to reproduce the second reader’s distribution of records for every preparation, with one rule for all of them? We can calculate the cost of doing two such translations in succession and work through the whole example at the notch. With [the six cards](#comparison-profiles), we work backward from a comparison to what each witness must have kept. [The gauge on the spring housing](#graded-record-tests) lets us ask how often the reader would miss a real connection or report one across a gap.
 
+At [the switchboard](#two-switchboards) the technician has room for one bit. [Which bit should she save](#later-envelope) if a letter telling her how the switches started might arrive in time to help her?
+
 Similar shapes can occur in readers with different powers of discrimination. The sections on geometry and mixtures compare these shapes and show how a common choice of preparation can make unrelated parts appear correlated. The last parts give the details of the wager at the notch and of the arrows that show which write affects which reading.
 :::
 ::::
@@ -96,9 +98,11 @@ These bounds can both be attained. Give each distinct row one name and each dist
 
 For an exact test of equality on a common set, compare two different inputs $x,x'$ against $x$. Only the first matches. Every input therefore needs its own record on the first route, and likewise on the second. A single lamp can still carry the whole result. If it lights on disagreement of two switches, its light leaves up–down and down–up possible. A dark lamp leaves up–up and down–down possible. The lamp settles the relationship while each individual setting remains open.
 
-#### What happens to a missing entry?
+#### What happens to a missing entry? {#missing-comparisons}
 
 A notebook with only two entries, red against red and blue against blue, can be copied perfectly by a device that always answers yes. On this family even constant incoming records suffice. Two observed rows must have different records if they disagree at a sample tested with both. A blank cell gives no answer. Agreement on all shared columns can even fail to be transitive. Suppose the first and third rows disagree on red, the middle row lacks that entry and all three agree on blue. If those are the only columns, grouping each pair that agrees wherever tested would put the first and third rows together.
+
+How many names do we need for the rows if the decoder gets the column number in full? Draw a line between two rows wherever they give conflicting answers in a column tried on both. Give the rows colors so that the ends of every line differ. Any successful code supplies such a coloring. Conversely the color and the column give at most one recorded answer, so the coloring suffices on the tested pairs. The fewest names we need is the chromatic number of this graph. [The twelve records in Note J](#cycle-from-encounters) let us see how much we can recover when we have every entry.
 
 The physical preparations matter here. Repeating a card is easy. Repeating a look at it is a claim about which features of two encounters can be treated as the same. A fresh sample could alter a memory. A second route from the card could help the person reading the note. Either would demand an account of what reaches the comparison before using the bound. Noisy answers call for [tests of record laws](#graded-record-tests).
 
@@ -108,7 +112,132 @@ When several questions can be asked of the same record, take the tuple of their 
 
 Of the 203 partitions of the six cards, eight preserve the ink answers. Each of three pairs can be kept together or split. For shape, each of two triples can be partitioned in five ways, giving 25. Only the partition into six singletons serves both. These counts allow any decoding rule. The reader who can consult a single entry by a deadline may never have the whole row available at once.
 
-A sufficient record stays sufficient if we append any further entry and ignore it. Even the smallest adequate record could be a copy made later. A unique serial number can retrieve every answer in a completed archive if we have the key. We still have to establish how the entry came to be about this particular card. [Return to the slip under the gauge.](#six-cards)
+A sufficient record stays sufficient if we append any further entry and ignore it. Even the smallest adequate record could be a copy made later. A unique serial number can retrieve every answer in a completed archive if we have the key. We still have to establish how the entry came to be about this particular card. [Return to the technician’s note.](#six-cards)
+
+### What does the mark stand for? {#abstraction-and-instantiation}
+
+Take out the two green cards from [the box in Chapter 27](#six-cards). We’re left with a red circle, a red triangle, a blue circle and a blue triangle. Suppose the printer leaves me a slip recording the ink or one recording the shape. With equal chances for the four cards, either kind of slip gives one bit. Each groups together two cards the other separates.
+
+Suppose I’m allowed to keep the card itself. I can still sort by ink. I can sort by shape. In fact I can give a yes or no answer to each of $2^4=16$ questions, one for every choice of the cards on which to say yes. A perfect identifier and a key would do as well. My powers of discrimination have improved. Which question was I answering?
+
+Back at [the drawing in Chapter 30](#which-line), let $m(x)$ be the mark left on the paper on occasion $x$. I can read the numeral, and you can recognize the handwriting. In a finite deterministic model, let $\rho$ stand for one of these ways of reading the paper. The label you take away is
+
+$$
+A(x)=\rho(m(x)).
+$$
+
+Every stroke that helped you recognize the writer could still be there after I copied down the number. We can ask just which distinctions my copy leaves out by specifying the occasions $X$, the marks and the reading. To tell whether I used a ruler, copied your answer or happened to get it right on a guess, we’d have to follow the making of the mark. Even a list of every question I *could* answer from the mark leaves open which one I took it to settle. See [Mary’s diary](#marys-diary).
+
+The fiber $F_a=\{x:A(x)=a\}$ lists the instances of label $a$ in this family. If a second label is $B=h(A)$, its fibers are unions of these. Every question answerable from $B$ is answerable from $A$ by unrestricted lookup. The converse holds just when the two partitions agree. A question asking whether the occasion belongs to a particular fiber will expose any difference.
+
+Choosing one representative $s(a)$ in each fiber gives $A(s(a))=a$. We can print a new red circle whenever the label reads *red*. The card we put away might have been a triangle. A rule for selecting a representative doesn’t build the printer or tell us which original went into the drawer. To measure how nearly a proposed instance fits a nonempty finite class, we can take its smallest distance to a member once we have grounds for [a choice of distance](#similarity-by-features).
+
+Under uniform sampling the uncertainty left about the occasion by label $a$ is $\log_2 |F_a|$ bits. For a general distribution on $X$ use the posterior entropy at each attained label of positive probability. The average is $H(X\mid A)$. In the deterministic chain above,
+
+$$
+H(X\mid B)=H(X\mid A)+H(A\mid B).
+$$
+
+The first loss is $H(X)-H(A)$ and the second is $H(A)-H(B)$. This measures the average uncertainty added under one sampling rule. None of these quantities measures an amount of character.
+
+#### Does a smaller question need a smaller piece of the record?
+
+Suppose $r$ restricts a whole preparation on $U$ to a part $V$. To recover the local answer $A_V$ from a record $A_U$ of the whole we need
+
+$$
+A_V\circ r=h\circ A_U
+$$
+
+for some decoder $h$. A count of all the switches pointing down can lose the answer at the left switch. If a record of that switch is copied onto two separate strips, either strip may suffice and there need be no smallest sufficient region. To ask what the record will tell us *after* a change, apply [the same test to the transformed preparation](#induced-record-transforms).
+
+### Eight entries from two switchboards {#two-switchboards}
+
+In [Chapter 31](#between-bells) the visitor sees two lamps. She can look after every move and still miss something that a single glance at the switches would tell her. Try asking her whether exactly one switch points down. Let $q$ be one for yes and zero for no.
+
+Give each of the visitor’s two trips a board of its own. Keep the white marks fixed. Start board A all up and board B all down. On each board ring at the start, reverse the left, middle and right switches in that order and ring after each has settled. The three settings have signs $a,b,c$ with up positive. Write $u=ab$, $v=bc$ for the two lamps, with positive for lit.
+
+| Bell | A | $q$ on A | B | $q$ on B | $(u,v)$ on both |
+|---:|:---:|:---:|:---:|:---:|:---:|
+| 1 | $+++$ | 0 | $---$ | 0 | $++$ |
+| 2 | $-++$ | 1 | $+--$ | 0 | $-+$ |
+| 3 | $--+$ | 0 | $++-$ | 1 | $+-$ |
+| 4 | $---$ | 0 | $+++$ | 0 | $++$ |
+
+The visitor sees both lamps lit at the ends. The two extra bells tell her when she would have missed a dark lamp. The entries say nothing about the motion of a lever between readings. On A the covered third lamp, $abc$, reads $+,-,+,-$. It reads the opposite on B. By itself it can’t distinguish one switch down from three.
+
+Give the visitor the strip from A and tell her where it came from. She can use $q=(1-u)/2$ throughout. On B the corresponding rule is $q=(1-v)/2$. Now copy just the four pairs from one board onto a clean strip. She knows the protocol and the bell numbers. She has no other clue to which board we chose. The complete strips agree. The answers differ at both middle bells.
+
+Every answer she gave on A still stands. Enlarging the family has cost her a rule that worked on every occasion she’d had to consider. The eight entries include only six different settings. Four entries give $++$, from two different settings. [Note L](#closed-switch-forms) considers all eight *settings* and the operations that can be performed on them.
+
+#### A dial that mixes the lamp signals {#lamp-dial}
+
+Let the visitor take the technician’s place. Draw one of the eight entries with equal chances and let her see just its lamp pair. The starting sign is $s=+1$ for A and $s=-1$ for B. Combining the two rules gives
+
+$$
+q=\frac{2-u-v}{4}+\frac{s(v-u)}4.
+$$
+
+For each pair the boards are equally likely. The first term is the best forecast under squared error. The second averages to zero at each pair. Their variances are $1/16$ and $1/8$, accounting together for the variance $3/16$ of $q$. Knowing the pair explains a third of that variance. Knowing the starting sign alone leaves the chance of yes at one quarter. With the pair it settles the answer.
+
+Give the technician a dial that passes just $u\cos\theta+v\sin\theta$. At $45^\circ$ and $-45^\circ$, apart from a common scale, it passes the sum $S=u+v$ or the difference $D=u-v$. The sum takes two values, the difference three. Both give the same best forecast on these eight entries,
+
+$$
+\frac{2-S}4=\frac{D^2}8.
+$$
+
+The difference has zero linear correlation with $q$. A reader able to square it recovers the full third of the variance. If we now give the reader $s$ as well, the sign of the difference distinguishes the two middle bells. The sum has lost that distinction.
+
+For the three possible pairs the smallest gap between dial readings is twice the least of $|\cos\theta|$, $|\sin\theta|$ and $|\cos\theta-\sin\theta|$, by direct subtraction. It reaches its maximum $\sqrt{2}$ in the difference direction. At least one of the first two absolute values is always at most $1/\sqrt{2}$. For every pair to remain distinguishable under arbitrary additive errors of magnitude at most $e$, the gap must exceed $2e$. Otherwise two closed error intervals meet. For a dial that rounds to fixed marks, check which bin each reading falls in.
+
+#### Which bit should she keep? {#later-envelope}
+
+The technician can send her assistant one bit from the pair. When it’s time to give the answer there may be an envelope on the assistant’s desk naming the board. Its chance $p$ of arriving in time is independent of the entry, and the name, if it arrives, is right. They agree on the code in advance, knowing $p$. Only the bit and the possible letter can tell the assistant anything about the draw.
+
+Three pairs give eight ways of assigning zeroes and ones. Exchanging the names of the bits leaves a constant and three ways of singling out one pair. She can mark $++$, mark the occasion when the first lamp is dark or mark the occasion when the second is dark. The last two tie by symmetry.
+
+| Bit saved | Fraction of variance explained | Best accuracy on yes or no |
+|:---|:---:|:---:|
+| A constant | $0$ | $3/4$ |
+| Both lit? | $1/3$ | $3/4$ |
+| First lamp lit? | $(1+4p)/9$ | $3/4+p/8$ |
+
+To check the last row, cover the name. With the first lamp dark the chance of yes is $1/2$. With it lit the chance is $1/6$. The mean squared error of those forecasts is $(2/8)(1/4)+(6/8)(5/36)=1/6$. This saves $1/9$ of the original variance. Uncover the name. Only a lit first lamp on B leaves doubt, with one yes in three entries. The mean squared error falls to $(3/8)(2/9)=1/12$, saving $5/9$. Weight the two savings by $1-p$ and $p$. Counting the fewest mistakes separately gives two in eight without the name and one in eight with it.
+
+Keeping *both lit?* gives the sum’s forecast even if the name arrives. For a forecast the technician should switch to saving one lamp when $p$ rises past a half. At a half she can please herself. For a yes or no decision she should save one lamp whenever there’s any chance at all of getting the letter. [Return to the visitor’s two lamps.](#between-bells)
+
+### How much of a question survives? {#angles-of-questions}
+
+Write the eight answers to $q$ in a column. They make a vector, and so does every other numerical question on the eight entries. This gives another way to work out the savings in the table. The angle we’ll need now is between a question and the set of answers available to the technician. She can leave the dial alone.
+
+On a finite archive let $\mu_x>0$ be the sampling weights, summing to one. Use the inner product $\langle f,g\rangle=\sum_x\mu_x f(x)g(x)$. The questions answerable by unrestricted lookup of a record $A$ form the space of all functions of $A$. For $k$ attained labels the $k$ fiber indicators are a basis. After subtracting the mean we have $k-1$ independent contrasts.
+
+Project $q$ onto this space by replacing its entries on each fiber by their weighted mean there. The residual has weighted sum zero on each fiber, so it’s perpendicular to every function of $A$. Call the projection $P_A$. For a nonconstant $q$ the fraction of variance explained is
+
+$$
+\eta^2(q\mid A)=
+\frac{\operatorname{Var}(P_A q)}{\operatorname{Var}(q)}
+=\cos^2\theta,
+$$
+
+where $\theta$ is the angle from the centered question to the centered space, a right angle if the projection there vanishes. Zero says the record leaves the mean alone. It can still tell us about the spread of the answers. If $B=h(A)$ the spaces are nested. By Pythagoras the gain from $B$ to $A$ is $\|P_A q-P_B q\|^2/\operatorname{Var}(q)$, with the same archive, weights, question and squared loss throughout.
+
+To compare two whole sets of questions choose orthonormal bases of the two centered spaces. Form the matrix of inner products between basis vectors on opposite sides. Its singular values are the cosines of the principal angles. Sum their squares and divide by the dimension of the centered space for $B$, assumed positive. This averages the squared lengths of the projections of the unit basis vectors of $B$ onto the space for $A$. It gives one precisely when every such vector lies in that space, so $A$ determines $B$. The reverse comparison uses the dimension for $A$.
+
+Try the two lamp columns, one at a time. Each has mean $1/2$ and variance $3/4$. Their product has mean zero, so the correlation is $-1/3$. Each centered space is a line. Either lamp explains $1/9$ of the other’s variance on this archive. Sample all eight switch settings uniformly instead and [the lines are perpendicular](#lamp-variation).
+
+#### Which spaces could be the answers to a reading? {#algebra-of-questions}
+
+Two independent fair signs are perpendicular. Their product is perpendicular to each of them too. Keep both signs and you can give the product. A linear projection keeping just the two directions would have missed it.
+
+There’s a finite test. A real linear space of functions on the archive gives exactly the questions answerable from some deterministic label by unrestricted lookup if and only if it contains the constant one and is closed under pointwise multiplication. Functions of a label clearly pass both tests.
+
+Conversely, group entries together where all the functions agree. Pick a group $C$. For each other group $D$ choose a function $f_D$ in the space for which $f_D(C)\ne f_D(D)$. Each value is constant on the indicated group. Form
+
+$$
+\prod_{D\ne C}\frac{f_D-f_D(D)}{f_D(C)-f_D(D)}.
+$$
+
+This function belongs to the space by the two tests. It gives one on $C$ and zero on each other group, where a factor vanishes. We have every group indicator and hence every function of the group label. The proof constructs a table. [Can the reader reach the right entry before the bell?](#reading-budget-note)
 
 ### How often would the gauge give the wrong answer? {#graded-record-tests}
 
@@ -301,6 +430,22 @@ Could we detect the common reversal by keeping the complete string of readings? 
 
 To learn whether the lamps follow the housing, the technician could record the state of a known housing directly, or tap a sensor lead before it reaches the switch. She would then have two records whose relationship changes when the setting is reversed. [Return to the common setting on the spring bench](#shared-gauge-setting).
 
+### How alike are two boards? {#similarity-by-features}
+
+Turn the table of questions round. Instead of comparing two questions over the same set of occasions, compare two occasions over the same set of questions. On [the four sockets in Chapter 28](#four-terminals) let each question ask whether one plug is in. Boards A and B agree on half the answers, A and C on a quarter. Ask just about the two sockets on the right and neither spare matches A at either socket.
+
+Fix a correspondence between the sites. For categorical answers $a_i$ give each question a positive weight $w_i$, with the weights summing to one. The fraction of the weight on which the answers agree is
+
+$$
+S(x,y)=\sum_i w_i\,\mathbf 1\{a_i(x)=a_i(y)\}.
+$$
+
+For a comparison on a selection of the questions, keep those terms and divide by their total weight. Give the categories for question $i$ mutually perpendicular unit vectors in a space of their own. Multiply the selected vector there by $\sqrt{w_i}$ and join the blocks. The resulting vectors have length one. Their cosine is $S$ and their distance is $\sqrt{2-2S}$. Different occasions can lie at zero distance.
+
+[Note K](#weights-on-sockets) gives the rankings that hold for every choice of positive weights on a fixed set of questions. What if we ask *every* yes or no question on the finite set of occasions and give them all equal weight? For two distinct occasions, flip the answer on the first alone. This pairs every question on which they agree with one on which they differ. Every distinct pair scores exactly a half.
+
+For numerical coordinates $f$ we can measure a displacement $\Delta$ by the squared distance $\Delta^{\mathsf T}G\Delta$ for a positive semidefinite matrix $G$. Under an invertible change $f'=Lf$ the same measurement requires $G'=L^{-\mathsf T}GL^{-1}$, by substitution. Sometimes a physical coupling gives us grounds for the choice. [A detector with fixed Gaussian noise](#gaussian-geometry) supplies $G=M^{\mathsf T}\Sigma^{-1}M$. In [four matched resistors](#heat-and-angle) we can read off an angle from the heat.
+
 ### Structural geometry and its invariants
 
 For matching finite tensor decompositions, permute the sites and apply a product of local unitaries to all cumulants. The transformation is covariant at every order, including order one. Agreement of the transformed hierarchies is a structural congruence. Reconstruction then gives agreement of the states.
@@ -455,4 +600,4 @@ For a visual experiment specify stimuli, recording extent, readout, transformati
 
 **Chapters using this note**
 
-[Chapter 26](#ch-reduced-description) · [Chapter 27](#ch-same-knowledge) · [Chapter 28](#ch-joining-moving-matching) · [Chapter 29](#ch-spring) · [Chapter 32](#ch-horizons).
+[Chapter 26](#ch-reduced-description) · [Chapter 27](#ch-same-knowledge) · [Chapter 28](#ch-joining-moving-matching) · [Chapter 29](#ch-spring) · [Chapter 30](#ch-quality) · [Chapter 31](#ch-red-replacement-witness) · [Chapter 32](#ch-horizons).

@@ -46,7 +46,13 @@ The AB term starts at $3/2$ and decreases as the square of a cosine. The BC term
 
 At either end, adding the sizes gives $3/2$. Halfway, the total is $(3+\sqrt3)/2$, about 2.37. The reversible operation has preserved the full state information and changed the sum of the sizes of the connected terms. There is no conserved stock of those sizes to follow from hand to hand.
 
-What if we count information in bits, as we did for the fourth card? Total correlation remains two bits throughout. At the beginning and end, smaller tables through pairs supply all two bits. Halfway, the maximum-entropy reconstruction attributes about 1.189 bits to pairs and another 0.811 to the triple. That last number answers how much uncertainty the triple removes after the pair tables are known. It need not equal the triple term’s trace norm. Treating AC as a single system gives a further invariant. Its mutual information with B stays at two bits under a reversible operation confined to AC. [Note L](#note-l) gives the calculation.
+[]{#halfway-pair-tables}Suppose I tell you I stopped the exchange halfway on every run. In fact I tossed a fair coin each time. On heads I let the exchange finish. On tails I never started it. You can ask for any pair of spins on each fresh run and measure the pair any way you like. You get the two spins at the appointed hour, with no record of the timing inside my apparatus or of the toss. Can you catch me?
+
+Every pair gives exactly the same probabilities in the two experiments. Even if you collect all three pair tables, the interference that would give me away is missing from every one. Give yourself access to all three spins together and you can test for it.
+
+What if we count information in bits, as we did for the fourth card? Total correlation in the coherent exchange remains two bits throughout. At the beginning and end, the pair tables supply both bits. Halfway they supply about 1.189 bits. Of all the ways of completing those tables, the toss of the coin leaves the greatest uncertainty about the whole. Learning the actual three-spin state removes another 0.811 bits. That number needn’t equal the triple term’s trace norm. [Note L shows why the coin gives the maximum and how to weight it at any stage of the exchange.](#partial-swap-entropy)
+
+Treating AC as a single system gives a further invariant. Its mutual information with B stays at two bits under a reversible operation confined to AC.
 
 ### A sum the exchange preserves
 
@@ -68,7 +74,7 @@ Exactly the amount that the two-site sector loses, the three-site sector gains, 
 
 []{#fig-swap-sectors}
 
-![[Figure 21.]{.figno} Two exact descriptions of the same exchange. Above, the sizes of the connected terms, whose sum changes. Below, the sector lengths, whose sum stays at 3 throughout.](media/file20.png){fig-alt="Below the changing trace norms, the squared pair and triple weights cross twice. The horizontal line for their total stays at three."}
+![[Figure 21.]{.figno} Two exact descriptions of the same exchange. Above, the sizes of the connected terms, whose sum changes. Below, the sector lengths, whose sum stays at 3 throughout.](media/file20.png){fig-alt="Below the changing trace norms, the pair weight falls from three and the triple weight rises from zero. They touch at 1.5 halfway through, then return to their starting values. Their sum stays at three."}
 
 A sector includes the square of every moment of that size, even one completely explained by smaller groups. The trace norm of a connected term measures what survives the connected subtraction. A pure product state and a pure entangled state have the same grand total of squared moments because both have purity one. Their distributions over sectors can be very different. As we saw in [Chapter 7](#ch-shape-of-relationship), neither measure provides a conserved substance of connected correlation moving from one place to the next.
 
@@ -94,21 +100,23 @@ Quantum states can travel along a chain of spins that stay in place \[[11](#ref-
 
 Back in the stadium, the first group rises, the middle group follows, then the third rises. You could have witnessed exactly that sequence if each group watched its neighbor, or if everyone had been given a schedule beforehand. This time ask the middle group to stay seated for one extra count. A third group following its cue will wait. One following the timetable will stand on time.
 
-On the table the same experiment takes two circuits. In one, A passes a bit to B, which passes it to C. In the other, A supplies separate copies to B and C. Begin with zero in both circuits. In the second trial, change B after its record has arrived and before C’s last write.
+On the table the same experiment takes two circuits. In the relay, A passes a bit to B, which passes it to C. In the other circuit a common source writes its bit at A, B and C in turn, on the same schedule as the relay. Start each trial with a zero. On the second trial, change B after its record has arrived and before C’s last write.
 
   ---------------------------------------------------------------------------------------------------------------
   Trial          Input and intervention                                   C in the relay   C with separate copies
   -------------- --------------------------------------------------- ------------------- ------------------------
-  First          Input 0 at A, leave B alone                                           0                        0
+  First          A reads 0, leave B alone                                              0                        0
 
-  Second         Input 0 at A, switch B to 1 before the last write                     1                        0
+  Second         A reads 0, switch B to 1 before the last write                        1                        0
   ---------------------------------------------------------------------------------------------------------------
 
-On the first trial the complete visible record at A, B and C is the same for both circuits. It tells us which bit appeared at C and leaves open how it got there. On the second trial the relay carries the changed bit to C, while the separate copy from A keeps its old value. If the wiring stayed in place between trials, the second trial gives us grounds for saying how C received the first bit too.
+On the first trial the complete visible record at A, B and C is the same for both circuits. It tells us which bit appeared at C and leaves open how it got there. On the second trial the relay carries the changed bit to C, while the scheduled copy from the common source keeps its old value. If these are the two possible circuits and the wiring stayed in place, the second trial gives us grounds for saying how C received the first bit too.
 
 []{#fig-relay}
 
-![[Figure 22.]{.figno} A relay and a scheduled copy give identical records until something is changed in the middle. The change propagates in the relay and stops in the scheduled copy.](media/file21.png){fig-alt="An intervention at B propagates to C along a chain. In the second drawing B and C receive instructions separately and C is unaffected."}
+![[Figure 22.]{.figno} A relay and a scheduled copy give identical records until something is changed in the middle. The change propagates in the relay and stops in the scheduled copy.](media/file21.png){fig-alt="An intervention at B propagates to C along a chain. In the second drawing a common source supplies A, B and C separately. Changing B leaves C unaffected."}
+
+Suppose A itself could have sent separate copies to B and C. Changing B would still leave C alone. To distinguish this wiring from the common source in [Figure 22](#fig-relay), switch the bit at A before either copy goes out, leaving the source alone. Now see whether C follows A.
 
 ### Choosing what to follow
 

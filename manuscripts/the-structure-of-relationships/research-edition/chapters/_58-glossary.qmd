@@ -3,6 +3,9 @@
 
 These are the words to which the book gives a meaning of its own. Several were given one meaning early and another later. Each sense is listed in the order it was adopted, with the chapter where it took over, and a later sense replaces an earlier one unless the entry says that both remain in use.
 
+[abstraction]{#g-abstraction .gterm}
+: *[Chapter 30](#which-line).* Picking out certain relationships while leaving others open. A particular mark can do this job for one reader and a different job for another. I propose that what makes it an abstraction of something lies in the relationships through which the mark is made or used. [What a reading preserves](#abstraction-and-instantiation) can be worked out exactly in a finite example.
+
 [accessible quality-space]{#g-accessible-quality-space .gterm}
 : *[Chapter 30](#ch-quality).* The geometry of the distinctions that a given reader can make among stated alternatives. It depends on the interaction between reader and source and is what a perspective pictures. It need not exhaust the organization, and a distance in it is not by itself a measure of experience.
 

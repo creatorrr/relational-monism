@@ -323,5 +323,13 @@ The chapter notes explain the mathematics at the point where it first enters a c
 - [What a reader can compute before the bell](#budgeted-decoders)
 - [Which histories fit a surviving record?](#grounded-reading-histories)
 - [What survived the stroke?](#pin-evidence)
+- [Which bit to save before the letter arrives](#later-envelope)
+- [Measuring resemblance along some of the axes](#similarity-by-features)
+- [Which spaces of questions can a label supply?](#algebra-of-questions)
+- [How to get an angle out of four amounts of heat](#heat-and-angle)
+- [What makes six groups of looks go round in a ring?](#cycle-from-encounters)
+- [What a transcript tells us about the boxes](#closed-boxes)
+- [The visitor’s result for a preserved form](#the-form-preserved)
+- [The entropy throughout a partial exchange](#partial-swap-entropy)
 :::
 :::::::::::::::::::::::::::::::::::::::::

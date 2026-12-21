@@ -165,6 +165,8 @@ The row of answers to a given set of comparisons is a **[comparison profile](#g-
 
 In [Chapter 31](#ch-red-replacement-witness) we’ll be interested in what a person has seen. The technician could copy a number stamped on the back of each card. You could look it up in a key and pass our test. Before crediting the sight of the red triangle with carrying any of these distinctions, I’d want to know which way up she held the card.
 
+Suppose she saves the whole box for us, with a pin through the card she drew. We can answer every question on our list. We can even sort the cards by a rule we invent over breakfast. Which question did she have in mind last night? The pin is a remarkably poor witness on that point. [Try it with four of the cards.](#abstraction-and-instantiation)
+
 ### How much of the bench disappears through a narrow window?
 
 A sign shared by the red and blue cards spoiled our guarantee. How much would we have to lose if we were willing to take a chance on an occasional mistake? Go back to the seven-peak and thirteen-peak trays in [Chapter 12](#ch-look-alikes). Along the central row the average records are only 0.116 apart. Noise of 0.05 leaves a certainty of about 0.754. At a single detector off that row the averages are 1.08 apart. Adding its reading brings certainty almost to one. We can throw the extra reading away. Could someone working from the row alone put it back?

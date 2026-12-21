@@ -52,7 +52,7 @@ We can run one of the two trials. A meter on the visitor’s side of the table r
 
 Where does the comparison take place?
 
-On the visitor’s page, where the descriptions lie side by side. Even a perfect memory on Mary’s part would contain no trace of the look she would have had on that occasion with the other circuit.
+On the visitor’s page, where the descriptions lie side by side. She can have excellent grounds for predicting what the other circuit would have done. She might have spent ten years trying both circuits in the laboratory. No amount of care with the two columns gives Mary two first looks.
 
 David Chalmers puts a switch within reach of the experimenter. Keep the fine-grained causal organization fixed, including all the ways attention, memory and judgment depend on one another. Imagine the appearance dancing from red to blue and back as the experimenter changes circuits, while the person remains quite unable to notice. Chalmers takes the implausibility of this consequence as a reason to expect experience to be invariant under replacements preserving that organization. [\[55\]](#ref-chalmers1996)
 
@@ -121,13 +121,27 @@ She’s finished. There were only two ways to draw the middle switch. **The two 
 
 I lift the edge of the screen. There’s one more lamp on the board, wired to light when an even number of switches point down. Count zero as even. Its sign is $G=abc$.
 
-With all three switches up, all three lamps are lit. Turn all the switches down. The two lamps the visitor has been watching stay lit. The third goes dark.
+With all three switches up, all three lamps are lit. Turn all the switches down. When the bell rings again the visitor’s two lamps are lit. The third is dark.
 
 []{#fig-three-switches}
 
 ![[Figure 96.]{.figno} Each row gives the visitor’s two drawings for one pair of readings. The third lamp picks out the drawing that fits the board.](media/three-lamps.svg){fig-alt="For lit-lit, lit-dark, dark-lit and dark-dark, the third lamp lights at up up up, down down up, up down down and down up down respectively. Reversing all three switches in each row turns off the third lamp."}
 
+[]{#between-bells}I jot down *Both stayed lit*. The visitor puts a finger on the word *stayed*.
+
+“They were lit both times.”
+
+“Lend me the bell.”
+
+She covers the third lamp, sets all three switches up and rings. Now she turns them down one at a time, starting on the left, and rings after each move. At the second bell the left lamp is dark. At the third the right one is dark. She gives me the bell back with both lamps shining.
+
+Let her try it once more, starting with all three down and turning them up from left to right. Her four entries for the two lamps are identical to the ones she made on the first trip. At which bell did just one switch point down? On the first trip it was the second bell. On the return trip it was the third.
+
+I missed a change because I looked only at the ends. Now, out of her sight, I copy the two columns of lamp readings from one of the trips onto a clean slip. I put a finger on the second line. “Was there just one switch down here?” She remembers both trips perfectly. She can read every entry on my slip. She still needs to know which trip I copied. [In Note H she has room to keep just one bit.](#later-envelope) Which bit is worth keeping depends on a letter that might arrive tomorrow.
+
 The white marks stayed where they were. Turn the entire board round, marks and all, and every switch still points the same way relative to its mark. To change the third reading I have to change a physical relationship. Remember [the four tips on the jig](#four-tip-jig). The six distances settled every question about its rigid shape that survived a mirror reflection. The sockets on the bench could ask a question the calipers left open.
+
+Why give the first two agreements pride of place? Multiply the signs of the first two agreements and you get the outside agreement. Multiply the right and the outside and you get the left. Any two settle the third. When you look behind the screen you can see why I chose the two I did. Those are the pairs with wires running to the visitor’s lamps. If I want to claim the same preference for the agreements themselves, I’ll have to find a better reason. [Note H gives both trips in full.](#two-switchboards)
 
 The visitor proposes [a test from Chapter 28](#ch-joining-moving-matching). I’ll tell her which settings I’m going to exchange and which switches I’ll reverse behind the screen. Can she predict the next pair of readings from the present pair?
 
@@ -139,7 +153,7 @@ Turn the question round. Suppose I care only about predicting the first lamp. Ca
 
 Someone watching the third lamp alone can also keep an exact account. Exchanging settings leaves its sign alone and reversing any one switch changes it. [Note L proves that these are the only two nontrivial ways of grouping the eight settings that close under all 48 operations.](#closed-switch-forms)
 
-I cover the third lamp again. Both of hers are lit.
+I set the board behind the screen while the visitor is out of the room. When she comes back the third lamp is covered. Both of hers are lit.
 
 “I’m going to *set* the left switch up, whichever way it’s pointing. What will your lamps say?”
 
@@ -164,6 +178,12 @@ Before I touched the board she could tell me exactly which prediction she couldn
 “Then what do you need your molecule for?”
 
 I’ve shown her a difference she knew about when she walked in. I owe her grounds for counting that molecular relationship among those that constitute the look. To earn her word *whole*, she owes me grounds for thinking that every relationship constituting the look survives the replacement.
+
+[]{#visitors-grant}Suppose we give her a harder job and let her succeed. One laboratory has used the original circuit and another has used its replacement. She lays the histories side by side. In each she has picked out the physical organization of the discriminations, memories, words and movements we agreed to follow. Call it $P$. She shows how to match each part to its counterpart, preserving every relationship and constraint in $P$ and the actual course of events throughout the interval. Where two of her drawings overlap, she’s matched the shared part the same way on both. Her [claim about the whole interval](#the-form-preserved) would have caught the lamps going dark between the bells.
+
+On my account she has settled the question about the character of $P$. It’s the same in both cases. I can’t grant her all of that and then ask Mary whether there might have been a difference in what it was like *at that extent*. Mary could be quite unaware that there was another laboratory.
+
+What did Mary mean when she said “that look I had when you opened the door”? I think we can know perfectly well which look she means. We might spend the rest of our lives trying to find out what went into it. To compare it with another we’ll also have to decide what’s to count as the same, then find out whether we have it. If the visitor can show that $P$ includes all that constitutes the seeing, she’s settled the question about the whole look too.
 
 Draw an outline round Mary’s visual cortex and follow it for the duration of the look. A genuine change in the organization of that stretch of cortical activity changes its concrete character. The two arrangements can share a physical form, as our two switch settings shared the agreements. What they share has the same character in both.
 
@@ -194,6 +214,14 @@ Why identify the character of the look with its physical form? Think of the jig 
 “Then we agree?”
 
 “About what to do with the molecule, yes. You’ve taken away the reason I offered for counting it. I take the edge Mary sees to be at work in guiding her hand. I’ve yet to show that every difference in seeing has to make a second difference somewhere else in Mary.”
+
+I pick out two chips that Mary says match the apple and let her compare them. Then, in full view, I exchange one for a blue chip.
+
+“Different,” she says.
+
+I’d have begun to worry about her powers of comparison if she’d given me the same answer again. A perfectly good comparator can change its answer precisely because we’ve kept it in working order.
+
+Now grant that the visitor has preserved the actual course of Mary’s noticing too. We can’t put a changed answer into the very history we’ve agreed to hold fixed. That gives [Chalmers’s switch](#third-visitor) its force. How could the apple go from red to blue and back under Mary’s very eyes while she attends to its color, with a recent sample still available to her, and leave all that work of comparing untouched? A change in a molecule that she never notices is a poor answer. I’d want to know which differences in the seeing must reach the comparison, how long they have to get there and what an interruption on the way would cost us. [We can try moving the interruption.](#comparison-interrupted)
 
 Where can the experiment prove us wrong? In our choice of the relationships that make up the seeing. We have to name them while there’s still time for the next trial to go against us. If two accounts agree on every possible outcome, the pencil can’t decide between them.
 
@@ -231,13 +259,21 @@ At last let Mary put the apple down and pick it up again. Her thumb is a little 
 
 Which two things has she compared? During the first look something has to happen that can still make a difference during the second. A trace might survive in a form Mary can call to mind. Her eyes might simply have adjusted to the earlier light. We’d have to find out which consequences of the first look reached the comparison and what survived the comparison to reach her answer.
 
-Give her perfect recall. Now make the substitution between looks. She can compare the second look with the first down to the finest detail. The visitor wants to compare the second look with the one Mary would have had *the second time*, after the very same first look, if we’d left the circuit alone. No improvement in Mary’s memory supplies that missing occasion.
+Give her perfect recall. Now make the substitution between looks. She can compare the second look with the first down to the finest detail. The visitor wants to compare the second look with the one Mary would have had *the second time*, after the very same first look, if we’d left the circuit alone. No improvement in Mary’s memory supplies that missing occasion. Two looks in different laboratories need never have belonged to one history of looking. Two in one history can differ because her eyes have adjusted to the first. To put the difference down to the substitution we’ll need controls for what went before.
 
 []{#the-red-we-pick-out}I bring out [the red triangle](#six-cards) and put the point of the pencil well inside it. This time I’m asking about the red of this very look. You can tell just which bit of the card I mean. How much of your seeing have I pointed to?
 
 I could cut a small hole in a sheet of paper and let you see just that patch. Now you’re looking at a spot of red in a hole. I’ve given you another look. Even if I leave the card alone, asking you to attend to the color might change what happens while you look. I can wait until I go home tonight and single out the color in my account of the afternoon. That last bit of work is mine.
 
 It would be a curious mistake to conclude that, until I got home, there was nothing about your seeing that distinguished the red of the triangle from the white around it. Remember [the angle at the corner nearest the candle](#abstraction-is-physical). We can be very precise about one relationship in a figure without ever cutting an angle out of the page.
+
+“When you said *the redness*,” you might ask, “did you mean that even the red I saw was an abstraction?”
+
+Look what I did with that pencil. I picked a place, then asked about the color there. I could have asked how far it was from the edge. I’ve already done some abstracting and I’ve shown you only one card. Wittgenstein invites us to notice how easily, in talking about an impression of color, we seem to lift it off the thing we see [\[150, §§275–276\]](#ref-wittgenstein1953).
+
+Did I ask you to tell me something about the look you’d just had, or did I give you a new way to look? The two could go together. Suppose a shadow falls across the triangle. Some part of the work of seeing might already bring the two sides of the shadow together for one purpose and keep them apart for another. You could follow the red right up to the white margin and at the same time show me exactly where the shadow fell. If I wanted to credit a particular visual circuit with picking out the ink, I’d try varying ink and shadow separately. I’d also have to find out where the circuit’s answer went and what use was made of it.
+
+An act of abstracting that takes place in the seeing would itself be an occurrence, with a character of its own. It could help make up this very look. We needn’t supply you with a little patch of raw red first and give you time to do something to it afterward. And I could spend the evening making a chart from your answers without finding out whether you’d ever made any such chart.
 
 Let’s run the card experiment again with you in the technician’s chair. This time we’ll keep the backs blank and show you the faces in an order you can’t anticipate. A record of your look is the only clue I’ll have to the card. If I can always give the right answer, whichever of the three ink samples I pick tomorrow, I know the record distinguishes at least three cases. Here’s something I’d still like to find out. Do the red triangle and the red circle leave the same record? They can agree in every answer about the ink without agreeing in that respect.
 
@@ -283,7 +319,27 @@ Which point is red? A point earns its place by the distinctions that pick it out
 
 Physical identity rules out an inversion that leaves the entire physical reality of the encounter intact. Relational identity rules one out when every relationship constituting the look is preserved. An exchange of wiring could change the look while preserving the spoken answer. To say that two particular familiar hues have traded places we have to identify both of them.
 
-Lay out colored chips. Without naming any colors, ask each woman which two in a group look most alike. We can try matching the patterns of their answers. In a square with four identical corners, any corner could be matched to any other until we fixed an orientation. A color solid has useful landmarks. The strongest yellows in the Munsell solid occur at higher lightness than the strongest reds or blues. Darkening a yellow can bring it into the region we call brown. A dark blue can still look blue.
+Lay out colored chips. Without naming any colors, ask each woman which two in a group look most alike. We can try matching the patterns of their answers.
+
+### Who put the chips in order? {#the-order-of-the-chips}
+
+Before drawing a map I’d like to try fitting three of Mary’s answers on the same sheet of paper. I’ve put letters on the backs of four chips. Imagine she makes these choices, one pair each time, with no ties.
+
+| Chips on the table | Pair she picks |
+|:------------------:|:--------------:|
+| A B C              | A B            |
+| A C D              | A C            |
+| A D B              | A D            |
+
+Keep a finger on A. The first choice puts B nearer to A than C is. The second puts C nearer than D. So B should beat D. On the third trial it’s D she picks.
+
+There’s no room for all three answers on a single scale of distances from A. Adding a dimension to the map won’t help. I’d check the letters, repeat the trials and vary the order. Perhaps she was guessing on a close call. Perhaps putting a third chip on the table matters to the resemblance of the other two. And I’ve helped myself to something in describing the answers. I know where Mary pointed. When did she make the comparison? [A change in the timing of the question](#comparison-interrupted) might tell us.
+
+Now suppose the answers do fall into a beautiful order. [Note J starts with records of twelve whole looks](#cycle-from-encounters) and a box that takes two records at a time and either lights a lamp or leaves it dark. Give me the list of which pairs lit the lamp and I can put six groups of records round a ring. You can rub out every name on the list, substitute names of your own and recover the same neighbors. Which of the six is red?
+
+I haven’t even earned the word *hue*. The list tells me that each route to the box had to carry at least six distinctions. The box could have supplied the whole arrangement of neighbors. We can try to earn the name by [making predictions for fresh looks](#using-the-cycle), changing the objects and their surroundings and trying another way of comparing them. The ring I’ve drawn is a representation I can show you. If I claim to have found one in Mary, I owe you the part of Mary’s history that carries it, what it stands for and how a mistake would show up. A pattern in her visual system could be guiding her hand without anybody in Mary having to look at a drawing.
+
+We can have trouble identifying a color even when we have excellent grounds for calling the map a map of colors. In a square with four identical corners, any corner could be matched to any other until we fixed an orientation. A color solid has useful landmarks. The strongest yellows in the Munsell solid occur at higher lightness than the strongest reds or blues. Darkening a yellow can bring it into the region we call brown. A dark blue can still look blue.
 
 Suppose two unfamiliar chips bear exactly the same relations to every landmark Mary can use. She may see that they differ and still have no way of telling which one her books called red. A ripe tomato under the same light, or a calibrated instrument that identifies a specified stimulus, could anchor a name. So could a distinctive pattern of comparisons if she knew how the pattern went with the names. Hold the landmarks fixed and try a proposed exchange. Wherever it changes a predicted judgment we have a test. [Note J works through the exchange and the naming problem.](#hue-comparison-tests)
 
@@ -327,11 +383,13 @@ I can see it too. I thought I’d find out what stopped your hand the first time
 Kept
 : What it’s like to see the red consists in the organization of the seeing. A change in that form changes the look even when the narrator misses it. The same tissue can sustain several forms. A change in one can leave another intact.
 : The pair of agreement lamps settles every question about the settings preserved by a common reversal. The third lamp reads a relationship the reversal changes.
-: Singling out the red is something a reader does. Which differences in the seeing must have reached that reader depends on the comparison and on how the answers got there.
+: A map I make from Mary’s answers can tell me how many distinctions reached the comparison. It may take a fresh experiment to find out who put them in that order.
+: If the visitor preserves a whole physical form throughout the look, I grant her its character. What entitles either of us to put the name *seeing* beside that particular form?
 : A direction on the chart can survive a glint on the peel. To predict which mixture will look colorless we need to know more, and we need Mary to check the chart.
 : Seeing, noticing and remembering can overlap. A later witness has no work to do to give a completed look its character.
 
 Crossed out
+: I wrote *Both stayed lit*. I’d seen the lamps at two bells.
 : I gave Mary a second look to settle the visitor’s question. Even perfect recall of the first gives her the wrong occasion for that comparison.
 
 Open

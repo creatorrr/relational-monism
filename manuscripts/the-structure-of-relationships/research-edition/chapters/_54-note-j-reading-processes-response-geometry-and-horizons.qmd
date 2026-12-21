@@ -9,6 +9,8 @@ The calculations for Parts VI and VIII follow a reading over time, work through 
 If you can keep the whole record, you can always ignore the early readings. What might you gain by using them? A second question calls for a fresh probe. Has the reader returned to its rested condition or merely lost the trace of what it met?
 
 A needle in a warm fluid gives us a reader with noise of its own. For the spot we can ask when one perspective contains another and how far wrong a simple sum can go. In the spin example we can calculate which preparation leaves a readable mark. In the workshop we can ask whether a later probe actually uses two earlier marks.
+
+[Four readings of heat](#heat-and-angle) let us calculate an angle between two currents. Can we recover anything like the order of hues [from a lamp that goes on or off](#cycle-from-encounters)?
 :::
 ::::
 
@@ -309,7 +311,38 @@ $$J_{\mathrm{path}}=\frac{1}{2\gamma k_BT}
 
 This follows by integrating the drift difference against $dZ-(f_1+f_0)dt/2$ and dividing by $2\gamma k_BT$. The optimal probability for equal priors is $\Phi(\sqrt{J_\mathrm{path}}/2)$. For the forces $\pm1$ of duration one, $\gamma=1$ and $k_BT=0.25$, $J_\mathrm{path}=8$. The resulting 0.92135 depends on friction and is independent of stiffness. Finite sampling, instrument noise, unknown forces or parameters, and feedback change the experiment. The simulation uses 40,000 trials per stiffness, Euler time step 0.002 and a fixed pseudorandom seed. It reproduces the three accuracy triples reported in [Chapter 24](#ch-recovered-or-gone).
 
-### Linear Gaussian comparison
+### An angle from four readings of heat {#heat-and-angle}
+
+Two currents have each produced one joule of heat in matched resistors. Could one current have been the reverse of the other all along? It could. Changing the sign at every instant leaves the heating unchanged. We’ll need to bring the currents together.
+
+Suppose the bench has four branches. Two carry the currents $a$ and $b$. The other two carry their sum and their difference, formed by linear circuits with their delays matched. Grant the supplies and buffering needed to make faithful copies without changing either original. The four resistors have the same known resistance $w(t)\geq 0$ throughout a common interval $I$. Take time in seconds, current in amperes and resistance in ohms. Record the electrical energy dissipated in each branch over that interval in joules. For this ideal model
+
+$$
+Q(a)=\int_I w(t)a(t)^2\,dt.
+$$
+
+Add the last two readings. They must give $2Q(a)+2Q(b)$, a check on the apparatus. Subtract them instead. The individual squares cancel, so we can read off the product integrated with the same weight,
+
+$$
+\langle a,b\rangle_w=\int_I w(t)a(t)b(t)\,dt
+=\frac{Q(a+b)-Q(a-b)}4.
+$$
+
+Suppose the four readings in order are $1,1,3,1$. They pass the sum check. The product integral is half a joule. Divide by $\sqrt{Q(a)Q(b)}$ when both energies are positive to get the cosine. Here it’s $1/2$, giving an angle of $60^\circ$. Where was that angle displayed? On this bench the technician had to work it out. The resistors supplied the weights in her calculation.
+
+With perfectly opposed currents we’d have read $1,1,0,4$. Equal heats in the first two branches tell us far less than a zero in the fourth. The latter says that $a-b$ belongs to the null space $N=\{f:Q(f)=0\}$. On the linear space of signals of finite energy, identify signals differing by a member of $N$. The squared distance on the resulting space is $Q(a-b)$. It ignores, for instance, any stretch on which the resistance vanishes.
+
+What could we learn with fewer connections? Suppose the two currents have equal energies and the bench can add the same probe current $c$ to each. Then
+
+$$
+Q(a+c)-Q(b+c)=2\langle a-b,c\rangle_w.
+$$
+
+Any difference that escapes every such comparison is perpendicular to the span of the probes we actually supplied. A matrix of product integrals for a consistently matched family must be symmetric and positive semidefinite. Its quadratic form on any coefficients gives the heat of that linear combination of the signals. Its rank therefore counts the independent directions in the family after the null space has been removed. There can be many ways to choose axes for those directions.
+
+The readings belong to extended encounters. A change of time coordinate must carry the measure $w(t)\,dt$ with it. Numbering the instants from the other end leaves the preparation and the wiring where they were. For a calculation over a region of spacetime we’d likewise need grounds for both a positive semidefinite coupling and a volume measure. A meter recording peak current would give us quite a different comparison. [Return to the technician’s choice of distance.](#similarity-by-features)
+
+### Linear Gaussian comparison {#gaussian-geometry}
 
 If $Y=M a+\xi$ and $\xi$ is Gaussian with known positive-definite covariance $\Sigma$ independent of the source parameter $a$, whiten the records by $\Sigma^{-1/2}$. Define $W=\Sigma^{-1/2}M$. Its information matrix is $g=W^{\mathsf T}W$. The log likelihood between two alternatives depends on the projection along $W(a-b)$; the normalized separation squared is $(a-b)^{\mathsf T}g(a-b)$. This proves the distance formula of [Chapter 23](#ch-reader-recovers). The matrix is Fisher information for this family; it need not be a strictly positive metric. In a nonlinear model with fixed Gaussian covariance, use the Jacobian of the mean at the operating point to define a local information matrix. With parameter-dependent covariance, there is an additional Fisher contribution. The full channel remains the more general description.
 
@@ -479,6 +512,53 @@ One suggested physiological case, *pseudonormal vision*, would exchange the phot
 The premise of [Mary’s original room](#mary-first-look) need not give a finite part of her an exhaustive internal copy of her own present state. The limits in [Chapter 15](#ch-part-records-whole) apply under specified resources and priors. One can grant her a complete account of a physically matching twin and still ask what happens at first sight. A stronger variant gives her computation and control sufficient to prepare her *own* visual system before release. The issue then is whether she has already realized the relevant encounter and acquired usable recognition, not how many instructions she has read. Release need supply no first acquaintance with that hue, although the apple and the particular occasion may still convey new information. Dennett’s RoboMary explores the pressure such a capable knower puts on the imagined room. [\[106\]](#ref-robomary)
 
 [Return to the 93-color comparison in Chapter 31.](#graded-color-comparisons)
+
+### Can we get a circle from a lamp? {#cycle-from-encounters}
+
+We got a circle from [three catches of light](#mixing-directions) by choosing a point to stand for white and following the rays out from it. Let’s see how far we can get with no catches, no white point and no names for colors.
+
+Suppose twelve whole visual encounters have each left a record. An investigator has distinguished the occasions and labeled the records A through L. She can take a faithful copy of any record and feed it to either of two sockets on a box. For each ordered pair of inputs a lamp lights or stays dark. The response is deterministic. The box starts afresh each time and can use only what comes through the two sockets. The investigator keeps the labels and records the pair and the lamp reading together. We’re granting her copies of records. She never has to repeat a look.
+
+Here’s an invented set of all 144 answers, including the twelve trials with copies from the same occasion at both sockets. Rows with the same answers share a line. Every second input left off a line gave a dark lamp.
+
+| First socket | Second inputs that lit the lamp |
+|:---|:---|
+| A or H | A, D, E, H, J, K |
+| B or L | B, D, G, I, J, L |
+| C or F | C, E, F, G, I, K |
+| D or J | A, B, D, H, J, L |
+| E or K | A, C, E, F, H, K |
+| G or I | B, C, F, G, I, L |
+
+Try A and D in turn against E. The lamp lights on A alone. Whatever the records of A and D consisted of, they must have reached the first socket in distinguishable form. By [the row test in Note H](#comparison-profiles), each route must carry at least six distinguishable records. The table is symmetric and six names on each side suffice. A and H may still have reached the box in different forms. With any blanks in the table we’d need to [check which comparisons we actually made](#missing-comparisons).
+
+Give each of the six classes a card. On the card for AH write the names of the *other* classes that lit the lamp against it. Those are DJ and EK. Keep going. Each card has two neighbors and we can visit all six on one trip round the table, starting at AH and going by way of DJ, BL, GI, CF and EK back to AH.
+
+The lamp supplied the entries. The investigator compared rows and joined the cards. Renaming the occasions leaves the same cycle, with no preferred starting point or direction. How much of that order must have been present at either socket? Six distinct numbers and a table wired into the box would do the job. Rewiring the table could give us a different cycle on the very same records.
+
+#### Where did the angles come from? {#cycle-angles}
+
+Let $M$ be the adjacency matrix of the cycle, with zeroes on the diagonal. Acting on a column of six numbers, it replaces each entry by the sum of its two neighbors. Number the places $k=0,\ldots,5$ in cyclic order. For $j=0,\ldots,5$ the column with entries $\exp(2\pi i jk/6)$ is multiplied by $2\cos(2\pi j/6)$, since its two neighbors differ from it by opposite turns. These six orthogonal columns give eigenvalues $2,1,-1,-2,-1,1$.
+
+The constant column, with eigenvalue two, distinguishes no places. Choose the next largest eigenvalue, one. Its real eigenspace has the orthogonal basis
+
+$$
+u_k=\cos(2\pi k/6),\qquad v_k=\sin(2\pi k/6).
+$$
+
+Plot $(u_k,v_k)$ and we have a regular hexagon. Each column has length $\sqrt{3}$. Normalizing them fixes a common scale and leaves the choice of axes open to rotations and reflections. Could we have taken the lamp readings themselves as inner products? With its diagonal restored, the six-class lamp table is $I+M$. It has eigenvalue $-1$. That rules out a matrix of inner products of real vectors like [the one we obtained from heat](#heat-and-angle).
+
+We’ve chosen a way to draw the cycle. Neither the equal spacing of *perceived* steps nor a continuous stretch of possible looks between two neighbors follows from the readings. [Note K](#ring-and-chord) gives two different distances even for these six places.
+
+#### Who could use the order? {#using-the-cycle}
+
+The investigator could leave the cards in a ring so that her assistant can predict which second inputs will light the lamp. A claim that the visual system itself uses an arrangement to represent hue would have to identify what carries it, which encounters its positions stand for and where that correspondence can guide a response or lead to a mistake. A physical difference can register without anyone inspecting a chart.
+
+Before learning the color names, fix the proposed correspondence and predict the comparisons on fresh encounters. Vary the objects and their layout. Test the effects of brightness, adaptation and the surround separately. A second task with an independent route to its response could help tell how much of the order the first box supplied. The question of whether *hue* is what we recovered requires evidence of this kind. The table gives no results about human observers.
+
+Could we dispense with the box by looking directly for overlaps in the physical history? Let $B_{ij}$ be one when organization $i$ participates in event $j$ and zero otherwise. The entries of $BB^{\mathsf T}$ count shared events. The squared distance between two rows of $B$ counts events involving just one of the pair. But divide a single event into two with the same participants and its contribution doubles. We’ve supplied the boundaries, the participation test and the counting measure. How far could we recover the family of encounters and its geometry together?
+
+[Return to the order of the chips in Chapter 31.](#the-order-of-the-chips)
 
 ### Three questions about two patches {#patch-records}
 

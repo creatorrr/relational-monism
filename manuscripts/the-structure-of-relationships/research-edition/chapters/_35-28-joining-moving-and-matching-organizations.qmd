@@ -108,6 +108,8 @@ You and I could agree to the last wire about what was on the bench. We could eve
 
 [Note K works out which judgments survive every choice of charges.](#weights-on-sockets) There we’ll also try doing away with the choice of *what* to compare, by admitting every property we can specify. There’s remarkably little left of the ordering when we’ve done it.
 
+Could the apparatus itself give us a way to measure resemblance? Send two currents through separate heaters. Equal amounts of heat are quite compatible with the currents running in opposite directions. Give us two more heaters, one carrying the sum of the currents, the other their difference. Now we can tell how well the currents line up. [Note J gets an angle out of the four amounts of heat.](#heat-and-angle) Each heater can do its share of the comparison without anyone having to decide how many pennies to charge for a plug.
+
 ### How close are the readings?
 
 We have the same choice to make with the spins. To measure how closely two connected terms line up on a common space, we can use the Hilbert–Schmidt inner product[]{#xloc-hilbert-schmidt}[^sor-35-3] $\mathrm{Tr}(K^\dagger L)$ of their operators. Connected terms on different sets of parts are orthogonal after extension by identities on the missing parts, because their partial traces vanish. The two GHZ states that differ in the sign of their superposition have exactly opposite third-order terms. This geometric comparison has its own job. Hilbert–Schmidt distance can grow when the description is coarsened. The trace distance used to ask what a reader can discriminate cannot grow under a physical channel.

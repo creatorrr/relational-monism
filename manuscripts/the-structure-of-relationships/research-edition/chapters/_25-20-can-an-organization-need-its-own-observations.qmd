@@ -18,9 +18,11 @@ The next comparison asks where that loss came from. Keep only the words whose ce
 
 ### Neighbors at the moment of writing
 
-At a spacing of 16 cells every case with one or two written neighbors left a written site readable. With three neighbors it was readable in 54 of 68 cases. With four or more it was never readable. At 14 cells, only 84 of 159 sites with two written neighbors remained readable. Three or more left none.
+For the top graph in [Figure 50](#fig-crowding), count every written site in all 128 words, including the sites on the ring. At a spacing of 16 cells every written site with one or two written neighbors stayed readable. With three neighbors it was readable in 54 of 68 cases. With four or more it was never readable. At 14 cells, only 84 of 159 sites with two written neighbors remained readable. Three or more left none.
 
-Connected terms expose a feature of the same result. Among trials with the center written, at 16 cells each single neighbor has term $-0.3125$ with the later center reading. The pair terms range from $-0.125$ to $+0.125$. At 18 cells those terms vanish because every center is still readable. At 14 cells the single-neighbor terms are $-0.15625$ and the two-neighbor terms $+0.09375$. Almost every center then reads zero. A small term may mean there was very little variation left to record.
+[]{#single-neighbor-average}Come back to the center. How can one neighbor matter at 16 cells if the center always stays readable with one neighbor, or even two? Choose any site on the ring. Writing there might supply the *third* neighbor. Keep the center write and give all 64 ring arrangements equal weight. In signs, the connected term for that single neighbor and the later center reading is $-0.3125$. [Note I works out the average and compares it with starting from an empty ring.](#anchored-ring)
+
+At that spacing the terms for pairs of neighbors with the center reading range from $-0.125$ to $+0.125$. At 18 cells those terms vanish because every center is still readable. At 14 cells the single-neighbor terms are $-0.15625$ and the two-neighbor terms $+0.09375$. Almost every center then reads zero. A small term may mean there was very little variation left to record.
 
 []{#fig-crowding}
 

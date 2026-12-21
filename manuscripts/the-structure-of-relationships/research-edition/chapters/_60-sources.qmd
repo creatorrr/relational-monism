@@ -152,4 +152,5 @@ The numbered works are cited in the text by their numbers. They give the mathema
 147. []{#ref-kripke1980}S. A. Kripke, *Naming and Necessity*, Lecture III, Harvard University Press (1980).
 148. []{#ref-parfit1984}D. Parfit, *Reasons and Persons*, Part III, Oxford University Press (1984).
 149. []{#ref-nagel1974}T. Nagel, [What Is It Like to Be a Bat?](https://doi.org/10.2307/2183914), *The Philosophical Review* 83, 435–450 (1974).
+150. []{#ref-wittgenstein1953}L. Wittgenstein, *Philosophical Investigations*, translated by G. E. M. Anscombe (Basil Blackwell, Oxford, 1953), Part I, §§33, 72–74, 201–202, 258, 265, 270, 275–276, 293, 304 and 376–381.
 :::

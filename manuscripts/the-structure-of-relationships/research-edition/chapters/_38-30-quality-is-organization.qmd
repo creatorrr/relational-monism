@@ -133,9 +133,31 @@ A sensor on one weight does something simpler. When the weight moves, the sensor
 
 Russell held that science tells us the structure of the world. Newman replied that an arbitrary set of the right size can be assigned relations with a specified abstract structure \[[51](#ref-newman1928)\]. The triangle makes the force of that reply easy to feel. Arranging marks into a graph will never make a set of weights bear a load. The weights have actual couplings, constraints and dynamics. A pull tells us something about which proposed correspondence fits their behavior. It does not have to bring the springs into existence. The Bell pair similarly has joint relationships left undetermined by its component states. Labelling two spins with the names of vertices could never give them those relationships.
 
-[]{#abstraction-is-physical}Draw a second triangle, larger than the first, and a third with quite different angles. I put one word beside all three. My act of grouping the drawings has a physical realization as particular as any pencil mark. I can set aside their sizes, positions and the angles at the corners. That’s what the abstraction buys me. I see no need for a second domain where a triangle without a size or a place can live.
+### Which line did I draw? {#which-line}
 
-Suppose I tell you that the first drawing represents an equilateral triangle in the plane. You can tell me the angle at the corner nearest the candle. Sixty degrees. You don’t even have to know which corner that is. An abstraction can leave you quite unable to reproduce the particular drawing and give you everything you need to settle a question about it.
+[]{#abstraction-is-physical}Draw a second triangle, larger than the first, and a third with quite different angles. I put one word beside all three. I can set aside their sizes, positions and the angles at the corners. My act of grouping the drawings has a physical realization as particular as any pencil mark. I see no need for a second domain where a triangle without a size or a place can live.
+
+I think I’ve started the account of the **[abstraction](#g-abstraction){.term}** a little late. Go back to the first drawing. I ask you how long the bottom side is. You lay the ruler along it.
+
+“Inside or outside?”
+
+I’d forgotten how blunt the pencil was. I’ve given you two edges, quite a distance apart at the scale of the little divisions on your ruler. When I spoke of *the side* I’d already taken a good deal for granted.
+
+On the drawing with three unequal sides let’s agree to run down the middle of each stroke and extend the lines to where they meet. Pick the two shorter lengths and divide the shorter by the longer. Write the answer on the back of the page. What have we added to the triangle?
+
+Turn the page over and I can show you just what we’ve added to the notebook. I could even learn something about how hard you pressed from the dent on the next sheet. The ratio of the lengths we agreed to measure was settled before you did the division. You were free to choose a different pair. Having chosen this pair you could get the answer wrong.
+
+Suppose I tell you the first drawing represents an equilateral triangle in the plane. How big is the angle at the corner nearest the candle? Sixty degrees. You don’t even have to know which corner that is. I’d be very pleased indeed if you could get sixty degrees at all three corners by putting a protractor on my drawing.
+
+Ludwig Wittgenstein asks what shape a sample of green ought to have. Cut a rectangle and what keeps it from being a sample of a green rectangle? Give it an odd outline and it will do very well as a sample of an odd outline. What we do with the sample matters [\[150\]](#ref-wittgenstein1953). Take our red triangle from [the box of six cards](#six-cards). I can lay it beside the printer’s work to check the ink. You can put it on a fresh sheet and run a pencil round it. We needn’t so much as turn the card over to change its job.
+
+I suspect that nothing is abstract in itself. If you ask me what this card is an abstraction of, I’ll want to know where you found it. Was it lying beside a stack of proofs on the printer’s desk? Watch her put aside the sheets on which the red has come out too pale. She’ll pass a circle and turn down a triangle. On your desk I find a sheet of paper with an excellent outline of the triangle and next to nothing to tell me about the ink. The same card can take part in both histories. What makes it a sample of the ink lies in a relationship between the card, the work on the printer’s desk and the way she goes about checking it.
+
+Every act of abstracting a physical organization is itself a particular physical organization. You can see it in the figures on the back of the page. As a record of the ratio they leave me quite unable to recover either length. As a specimen of your handwriting they may give you away at once.
+
+I can group the six cards any way I please while they lie in their box. That much abstracting has taken place at *my* desk. If I say the printer made the same grouping, you’re entitled to ask what I saw her do. She could give me [a perfect record of which card she drew](#abstraction-and-instantiation). I could answer every question on our list and still be guessing which one she asked.
+
+### What the pencil can do
 
 Here’s a drawing I can make quite easily. Put three switches on the page. Write *opposite* between the first two and again between the last two. Now join the outside switches and write *opposite* there too. The first two instructions make the outside switches agree. The third asks them to disagree. The pencil has done everything I asked of it. [The switches can’t.](#matching-extents)
 
@@ -214,6 +236,7 @@ Kept
 : I identify the character of an occurrence with its physical organization. Physical exhaustiveness is the further conjecture that any physical difference requires a difference in a relationship or constraint.
 : A drawing and a machine have different constraints. A machine and a substitute can share a form under some operations and part company under others.
 : A capacity can belong to the machine today even if nothing calls on it until tomorrow.
+: I can use the card to check the ink or to trace the outline. To say what we abstracted I have to follow the card into the work we did with it.
 
 Crossed out
 : I learned where someone lost the means of noticing a look and put the end of the look there too. I need evidence for that second entry.
@@ -223,7 +246,7 @@ Open
 : If a replacement preserves every report, how much of the look of the apple does it preserve?
 
 Words
-: New: [quality](#g-quality), [accessible quality-space](#g-accessible-quality-space); revised: [organization](#g-organization) (sense 3), [encounter](#g-encounter) (sense 2).
+: New: [abstraction](#g-abstraction), [quality](#g-quality), [accessible quality-space](#g-accessible-quality-space); revised: [organization](#g-organization) (sense 3), [encounter](#g-encounter) (sense 2).
 :::
 
 [^sor-38-1]: *Decoherence.* A quantum system that interacts with its surroundings quickly loses the delicate features that distinguish a superposition from an ordinary mixture, because the surroundings carry the information away. This process, decoherence, is why large warm objects such as brains are described so well in everyday classical terms.

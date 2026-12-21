@@ -14,7 +14,7 @@ The wavelength of an arriving photon makes a difference to its chances of being 
 
 Now turn up the second lamp. Each photon still has the same modest chance of being caught, but more of them arrive. With a suitable setting we can activate just as many pigment molecules, on average, in a brief exposure to the second lamp as we did in the same time with the first. Once a molecule has caught its photon, it goes through the same signaling sequence either way. Its response carries no mark to tell us which lamp was on.
 
-Suppose we had an excellent instrument attached to the cell. If we knew how many photons were arriving each second, the reading could help us decide which wavelength we’d used. If we knew the wavelength, the same reading could help us estimate the rate of arrival. Our difficulty comes when we have only the reading and want to know both. A change of wavelength can be offset by a turn of the dial. With only that one kind of pigment and no independent measure of the incoming light, the eye has no way to tell those two changes apart.
+Suppose we had an excellent instrument attached to the cell. If we knew how many photons were arriving each second, the average catch could help us decide which lamp you’d used. If we knew the lamp, the same figure could help us estimate the rate of arrival. Now you have the controls and all I get to see is that one average. You could leave the first lamp on, or switch to the second and turn it up just enough to make up the loss. How am I to tell which you did?
 
 ## Two catches of light
 
@@ -24,7 +24,7 @@ Start with lamp one shining steadily. Both cells catch some of its light. Switch
 
 The second cell gets twice as many chances too. Its chance of success on each one is as good as it ever was. Its average catch doubles. We could turn the lamp down again until the second cell settled back to its original rate. But while we were watching that cell, the catch in its neighbor would have dropped below the one we’d gone to such trouble to match.
 
-Give the two cells one little counter between them, wired to click whenever either one makes a catch. Every photon caught by either cell earns its click. The sound tells us how many there were altogether. There’s no way to hear which cell supplied which clicks. A circuit that receives the two signals separately can keep track of how much activity in one accompanies a given amount in the other. It could register the doubling in the second cell while the first held steady. In the daylight retina, signals from different kinds of cone enter circuits that compare them.
+Give the two cells one little counter between them, wired to click whenever either one makes a catch. Every photon caught by either cell earns its click. In our example you’d hear the clicking speed up on average. You couldn’t tell by the sound of a particular click which cell supplied it. A circuit that receives the two signals separately can keep track of how much activity in one accompanies a given amount in the other. It could register the doubling in the second cell while the first held steady. In the daylight retina, signals from different kinds of cone enter circuits that compare them.
 
 Most of us have three kinds of cone. We call them S, M and L for the shorter, middle and longer wavelengths to which they’re especially sensitive. Their ranges overlap. A photon of a given wavelength might be caught by any of several kinds, depending in part on where it lands.
 

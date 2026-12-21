@@ -24,6 +24,18 @@ The second tests all 4,140 partitions of the eight switch settings under 48 oper
 
 The third script checks the finite examples added in v1.3.0. It enumerates all 203 partitions for the six cards in Chapter 27, compares all four settings of a pair of switches with the smaller diagonal sample, and verifies the two plate patterns and a known hole count. The two-ended record, reversible count and one-bit question are in Note F, the eighty slips and rival rule in Note G, the profiles in Note H, the coordinate change and noisy records in Note J, and the two geometries in Note K. Inputs and weights are specified in the file. These are mathematical checks on illustrative examples. They supply no human or neural observations.
 
+## Which bit should she save?
+
+Run [the comparison checks](check_abstractions.py) with Python 3.10 or later and NumPy.
+
+```sh
+python check_abstractions.py
+```
+
+The script follows both boards through four bells and tries all eight ways of saving one bit from the two lamps. It scores each choice with and without the later envelope. It also counts the questions a record of four cards can settle, tries all 720 rankings of the six chip pairs, checks the four heats and recovers the cycle from 144 responses in Note J. In the Illustrated Introduction’s turntable example, it scores the same information against the apple’s position at two different times.
+
+For the partial SWAP in Note L it checks the projector identity, then compares the pair marginals and tests the mixture spectrum at 101 angles. This check uses the explicit matrices. The argument for maximum entropy is in the note. All the inputs above come from the constructed examples.
+
 ## Comparing the pair and triple forecasts
 
 From this directory, with NumPy and SciPy installed, run the following command to regenerate the comparison in Chapter 26 and Note L.

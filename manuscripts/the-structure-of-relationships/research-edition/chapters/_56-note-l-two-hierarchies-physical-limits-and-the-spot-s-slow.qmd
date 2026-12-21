@@ -28,7 +28,65 @@ For four copies of a fair sign, the fourth connected scalar term is $1-3=-2$, ye
 
 The twelve-site register has an exact explanation. Write $A(x)$ for the count of neighboring occupied corners in a valid settled word $x$. Each of these pairs forces its intervening notch to be occupied, leaving two choices of the original notch write; all other writes are fixed by the settled word. Consequently the number of preimages is $2^{A(x)}$. The uniform-write law is $p(x)=2^{A(x)}/4096$ and the uniform-layout law is $q(x)=1/2041$, on the same valid support. Any distribution with the same three-site marginals must avoid every forbidden corner–notch–corner triple. It also has the same expectation of $A$ as the target because $A$ is a sum of pair functions. The uniform law maximizes entropy on this support. For the write law, $\log_2 p=A-12$ on the support, so for any feasible $r$, $D_{\mathrm{KL}}(r\|p)=S(p)-S(r)\geq0$. Both laws thus already maximize entropy at order three. This is an exact result for the register rule, not a claim about every field observable. We recovered the connected counts and obtained $C_2=0.607767$, $C_3=0.618837$ bits for uniform writes and $C_2=0.306831$, $C_3=0.391957$ for uniform layouts; numerical residuals above order three are below $10^{-12}$ bits.
 
-The partial SWAP of [Chapter 8](#ch-outlives-parts) conserves total correlation at two bits because the one-spin states remain maximally mixed and the total state has entropy one bit. Likewise $I(B:AC)=2$ bits throughout, since the exchange is a unitary on AC. The maximum-entropy calculation gives $C_3=0.8113$ bits halfway, with the remaining $1.1887$ at order two, and zero $C_3$ at either end. We checked the closed expression $C_3=H_2((1-\sqrt{1-\|K_{ABC}\|_1^2})/2)$ against the numerical reconstruction for this particular family at 25 angles (agreement about $3\times10^{-8}$ bits). This is a numerical check of the expression, not a general conversion between the two hierarchies. For a GHZ triple, the two entropy drops are two and one bits; for three copies, two and zero; for fair parity coins, zero and one.
+For a GHZ triple the two entropy drops are two and one bits. For three copies they are two and zero. For fair parity coins they are zero and one.
+
+#### How much can the coin hide? {#partial-swap-entropy .unnumbered .unlisted}
+
+In [Chapter 8](#halfway-pair-tables) a fair coin lets us reproduce the probabilities of every pair measurement halfway through a three-spin exchange. We can do the same at any angle $\theta=gt$ between 0 and $\pi/2$. Put $c=\cos\theta$ and $s=\sin\theta$. On each fresh run make a full exchange with probability $s^2$ and leave the spins alone with probability $c^2$. Hand over the requested pair without the result of the toss.
+
+Suppose we know all three pair marginals exactly from identically prepared runs stopped at this angle. Could some other preparation fit them and leave still greater uncertainty about the triple? A reader’s notebook supplied the following proof.
+
+Let $P$ project onto the Bell state $\Phi^+$ of $AB$ and $Q$ onto the same Bell state of $BC$, each acting as the identity on the remaining spin. The swap $W$ of $A$ and $C$ gives $WPW=Q$. The coin prepares the mixture $\sigma$. The coherent exchange prepares $\rho$.
+
+$$
+\begin{aligned}
+\sigma&=(c^2P+s^2Q)/2,\\
+\rho&=(cI-isW)(P/2)(cI+isW)\\
+&=\sigma-ics[W,P]/2.
+\end{aligned}
+$$
+
+The extra term is the [three-spin residual in Note E](#eq-ne1). Its trace over $C$ vanishes because $\operatorname{Tr}_C W=I_{AB}$ and $P$ acts only on $AB$. Tracing over $B$ gives zero as well, since $\operatorname{Tr}_B P=I_{AC}/2$ commutes with $W$. Exchanging $A$ and $C$ reverses the sign of the commutator, so its trace over $A$ also vanishes. That proves agreement on every pair.
+
+The pair data confine every compatible state to the same four dimensions. To see this, take the two orthogonal planes of [Note M](#spring-bell). For $i=0,1$ the vectors $u_i=|\Phi^+\rangle_{AB}|i\rangle_C$ and $w_i=|i\rangle_A|\Phi^+\rangle_{BC}$ span one plane each time, with overlap $1/2$. Let $\Pi$ project onto the combined span.
+
+The swap interchanges $u_i$ and $w_i$. On their sum and difference, $P+Q$ has eigenvalues $3/2$ and $1/2$ respectively by [(102)](#eq-spring-bell-spectrum). The projector $(I-W)/2$ adds one on each difference. These two differences exhaust the antisymmetric sector of $AC$ with $B$ included, since its dimension is $1\times2$. All three projectors on the left below vanish on the remaining four dimensions. Hence
+
+$$
+P+Q+(I-W)/2=(3/2)\Pi.
+$$
+
+Each term on the left can be measured on a pair. Every compatible state $\tau$ must therefore give $\Pi$ the same expectation as $\sigma$, namely one. Positivity confines $\tau$ to the range of $\Pi$.
+
+On each plane $\sigma$ has trace $1/2$. Its determinant is $(c^2/2)(s^2/2)(1-1/4)$, since the squared component of $w_i$ perpendicular to $u_i$ is $1-1/4$. Its eigenvalues on the two planes are thus
+
+$$
+\lambda_\pm=\frac{1\pm\sqrt{1-3c^2s^2}}4,
+\qquad\text{each twice.}
+$$
+
+For $cs\ne0$ both are positive. A straight line through the two points $(\lambda_\pm,\log_2\lambda_\pm)$ gives $\log_2\sigma=aI+b\sigma$ on this support. Its expectation is fixed by the pair data, since $\sigma$ itself is a weighted sum of pair operators. The nonnegativity of quantum relative entropy now gives
+
+$$
+0\le D(\tau\|\sigma)
+=-S(\tau)-\operatorname{Tr}(\tau\log_2\sigma)
+=S(\sigma)-S(\tau).
+$$
+
+So the coin achieves maximum entropy. At either endpoint one pair is pure, forcing a product with the remaining spin and fixing the whole state.
+
+The double multiplicity gives $S(\sigma)=1+H_2(2\lambda_-)$, where $H_2$ is binary entropy in bits. The coherent state keeps the one bit of entropy of $P/2$. Subtracting as in [(92)](#eq-irreducible-order) and using the norm in [(19)](#eq-swap-norms) gives
+
+$$
+\begin{aligned}
+C_3&=H_2\left(\frac{1-\sqrt{1-3c^2s^2}}2\right)\\
+&=H_2\left(\frac{1-\sqrt{1-\|K_{ABC}\|_1^2}}2\right).
+\end{aligned}
+$$
+
+Halfway, $C_3=H_2(1/4)\simeq0.8113$ bits. At either end it vanishes. All three single spins stay maximally mixed, so total correlation remains two bits, leaving about 1.1887 at order two halfway. The mutual information $I(B:AC)$ also stays at two bits because the unitary acts on $AC$ alone.
+
+We checked the expression against the numerical reconstruction at 25 angles, with agreement to about $3\times10^{-8}$ bits. This relation between the two hierarchies depends on the particular family of preparations used in the proof. [Return to the exchange.](#halfway-pair-tables)
 
 ### Response order and decision thresholds
 

@@ -20,6 +20,18 @@ The predictive description is not an identity criterion for all physical scales.
 
 The resting springs in [Chapter 6](#ch-relationship-becomes-property) show what must survive a comparison at a chosen scale. In the constrained description $(\mathsf X,\mathsf B,\omega)$, the two springs give the same actual point $\omega=(0,0)$ on calibrated force and extension axes. Their admissible sets $\mathsf B$ have different slopes. An exact correspondence at this extent must carry the admissible set and the actual point across while preserving the physical meaning of those axes. If it also claims agreement for smaller extents, translating and then restricting must give the same result as restricting and then translating. A common zero reading establishes agreement at rest. The difference in slope becomes accessible when the reader can impose a known extension and measure the restoring force.
 
+### What could the transcript tell us about the boxes? {#closed-boxes}
+
+Imagine an investigator who has a transcript of every exchange in [the story about the beetles](#marys-diary), with no pictures, inventory or key to the boxes. Let $B$ specify their contents over the interval and $L$ everything that reaches her in the transcript, including any times and names supplied. Fix a finite family of histories and a sampling rule. Make the strong assumption that every allowed specification of the contents gives the same distribution of transcripts. For each $b$ in the support,
+
+$$
+\Pr(L=\ell\mid B=b)=p(\ell).
+$$
+
+Averaging over the contents gives $\Pr(L=\ell)=p(\ell)$. For every transcript with positive probability the posterior on $B$ equals the prior. In bits, $I(B;L)=0$. This can hold for an investigator while the owner of a box can see perfectly well what’s in it.
+
+Having only one transcript or being forbidden to open anyone else’s box does little to establish the premise. A change in the contents might make someone stop in the middle of a sentence. Add the duration of the pause to a record containing only the words and we have a new test. And the contents could be correlated with a speaker’s choice of words for reasons quite incidental to what the words mean. The calculation concerns the evidence a particular reader has. It supplies no statistical definition of meaning. [Return to the diary.](#marys-diary)
+
 ### Which observables can reach a reader?
 
 In finite-dimensional quantum mechanics let $\mathcal U_R$ specify the permitted channels and $\mathcal M_R$ the measurable effects at the final reader, including its noise and physical access. For a fixed family of channels independent of the unknown state, the real linear span $\mathcal V_R=\operatorname{span}_{\mathbb R}\{\mathcal T_u^\dagger(E):u\in\mathcal U_R,E\in\mathcal M_R\}$ gives a convenient observable-space description. Equality of the probabilities of all these effects is equivalent to $\operatorname{Tr}[(\rho-\sigma)A]=0$ for every $A\in\mathcal V_R$. This follows by linearity and the trace duality of the channel. The span is a test space, not necessarily an algebra or a set of jointly measurable observables; an equality of test probabilities does not imply that an arbitrary effect in the span can be implemented with the same cost or precision. See quantum observability theory \[[79](#ref-dalessandro2003)\]. With multitime interventions and memory use process tensors ([Note E](#note-e)), including the initial correlations and instrument choices. No joint readout of incompatible observables is presumed.
@@ -45,6 +57,18 @@ For a comparison of qualitative form, declare the scale and family of preparatio
 Choose an extent $U$, such as the outer ends of the spring assembly during quasistatic loading. Write $\mathcal O_U$ for the physical organization there and $\mathcal C_U$ for a description of it. Writing $\operatorname{Adeq}_U(\mathcal C_U,\mathcal O_U)$ states our premise that the description preserves the relationships constituting the form at that extent. We can independently check the force units, the load range and the boundary conditions on the ends. A claim about the junction needs further grounds. If the model predicts $P_{\mathcal C}^p$ for each protocol $p$ and the device produces $P_{\mathcal O}^p$, the discrepancy $\sup_{p\in\mathcal P}d_{\mathrm{TV}}(P_{\mathcal C}^p,P_{\mathcal O}^p)$ measures agreement over those protocols. Two assemblies can agree exactly at their outer ends and have different junctions.
 
 One way of comparing organizations uses an adequate description of each and an invertible correspondence between the descriptions. For the verdict to be independent of the description chosen, each organization under comparison must admit such a representative, and any two adequate representatives of the same one must agree up to physically interpreted congruence in the language used. The relational identity conjecture identifies the quality at this extent with the organization itself, $Q_U(s)=\mathcal O_U(s)$. If adequate descriptions preserve the complete constitutive form, then $\mathcal C_U(s)\cong\mathcal C_U(s')$ entails $Q_U(s)\cong Q_U(s')$. For an account of seeing red, the outstanding question is how we would establish that its description meets the premise. [Return to the sign that survives a reversal.](#partviii-effective-comparison)
+
+#### How much has the visitor established? {#the-form-preserved}
+
+For [the visitor’s stronger grant](#visitors-grant), write $P_F$ and $P_G$ for the specified physical forms in two histories $F$ and $G$. Include the constraints at the stated scale and the actual course of the encounter. With a single physically interpreted correspondence consistent on the overlaps, relational identity gives
+
+$$
+P_F\cong P_G\quad\Longrightarrow\quad Q(P_F)\cong Q(P_G).
+$$
+
+The notation $Q$ picks out the character of the form. It introduces no further measurement. Agreement on a battery of tests is weaker. A matching for each test need not give one matching that works for every test. Even the stronger conclusion settles the whole look only with grounds for identifying what constitutes the look. The circumstances that put two records in reach of the visitor may never put them in reach of either observer in her comparison.
+
+For three switches I can write $2^{2^3}=256$ yes or no questions about the settings. With twelve switches I can write down the *number* of questions, $2^{4096}$, in the space I have here. The count doesn’t tell me how many switches are wired to lamps. Nor do I have to connect a spring to a gauge to make it stiff. For a proposed physical constraint, say what fixes its terms and references, which joint arrangements it excludes and what independent change could show that the description fails. Check that descriptions on overlapping parts agree. An account could pass all the tests so far and still admit a rival. I have no sufficient general test for which relationships [constitute the look](#visitors-grant).
 
 #### When do the four marked tips fit? {#jig-fit-proof}
 

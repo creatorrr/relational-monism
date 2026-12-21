@@ -74,6 +74,8 @@ Start at the end. Interrupt the route to speech and let Mary point to the patch 
 
 Move the interruption back into the second look. Keep the earlier trace from meeting it. If that was the only way to compare the two, we have abolished the experience *of their difference*. We can do that and leave two different looks intact, provided the comparison itself played no part in making up either look. If it helped shape the second, we’ve changed the experiment.
 
+Try a variation on [the test with three chips at a time](#the-order-of-the-chips). Show Mary all four, then cover them. Now tell her which one to leave out. Of the other three, which two looked most alike? On other trials give the instruction while the chips are still in sight. A late answer might draw on a comparison she’d already made or on traces she could use to make one now. Try cutting short the inspection, then try interfering with the trace during the wait. Check that she heard the question and can still point to the places the chips occupied. Even a clear difference between early and late instructions takes some interpreting. I may have changed the way she looked at the chips by telling her what to look for.
+
 What held the trace, what still varies with it, who can read it and what that reader does with it are [the four questions we asked about a memory](#ch-where-is-memory). This time the reader is giving an account of her own sight.
 
 ### With the samples put away {#samples-put-away}
@@ -88,7 +90,23 @@ If two different paints could leave the same entry in the book, bring back a sam
 
 I can’t claim the clerk’s score for my memory. What I can do with a fresh sample beside me puts one kind of demand on what I’ve kept. Making the sample puts another. Even if I could do both, I might have no words that would enable you to do it too. You’d be entitled to ask what paints you had on your side of the counter.
 
-[The argument about the clerk](#comparison-profiles) tells us where a distinction had to survive. It leaves open how a person could tell that a distinction had slipped away.
+### What would count as a wrong entry? {#marys-diary}
+
+There’s a drawer under the paint counter. In it the clerk keeps the little squares he painted from the first tins when the shop opened. One day he finds a tin that agrees with his specification and disagrees with the square. Has the paint in the tin changed? Has the square faded? Until we knew how he kept his samples we might even have been wrong about which one was the standard.
+
+Now let Mary keep a diary. On the first afternoon she writes an *S* beside the date, concentrating on a particular sensation as she writes. Whenever she has that sensation again she’s to put an *S* beside the new date. Wittgenstein asks what she’s done that would make it possible for her to enter the letter on the wrong day [\[150, §§258, 265\]](#ref-wittgenstein1953).
+
+Suppose I come along with a much better instrument than the one in the paint shop. I show you what happened in Mary on Monday, how it left a trace and how the trace met something on Thursday that brought her pen down on the paper. I can even interrupt the process and keep the pen up. Have I answered Wittgenstein?
+
+I’ve accounted for a stroke of the pen. I could go on to show that the two occasions matched in one respect and differed in another. Which one did she mean to go by? If the only answer I can give you is “Whichever one got her to write *S*,” I can work my way through a lifetime of entries without ever finding a mistake. I’ve arranged it so that I couldn’t.
+
+It’s easy to give Mary a job she can get wrong while she’s quite alone. Show her a sample from one of six numbered tins each day and let her keep the number under a flap. Next morning she’s to find yesterday’s paint among the six, with the tins rearranged and their numbers out of sight. Let her put an *S* beside the tin she chooses before she turns it round and lifts the flap. The numbers, if we can trust them, can go against her. Keep her at it for a month and we might learn something surprising about her memory. We’ve also changed the job. A mistake about a tin needn’t be a mistake about the recurrence of a sensation. Wittgenstein tries a similar change with a blood pressure gauge [\[150, §270\]](#ref-wittgenstein1953).
+
+If Mary says “I’m picturing red,” I don’t ordinarily suppose she’s inspected a mental sample and certified its color. She can tell me that much and be quite uncertain how close she’s come to the red we saw yesterday. Asking what licenses the comparison with yesterday can make excellent sense. Insisting on a second inspection to license the first remark would put an examiner back inside Mary [\[150, §§376–381\]](#ref-wittgenstein1953).
+
+Wittgenstein gives each of us a closed box. Each calls what’s in it a beetle and can look only in their own. What work is left for the contents to do in the use of the word if everything we do with the word can go on just as well with the boxes empty? I can give [a narrow answer about the evidence in a transcript](#closed-boxes). His question concerns the very idea that a word for a sensation gets its meaning by naming a private object. An argument against that picture would be a strange reason to tell someone with an aching hand that the ache made no difference [\[150, §§293, 304\]](#ref-wittgenstein1953).
+
+When [the clerk](#comparison-profiles) opened his drawer, he found a way to call his own judgment into question. Where could a reader get the news that one of its own instruments had let it down?
 
 ### How would a reader know it had lost something?
 
@@ -143,6 +161,8 @@ Imagine the same conversation, the same call, and a slip in an envelope bearing 
 The change provides evidence that a particular entry entered a joint history. Over a week there may be only a few lines on the page at any moment, but one entry prompts a question, the answer changes a memory, and the memory changes a later decision. If the two people keep correcting one another’s entries, the notebook may help to maintain the joint process. Following the exchanges will tell us which earlier distinctions the pair can still use. It takes further evidence to say in what sense they share a point of view.
 
 Imagine we could speed up the exchange until each worker received the other’s entries as fast as her own. A faster copy still gives us a copy. For a different test let each use what the other has just learned to decide where to look next. Delay the exchange, or replay an equally busy morning. At what delay does the pair lose a distinction that each worker still supplies her half of? That would tell us something about a joint encounter even if both workers kept talking throughout.
+
+Put the apple between the two workers. Each can see one end of the yellow streak. Between them they may be able to turn the apple until a camera gets the very picture I asked for. Did anybody see both ends together? I’d want a test of the proposed joint seeing. Which difference between the ends could it register before either worker described an end to the other? We’d have to say where the two contributions met. We’ve already found one meeting place in the log. That’s late enough to leave the question about their sight quite open.
 
 Scale up the question. Could a country have a point of view? Schwitzgebel presses precisely this consequence of materialist criteria \[[74](#ref-schwitzgebel2015)\]. Integrated information theory offers an exclusion rule under which the most integrated system has a point of view and its parts and containers do not \[[75](#ref-oizumi2014)\]. We propose to ask of the country the same questions we could put to the two people. What travels, at what intervals, and where can things learned apart be brought to bear on one decision? What capacities survive division? Neither a census nor a count of entries in a notebook answers them. There is no reason to expect a country’s qualitative organization to resemble an experience familiar to a human narrator, or the form of a prepared consultation to resemble the live one. Their unity has the particular structure their relationships give it.
 
